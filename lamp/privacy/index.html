@@ -1,0 +1,427 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 Privacy Policy · Lamp 择光</title>
+<meta name="description" content="Lamp（择光）相册整理应用的隐私政策：分析全部在设备上完成，照片不上传；没有服务器、没有账号、没有广告与分析 SDK。Privacy Policy for the Lamp photo organizer.">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/legal.css">
+<script>
+/* 在首帧前定语言，避免中英文闪一下。无 JS 时 <html> 不带 class，两种语言都显示。 */
+(function () {
+  var d = document.documentElement, lang = null;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || q === 'en') lang = q;
+    else if (location.hash.indexOf('#en-') === 0) lang = 'en';
+    else if (location.hash.indexOf('#zh-') === 0) lang = 'zh';
+    else lang = localStorage.getItem('site-lang');
+  } catch (e) {}
+  if (lang !== 'zh' && lang !== 'en') {
+    lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+  }
+  d.className = 'lang-' + lang;
+  d.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+})();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../">
+    <img class="brand-mark" src="../logo.svg" alt="" width="22" height="22">
+    Lamp <span class="brand-sub">择光</span>
+  </a>
+  <nav class="doc-nav">
+    <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+    <a href="../terms/"><span data-lang="zh">条款</span><span data-lang="en">Terms</span></a>
+    <a href="./" aria-current="page"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
+  </nav>
+  <button class="lang-toggle" id="langToggle" type="button" hidden>EN</button>
+</header>
+
+<main>
+  <article data-lang="zh" lang="zh-Hans">
+    <h1 class="doc-title">隐私政策</h1>
+    <p class="doc-meta"><span>适用于 Lamp（中文名「择光」）应用</span><span>生效日期：2026 年 10 月 22 日</span><span>最后更新：2026 年 10 月 22 日</span></p>
+
+    <div class="callout">
+      <p class="callout-title">一句话摘要</p>
+      <ul>
+        <li><strong>照片不上传。</strong>所有分析都在你的设备上完成，用的是 Apple 的系统框架（如 Vision）。</li>
+        <li><strong>我们没有服务器。</strong>本应用不会把任何数据发送到开发者控制的服务器——因为不存在这样的服务器。</li>
+        <li><strong>没有账号、没有广告、没有分析或崩溃 SDK、没有第三方 SDK、没有追踪。</strong>我们不收集、不出售、不共享你的个人信息。</li>
+        <li><strong>你点头之前什么都不删。</strong>删除、隐藏、收藏、加入相簿，都由你发起，经由 Apple 的照片框架完成。</li>
+        <li><strong>唯一会联网的是 Apple 的服务</strong>：给旅行起地名时向 Apple 地图发送一个中心坐标（可在设置里关闭），以及 App Store 购买。</li>
+      </ul>
+    </div>
+
+    <nav class="toc" aria-label="目录">
+      <h2>目录</h2>
+      <ol>
+        <li><a href="#zh-s1">1. 谁在提供这款应用</a></li>
+        <li><a href="#zh-s2">2. 应用处理哪些数据</a></li>
+        <li><a href="#zh-s3">3. 数据存放在哪里</a></li>
+        <li><a href="#zh-s4">4. 照片权限，以及应用会改动什么</a></li>
+        <li><a href="#zh-s5">5. 地名：Apple 地图</a></li>
+        <li><a href="#zh-s6">6. 照片搜索与分享卡</a></li>
+        <li><a href="#zh-s7">7. 购买与订阅</a></li>
+        <li><a href="#zh-s8">8. 诊断与崩溃数据</a></li>
+        <li><a href="#zh-s9">9. 第三方：我们不做的事</a></li>
+        <li><a href="#zh-s10">10. 数据保留与删除</a></li>
+        <li><a href="#zh-s11">11. 你的权利</a></li>
+        <li><a href="#zh-s12">12. 未成年人</a></li>
+        <li><a href="#zh-s13">13. 数据安全</a></li>
+        <li><a href="#zh-s14">14. 跨境传输</a></li>
+        <li><a href="#zh-s15">15. 政策变更</a></li>
+        <li><a href="#zh-s16">16. 联系我们</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="zh-s1">1. 谁在提供这款应用</h2>
+    <p>Lamp（中文名「择光」，下称「本应用」）由个人开发者 gwongsam（下称「我们」）开发与发行，运行于 iPhone 与 iPad（iOS 26 或更高版本）。</p>
+    <p>本应用是一个相册整理工具。它要读你的照片图库，所以这份政策会把每一件事说清楚。贯穿全文的前提是：<strong>本应用不设任何后端服务器</strong>，你的照片和整理记录不会到达我们手中。</p>
+
+    <h2 id="zh-s2">2. 应用处理哪些数据</h2>
+    <p><strong>你的照片图库。</strong>本应用读取照片和视频的缩略图与元数据（如拍摄时间、地点、大小、是否收藏、所在相簿），用来找出相似照片、连拍、模糊照片、截图、文档、存入的图片和大视频，并推荐每组里最好的一张。这些分析<strong>全部在设备上完成</strong>，照片不会被复制出去，也不会被上传。</p>
+    <p>本应用在你的设备上保存以下数据：</p>
+
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>类别</th><th>具体内容</th></tr></thead>
+      <tbody>
+        <tr><td>分析索引</td><td>从缩略图算出的特征与评分，用于分组和推荐。<strong>不是照片的副本。</strong></td></tr>
+        <tr><td>你的决定</td><td>哪些照片你选了保留、放进待删除、要隐藏</td></tr>
+        <tr><td>回顾设置与累计数字</td><td>回顾相关的设置，以及累计的回顾天数、整理完的月份等计数（保存在 Review.json）</td></tr>
+        <tr><td>应用设置</td><td>相似程度、受保护的照片、显示地名、手感、音效等偏好</td></tr>
+        <tr><td>购买状态快照</td><td>一个很小的本地记录：免费、买断还是年订（保存在 UserDefaults），见第 7 条</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p>本应用<strong>不索取、不收集、不处理</strong>以下信息：真实姓名、电子邮箱、手机号码、身份证件号码、支付信息、通讯录、健康数据、广告标识符（IDFA）、设备指纹。本应用<strong>没有账号体系</strong>，无需注册或登录。</p>
+
+    <div class="note">
+      <p>照片可能是你手机里最私人的东西。正因如此，本应用的设计原则是<strong>让照片和关于照片的一切都留在你的设备上</strong>——不上传我们的服务器，不交给任何第三方分析工具。</p>
+    </div>
+
+    <h2 id="zh-s3">3. 数据存放在哪里</h2>
+    <ul>
+      <li><strong>只在你的设备上。</strong>第 2 条列出的数据保存在本应用自己的沙盒里。</li>
+      <li><strong>本应用不做 iCloud 同步。</strong>它不使用 CloudKit，这些数据不会被本应用同步到你的其他设备。</li>
+      <li><strong>你的照片本身</strong>仍在 Apple 的照片 App 里。如果你开启了 iCloud 照片，照片的存储与同步由 Apple 负责，与本应用无关。</li>
+    </ul>
+    <p>本应用不向任何由开发者控制的服务器发起网络请求。会联网的只有 Apple 的服务：地名查询（第 5 条）、App Store 购买（第 7 条），以及在你需要时由照片框架从 iCloud 下载原图（见支持页「iCloud 里的照片」）。</p>
+
+    <h2 id="zh-s4">4. 照片权限，以及应用会改动什么</h2>
+    <p>本应用需要<strong>照片图库的访问权限</strong>才能工作。我们建议给「完全访问」：有限访问读不到你的相簿，「保护相簿里的照片」和「只看不在任何相簿中的」就没法用。你可以随时在系统设置里改。</p>
+    <p>本应用只会在<strong>你发起时</strong>改动你的照片图库，而且全部通过 Apple 的照片框架：</p>
+
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>操作</th><th>怎么发生</th></tr></thead>
+      <tbody>
+        <tr><td>删除</td><td>整理时放下的照片先进<strong>待删除</strong>，什么都没删。你确认后，本应用向照片框架发出一次删除请求，iOS 会弹出它自己的确认。删掉的照片进照片 App 的「最近删除」，<strong>30 天内可以恢复</strong>。开启 iCloud 照片时，删除会同步到你的其他设备（由 Apple 处理）。</td></tr>
+        <tr><td>隐藏</td><td>攒成一批，iOS 整批只问你一次。隐藏不是删除。</td></tr>
+        <tr><td>收藏、加入相簿</td><td>你点了才做</td></tr>
+        <tr><td>视频压缩（Lamp Pro）</td><td>生成一段新的 HEVC 视频，沿用原视频的拍摄时间、地点和收藏状态；原视频放进待删除，你确认后才删</td></tr>
+        <tr><td>星级与关键词（Lamp Pro，iOS 27）</td><td>你选定后批量写进照片 App</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p>本应用不请求相机、麦克风、通讯录、日历或健康权限。</p>
+
+    <h2 id="zh-s5">5. 地名：Apple 地图</h2>
+    <p>为了给旅行和拍得最多的日子起名字，本应用会用 Apple 地图（MapKit）做反向地理编码。<strong>发出去的只有一个中心坐标，不发送照片。</strong>这项查询由 Apple 处理，适用 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple 隐私政策</a>。</p>
+    <p>这项功能<strong>默认打开</strong>，可以在<strong>设置 › 显示地名</strong>关掉。关掉后，本应用改用一份内置的离线数据显示国家或地区名（数据来自 Natural Earth，属公有领域），或者只显示日期，不再联网查询地名。</p>
+
+    <h2 id="zh-s6">6. 照片搜索与分享卡</h2>
+    <p><strong>照片搜索</strong>用的是 Apple 的系统照片选择器，以及 iOS 27 照片 App 的搜索建议。搜索在 Apple 的照片 App 里进行，本应用<strong>只拿到你选中的那些照片</strong>，拿不到你的搜索词。</p>
+    <p><strong>分享卡</strong>默认只有数字（例如留下了多少张、可以腾出多少空间），<strong>不含任何照片，也不含地点</strong>。卡片由你通过系统分享面板发出去；发到哪里由你决定，之后的处理适用你选择的那个服务的规则。</p>
+
+    <h2 id="zh-s7">7. 购买与订阅</h2>
+    <p>本应用的免费版没有次数限制。<strong>Lamp Pro</strong> 通过 App Store 内购提供（买断或年订）。<strong>所有付款都由 Apple 处理，我们看不到你的支付信息</strong>，也拿不到你的 Apple 账户身份。</p>
+    <p>为了在离线时也知道 Pro 是否已开通，本应用在设备上保留一个很小的状态快照（免费 / 买断 / 年订），存在 UserDefaults 里。它只用于解锁功能，不会被发送到任何地方。</p>
+
+    <h2 id="zh-s8">8. 诊断与崩溃数据</h2>
+    <p>本应用<strong>不内置任何崩溃统计或性能分析 SDK</strong>，也不会自行回传运行日志。</p>
+    <p>如果你在系统设置中开启了 Apple 的「与 App 开发者共享」，Apple 可能会向开发者提供<strong>聚合且不含身份标识</strong>的崩溃与耗电数据。这项数据由 Apple 收集与去标识化，其中不含你的照片，你可以随时在系统设置里关闭它。</p>
+
+    <h2 id="zh-s9">9. 第三方：我们不做的事</h2>
+    <p>为免歧义，逐条列明：</p>
+    <ul>
+      <li>我们<strong>不出售</strong>你的个人信息（包括美国各州法律意义上的「出售」与「共享」）；</li>
+      <li>我们<strong>不为定向广告</strong>使用或披露你的信息，本应用不含任何广告；</li>
+      <li>我们<strong>不追踪</strong>你，也不接入任何统计、埋点、A/B 测试、崩溃分析、归因或用户画像服务；</li>
+      <li>本应用<strong>不含任何第三方 SDK</strong>，仅使用 Apple 提供的系统框架；</li>
+      <li>我们<strong>不会</strong>因商业目的向任何人披露你的数据——我们也没有可披露的数据。</li>
+    </ul>
+    <p>唯一涉及的第三方是 <strong>Apple</strong>：照片图库、地名查询、App Store 购买和 iCloud 照片都由 Apple 的系统服务处理。请参阅 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple 隐私政策</a>。</p>
+
+    <h2 id="zh-s10">10. 数据保留与删除</h2>
+    <p>我们不持有你的数据，因此不存在由我们进行的「保留期」。你可以这样清除：</p>
+    <ul>
+      <li><strong>分析索引</strong>：在<strong>设置</strong>里点<strong>「清除分析数据」</strong>。这只清除索引，<strong>不动你的照片，也不动你做过的决定</strong>；之后本应用会重新分析图库。</li>
+      <li><strong>本应用保存的全部数据</strong>：删除应用即随之清除。</li>
+      <li><strong>你的照片</strong>：属于你的照片 App，不因删除本应用而受影响。</li>
+    </ul>
+    <p>你无需联系我们即可完成上述操作，我们也没有任何副本可供删除。</p>
+
+    <h2 id="zh-s11">11. 你的权利</h2>
+    <p>在适用的法律（包括欧盟 GDPR、加州 CCPA/CPRA、中华人民共和国《个人信息保护法》等）下，你对自己的个人信息享有知情、查阅、更正、删除以及撤回同意等权利。</p>
+    <p>在本应用中，<strong>行使这些权利不需要联系我们</strong>——因为数据一直在你手里：</p>
+
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>权利</th><th>怎么行使</th></tr></thead>
+      <tbody>
+        <tr><td>查阅</td><td>你的决定和整理结果在应用内全程可见</td></tr>
+        <tr><td>更正</td><td>在应用内改变决定，或从待删除里移出</td></tr>
+        <tr><td>删除</td><td>见上文第 10 条</td></tr>
+        <tr><td>撤回同意</td><td>在系统设置中收回照片权限；在本应用设置里关闭「显示地名」</td></tr>
+        <tr><td>拒绝自动化决策</td><td>本应用的推荐只是建议，<strong>每一次删除都由你确认</strong>；本应用不做用户画像</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p>如果你对本政策有任何疑问，可以通过第 16 条的方式联系我们。我们会在收到后 30 日内答复。你也有权向所在地的个人信息保护监管机构投诉。</p>
+
+    <h2 id="zh-s12">12. 未成年人</h2>
+    <p>本应用不针对儿童设计，也不会有意收集儿童的个人信息。由于本应用不向我们回传任何个人信息，我们不掌握任何用户的年龄。若你未满当地法律规定的年龄，请在监护人的同意与指导下使用本应用。</p>
+
+    <h2 id="zh-s13">13. 数据安全</h2>
+    <ul>
+      <li>本机数据受系统沙盒隔离，并受设备自身的加密与锁屏保护。</li>
+      <li>对照片图库的读取与改动都经由 Apple 的照片框架，受系统权限约束。</li>
+      <li>我们不持有你的数据，因此也不存在「我们被拖库」这类风险。</li>
+    </ul>
+    <p>同时请注意：<strong>设备本身的安全是这一切的前提。</strong>请为设备设置锁屏密码、及时更新系统。没有任何技术措施能保证绝对安全。</p>
+
+    <h2 id="zh-s14">14. 跨境传输</h2>
+    <p>我们自身不接收、不传输你的个人信息，因此不存在由我们发起的跨境传输。地名查询、App Store 购买与 iCloud 照片由 Apple 依其政策处理，请参阅 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple 隐私政策</a>。</p>
+
+    <h2 id="zh-s15">15. 政策变更</h2>
+    <p>如果本应用的数据处理方式发生变化，我们会更新本页面并修改顶部的「最后更新」日期。涉及重大变更（例如引入任何形式的数据上传）时，我们会在应用内以显著方式提示，并在需要时重新征求你的同意。本页面的历史版本可在本站的公开代码仓库中查阅。</p>
+
+    <h2 id="zh-s16">16. 联系我们</h2>
+    <p>关于本政策或你的数据的任何问题，请发送邮件至：<a href="mailto:gwongsam@gmail.com">gwongsam@gmail.com</a></p>
+    <p>请在邮件中说明你使用的应用版本与设备系统版本，这有助于我们更快答复。</p>
+
+    <hr>
+    <p class="doc-meta">本页的<a href="?lang=en">英文版</a>。相关文档：<a href="../terms/">服务条款</a> · <a href="../support/">支持</a>。</p>
+  </article>
+
+  <article data-lang="en" lang="en">
+    <h1 class="doc-title">Privacy Policy</h1>
+    <p class="doc-meta"><span>For the Lamp app</span><span>Effective: 22 October 2026</span><span>Last updated: 22 October 2026</span></p>
+
+    <div class="callout">
+      <p class="callout-title">The short version</p>
+      <ul>
+        <li><strong>Your photos are never uploaded.</strong> All analysis happens on your device, using Apple's own frameworks such as Vision.</li>
+        <li><strong>We run no servers.</strong> The app never sends anything to a server controlled by the developer — no such server exists.</li>
+        <li><strong>No account, no ads, no analytics or crash SDKs, no third-party SDKs, no tracking.</strong> We do not collect, sell, or share your personal information.</li>
+        <li><strong>Nothing is deleted until you say so.</strong> Deleting, hiding, favoriting, and adding to albums all start with you and go through Apple's Photos framework.</li>
+        <li><strong>The only network traffic goes to Apple</strong>: one center coordinate sent to Apple Maps to name trips (you can turn this off), and App Store purchases.</li>
+      </ul>
+    </div>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#en-s1">1. Who provides this app</a></li>
+        <li><a href="#en-s2">2. What data the app handles</a></li>
+        <li><a href="#en-s3">3. Where the data lives</a></li>
+        <li><a href="#en-s4">4. Photos access, and what the app changes</a></li>
+        <li><a href="#en-s5">5. Place names: Apple Maps</a></li>
+        <li><a href="#en-s6">6. Photo search and share cards</a></li>
+        <li><a href="#en-s7">7. Purchases and subscriptions</a></li>
+        <li><a href="#en-s8">8. Diagnostics and crash data</a></li>
+        <li><a href="#en-s9">9. Third parties: what we don't do</a></li>
+        <li><a href="#en-s10">10. Retention and deletion</a></li>
+        <li><a href="#en-s11">11. Your rights</a></li>
+        <li><a href="#en-s12">12. Children</a></li>
+        <li><a href="#en-s13">13. Security</a></li>
+        <li><a href="#en-s14">14. International transfers</a></li>
+        <li><a href="#en-s15">15. Changes to this policy</a></li>
+        <li><a href="#en-s16">16. Contact</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="en-s1">1. Who provides this app</h2>
+    <p>Lamp ("the app") is developed and published by gwongsam ("we"), an independent developer, for iPhone and iPad running iOS 26 or later.</p>
+    <p>The app is a photo organizer. It has to read your photo library, so this policy spells out everything it does. One premise runs through all of it: <strong>the app has no backend server</strong>, and neither your photos nor your decisions ever reach us.</p>
+
+    <h2 id="en-s2">2. What data the app handles</h2>
+    <p><strong>Your photo library.</strong> The app reads thumbnails and metadata of your photos and videos — capture date, location, size, favorite status, which albums they're in — to find similar shots, bursts, blurry photos, screenshots, documents, saved images, and large videos, and to recommend the best shot in each group. All of this <strong>happens on your device</strong>. Your photos are not copied out and never uploaded.</p>
+    <p>The app stores the following on your device:</p>
+
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Category</th><th>What it covers</th></tr></thead>
+      <tbody>
+        <tr><td>Analysis index</td><td>Features and scores computed from thumbnails, used for grouping and recommendations. <strong>Not copies of your photos.</strong></td></tr>
+        <tr><td>Your decisions</td><td>Which photos you chose to keep, move to the Bin, or hide</td></tr>
+        <tr><td>Review settings and counters</td><td>Settings for reviewing, plus running totals such as days spent looking back and months completed (stored in Review.json)</td></tr>
+        <tr><td>App settings</td><td>Preferences such as similarity level, protected photos, place names, feel, and sounds</td></tr>
+        <tr><td>Purchase snapshot</td><td>A small local record of whether you're on free, Lifetime, or Yearly (stored in UserDefaults) — see section 7</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p>The app does <strong>not request, collect, or process</strong>: your name, email address, phone number, government ID numbers, payment information, contacts, health data, advertising identifiers (IDFA), or device fingerprints. The app has <strong>no account system</strong> — nothing to sign up for or sign in to.</p>
+
+    <div class="note">
+      <p>Your photos may be the most personal thing on your phone. That is exactly why the app is designed so that <strong>your photos, and everything about them, stay on your device</strong>: never uploaded to our servers, never handed to a third-party analytics tool.</p>
+    </div>
+
+    <h2 id="en-s3">3. Where the data lives</h2>
+    <ul>
+      <li><strong>On your device only.</strong> The data listed in section 2 is kept in the app's own sandbox.</li>
+      <li><strong>The app does not sync through iCloud.</strong> It does not use CloudKit, and it does not sync this data to your other devices.</li>
+      <li><strong>Your photos themselves</strong> stay in Apple's Photos app. If you use iCloud Photos, storing and syncing them is Apple's job and has nothing to do with this app.</li>
+    </ul>
+    <p>The app makes no network requests to any developer-controlled server. The only network traffic goes to Apple: place-name lookups (section 5), App Store purchases (section 7), and — when you need it — the Photos framework downloading an original from iCloud (see "iCloud-only photos" on the Support page).</p>
+
+    <h2 id="en-s4">4. Photos access, and what the app changes</h2>
+    <p>The app needs <strong>access to your photo library</strong> to work. We recommend <em>Full Access</em>: with limited access the app can't see your albums, so protecting photos in albums and "Only photos not in any album" don't work. You can change this in system settings at any time.</p>
+    <p>The app changes your photo library <strong>only when you ask it to</strong>, and always through Apple's Photos framework:</p>
+
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Action</th><th>How it happens</th></tr></thead>
+      <tbody>
+        <tr><td>Delete</td><td>Photos you set aside wait in the <strong>Bin</strong> — nothing is deleted yet. When you confirm, the app sends one deletion request to the Photos framework, and iOS shows its own confirmation. Deleted items go to Recently Deleted in Photos and <strong>can be recovered for 30 days</strong>. With iCloud Photos on, deletions sync to your other devices (Apple handles this).</td></tr>
+        <tr><td>Hide</td><td>Batched, and iOS asks you once for the whole batch. Hiding is not deleting.</td></tr>
+        <tr><td>Favorite, add to album</td><td>Only when you tap</td></tr>
+        <tr><td>Video compression (Lamp Pro)</td><td>Creates a new HEVC video that keeps the original's capture date, location, and favorite status; the original goes to the Bin and is deleted only after you confirm</td></tr>
+        <tr><td>Ratings and keywords (Lamp Pro, iOS 27)</td><td>Written to Photos in a batch once you've chosen them</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p>The app does not request camera, microphone, contacts, calendar, or health access.</p>
+
+    <h2 id="en-s5">5. Place names: Apple Maps</h2>
+    <p>To name trips and busy days, the app uses Apple Maps (MapKit) reverse geocoding. <strong>Only a center coordinate is sent — never photos.</strong> The lookup is handled by Apple under the <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>.</p>
+    <p>This is <strong>on by default</strong> and can be turned off under <strong>Settings › Place names</strong>. When it's off, the app shows country or region names from a built-in offline dataset (from Natural Earth, in the public domain), or just dates, and makes no place-name lookups.</p>
+
+    <h2 id="en-s6">6. Photo search and share cards</h2>
+    <p><strong>Photo search</strong> uses Apple's system photo picker and, on iOS 27, the Photos app's search suggestions. The search runs inside Apple's Photos; the app <strong>receives only the photos you pick</strong>, not what you searched for.</p>
+    <p><strong>Share cards</strong> contain only numbers by default — how many photos you kept, how much space you can free — with <strong>no photos and no location</strong>. You send a card through the system share sheet; where it goes is up to you, and what happens next is governed by the service you choose.</p>
+
+    <h2 id="en-s7">7. Purchases and subscriptions</h2>
+    <p>The free version has no limits. <strong>Lamp Pro</strong> is sold through App Store in-app purchase (Lifetime or Yearly). <strong>All payments are handled by Apple; we never see your payment details</strong> or your Apple Account identity.</p>
+    <p>So the app knows whether Pro is on even when you're offline, it keeps a small snapshot of your status (free / Lifetime / Yearly) in UserDefaults on the device. It is used only to unlock features and is never sent anywhere.</p>
+
+    <h2 id="en-s8">8. Diagnostics and crash data</h2>
+    <p>The app contains <strong>no crash-reporting or performance-analytics SDK</strong> and never sends logs anywhere on its own.</p>
+    <p>If you have turned on Apple's "Share with App Developers" in system settings, Apple may provide developers with <strong>aggregated, de-identified</strong> crash and energy data. That data is collected and de-identified by Apple, contains none of your photos, and you can turn it off in system settings at any time.</p>
+
+    <h2 id="en-s9">9. Third parties: what we don't do</h2>
+    <p>Spelled out, to avoid ambiguity:</p>
+    <ul>
+      <li>We do <strong>not sell</strong> your personal information (including "sale" and "sharing" as defined under US state laws);</li>
+      <li>We do <strong>not</strong> use or disclose your information <strong>for targeted advertising</strong>; the app contains no ads;</li>
+      <li>We do <strong>not track</strong> you, and integrate no analytics, event-tracking, A/B testing, crash-reporting, attribution, or profiling service;</li>
+      <li>The app contains <strong>no third-party SDKs</strong> — only Apple's own system frameworks;</li>
+      <li>We will <strong>not</strong> disclose your data to anyone for commercial purposes — we have no data to disclose.</li>
+    </ul>
+    <p>The one third party involved is <strong>Apple</strong>: the photo library, place-name lookups, App Store purchases, and iCloud Photos are all handled by Apple's system services. See the <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>.</p>
+
+    <h2 id="en-s10">10. Retention and deletion</h2>
+    <p>We hold none of your data, so there is no retention period on our side. To remove what the app stores:</p>
+    <ul>
+      <li><strong>The analysis index</strong>: tap <strong>Clear Analysis Data</strong> in <strong>Settings</strong>. This erases the index only — <strong>your photos and your decisions stay as they are</strong> — and the app then analyzes your library again.</li>
+      <li><strong>Everything the app stores</strong>: delete the app and it goes with it.</li>
+      <li><strong>Your photos</strong>: they belong to the Photos app and are not affected by deleting this app.</li>
+    </ul>
+    <p>None of this requires contacting us, and we have no copies to delete on your behalf.</p>
+
+    <h2 id="en-s11">11. Your rights</h2>
+    <p>Under applicable law — including the GDPR in the EU/EEA and UK, the CCPA/CPRA in California, and the PIPL in mainland China — you have rights to be informed about, access, correct, and delete your personal information, and to withdraw consent.</p>
+    <p>In this app, <strong>exercising those rights does not require contacting us</strong>, because the data has been in your hands all along:</p>
+
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Right</th><th>How to exercise it</th></tr></thead>
+      <tbody>
+        <tr><td>Access</td><td>Your decisions and results are visible in the app at all times</td></tr>
+        <tr><td>Correction</td><td>Change a decision in the app, or take items back out of the Bin</td></tr>
+        <tr><td>Deletion</td><td>See section 10 above</td></tr>
+        <tr><td>Withdraw consent</td><td>Revoke Photos access in system settings; turn off Place names in the app's settings</td></tr>
+        <tr><td>Object to automated decisions</td><td>Recommendations are only suggestions — <strong>you confirm every deletion</strong>; the app does no profiling</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p>If you have any question about this policy, contact us as described in section 16. We will respond within 30 days. You also have the right to complain to your local data protection authority.</p>
+
+    <h2 id="en-s12">12. Children</h2>
+    <p>The app is not directed at children and does not knowingly collect personal information from them. Because nothing is ever transmitted to us, we hold no information about any user's age. If you are under the applicable age of digital consent where you live, please use the app with your guardian's consent and guidance.</p>
+
+    <h2 id="en-s13">13. Security</h2>
+    <ul>
+      <li>Local data is isolated by the system sandbox and protected by your device's own encryption and passcode.</li>
+      <li>Every read from and change to your photo library goes through Apple's Photos framework and is bound by system permissions.</li>
+      <li>We hold none of your data, so there is no "our database was breached" risk to speak of.</li>
+    </ul>
+    <p>That said: <strong>the security of your device underpins all of the above.</strong> Set a passcode and keep the OS updated. No technical measure can guarantee absolute security.</p>
+
+    <h2 id="en-s14">14. International transfers</h2>
+    <p>We neither receive nor transmit your personal information, so there is no cross-border transfer initiated by us. Place-name lookups, App Store purchases, and iCloud Photos are handled by Apple under its own policies; see the <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>.</p>
+
+    <h2 id="en-s15">15. Changes to this policy</h2>
+    <p>If the way the app handles data changes, we will update this page and the "Last updated" date at the top. For material changes — introducing any form of data upload, for instance — we will make it prominent in the app and, where required, ask for your consent again. Previous versions of this page can be inspected in this site's public repository.</p>
+
+    <h2 id="en-s16">16. Contact</h2>
+    <p>For any question about this policy or your data, email: <a href="mailto:gwongsam@gmail.com">gwongsam@gmail.com</a></p>
+    <p>Please mention the app version and your OS version — it helps us answer faster.</p>
+
+    <hr>
+    <p class="doc-meta">The <a href="?lang=zh">Chinese version</a> of this page. Related: <a href="../terms/">Terms of Service</a> · <a href="../support/">Support</a>.</p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <span>Lamp · 择光</span>
+  <span class="footer-spacer"></span>
+  <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  <a href="../terms/"><span data-lang="zh">服务条款</span><span data-lang="en">Terms of Service</span></a>
+  <a href="./"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, btn = document.getElementById('langToggle');
+  if (!btn) return;
+  function current() { return d.classList.contains('lang-en') ? 'en' : 'zh'; }
+  function paint() {
+    var zh = current() === 'zh';
+    btn.textContent = zh ? 'EN' : '中文';
+    btn.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+  }
+  paint();
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var next = current() === 'zh' ? 'en' : 'zh';
+    var at = location.hash.match(/^#(?:zh|en)-(s\d+)$/);   /* 停在同一条，别把人甩回页首 */
+    d.className = 'lang-' + next;
+    d.lang = next === 'zh' ? 'zh-Hans' : 'en';
+    try { localStorage.setItem('site-lang', next); } catch (e) {}
+    paint();
+    if (at) {
+      var target = document.getElementById(next + '-' + at[1]);
+      if (target) {
+        history.replaceState(null, '', '#' + next + '-' + at[1]);
+        target.scrollIntoView();
+      }
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Lamp">
+  <!-- 单色太阳，对应 App 里的 sun.max：中间一个圆，外圈八道短光芒。
+       颜色取 App 的 AccentColor（浅色 #16181C / 深色 #E9EBEE），深色模式下跟着翻。 -->
+  <style>
+    .m { fill: none; stroke: #16181c; stroke-width: 5; stroke-linecap: round; }
+    @media (prefers-color-scheme: dark) { .m { stroke: #e9ebee; } }
+  </style>
+  <circle class="m" cx="32" cy="32" r="10.5"/>
+  <g class="m">
+    <path d="M32 5.5v7"/>
+    <path d="M32 51.5v7"/>
+    <path d="M5.5 32h7"/>
+    <path d="M51.5 32h7"/>
+    <path d="M13.3 13.3l4.95 4.95"/>
+    <path d="M45.75 45.75l4.95 4.95"/>
+    <path d="M13.3 50.7l4.95-4.95"/>
+    <path d="M45.75 18.25l4.95-4.95"/>
+  </g>
+</svg>

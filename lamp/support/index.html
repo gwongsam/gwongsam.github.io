@@ -1,0 +1,289 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>支持 Support · Lamp 择光</title>
+<meta name="description" content="Lamp（择光）相册整理应用的支持与常见问题：照片权限、空间为什么没回来、怎么撤销、iCloud 照片、受保护的照片、恢复购买与订阅。Support and FAQ for the Lamp photo organizer.">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/legal.css">
+<script>
+/* 在首帧前定语言，避免中英文闪一下。无 JS 时 <html> 不带 class，两种语言都显示。 */
+(function () {
+  var d = document.documentElement, lang = null;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || q === 'en') lang = q;
+    else if (location.hash.indexOf('#en-') === 0) lang = 'en';
+    else if (location.hash.indexOf('#zh-') === 0) lang = 'zh';
+    else lang = localStorage.getItem('site-lang');
+  } catch (e) {}
+  if (lang !== 'zh' && lang !== 'en') {
+    lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+  }
+  d.className = 'lang-' + lang;
+  d.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+})();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../">
+    <img class="brand-mark" src="../logo.svg" alt="" width="22" height="22">
+    Lamp <span class="brand-sub">择光</span>
+  </a>
+  <nav class="doc-nav">
+    <a href="./" aria-current="page"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+    <a href="../terms/"><span data-lang="zh">条款</span><span data-lang="en">Terms</span></a>
+    <a href="../privacy/"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
+  </nav>
+  <button class="lang-toggle" id="langToggle" type="button" hidden>EN</button>
+</header>
+
+<main>
+  <article data-lang="zh" lang="zh-Hans">
+    <h1 class="doc-title">支持</h1>
+    <p class="doc-meta"><span>Lamp（中文名「择光」）· iPhone / iPad</span><span>最后更新：2026 年 10 月 22 日</span></p>
+
+    <div class="callout">
+      <p class="callout-title">联系开发者</p>
+      <p style="font-size:1.05rem"><strong><a href="mailto:gwongsam@gmail.com">gwongsam@gmail.com</a></strong></p>
+      <p>这是一款独立开发的应用，由一个人维护。我会尽量在 <strong>2 个工作日内</strong>回复，遇到需要复现的问题可能更久一些。中文或英文都可以。</p>
+    </div>
+
+    <div class="note">
+      <p><strong>报告问题时，请一并告诉我这几样</strong>，能省掉一轮来回：</p>
+      <ol>
+        <li>应用版本与系统版本——版本号在<strong>设置 › 关于</strong>；</li>
+        <li>设备型号（iPhone / iPad），以及图库大概有多少张照片；</li>
+        <li>照片权限是「完全访问」还是「有限访问」，有没有开 iCloud 照片；</li>
+        <li>你做了什么、期望看到什么、实际看到什么。</li>
+      </ol>
+      <p>请<strong>不要</strong>把私人照片发给我；截图里有照片的话，先打码。</p>
+    </div>
+
+    <nav class="toc" aria-label="目录">
+      <h2>常见问题</h2>
+      <ol>
+        <li><a href="#zh-s1">1. 为什么要「完全访问」照片？</a></li>
+        <li><a href="#zh-s2">2. 择光会上传我的照片吗？</a></li>
+        <li><a href="#zh-s3">3. 删了照片，空间为什么没回来？</a></li>
+        <li><a href="#zh-s4">4. 删错了，怎么撤销？</a></li>
+        <li><a href="#zh-s5">5. 只在 iCloud 里的照片会被下载吗？</a></li>
+        <li><a href="#zh-s6">6. 哪些照片不会被自动选中？</a></li>
+        <li><a href="#zh-s7">7. 要花钱吗？恢复购买、家人共享与取消订阅</a></li>
+        <li><a href="#zh-s8">8. 阿拉伯语界面里，往哪边划是删？</a></li>
+        <li><a href="#zh-s9">9. 还有别的问题</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="zh-s1">1. 为什么要「完全访问」照片？</h2>
+    <p>择光要读你的图库，才能找出相似、连拍、模糊、截图和大视频。</p>
+    <p>你也可以只给「有限访问」，择光只分析你选中的那些照片。但有限访问<strong>读不到你的相簿</strong>，所以两件事用不了：</p>
+    <ul>
+      <li><strong>保护相簿里的照片</strong>——择光看不出一张照片在不在你的相簿里，也就没法替你避开它；</li>
+      <li><strong>「只看不在任何相簿中的」</strong>这个筛选，以及「加入相簿」。</li>
+    </ul>
+    <p>要改权限：<strong>系统设置 › 隐私与安全性 › 照片 › 择光</strong>，选「完全访问」。</p>
+
+    <h2 id="zh-s2">2. 择光会上传我的照片吗？</h2>
+    <p><strong>不会。</strong>所有分析都在你的设备上完成，用的是 Apple 的系统框架。择光没有服务器、没有账号，也没有任何第三方 SDK。</p>
+    <p>唯一会发出去的，是给旅行起地名时发给 Apple 地图的<strong>一个中心坐标</strong>，不含照片。不想要可以在<strong>设置 › 显示地名</strong>关掉，之后会改用离线数据显示国家或地区名，或者只显示日期。详见<a href="../privacy/">隐私政策</a>。</p>
+
+    <h2 id="zh-s3">3. 删了照片，空间为什么没回来？</h2>
+    <p>因为照片还在照片 App 的<strong>「最近删除」</strong>里。iOS 会把删掉的照片在那里留 30 天，让你有机会反悔；这段时间里它们仍然占着空间。</p>
+    <p>想马上腾出空间：打开<strong>照片 App › 相簿 › 最近删除</strong>，确认里面没有想留的，再删除。<strong>清空之后就找不回来了。</strong></p>
+    <p>开了 iCloud 照片的话，iCloud 的占用也要等「最近删除」清空之后才会减少。</p>
+
+    <h2 id="zh-s4">4. 删错了，怎么撤销？</h2>
+    <p>看照片走到了哪一步：</p>
+    <ul>
+      <li><strong>刚划走或刚点了：</strong>用屏幕上的<strong>「撤销」</strong>；相似组里已经采纳的，可以点<strong>「撤回」</strong>。</li>
+      <li><strong>还在待删除里：</strong>什么都还没删。打开<strong>待删除</strong>，点照片把它<strong>移出</strong>，或者<strong>全部移出</strong>。</li>
+      <li><strong>已经确认删除了：</strong>照片在照片 App 的<strong>「最近删除」</strong>里，30 天内可以在那里恢复。</li>
+    </ul>
+    <p>「最近删除」清空之后，照片就永久删除了。我这边没有任何副本，帮不了你找回。</p>
+
+    <h2 id="zh-s5">5. 只在 iCloud 里的照片会被下载吗？</h2>
+    <p>如果你开了 iCloud 照片的「优化 iPhone 储存空间」，很多原图并不在手机上。<strong>择光分析只用缩略图，不会为此下载原图。</strong></p>
+    <p>只有两种情况会从 iCloud 下载原图：</p>
+    <ul>
+      <li>你<strong>长按看原图</strong>；</li>
+      <li>你<strong>压缩视频</strong>（Lamp Pro）。</li>
+    </ul>
+    <p>下载由 Apple 的照片框架完成，走的是你自己的 iCloud。</p>
+
+    <h2 id="zh-s6">6. 哪些照片不会被自动选中？</h2>
+    <p>这几类是<strong>受保护的照片</strong>，择光永远不会替你预先选中：</p>
+    <ul>
+      <li>收藏的；</li>
+      <li>在你的相簿里的；</li>
+      <li>在共享相簿里的；</li>
+      <li>隐藏的；</li>
+      <li>最近 30 天拍的。</li>
+    </ul>
+    <p>你自己仍然可以选它们。可以在<strong>设置 › 受保护的照片</strong>里查看。</p>
+
+    <h2 id="zh-s7">7. 要花钱吗？恢复购买、家人共享与取消订阅</h2>
+    <p><strong>免费版不限次数</strong>，重温、择优对决、盲盒、那年今日这些玩法也都免费。<strong>Lamp Pro</strong> 帮你省时间：一键采纳全部建议、视频压缩、批量写回星级和关键词（iOS 27），以及之后加入的小组件、快捷指令与 Mac 版。可以<strong>买断</strong>，也可以<strong>年订</strong>（符合条件的首次订阅可免费试用 14 天）。</p>
+    <ul>
+      <li><strong>恢复购买：</strong>换了设备或重装之后，在择光的<strong>设置</strong>里点<strong>「恢复购买」</strong>，用同一个 Apple 账户。</li>
+      <li><strong>家人共享：</strong>买断和年订都支持。家人在自己的设备上打开择光就能用；没生效的话，让他点一次「恢复购买」。</li>
+      <li><strong>取消订阅：</strong>去 iOS 的<strong>设置 › Apple 账户 › 订阅</strong>。要在当期结束前至少 24 小时取消，否则会自动续订。取消后 Pro 会用到当期结束。</li>
+      <li><strong>退款：</strong>由 Apple 办理，请到 <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> 申请。我看不到你的付款信息，也没法直接退款。</li>
+    </ul>
+
+    <h2 id="zh-s8">8. 阿拉伯语界面里，往哪边划是删？</h2>
+    <p>阿拉伯语等从右到左的语言里，界面会按从右到左排列。但划卡片的方向<strong>不跟着翻</strong>：<strong>向左划永远是「放进待删除」</strong>，和其他语言一样。这样换语言、换设备，手不会记错。</p>
+
+    <h2 id="zh-s9">9. 还有别的问题</h2>
+    <p>直接发邮件到 <a href="mailto:gwongsam@gmail.com">gwongsam@gmail.com</a>，中文或英文都可以。按页首的那几样把情况写清楚，我能更快回复你。</p>
+
+    <hr>
+    <p class="doc-meta">本页的<a href="?lang=en">英文版</a>。相关文档：<a href="../privacy/">隐私政策</a> · <a href="../terms/">服务条款</a>。</p>
+  </article>
+
+  <article data-lang="en" lang="en">
+    <h1 class="doc-title">Support</h1>
+    <p class="doc-meta"><span>Lamp · iPhone / iPad</span><span>Last updated: 22 October 2026</span></p>
+
+    <div class="callout">
+      <p class="callout-title">Contact the developer</p>
+      <p style="font-size:1.05rem"><strong><a href="mailto:gwongsam@gmail.com">gwongsam@gmail.com</a></strong></p>
+      <p>Lamp is an independent app maintained by one person. I aim to reply <strong>within 2 business days</strong>; issues that need reproducing may take longer. English or Chinese are both fine.</p>
+    </div>
+
+    <div class="note">
+      <p><strong>When reporting a problem, please include these</strong> — it saves a round trip:</p>
+      <ol>
+        <li>App version and OS version — the version is under <strong>Settings › About</strong>;</li>
+        <li>Your device (iPhone / iPad) and roughly how many photos are in your library;</li>
+        <li>Whether Photos access is Full or Limited, and whether iCloud Photos is on;</li>
+        <li>What you did, what you expected, and what actually happened.</li>
+      </ol>
+      <p>Please <strong>don't</strong> send me private photos; if a screenshot shows photos, blur them first.</p>
+    </div>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>FAQ</h2>
+      <ol>
+        <li><a href="#en-s1">1. Why does Lamp need full photo access?</a></li>
+        <li><a href="#en-s2">2. Does Lamp upload my photos?</a></li>
+        <li><a href="#en-s3">3. I deleted photos — why didn't the space come back?</a></li>
+        <li><a href="#en-s4">4. I deleted the wrong thing. How do I undo?</a></li>
+        <li><a href="#en-s5">5. Does Lamp download photos that are only in iCloud?</a></li>
+        <li><a href="#en-s6">6. Which photos are never selected for me?</a></li>
+        <li><a href="#en-s7">7. Does it cost money? Restoring, Family Sharing, cancelling</a></li>
+        <li><a href="#en-s8">8. In Arabic, which way do I swipe to delete?</a></li>
+        <li><a href="#en-s9">9. Something else</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="en-s1">1. Why does Lamp need full photo access?</h2>
+    <p>Lamp reads your library to find similar shots, bursts, blurry photos, screenshots, and large videos.</p>
+    <p>You can give it Limited Access instead, and Lamp will analyze only the photos you chose. But with limited access Lamp <strong>can't see your albums</strong>, so two things don't work:</p>
+    <ul>
+      <li><strong>Protecting photos in albums</strong> — Lamp can't tell whether a photo is in one of your albums, so it can't steer around it;</li>
+      <li>The <strong>"Only photos not in any album"</strong> filter, and "Add to album".</li>
+    </ul>
+    <p>To change it: <strong>System Settings › Privacy &amp; Security › Photos › Lamp</strong>, and choose Full Access.</p>
+
+    <h2 id="en-s2">2. Does Lamp upload my photos?</h2>
+    <p><strong>No.</strong> All analysis happens on your device, using Apple's own frameworks. Lamp has no servers, no account, and no third-party SDKs.</p>
+    <p>The only thing that leaves your device is <strong>one center coordinate</strong> sent to Apple Maps to name a trip — never a photo. If you'd rather not, turn off <strong>Settings › Place names</strong>; Lamp then shows country or region names from offline data, or just dates. See the <a href="../privacy/">Privacy Policy</a>.</p>
+
+    <h2 id="en-s3">3. I deleted photos — why didn't the space come back?</h2>
+    <p>Because they're in <strong>Recently Deleted</strong> in the Photos app. iOS keeps deleted items there for 30 days in case you change your mind, and they still take up space during that time.</p>
+    <p>To free the space now: open <strong>Photos › Albums › Recently Deleted</strong>, make sure there's nothing you want to keep, and delete them. <strong>Once it's emptied, they can't be recovered.</strong></p>
+    <p>With iCloud Photos on, your iCloud storage also goes down only after Recently Deleted is emptied.</p>
+
+    <h2 id="en-s4">4. I deleted the wrong thing. How do I undo?</h2>
+    <p>It depends how far the photo has gone:</p>
+    <ul>
+      <li><strong>You just swiped or tapped:</strong> use <strong>Undo</strong> on screen; for a similar group you've accepted, tap <strong>Take Back</strong>.</li>
+      <li><strong>It's still in the Bin:</strong> nothing has been deleted yet. Open the <strong>Bin</strong> and tap a photo to take it out, or take them all out.</li>
+      <li><strong>You already confirmed the deletion:</strong> it's in <strong>Recently Deleted</strong> in Photos, where you can recover it for 30 days.</li>
+    </ul>
+    <p>Once Recently Deleted is emptied, the photo is gone for good. I have no copy on my side and can't get it back.</p>
+
+    <h2 id="en-s5">5. Does Lamp download photos that are only in iCloud?</h2>
+    <p>If you use iCloud Photos with "Optimize iPhone Storage", many originals aren't on your phone. <strong>Lamp analyzes thumbnails only and doesn't download originals to do it.</strong></p>
+    <p>An original is downloaded from iCloud only when:</p>
+    <ul>
+      <li>you <strong>long-press to view the original</strong>; or</li>
+      <li>you <strong>compress a video</strong> (Lamp Pro).</li>
+    </ul>
+    <p>The download is done by Apple's Photos framework, from your own iCloud.</p>
+
+    <h2 id="en-s6">6. Which photos are never selected for me?</h2>
+    <p>These are <strong>protected photos</strong>, and Lamp never pre-selects them:</p>
+    <ul>
+      <li>Favorites;</li>
+      <li>Photos in your albums;</li>
+      <li>Photos in shared albums;</li>
+      <li>Hidden photos;</li>
+      <li>Photos taken in the last 30 days.</li>
+    </ul>
+    <p>You can still pick them yourself. See <strong>Settings › Protected photos</strong>.</p>
+
+    <h2 id="en-s7">7. Does it cost money? Restoring, Family Sharing, cancelling</h2>
+    <p><strong>The free version has no limits</strong>, and Rediscover, best-pick duels, Shuffle 20, and On This Day are all free. <strong>Lamp Pro</strong> saves you time: accept all suggestions at once, video compression, batch ratings and keywords (iOS 27), plus widgets, Shortcuts, and Mac as they arrive. Buy it once (<strong>Lifetime</strong>) or subscribe <strong>Yearly</strong> (eligible first-time subscribers get a 14-day free trial).</p>
+    <ul>
+      <li><strong>Restore Purchases:</strong> after changing devices or reinstalling, tap <strong>Restore Purchases</strong> in Lamp's <strong>Settings</strong>, using the same Apple Account.</li>
+      <li><strong>Family Sharing:</strong> both Lifetime and Yearly support it. Family members just open Lamp on their own device; if Pro doesn't show up, have them tap Restore Purchases once.</li>
+      <li><strong>Cancel a subscription:</strong> go to iOS <strong>Settings › Apple Account › Subscriptions</strong>. Cancel at least 24 hours before the period ends, or it renews automatically. After cancelling, Pro stays on until the period ends.</li>
+      <li><strong>Refunds:</strong> handled by Apple — request one at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>. I can't see your payment details and can't issue refunds directly.</li>
+    </ul>
+
+    <h2 id="en-s8">8. In Arabic, which way do I swipe to delete?</h2>
+    <p>In Arabic and other right-to-left languages, the interface is laid out right to left. But the swipe direction <strong>does not flip</strong>: <strong>swiping left always means "to Bin"</strong>, just as in every other language. That way your hand doesn't have to relearn it when you switch languages or devices.</p>
+
+    <h2 id="en-s9">9. Something else</h2>
+    <p>Just email <a href="mailto:gwongsam@gmail.com">gwongsam@gmail.com</a>, in English or Chinese. Including the details listed at the top of this page helps me get back to you faster.</p>
+
+    <hr>
+    <p class="doc-meta">The <a href="?lang=zh">Chinese version</a> of this page. Related: <a href="../privacy/">Privacy Policy</a> · <a href="../terms/">Terms of Service</a>.</p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <span>Lamp · 择光</span>
+  <span class="footer-spacer"></span>
+  <a href="./"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  <a href="../terms/"><span data-lang="zh">服务条款</span><span data-lang="en">Terms of Service</span></a>
+  <a href="../privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, btn = document.getElementById('langToggle');
+  if (!btn) return;
+  function current() { return d.classList.contains('lang-en') ? 'en' : 'zh'; }
+  function paint() {
+    var zh = current() === 'zh';
+    btn.textContent = zh ? 'EN' : '中文';
+    btn.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+  }
+  paint();
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var next = current() === 'zh' ? 'en' : 'zh';
+    var at = location.hash.match(/^#(?:zh|en)-(s\d+)$/);   /* 停在同一条，别把人甩回页首 */
+    d.className = 'lang-' + next;
+    d.lang = next === 'zh' ? 'zh-Hans' : 'en';
+    try { localStorage.setItem('site-lang', next); } catch (e) {}
+    paint();
+    if (at) {
+      var target = document.getElementById(next + '-' + at[1]);
+      if (target) {
+        history.replaceState(null, '', '#' + next + '-' + at[1]);
+        target.scrollIntoView();
+      }
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

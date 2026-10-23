@@ -1,0 +1,307 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>服务条款 Terms of Service · Lamp 择光</title>
+<meta name="description" content="Lamp（择光）相册整理应用的服务条款：许可适用 Apple 标准 EULA，另附删除、推荐与 Lamp Pro 购买的补充条款。Terms of Service for the Lamp photo organizer.">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/legal.css">
+<script>
+/* 在首帧前定语言，避免中英文闪一下。无 JS 时 <html> 不带 class，两种语言都显示。 */
+(function () {
+  var d = document.documentElement, lang = null;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || q === 'en') lang = q;
+    else if (location.hash.indexOf('#en-') === 0) lang = 'en';
+    else if (location.hash.indexOf('#zh-') === 0) lang = 'zh';
+    else lang = localStorage.getItem('site-lang');
+  } catch (e) {}
+  if (lang !== 'zh' && lang !== 'en') {
+    lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+  }
+  d.className = 'lang-' + lang;
+  d.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+})();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../">
+    <img class="brand-mark" src="../logo.svg" alt="" width="22" height="22">
+    Lamp <span class="brand-sub">择光</span>
+  </a>
+  <nav class="doc-nav">
+    <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+    <a href="./" aria-current="page"><span data-lang="zh">条款</span><span data-lang="en">Terms</span></a>
+    <a href="../privacy/"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
+  </nav>
+  <button class="lang-toggle" id="langToggle" type="button" hidden>EN</button>
+</header>
+
+<main>
+  <article data-lang="zh" lang="zh-Hans">
+    <h1 class="doc-title">服务条款</h1>
+    <p class="doc-meta"><span>适用于 Lamp（中文名「择光」）应用</span><span>生效日期：2026 年 10 月 22 日</span><span>最后更新：2026 年 10 月 22 日</span></p>
+
+    <div class="callout">
+      <p class="callout-title">开始之前，请特别注意这几条</p>
+      <ul>
+        <li><strong>每一次删除都由你决定。</strong>你确认之前，本应用什么都不删（第 2 条）。</li>
+        <li><strong>推荐可能出错。</strong>确认删除前请自己看一遍，你对确认的结果负责（第 3 条）。</li>
+        <li><strong>删掉的照片在「最近删除」里留 30 天</strong>，这由 Apple 的照片 App 提供；清空之后就找不回来了（第 4 条）。</li>
+        <li><strong>年订会自动续订</strong>，除非你在当期结束前至少 24 小时取消（第 6 条）。</li>
+      </ul>
+    </div>
+
+    <nav class="toc" aria-label="目录">
+      <h2>目录</h2>
+      <ol>
+        <li><a href="#zh-s1">1. 许可：Apple 标准 EULA</a></li>
+        <li><a href="#zh-s2">2. 每一次删除都由你决定</a></li>
+        <li><a href="#zh-s3">3. 推荐可能出错</a></li>
+        <li><a href="#zh-s4">4. 「最近删除」与恢复</a></li>
+        <li><a href="#zh-s5">5. 对照片图库的其他改动</a></li>
+        <li><a href="#zh-s6">6. Lamp Pro：购买与订阅</a></li>
+        <li><a href="#zh-s7">7. 你的数据</a></li>
+        <li><a href="#zh-s8">8. 保证与责任</a></li>
+        <li><a href="#zh-s9">9. 条款变更</a></li>
+        <li><a href="#zh-s10">10. 联系方式</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="zh-s1">1. 许可：Apple 标准 EULA</h2>
+    <p>Lamp（中文名「择光」，下称「本应用」）由个人开发者 gwongsam（下称「我们」）开发与发行。你对本应用的使用许可，适用 Apple 的<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">标准最终用户许可协议（Standard EULA）</a>。</p>
+    <p>本页列出的是针对本应用的<strong>补充条款</strong>，与标准 EULA 一起适用。<strong>下载、安装或使用本应用，即表示你同意标准 EULA、本页条款以及<a href="../privacy/">隐私政策</a>。</strong>若你不同意，请不要使用本应用。</p>
+    <p>本页条款不减少你依标准 EULA 或当地法律享有的任何权利。</p>
+
+    <h2 id="zh-s2">2. 每一次删除都由你决定</h2>
+    <p>本应用只会提出建议。整理时你放下的照片先进<strong>待删除</strong>，这时<strong>什么都没有删</strong>。</p>
+    <p>只有你在待删除里确认之后，本应用才会通过 Apple 的照片框架发出一次删除请求；iOS 还会再弹出它自己的确认。你在 iOS 的确认里点了删除，删除才会发生。</p>
+    <p>开启 iCloud 照片时，删除会同步到你登录同一 Apple 账户的其他设备。这由 Apple 处理，不在我们控制之内。</p>
+
+    <h2 id="zh-s3">3. 推荐可能出错</h2>
+    <p>本应用会在设备上分析照片，找出相似、连拍、模糊、截图等，并推荐每组里「最好的一张」。这些判断由算法做出，<strong>可能出错</strong>：它可能把不同的照片当成相似，可能把你更喜欢的那张标成可以放下，也可能把有意义的照片当成模糊或截图。</p>
+    <p><strong>确认删除之前，请你自己看一遍。</strong>你确认的结果由你负责。收藏的、在相簿里的、在共享相簿里的、隐藏的、最近 30 天拍的照片，本应用不会自动选中；但如果你自己选了它们，本应用会照你的选择去做。</p>
+    <p>「一键采纳全部建议」（Lamp Pro）只是把建议一次放进待删除，仍然需要你在待删除里确认。</p>
+
+    <h2 id="zh-s4">4. 「最近删除」与恢复</h2>
+    <p>删掉的照片会进 Apple 照片 App 的<strong>「最近删除」</strong>，<strong>30 天内</strong>可以在那里恢复。这项功能由 Apple 提供与管理，本应用无法延长、也无法代替它。</p>
+    <p>你清空「最近删除」，或者 30 天到期之后，照片会被永久删除，<strong>我们无法帮你找回</strong>——我们从来没有你照片的副本。</p>
+    <p>存储空间要等「最近删除」清空之后才会真正腾出来。</p>
+
+    <h2 id="zh-s5">5. 对照片图库的其他改动</h2>
+    <p>在你发起时，本应用还会通过 Apple 的照片框架改动你的照片图库：</p>
+    <ul>
+      <li><strong>收藏、加入相簿、隐藏。</strong>隐藏会攒成一批，由 iOS 整批确认一次。隐藏不是删除。</li>
+      <li><strong>视频压缩（Lamp Pro）。</strong>本应用会生成一段新的 HEVC 视频，沿用原视频的拍摄时间、地点和收藏状态，并把原视频放进待删除；原视频要等你确认才删。压缩会损失一部分画质，请先看过新视频再确认。</li>
+      <li><strong>批量写回星级和关键词（Lamp Pro，iOS 27）。</strong>按你的选择写进照片 App。</li>
+    </ul>
+
+    <h2 id="zh-s6">6. Lamp Pro：购买与订阅</h2>
+
+    <h3>6.1 免费版与 Pro</h3>
+    <p>免费版能做的事都没有次数限制。<strong>Lamp Pro</strong> 解锁：一键采纳全部建议、视频压缩、批量写回星级和关键词（iOS 27），以及之后加入的小组件、快捷指令与 Mac 版。各功能的具体归属以应用内展示为准。</p>
+
+    <h3>6.2 商品形态</h3>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>商品</th><th>类型</th><th>周期</th></tr></thead>
+      <tbody>
+        <tr><td>择光 Pro · 买断</td><td>一次性购买（非消耗型）</td><td>一次付费，长期有效，不自动续费</td></tr>
+        <tr><td>择光 Pro · 年订</td><td>自动续订订阅</td><td>1 年，到期自动续订；符合条件的首次订阅者可免费试用 14 天</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p><strong>价格以购买时应用内及 App Store 展示的当地价格为准</strong>，可能因地区、汇率与税费而不同。两种商品都支持<strong>家人共享</strong>。</p>
+
+    <h3>6.3 付款、自动续订与取消</h3>
+    <ul>
+      <li><strong>所有付款都由 Apple 处理</strong>，费用从你的 Apple 账户扣除。我们看不到你的支付信息。</li>
+      <li>价格与订阅周期会在你确认购买之前显示在购买画面上。</li>
+      <li>若你享有免费试用，<strong>首次扣费发生在试用期结束时</strong>，除非你在试用期结束前<strong>至少 24 小时</strong>取消。</li>
+      <li><strong>年订会自动续订</strong>，除非你在当期结束前<strong>至少 24 小时</strong>取消。</li>
+      <li>在 iOS 的<strong>设置 › Apple 账户 › 订阅</strong>里可以管理或取消订阅。</li>
+      <li>在已付费的订阅期内取消，Pro 会用到当期结束为止。</li>
+    </ul>
+
+    <h3>6.4 退款</h3>
+    <p><strong>退款由 Apple 依其政策办理，我们无法直接退款。</strong>如需申请，请前往 <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>。你依当地消费者保护法律享有的法定权利不受本条影响。</p>
+
+    <h3>6.5 恢复购买</h3>
+    <p>换了设备或重新安装后，在本应用<strong>设置</strong>里点<strong>「恢复购买」</strong>，用同一个 Apple 账户恢复。</p>
+
+    <h3>6.6 Pro 到期之后</h3>
+    <p>年订到期或取消后，只是 Pro 功能不能再用。你已经做过的整理、写回照片 App 的改动，以及免费版的全部功能都不受影响。</p>
+
+    <h2 id="zh-s7">7. 你的数据</h2>
+    <p>你的照片和你在本应用里做的决定都归<strong>你</strong>所有。本应用的数据只存在你的设备上，不经过我们（详见<a href="../privacy/">隐私政策</a>）。删除本应用会清除这些数据，但不会影响照片 App 里的照片。</p>
+
+    <h2 id="zh-s8">8. 保证与责任</h2>
+    <p>本应用按「现状」提供。<strong>除法律要求的以外，我们不作任何保证</strong>，包括不保证推荐准确、不保证本应用不出错。保证的排除与责任限制以标准 EULA 为准。</p>
+    <p>在法律允许的最大范围内，我们不对因你确认删除、清空「最近删除」或依赖本应用的推荐而造成的照片丢失承担责任。本条不排除或限制依法不得排除或限制的责任。</p>
+
+    <h2 id="zh-s9">9. 条款变更</h2>
+    <p>我们可能修订本页条款。修订后的版本会更新本页面并修改顶部日期；涉及重大变更的，我们会在应用内以显著方式提示。修订生效后你继续使用本应用，即视为接受；若不接受，请停止使用并删除本应用。</p>
+
+    <h2 id="zh-s10">10. 联系方式</h2>
+    <p>个人开发者 gwongsam<br>电子邮件：<a href="mailto:gwongsam@gmail.com">gwongsam@gmail.com</a></p>
+
+    <hr>
+    <p class="doc-meta">本页的<a href="?lang=en">英文版</a>。相关文档：<a href="../privacy/">隐私政策</a> · <a href="../support/">支持</a>。</p>
+  </article>
+
+  <article data-lang="en" lang="en">
+    <h1 class="doc-title">Terms of Service</h1>
+    <p class="doc-meta"><span>For the Lamp app</span><span>Effective: 22 October 2026</span><span>Last updated: 22 October 2026</span></p>
+
+    <div class="callout">
+      <p class="callout-title">Before you start, please note</p>
+      <ul>
+        <li><strong>You decide every deletion.</strong> Nothing is deleted until you confirm (section 2).</li>
+        <li><strong>Recommendations can be wrong.</strong> Review before you confirm; you are responsible for what you confirm (section 3).</li>
+        <li><strong>Deleted photos stay in Recently Deleted for 30 days</strong> — a feature of Apple's Photos app. Once it's emptied, they're gone for good (section 4).</li>
+        <li><strong>The Yearly subscription renews automatically</strong> unless you cancel at least 24 hours before the period ends (section 6).</li>
+      </ul>
+    </div>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#en-s1">1. Licence: Apple's Standard EULA</a></li>
+        <li><a href="#en-s2">2. You decide every deletion</a></li>
+        <li><a href="#en-s3">3. Recommendations can be wrong</a></li>
+        <li><a href="#en-s4">4. Recently Deleted and recovery</a></li>
+        <li><a href="#en-s5">5. Other changes to your library</a></li>
+        <li><a href="#en-s6">6. Lamp Pro: purchases and subscriptions</a></li>
+        <li><a href="#en-s7">7. Your data</a></li>
+        <li><a href="#en-s8">8. Warranty and liability</a></li>
+        <li><a href="#en-s9">9. Changes to these terms</a></li>
+        <li><a href="#en-s10">10. Contact</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="en-s1">1. Licence: Apple's Standard EULA</h2>
+    <p>Lamp ("the app") is developed and published by gwongsam, an independent developer ("we"). Your licence to use the app is governed by Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Standard End User License Agreement</a>.</p>
+    <p>This page sets out <strong>additional terms</strong> specific to the app, which apply together with the Standard EULA. <strong>By downloading, installing, or using the app, you agree to the Standard EULA, these terms, and the <a href="../privacy/">Privacy Policy</a>.</strong> If you do not agree, please do not use the app.</p>
+    <p>Nothing on this page reduces any right you have under the Standard EULA or the law where you live.</p>
+
+    <h2 id="en-s2">2. You decide every deletion</h2>
+    <p>The app only makes suggestions. Photos you set aside go to the <strong>Bin</strong>, and at that point <strong>nothing has been deleted</strong>.</p>
+    <p>Only when you confirm in the Bin does the app send one deletion request through Apple's Photos framework — and iOS then shows its own confirmation. The deletion happens only if you approve it there.</p>
+    <p>With iCloud Photos on, deletions sync to your other devices signed in to the same Apple Account. Apple handles this, and it is outside our control.</p>
+
+    <h2 id="en-s3">3. Recommendations can be wrong</h2>
+    <p>The app analyzes your photos on the device to find similar shots, bursts, blurry photos, screenshots, and more, and recommends the "best" shot in each group. These judgements are made by algorithms and <strong>can be wrong</strong>: different photos may be treated as similar, the one you prefer may be marked as one to let go, and a meaningful photo may be taken for blurry or a screenshot.</p>
+    <p><strong>Please review before you confirm a deletion.</strong> You are responsible for what you confirm. The app never selects favorites, photos in your albums or shared albums, hidden photos, or photos from the last 30 days for you — but if you select them yourself, the app does what you chose.</p>
+    <p>"Accept all suggestions" (Lamp Pro) only moves suggestions into the Bin in one step; you still confirm in the Bin.</p>
+
+    <h2 id="en-s4">4. Recently Deleted and recovery</h2>
+    <p>Deleted photos go to <strong>Recently Deleted</strong> in Apple's Photos app, where you can recover them <strong>for 30 days</strong>. That feature is provided and managed by Apple; the app cannot extend or replace it.</p>
+    <p>Once you empty Recently Deleted, or the 30 days run out, the photos are permanently deleted and <strong>we cannot get them back</strong> — we have never had a copy of your photos.</p>
+    <p>Storage space is freed only after Recently Deleted is emptied.</p>
+
+    <h2 id="en-s5">5. Other changes to your library</h2>
+    <p>When you ask it to, the app also changes your photo library through Apple's Photos framework:</p>
+    <ul>
+      <li><strong>Favorite, add to album, hide.</strong> Hiding is batched and iOS confirms the whole batch once. Hiding is not deleting.</li>
+      <li><strong>Video compression (Lamp Pro).</strong> The app creates a new HEVC video that keeps the original's capture date, location, and favorite status, and puts the original in the Bin; the original is deleted only after you confirm. Compression reduces quality somewhat, so please check the new video before confirming.</li>
+      <li><strong>Batch ratings and keywords (Lamp Pro, iOS 27).</strong> Written to Photos as you chose.</li>
+    </ul>
+
+    <h2 id="en-s6">6. Lamp Pro: purchases and subscriptions</h2>
+
+    <h3>6.1 Free and Pro</h3>
+    <p>Everything in the free version works without limits. <strong>Lamp Pro</strong> unlocks: accepting all suggestions at once, video compression, batch ratings and keywords (iOS 27), and widgets, Shortcuts, and Mac as they arrive. Which features belong to Pro is as shown in the app.</p>
+
+    <h3>6.2 Products</h3>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Product</th><th>Type</th><th>Term</th></tr></thead>
+      <tbody>
+        <tr><td>Lamp Pro · Lifetime</td><td>One-time purchase (non-consumable)</td><td>Pay once, no renewal</td></tr>
+        <tr><td>Lamp Pro · Yearly</td><td>Auto-renewing subscription</td><td>1 year, renews automatically; eligible first-time subscribers get a 14-day free trial</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p><strong>Prices are those shown in the app and on the App Store for your region at the time of purchase</strong>, and may vary by region, currency, and taxes. Both products support <strong>Family Sharing</strong>.</p>
+
+    <h3>6.3 Payment, auto-renewal, and cancellation</h3>
+    <ul>
+      <li><strong>All payments are handled by Apple</strong> and charged to your Apple Account. We never see your payment details.</li>
+      <li>The price and subscription period are shown on the purchase screen before you confirm.</li>
+      <li>If you get a free trial, <strong>the first charge happens when the trial ends</strong>, unless you cancel <strong>at least 24 hours before</strong> it ends.</li>
+      <li><strong>The Yearly subscription renews automatically</strong> unless you cancel <strong>at least 24 hours before</strong> the current period ends.</li>
+      <li>Manage or cancel it in iOS <strong>Settings › Apple Account › Subscriptions</strong>.</li>
+      <li>If you cancel during a paid period, Pro stays on until that period ends.</li>
+    </ul>
+
+    <h3>6.4 Refunds</h3>
+    <p><strong>Refunds are handled by Apple under its own policies; we cannot issue refunds directly.</strong> To request one, go to <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>. This does not affect any statutory rights you have under consumer protection law.</p>
+
+    <h3>6.5 Restoring purchases</h3>
+    <p>After changing devices or reinstalling, tap <strong>Restore Purchases</strong> in the app's <strong>Settings</strong> to restore Pro with the same Apple Account.</p>
+
+    <h3>6.6 When Pro ends</h3>
+    <p>When a Yearly subscription ends or is cancelled, only the Pro features stop working. What you've already tidied, the changes already written to Photos, and everything in the free version are unaffected.</p>
+
+    <h2 id="en-s7">7. Your data</h2>
+    <p>Your photos and the decisions you make in the app belong to <strong>you</strong>. The app's data stays on your device and never passes through us (see the <a href="../privacy/">Privacy Policy</a>). Deleting the app removes that data but does not touch the photos in Photos.</p>
+
+    <h2 id="en-s8">8. Warranty and liability</h2>
+    <p>The app is provided "as is". <strong>We give no warranty beyond what the law requires</strong>, including no warranty that recommendations are accurate or that the app is free of errors. Disclaimers of warranty and limits of liability are as set out in the Standard EULA.</p>
+    <p>To the fullest extent permitted by law, we are not liable for the loss of photos resulting from deletions you confirmed, from emptying Recently Deleted, or from relying on the app's recommendations. Nothing here excludes or limits liability that cannot be excluded or limited by law.</p>
+
+    <h2 id="en-s9">9. Changes to these terms</h2>
+    <p>We may revise these terms. Revisions will appear on this page with an updated date, and material changes will be made prominent in the app. Continuing to use the app after a revision takes effect means you accept it; if you do not, please stop using the app and delete it.</p>
+
+    <h2 id="en-s10">10. Contact</h2>
+    <p>gwongsam, independent developer<br>Email: <a href="mailto:gwongsam@gmail.com">gwongsam@gmail.com</a></p>
+
+    <hr>
+    <p class="doc-meta">The <a href="?lang=zh">Chinese version</a> of this page. Related: <a href="../privacy/">Privacy Policy</a> · <a href="../support/">Support</a>.</p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <span>Lamp · 择光</span>
+  <span class="footer-spacer"></span>
+  <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  <a href="./"><span data-lang="zh">服务条款</span><span data-lang="en">Terms of Service</span></a>
+  <a href="../privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, btn = document.getElementById('langToggle');
+  if (!btn) return;
+  function current() { return d.classList.contains('lang-en') ? 'en' : 'zh'; }
+  function paint() {
+    var zh = current() === 'zh';
+    btn.textContent = zh ? 'EN' : '中文';
+    btn.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+  }
+  paint();
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var next = current() === 'zh' ? 'en' : 'zh';
+    var at = location.hash.match(/^#(?:zh|en)-(s\d+)$/);   /* 停在同一条，别把人甩回页首 */
+    d.className = 'lang-' + next;
+    d.lang = next === 'zh' ? 'zh-Hans' : 'en';
+    try { localStorage.setItem('site-lang', next); } catch (e) {}
+    paint();
+    if (at) {
+      var target = document.getElementById(next + '-' + at[1]);
+      if (target) {
+        history.replaceState(null, '', '#' + next + '-' + at[1]);
+        target.scrollIntoView();
+      }
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lamp 择光 · 相册整理 App</title>
+<meta name="description" content="Lamp（择光）是一款完全在设备上运行的相册整理应用：找出相似、连拍、模糊、截图和大视频，替你挑出最好的一张；你点头之前什么都不删。无账号、照片不上传、无广告。A photo organizer for iPhone and iPad that runs entirely on your device — nothing is deleted until you say so.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/legal.css">
+<script>
+/* 在首帧前定语言，避免中英文闪一下。无 JS 时 <html> 不带 class，两种语言都显示。 */
+(function () {
+  var d = document.documentElement, lang = null;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || q === 'en') lang = q;
+    else lang = localStorage.getItem('site-lang');
+  } catch (e) {}
+  if (lang !== 'zh' && lang !== 'en') {
+    lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+  }
+  d.className = 'lang-' + lang;
+  d.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+})();
+</script>
+</head>
+<body class="home">
+
+<header class="site-header">
+  <a class="brand" href="./">
+    <img class="brand-mark" src="logo.svg" alt="" width="22" height="22">
+    Lamp <span class="brand-sub">择光</span>
+  </a>
+  <nav class="doc-nav">
+    <a href="support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+    <a href="terms/"><span data-lang="zh">条款</span><span data-lang="en">Terms</span></a>
+    <a href="privacy/"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
+  </nav>
+  <button class="lang-toggle" id="langToggle" type="button" hidden>EN</button>
+</header>
+
+<main>
+  <div class="hero">
+    <img class="hero-mark" src="logo.svg" alt="" width="62" height="62">
+    <h1>Lamp <span class="hero-alt">择光</span></h1>
+    <p data-lang="zh">相似的照片里，<strong>留下最好的那张</strong>；其余的放心放下。<br>一个完全在你设备上运行的相册整理工具。</p>
+    <p data-lang="en">Keep the best shot of each moment, and let the rest go without worry.<br>A photo organizer that runs entirely on your device.</p>
+    <p class="hero-badge"><span data-lang="zh">即将上架 App Store · 免费下载，可选 Lamp Pro</span><span data-lang="en">Coming to the App Store · Free, with optional Lamp Pro</span></p>
+  </div>
+
+  <section>
+    <h2 data-lang="zh">它是什么</h2>
+    <h2 data-lang="en">What it is</h2>
+    <div class="card-grid">
+      <div class="card card-static">
+        <div class="card-title" data-lang="zh">找出可以放下的</div>
+        <div class="card-title" data-lang="en">Finds what you can let go</div>
+        <div class="card-desc" data-lang="zh">相似照片、连拍、模糊照片、截图、文档、存入的图片和大视频，分好类摆出来。每组相似照片里，择光会<strong>推荐最好的一张</strong>，并告诉你为什么。</div>
+        <div class="card-desc" data-lang="en">Similar shots, bursts, blurry photos, screenshots, documents, saved images, and large videos, sorted into groups. In each set of similar shots, Lamp <strong>recommends the best one</strong> and tells you why.</div>
+      </div>
+      <div class="card card-static">
+        <div class="card-title" data-lang="zh">你点头之前什么都不删</div>
+        <div class="card-title" data-lang="en">Nothing is deleted until you say so</div>
+        <div class="card-desc" data-lang="zh">整理时放下的照片先进<strong>待删除</strong>，最后确认一次。删掉的照片会进照片 App 的「最近删除」，30 天内可以恢复。收藏的、在相簿里的、最近 30 天拍的，都不会被自动选中。</div>
+        <div class="card-desc" data-lang="en">Everything you set aside waits in the <strong>Bin</strong> until you confirm once. Deleted items go to Recently Deleted in Photos for 30 days. Favorites, photos in albums, and anything from the last 30 days are never selected for you.</div>
+      </div>
+      <div class="card card-static">
+        <div class="card-title" data-lang="zh">照片只在你手里</div>
+        <div class="card-title" data-lang="en">Your photos stay yours</div>
+        <div class="card-desc" data-lang="zh">分析全部在设备上完成，用的是 Apple 的系统框架。照片不上传。没有账号、没有服务器、没有广告、没有分析 SDK、没有追踪。</div>
+        <div class="card-desc" data-lang="en">All analysis happens on your device, using Apple's own frameworks. Photos are never uploaded. No account, no servers, no ads, no analytics SDKs, no tracking.</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-lang="zh">整理也可以是重温</h2>
+    <h2 data-lang="en">Tidying that feels like looking back</h2>
+    <p data-lang="zh">这些玩法全部免费，不限次数。</p>
+    <p data-lang="en">All of these are free, with no limits.</p>
+
+    <!-- 两种语言各自一整张表。若改成一行里塞 4 个 <td>，无 JS 时 4 列会对上 2 个表头，表直接塌掉。 -->
+    <div class="table-wrap" data-lang="zh">
+      <table>
+        <thead><tr><th>玩法</th><th>怎么玩</th></tr></thead>
+        <tbody>
+          <tr><td>重温</td><td>像刷短视频一样往回看，看到想放下的就划走</td></tr>
+          <tr><td>择优对决</td><td>相似的两张摆在一起，点你想留的那张，再看择光选的是不是同一张</td></tr>
+          <tr><td>盲盒</td><td>随机抽 20 张，一次看完</td></tr>
+          <tr><td>那年今日</td><td>往年的今天拍了什么</td></tr>
+          <tr><td>按月</td><td>整个图库按月分成小段，一个月一个月地过</td></tr>
+          <tr><td>分享卡</td><td>整理完可以分享一张卡片，默认只有数字，不含任何照片，也不含地点</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap" data-lang="en">
+      <table>
+        <thead><tr><th>Mode</th><th>How it works</th></tr></thead>
+        <tbody>
+          <tr><td>Rediscover</td><td>Scroll back through your library like a feed, and swipe away what you don't need</td></tr>
+          <tr><td>Best-pick duel</td><td>Two similar shots side by side — tap the one you'd keep, then see whether Lamp picked the same</td></tr>
+          <tr><td>Shuffle 20</td><td>Twenty random photos, one sitting</td></tr>
+          <tr><td>On This Day</td><td>What you shot on this date in past years</td></tr>
+          <tr><td>By month</td><td>Your library split into months, one at a time</td></tr>
+          <tr><td>Share cards</td><td>A card to share when you're done — numbers only by default, with no photos and no location</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="doc-meta" data-lang="zh">iPhone · iPad，需要 iOS 26 或更高版本。整理结果（收藏、加入相簿、隐藏、删除）经由 Apple 的照片框架写回照片 App。</p>
+    <p class="doc-meta" data-lang="en">iPhone · iPad, iOS 26 or later. What you decide — favorite, add to album, hide, delete — is written back to the Photos app through Apple's Photos framework.</p>
+  </section>
+
+  <section>
+    <h2 data-lang="zh">免费版不限次数</h2>
+    <h2 data-lang="en">The free version has no limits</h2>
+    <p data-lang="zh">免费版能做的事都没有次数限制。<strong>Lamp Pro</strong> 帮你省时间：一键采纳全部建议、视频压缩、批量写回星级和关键词（iOS 27），以及之后加入的小组件、快捷指令与 Mac 版。可以买断，也可以年订（首次订阅可免费试用 14 天），支持家人共享。</p>
+    <p data-lang="en">Everything in the free version works without limits. <strong>Lamp Pro</strong> saves you time: accept all suggestions at once, video compression, batch ratings and keywords (iOS 27), plus widgets, Shortcuts, and Mac as they arrive. Buy it once, or subscribe yearly (eligible first-time subscribers get a 14-day free trial). Family Sharing is supported.</p>
+    <div class="card-grid">
+      <a class="card" href="support/">
+        <div class="card-title"><span data-lang="zh">支持与常见问题</span><span data-lang="en">Support &amp; FAQ</span></div>
+        <div class="card-desc" data-lang="zh">照片权限、空间为什么没回来、怎么撤销、iCloud 照片、受保护的照片、恢复购买与订阅。</div>
+        <div class="card-desc" data-lang="en">Photo access, why space didn't come back, undoing, iCloud Photos, protected photos, purchases and subscriptions.</div>
+      </a>
+      <div class="card card-static">
+        <div class="card-title"><span data-lang="zh">联系开发者</span><span data-lang="en">Contact</span></div>
+        <div class="card-desc"><a href="mailto:gwongsam@gmail.com">gwongsam@gmail.com</a><br>
+          <span data-lang="zh">中文或英文都可以，一般 2 个工作日内回复。</span>
+          <span data-lang="en">English or Chinese, usually answered within 2 business days.</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <span>Lamp · 择光</span>
+  <span class="footer-spacer"></span>
+  <a href="support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  <a href="terms/"><span data-lang="zh">服务条款</span><span data-lang="en">Terms of Service</span></a>
+  <a href="privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, btn = document.getElementById('langToggle');
+  if (!btn) return;
+  function current() { return d.classList.contains('lang-en') ? 'en' : 'zh'; }
+  function paint() {
+    var zh = current() === 'zh';
+    btn.textContent = zh ? 'EN' : '中文';
+    btn.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+  }
+  paint();
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var next = current() === 'zh' ? 'en' : 'zh';
+    d.className = 'lang-' + next;
+    d.lang = next === 'zh' ? 'zh-Hans' : 'en';
+    try { localStorage.setItem('site-lang', next); } catch (e) {}
+    paint();
+  });
+})();
+</script>
+
+</body>
+</html>
