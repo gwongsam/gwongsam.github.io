@@ -3,15 +3,117 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Keel 司元 · 复式记账 iOS 应用</title>
-<meta name="description" content="Keel（司元）是一款完全在设备上运行的复式记账 iOS 应用：三大财务报表、完整账户体系、无服务器无广告无追踪。A double-entry bookkeeping app for iOS that runs entirely on your device.">
+<title>Keel 司元 · 原生复式记账与个人资产负债表（Mac / iPhone / iPad / Watch）</title>
+<meta name="description" content="Keel（司元）是原生支持 Mac、iPhone、iPad 与 Apple Watch 的复式记账与个人资产负债表应用：三张真财务报表、信用卡与房贷建模、多币种、往来报销 AA、免费 Excel/CSV 导出、无广告不绑卡、支持一次性买断。Native double-entry personal finance &amp; balance sheet app for Mac, iPhone, iPad, and Apple Watch — no ads, no bank login, private iCloud sync, free Excel/CSV export, and optional one-time lifetime purchase.">
+<meta property="og:title" content="Keel 司元 · Native Double-Entry Personal Finance for Mac &amp; iPhone">
+<meta property="og:description" content="True double-entry bookkeeping with Balance Sheet, Profit Statement, and Cash Flow Statement across Mac, iPhone, iPad &amp; Apple Watch. Local-first, private iCloud sync, free Excel/CSV export, no ads, no bank login, optional lifetime buyout.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gwongsam.github.io/keel/">
+<link rel="canonical" href="https://gwongsam.github.io/keel/">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/legal.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Keel (司元)",
+      "alternateName": ["司元记账", "Keel: Double-Entry Net Worth"],
+      "url": "https://gwongsam.github.io/keel/",
+      "downloadUrl": "https://apps.apple.com/app/id6791050289",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "macOS, iOS, iPadOS, watchOS",
+      "inLanguage": ["en", "zh-Hans", "zh-Hant", "ja", "ko", "de", "es", "fr", "pt-BR", "it"],
+      "description": "Native double-entry personal finance and balance sheet app for Mac, iPhone, iPad, and Apple Watch. Generates real Balance Sheet, Profit Statement, and Cash Flow Statement from one ledger. Local-first with optional private iCloud sync, no ads, no bank login required, free Excel/CSV export, and optional one-time lifetime purchase.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free Core Ledger",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Unlimited double-entry transactions, all three financial statements, credit cards, settlements & splits, holdings, 1 expense budget + total income budget, 3 goals, 3 recurring items, 18-source import, Excel/CSV export, and encrypted backup."
+        },
+        {
+          "@type": "Offer",
+          "name": "Keel Premium (Monthly / Yearly / One-Time Lifetime)",
+          "priceCurrency": "USD",
+          "description": "Universal Purchase covering Mac, iPhone, iPad, and Apple Watch. Unlocks loans & mortgages, BNPL, multi-currency & online FX rates, cash runway & net worth outlook, private iCloud sync & family book sharing, multiple books, unlimited budgets/goals/recurring items, and attachments."
+        }
+      ],
+      "featureList": [
+        "True double-entry bookkeeping with automatic accounting identity checks",
+        "Native macOS desktop app (real tables, multi-window, live inspector, Control-Option-N global quick entry) plus iPhone, iPad, and Apple Watch Universal Purchase",
+        "Balance Sheet, Profit Statement, and Cash Flow Statement with Sankey flow and liquidity tiers",
+        "Credit card billing cycles, posting dates, cycle adjustments, per-card installment rules, and statement reconciliation",
+        "Loans & mortgages with repayment calendars, principal/interest splits, fixed/indexed/stepped rates, and early payoff recalculation",
+        "Reimbursements, AA multi-person splitting, mutual offsets, multi-bill settlement, and cross-currency repayment",
+        "Investments & holdings with cost basis, DRIP, splits/write-downs, transfers, exchanges, term deposits, and 31 regional retirement presets (401(k), IRA, ISA, MPF, pensions)",
+        "Multi-currency accounts with spot conversion and automatic online exchange rates",
+        "Free Excel (.xlsx) & CSV export, free password-encrypted backup/restore, and free guided import from 18 apps & payment platforms including YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash, and universal templates",
+        "Local-first privacy: no ads, no bank credential login required, no third-party ad trackers, optional private iCloud sync"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Keel a real double-entry personal finance app on Mac and iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Keel uses true double-entry postings under the hood while keeping accounting jargon out of the interface. It is built natively for macOS (real tables, multi-window, live inspector, Control-Option-N global quick entry), iPhone, iPad, and Apple Watch under one Universal Purchase."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Keel offer a one-time lifetime purchase instead of a subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Keel's core double-entry ledger, all three financial statements, credit cards, holdings, settlements, imports, and Excel/CSV export are free with unlimited entries. Keel Premium is available as a monthly subscription, a yearly subscription (with a 1-month free trial), or a one-time lifetime purchase that covers Mac, iPhone, iPad, and Apple Watch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Keel require bank login credentials or store my ledger on third-party servers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Keel is local-first, has no ads, requires no account registration, and never asks for bank login credentials. When sync is off, data stays solely on your device; when iCloud sync is enabled, it syncs only through your own Apple Account's private iCloud database."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I export my financial data to Excel or CSV for free, or migrate from another app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Exporting your ledger to Excel (.xlsx) or CSV archives and creating password-encrypted full backups are permanently free. Keel also includes free guided migration from 18 finance apps and payment platforms—including YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash, Qianji, Pixiu, Alipay, and WeChat Pay—plus a universal Excel/CSV template."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Keel compare to GnuCash, Banktivity, YNAB, or spreadsheets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unlike plain spreadsheets or single-entry expense trackers, Keel enforces double-entry integrity automatically and generates three linked statements. Unlike cloud-based bank-aggregator apps, Keel never requires bank logins and offers a one-time lifetime buyout. Compared with traditional desktop tools like GnuCash, Keel provides a modern native SwiftUI Mac interface paired seamlessly with iPhone, iPad, and Apple Watch via private iCloud."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Keel support AI features without sending data to Keel's servers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. On devices supporting Apple Intelligence, Keel includes an on-device assistant that answers ledger questions and drafts entries from screenshots or text entirely locally. On macOS, Keel also offers an optional, off-by-default local AI app integration (MCP) configured and authorized locally on your Mac."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <script>
 /* 在首帧前定语言，避免各语言闪一下。无 JS 时 <html> 不带 class，所有语言都显示——
-   法律文档必须在脚本挂掉时依然完整可读。
-   判定：?lang= → #<语言>-sN 锚点 → localStorage 上次选择 → 浏览器语言偏好（按顺序取第一个支持的）→ 英文。
-   ?lang= 同时记进 localStorage：App 带参打开某一页后，点页内链接去别的页也停在同一语言。 */
+   法律文档与静态抓取器在无脚本时依然完整可读。
+   判定：?lang= → #<语言>-sN 锚点 → localStorage 上次选择 → 浏览器语言偏好（按顺序取第一个支持的）→ 英文。 */
 (function () {
   var TAG = { zh: 'zh-Hans', en: 'en', de: 'de', es: 'es', fr: 'fr', pt: 'pt-BR', it: 'it' };
   var d = document.documentElement, lang = null;
@@ -63,14 +165,14 @@
   <div class="hero">
     <img class="hero-mark" src="logo.svg" alt="" width="62" height="62">
     <h1>Keel <span class="hero-alt">司元</span></h1>
-    <p data-lang="zh">一款完全在你的设备上运行的<strong>复式记账</strong>应用。<br>每一笔都借贷平衡，三张财务报表实时可查。</p>
-    <p data-lang="en">A <strong>double-entry bookkeeping</strong> app that runs entirely on your device.<br>Every entry balances, and the three financial statements are always current.</p>
-    <p data-lang="de" lang="de">Eine App für <strong>doppelte Buchführung</strong>, die vollständig auf deinem Gerät läuft.<br>Jede Buchung ist ausgeglichen, und die drei Finanzberichte sind stets aktuell.</p>
-    <p data-lang="es" lang="es">Una app de <strong>contabilidad por partida doble</strong> que funciona íntegramente en tu dispositivo.<br>Cada asiento cuadra y los tres estados financieros están siempre al día.</p>
-    <p data-lang="fr" lang="fr">Une app de <strong>comptabilité en partie double</strong> qui fonctionne entièrement sur votre appareil.<br>Chaque écriture est équilibrée, et les trois états financiers sont toujours à jour.</p>
-    <p data-lang="pt" lang="pt-BR">Um app de <strong>contabilidade em partidas dobradas</strong> que roda inteiramente no seu dispositivo.<br>Todo lançamento fecha, e as três demonstrações financeiras estão sempre atualizadas.</p>
-    <p data-lang="it" lang="it">Un'app di <strong>contabilità in partita doppia</strong> che funziona interamente sul tuo dispositivo.<br>Ogni registrazione è bilanciata e i tre prospetti contabili sono sempre aggiornati.</p>
-    <p class="hero-badge"><a href="https://apps.apple.com/app/id6791050289"><span data-lang="zh">已在 App Store 上架</span><span data-lang="en">Available on the App Store</span><span data-lang="de">Jetzt im App Store</span><span data-lang="es">Disponible en el App Store</span><span data-lang="fr">Disponible sur l’App Store</span><span data-lang="pt">Disponível na App Store</span><span data-lang="it">Disponibile sull’App Store</span></a></p>
+    <p data-lang="zh">原生支持 <strong>Mac、iPhone、iPad 与 Apple Watch</strong> 的<strong>复式记账与个人资产负债表</strong>应用。<br>一笔流水同时生成资产负债表、损益表与现金流表——无广告、不绑卡、可免费导出 Excel/CSV、支持一次性买断。</p>
+    <p data-lang="en">A native <strong>double-entry personal finance &amp; balance sheet</strong> app for <strong>Mac, iPhone, iPad, and Apple Watch</strong>.<br>One ledger powers a real Balance Sheet, Profit Statement, and Cash Flow Statement — no ads, no bank login, free Excel/CSV export, and an optional lifetime buyout.</p>
+    <p data-lang="de" lang="de">Eine native App für <strong>doppelte Buchführung &amp; persönliche Bilanz</strong> für <strong>Mac, iPhone, iPad und Apple Watch</strong>.<br>Ein Hauptbuch speist Bilanz, GuV und Kapitalflussrechnung – ohne Werbung, ohne Bank-Login, mit kostenlosem Excel/CSV-Export und optionalem Einmalkauf.</p>
+    <p data-lang="es" lang="es">Una app nativa de <strong>contabilidad por partida doble y balance personal</strong> para <strong>Mac, iPhone, iPad y Apple Watch</strong>.<br>Un solo libro genera balance, resultados y flujo de caja: sin anuncios ni acceso bancario, exportación Excel/CSV gratis y compra única disponible.</p>
+    <p data-lang="fr" lang="fr">Une app native de <strong>comptabilité en partie double et bilan personnel</strong> pour <strong>Mac, iPhone, iPad et Apple Watch</strong>.<br>Un seul livre alimente bilan, compte de résultat et flux de trésorerie : sans pub, sans connexion bancaire, export Excel/CSV gratuit et achat à vie disponible.</p>
+    <p data-lang="pt" lang="pt-BR">Um app nativo de <strong>partidas dobradas e balanço pessoal</strong> para <strong>Mac, iPhone, iPad e Apple Watch</strong>.<br>Um único livro gera balanço, resultado e fluxo de caixa: sem anúncios, sem login bancário, exportação Excel/CSV grátis e opção vitalícia.</p>
+    <p data-lang="it" lang="it">Un'app nativa di <strong>partita doppia e stato patrimoniale personale</strong> per <strong>Mac, iPhone, iPad e Apple Watch</strong>.<br>Un unico libro genera stato patrimoniale, conto economico e flussi di cassa: senza pubblicità né login bancario, export Excel/CSV gratis e acquisto a vita disponibile.</p>
+    <p class="hero-badge"><a href="https://apps.apple.com/app/id6791050289"><span data-lang="zh">在 App Store 下载（Mac / iPhone / iPad / Watch）</span><span data-lang="en">Download on the App Store (Mac · iPhone · iPad · Watch)</span><span data-lang="de">Im App Store laden (Mac · iPhone · iPad · Watch)</span><span data-lang="es">Descargar en el App Store (Mac · iPhone · iPad · Watch)</span><span data-lang="fr">Télécharger sur l’App Store (Mac · iPhone · iPad · Watch)</span><span data-lang="pt">Baixar na App Store (Mac · iPhone · iPad · Watch)</span><span data-lang="it">Scarica su App Store (Mac · iPhone · iPad · Watch)</span></a></p>
   </div>
 
   <section>
@@ -83,53 +185,154 @@
     <h2 data-lang="it" lang="it">Che cos'è</h2>
     <div class="card-grid">
       <div class="card card-static">
-        <div class="card-title" data-lang="zh">真正的复式记账</div>
-        <div class="card-title" data-lang="en">Real double-entry</div>
-        <div class="card-title" data-lang="de" lang="de">Echte doppelte Buchführung</div>
-        <div class="card-title" data-lang="es" lang="es">Partida doble de verdad</div>
-        <div class="card-title" data-lang="fr" lang="fr">Une vraie partie double</div>
-        <div class="card-title" data-lang="pt" lang="pt-BR">Partidas dobradas de verdade</div>
-        <div class="card-title" data-lang="it" lang="it">Vera partita doppia</div>
-        <div class="card-desc" data-lang="zh">不是「收入减支出」，是每笔都有借有贷、恒等式自校验。资产负债表、利润表、现金流量表三张表同源生成，随时对得上。</div>
-        <div class="card-desc" data-lang="en">Not "income minus expenses" — every transaction has both sides, checked against the accounting identity. The balance sheet, income statement, and cash flow statement all derive from the same postings.</div>
-        <div class="card-desc" data-lang="de" lang="de">Nicht „Einnahmen minus Ausgaben“ – jede Buchung hat beide Seiten und wird gegen die Bilanzgleichung geprüft. Bilanz, Gewinn- und Verlustrechnung und Kapitalflussrechnung leiten sich alle aus denselben Buchungszeilen ab.</div>
-        <div class="card-desc" data-lang="es" lang="es">No es «ingresos menos gastos»: cada movimiento tiene sus dos lados, comprobados con la ecuación contable. El balance, el estado de resultados y el estado de flujo de caja se derivan de los mismos apuntes.</div>
-        <div class="card-desc" data-lang="fr" lang="fr">Pas de « recettes moins dépenses » : chaque transaction a ses deux côtés, vérifiés par l’équation comptable. Le bilan, le compte de résultat et le tableau des flux de trésorerie découlent tous des mêmes écritures.</div>
-        <div class="card-desc" data-lang="pt" lang="pt-BR">Não é só “receitas menos despesas” — todo lançamento tem os dois lados, conferidos com a equação contábil. O balanço patrimonial, a demonstração de resultados e a demonstração do fluxo de caixa derivam todos das mesmas partidas.</div>
-        <div class="card-desc" data-lang="it" lang="it">Non «entrate meno uscite»: ogni transazione ha entrambi i lati, verificati rispetto all'equazione contabile. Stato patrimoniale, conto economico e rendiconto finanziario derivano tutti dalle stesse scritture.</div>
+        <div class="card-title" data-lang="zh">真正的复式记账与三张报表</div>
+        <div class="card-title" data-lang="en">Real double-entry &amp; 3 statements</div>
+        <div class="card-title" data-lang="de" lang="de">Echte doppelte Buchführung &amp; 3 Berichte</div>
+        <div class="card-title" data-lang="es" lang="es">Partida doble y 3 estados reales</div>
+        <div class="card-title" data-lang="fr" lang="fr">Vraie partie double et 3 états</div>
+        <div class="card-title" data-lang="pt" lang="pt-BR">Partidas dobradas e 3 demonstrações</div>
+        <div class="card-title" data-lang="it" lang="it">Vera partita doppia e 3 prospetti</div>
+        <div class="card-desc" data-lang="zh">不是简单的「收入减支出」：每笔流水借贷平衡并自动做恒等式校验。资产负债表、损益表、现金流表（含桑基图资金流向、流动性分层与任意日期资产构成）全部同源生成。</div>
+        <div class="card-desc" data-lang="en">Not "income minus expenses" — every entry balances with built-in accounting identity checks. Balance Sheet, Profit Statement, and Cash Flow Statement (with Sankey flow, liquidity tiers, and point-in-time composition) all derive from the same postings.</div>
+        <div class="card-desc" data-lang="de" lang="de">Nicht „Einnahmen minus Ausgaben“ – jede Buchung ist ausgeglichen und wird automatisch geprüft. Bilanz, GuV und Kapitalflussrechnung (mit Sankey-Diagramm, Liquiditätsstufen und Struktur-Analyse) entstehen aus demselben Hauptbuch.</div>
+        <div class="card-desc" data-lang="es" lang="es">No es «ingresos menos gastos»: cada asiento cuadra con comprobación contable automática. Balance, resultados y flujo de caja (con diagrama Sankey y niveles de liquidez) nacen de los mismos apuntes.</div>
+        <div class="card-desc" data-lang="fr" lang="fr">Pas de « recettes moins dépenses » : chaque écriture s’équilibre avec vérification comptable intégrée. Bilan, compte de résultat et trésorerie (avec flux Sankey et niveaux de liquidité) découlent des mêmes écritures.</div>
+        <div class="card-desc" data-lang="pt" lang="pt-BR">Não é só “receitas menos despesas”: todo lançamento fecha com conferência contábil automática. Balanço, resultado e fluxo de caixa (com fluxo Sankey e camadas de liquidez) derivam das mesmas partidas.</div>
+        <div class="card-desc" data-lang="it" lang="it">Non «entrate meno uscite»: ogni registrazione è bilanciata con controlli automatici. Stato patrimoniale, conto economico e flussi di cassa (con diagramma Sankey e livelli di liquidità) derivano dalle stesse scritture.</div>
       </div>
       <div class="card card-static">
-        <div class="card-title" data-lang="zh">账户建模够认真</div>
-        <div class="card-title" data-lang="en">Accounts modeled properly</div>
-        <div class="card-title" data-lang="de" lang="de">Konten richtig abgebildet</div>
-        <div class="card-title" data-lang="es" lang="es">Cuentas bien modeladas</div>
-        <div class="card-title" data-lang="fr" lang="fr">Des comptes modélisés comme il faut</div>
-        <div class="card-title" data-lang="pt" lang="pt-BR">Contas modeladas como devem ser</div>
-        <div class="card-title" data-lang="it" lang="it">Conti modellati come si deve</div>
-        <div class="card-desc" data-lang="zh">信用卡有真实的账单周期与分期，贷款有借据、还款计划与提前还款，先买后付、储值预付、非现金资产都有各自的模型，不是硬塞进「支出」了事。</div>
-        <div class="card-desc" data-lang="en">Credit cards have real billing cycles and installments; loans have drawdowns, repayment schedules, and early payoff. Buy-now-pay-later, prepaid balances, and non-cash assets each get their own model instead of being flattened into "expenses".</div>
-        <div class="card-desc" data-lang="de" lang="de">Kreditkarten haben echte Abrechnungszyklen und Ratenzahlungen; Kredite haben Auszahlungen, Tilgungspläne und vorzeitige Rückzahlung. „Jetzt kaufen, später bezahlen“, Guthaben und unbare Vermögenswerte bekommen jeweils ein eigenes Modell, statt pauschal unter „Ausgaben“ zu landen.</div>
-        <div class="card-desc" data-lang="es" lang="es">Las tarjetas de crédito tienen ciclos de facturación reales y pagos a plazos; los préstamos tienen disposiciones, calendarios de pago y amortización anticipada. «Compra ahora, paga después», los saldos prepagados y los activos no monetarios tienen cada uno su propio modelo, en lugar de reducirse a «gastos».</div>
-        <div class="card-desc" data-lang="fr" lang="fr">Les cartes de crédit ont de vrais cycles de facturation et des paiements échelonnés ; les prêts ont des tirages, des échéanciers de remboursement et le remboursement anticipé. Le paiement différé, les soldes prépayés et les actifs non monétaires ont chacun leur propre modèle au lieu d’être réduits à des « dépenses ».</div>
-        <div class="card-desc" data-lang="pt" lang="pt-BR">Cartões de crédito têm ciclos de fatura e parcelamentos reais; empréstimos têm contratos, cronogramas de pagamento e quitação antecipada. Compre agora, pague depois, saldos pré-pagos e ativos não monetários têm cada um o seu próprio modelo, em vez de virarem simples “despesas”.</div>
-        <div class="card-desc" data-lang="it" lang="it">Le carte di credito hanno veri cicli di estratto conto e rate; i prestiti hanno erogazioni, piani di rimborso ed estinzione anticipata. «Compra ora, paga dopo», saldi prepagati e attività non monetarie hanno ciascuno il proprio modello, invece di essere appiattiti in «spese».</div>
+        <div class="card-title" data-lang="zh">原生 Mac 桌面端 + 全套 Apple 生态</div>
+        <div class="card-title" data-lang="en">Native Mac desktop + full Apple ecosystem</div>
+        <div class="card-title" data-lang="de" lang="de">Natives Mac-Erlebnis + Apple-Ökosystem</div>
+        <div class="card-title" data-lang="es" lang="es">Mac nativo + todo el ecosistema Apple</div>
+        <div class="card-title" data-lang="fr" lang="fr">Mac natif + tout l’écosystème Apple</div>
+        <div class="card-title" data-lang="pt" lang="pt-BR">Mac nativo + ecossistema Apple completo</div>
+        <div class="card-title" data-lang="it" lang="it">Mac nativo + intero ecosistema Apple</div>
+        <div class="card-desc" data-lang="zh">不是套壳网页：Mac 拥有原生表格、多窗口、检查器与 Control-Option-N 全局快速记账；iPhone/iPad/Watch 支持小组件、控制中心、Siri、快捷指令与 Apple Pay 碰卡/通知入账。一次购买四端通用。</div>
+        <div class="card-desc" data-lang="en">Not a web wrapper: macOS features real native tables, multi-window, live inspector, and Control-Option-N global quick entry. iPhone, iPad, and Watch add widgets, Control Center, Siri, Shortcuts, and Apple Pay capture — one Universal Purchase across all four.</div>
+        <div class="card-desc" data-lang="de" lang="de">Kein Web-Wrapper: macOS bietet echte Tabellen, mehrere Fenster, Live-Inspektor und Control-Option-N Schnelleingabe. iPhone, iPad und Watch ergänzen Widgets, Siri, Kurzbefehle und Apple-Pay-Erfassung – ein Universalkauf für alle vier Geräte.</div>
+        <div class="card-desc" data-lang="es" lang="es">No es un contenedor web: macOS ofrece tablas nativas, multiventana, inspector y entrada rápida Control-Option-N. iPhone, iPad y Watch añaden widgets, Siri, Atajos y captura Apple Pay en una compra universal.</div>
+        <div class="card-desc" data-lang="fr" lang="fr">Pas d’enveloppe web : macOS offre de vraies tables natives, le multi-fenêtre, un inspecteur et la saisie rapide Control-Option-N. iPhone, iPad et Watch ajoutent widgets, Siri, Raccourcis et Apple Pay via un achat universel.</div>
+        <div class="card-desc" data-lang="pt" lang="pt-BR">Não é um wrapper web: o macOS traz tabelas nativas, múltiplas janelas, inspetor e entrada rápida Control-Option-N. iPhone, iPad e Watch somam widgets, Siri, Atalhos e captura Apple Pay em uma compra universal.</div>
+        <div class="card-desc" data-lang="it" lang="it">Nessun wrapper web: macOS offre tabelle native, multi-finestra, ispettore e inserimento rapido Control-Option-N. iPhone, iPad e Watch aggiungono widget, Siri, Comandi Rapidi e acquisizione Apple Pay in un unico acquisto universale.</div>
       </div>
       <div class="card card-static">
-        <div class="card-title" data-lang="zh">数据在你手里</div>
-        <div class="card-title" data-lang="en">Your data stays yours</div>
-        <div class="card-title" data-lang="de" lang="de">Deine Daten bleiben deine</div>
-        <div class="card-title" data-lang="es" lang="es">Tus datos siguen siendo tuyos</div>
-        <div class="card-title" data-lang="fr" lang="fr">Vos données restent les vôtres</div>
-        <div class="card-title" data-lang="pt" lang="pt-BR">Seus dados continuam seus</div>
-        <div class="card-title" data-lang="it" lang="it">I tuoi dati restano tuoi</div>
-        <div class="card-desc" data-lang="zh">没有服务器、没有账号、没有广告、没有分析 SDK。数据默认只在本机，同步走的是你自己 Apple 账户的 iCloud 私有库，随时可导出完整备份。</div>
-        <div class="card-desc" data-lang="en">No servers, no sign-up, no ads, no analytics SDKs. Data lives on your device by default; syncing goes through the iCloud private database of your own Apple Account, and you can export a complete backup at any time.</div>
-        <div class="card-desc" data-lang="de" lang="de">Keine Server, keine Registrierung, keine Werbung, keine Analyse-SDKs. Die Daten liegen standardmäßig auf deinem Gerät; die Synchronisierung läuft über die private iCloud-Datenbank deines eigenen Apple Accounts, und du kannst jederzeit ein vollständiges Backup exportieren.</div>
-        <div class="card-desc" data-lang="es" lang="es">Sin servidores, sin registro, sin anuncios, sin SDK de analítica. Los datos se guardan en tu dispositivo de forma predeterminada; la sincronización pasa por la base de datos privada de iCloud de tu propia cuenta de Apple, y puedes exportar una copia de seguridad completa en cualquier momento.</div>
-        <div class="card-desc" data-lang="fr" lang="fr">Pas de serveurs, pas d’inscription, pas de publicité, pas de SDK d’analyse. Par défaut, les données restent sur votre appareil ; la synchronisation passe par la base de données privée iCloud de votre propre compte Apple, et vous pouvez exporter une sauvegarde complète à tout moment.</div>
-        <div class="card-desc" data-lang="pt" lang="pt-BR">Sem servidores, sem cadastro, sem anúncios, sem SDKs de análise. Por padrão, os dados ficam no seu dispositivo; a sincronização passa pelo banco de dados privado do iCloud da sua própria conta Apple, e você pode exportar um backup completo a qualquer momento.</div>
-        <div class="card-desc" data-lang="it" lang="it">Nessun server, nessuna registrazione, nessuna pubblicità, nessun SDK di analisi. Per impostazione predefinita i dati restano sul tuo dispositivo; la sincronizzazione passa per il database privato iCloud del tuo Account Apple e puoi esportare un backup completo in qualsiasi momento.</div>
+        <div class="card-title" data-lang="zh">真实金融场景与复杂负债建模</div>
+        <div class="card-title" data-lang="en">Complex liabilities, splits &amp; assets modeled</div>
+        <div class="card-title" data-lang="de" lang="de">Kredite, Auslagen &amp; Depots sauber abgebildet</div>
+        <div class="card-title" data-lang="es" lang="es">Pasivos, reembolsos y activos modelados</div>
+        <div class="card-title" data-lang="fr" lang="fr">Dettes, partages et actifs modélisés</div>
+        <div class="card-title" data-lang="pt" lang="pt-BR">Passivos, divisões e ativos modelados</div>
+        <div class="card-title" data-lang="it" lang="it">Passività, rimborsi e asset modellati</div>
+        <div class="card-desc" data-lang="zh">信用卡入账日与账期、分期尾差与账单核对；房贷/贷款借据、本息拆分、LPR/分段利率与提前还款；先买后付；垫付报销、多人 AA、互相抵销与跨币种收付；持仓成本法/分红再投/拆并股、定存与 31 项地区退休账户预设。</div>
+        <div class="card-desc" data-lang="en">Credit card billing cycles, posting dates, installment rounding, and reconciliation; mortgages &amp; loans with principal/interest splits and early payoff; BNPL; reimbursements, AA splits, and offsets; investments (cost basis, DRIP, splits, exchanges), term deposits, and 31 regional retirement presets (401(k), IRA, ISA, pensions).</div>
+        <div class="card-desc" data-lang="de" lang="de">Kreditkartenzyklen, Valutadatum, Ratenregeln und Abgleich; Hypotheken &amp; Kredite mit Zins-/Tilgungsplan und Sondertilgung; BNPL; Spesen, Splits und Verrechnung; Depots (Einstand, DRIP, Splits, Tausch), Festgeld und 31 regionale Vorsorgevorlagen.</div>
+        <div class="card-desc" data-lang="es" lang="es">Ciclos de tarjeta, fechas de registro, cuotas y conciliación; hipotecas y préstamos con amortización anticipada; BNPL; reembolsos y divisiones; inversiones, depósitos a plazo y 31 plantillas regionales de jubilación.</div>
+        <div class="card-desc" data-lang="fr" lang="fr">Cycles de carte, dates de valeur, mensualités et rapprochement ; prêts immobiliers avec remboursement anticipé ; BNPL ; notes de frais et partages ; investissements, dépôts à terme et 31 modèles retraite.</div>
+        <div class="card-desc" data-lang="pt" lang="pt-BR">Ciclos de cartão, datas de lançamento, parcelas e conciliação; empréstimos e hipotecas com quitação antecipada; BNPL; reembolsos e divisões; investimentos, depósitos a prazo e 31 modelos regionais de previdência.</div>
+        <div class="card-desc" data-lang="it" lang="it">Cicli carta, date valuta, rate e riconciliazione; mutui e prestiti con estinzione anticipata; BNPL; rimborsi e divisioni; investimenti, depositi a termine e 31 modelli pensionistici regionali.</div>
       </div>
+      <div class="card card-static">
+        <div class="card-title" data-lang="zh">本地优先，数据永远属于你</div>
+        <div class="card-title" data-lang="en">Local-first privacy &amp; free data exit</div>
+        <div class="card-title" data-lang="de" lang="de">Lokal zuerst &amp; jederzeit kostenlos exportieren</div>
+        <div class="card-title" data-lang="es" lang="es">Privacidad local y salida libre de datos</div>
+        <div class="card-title" data-lang="fr" lang="fr">Confidentialité locale et export libre</div>
+        <div class="card-title" data-lang="pt" lang="pt-BR">Privacidade local e exportação livre</div>
+        <div class="card-title" data-lang="it" lang="it">Privacy locale ed esportazione libera</div>
+        <div class="card-desc" data-lang="zh">无广告、无需注册、无需绑定银行账号密码。不开同步时数据只留本机，开同步只走你自己 Apple 账户的 iCloud 私有库。随时免费导出 Excel（.xlsx）/ CSV 与口令加密完整备份。</div>
+        <div class="card-desc" data-lang="en">No ads, no sign-up, and no bank credentials required. Data stays on your device by default; optional syncing runs exclusively through your own Apple Account's private iCloud database. Free Excel (.xlsx)/CSV export and encrypted full backups anytime.</div>
+        <div class="card-desc" data-lang="de" lang="de">Keine Werbung, keine Registrierung, kein Bank-Login. Daten bleiben standardmäßig lokal; optionales Sync läuft ausschließlich über deine private iCloud-Datenbank. Kostenloser Excel (.xlsx)/CSV-Export und verschlüsselte Backups jederzeit.</div>
+        <div class="card-desc" data-lang="es" lang="es">Sin anuncios, sin registro ni credenciales bancarias. Los datos permanecen en tu dispositivo; la sincronización usa únicamente tu base privada de iCloud. Exportación gratis a Excel (.xlsx)/CSV y copias cifradas en cualquier momento.</div>
+        <div class="card-desc" data-lang="fr" lang="fr">Sans pub, sans inscription ni identifiants bancaires. Vos données restent locales par défaut ; la synchro utilise uniquement votre base privée iCloud. Export Excel (.xlsx)/CSV et sauvegardes chiffrées gratuits à tout moment.</div>
+        <div class="card-desc" data-lang="pt" lang="pt-BR">Sem anúncios, sem cadastro e sem login bancário. Os dados ficam no dispositivo por padrão; a sincronização usa apenas seu banco privado no iCloud. Exportação grátis em Excel (.xlsx)/CSV e backups criptografados sempre.</div>
+        <div class="card-desc" data-lang="it" lang="it">Nessuna pubblicità, registrazione o credenziali bancarie. I dati restano sul dispositivo; la sincronizzazione usa solo il database privato iCloud del tuo Account Apple. Export gratuito Excel (.xlsx)/CSV e backup cifrati sempre.</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-lang="zh">产品规格一览</h2>
+    <h2 data-lang="en">At a glance</h2>
+    <h2 data-lang="de" lang="de">Auf einen Blick</h2>
+    <h2 data-lang="es" lang="es">En resumen</h2>
+    <h2 data-lang="fr" lang="fr">En un coup d’œil</h2>
+    <h2 data-lang="pt" lang="pt-BR">Resumo técnico</h2>
+    <h2 data-lang="it" lang="it">In sintesi</h2>
+    <div class="table-wrap" data-lang="zh">
+      <table>
+        <tbody>
+          <tr><th>支持平台</th><td>iPhone、iPad、原生 Mac（macOS）、Apple Watch（一次购买四端通用）</td></tr>
+          <tr><th>底层记账模型</th><td>严谨复式记账（资产 = 负债 + 权益），自动恒等式校验，界面无会计术语</td></tr>
+          <tr><th>定价与买断</th><td>核心记账永久免费且不限条数；会员提供月订、年订（含 1 个月免费试用）与<strong>一次性永久买断</strong></td></tr>
+          <tr><th>隐私与存储</th><td>本地优先，可选个人 iCloud 私有数据库同步；无广告、无需银行密码、支持 21 种语言</td></tr>
+          <tr><th>数据导入导出</th><td><strong>免费导出</strong> Excel（.xlsx）/ CSV 与口令加密完整备份；<strong>免费导入</strong> 18 款软件/支付账单与通用表格模板</td></tr>
+          <tr><th>AI 能力边界</th><td>支持 Apple Intelligence 设备端问账与识图（中国大陆暂不支持）；Mac 另提供默认关闭的本机 AI 应用接入（MCP）</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap" data-lang="en">
+      <table>
+        <tbody>
+          <tr><th>Platforms</th><td>Native macOS, iOS, iPadOS, and watchOS (one Universal Purchase across all four)</td></tr>
+          <tr><th>Accounting Model</th><td>True double-entry bookkeeping (Assets = Liabilities + Equity) with built-in identity checks and zero jargon</td></tr>
+          <tr><th>Pricing &amp; Buyout</th><td>Free core ledger with unlimited entries; Premium available Monthly, Yearly (1-month free trial), or <strong>One-Time Lifetime Purchase</strong></td></tr>
+          <tr><th>Privacy &amp; Sync</th><td>Local-first; optional sync via your private iCloud database. No ads, no bank login required, 21 languages</td></tr>
+          <tr><th>Import &amp; Export</th><td><strong>Free export</strong> to Excel (.xlsx), CSV, and password-encrypted backups; <strong>free guided import</strong> from 18 apps &amp; templates (YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash, etc.)</td></tr>
+          <tr><th>AI Architecture</th><td>On-device Apple Intelligence assistant on supported devices (no external servers); optional, off-by-default local AI app integration (MCP) on Mac</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap" data-lang="de" lang="de">
+      <table>
+        <tbody>
+          <tr><th>Plattformen</th><td>Nativ für macOS, iOS, iPadOS und watchOS (ein Universalkauf für alle vier)</td></tr>
+          <tr><th>Buchungsmodell</th><td>Echte doppelte Buchführung mit automatischer Bilanzprüfung, ohne Buchhaltungsjargon</td></tr>
+          <tr><th>Preise &amp; Einmalkauf</th><td>Kernfunktionen kostenlos &amp; unbegrenzt; Premium als Monatsabo, Jahresabo (1 Monat Test) oder <strong>einmaliger Lifetime-Kauf</strong></td></tr>
+          <tr><th>Datenschutz &amp; Sync</th><td>Lokal zuerst; optionales Sync über deine private iCloud. Keine Werbung, kein Bank-Login, 21 Sprachen</td></tr>
+          <tr><th>Import &amp; Export</th><td><strong>Kostenloser Export</strong> als Excel (.xlsx), CSV &amp; verschlüsseltes Backup; <strong>kostenloser Import</strong> aus 18 Apps &amp; Vorlagen (YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash u. a.)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap" data-lang="es" lang="es">
+      <table>
+        <tbody>
+          <tr><th>Plataformas</th><td>Nativa para macOS, iOS, iPadOS y watchOS (compra universal)</td></tr>
+          <tr><th>Modelo contable</th><td>Partida doble real con comprobación automática, sin jerga contable</td></tr>
+          <tr><th>Precios</th><td>Libro principal gratis sin límite; Premium mensual, anual (1 mes de prueba) o <strong>compra única de por vida</strong></td></tr>
+          <tr><th>Importación / Exportación</th><td><strong>Exportación gratis</strong> a Excel (.xlsx), CSV y backup cifrado; importación gratis desde 18 apps (YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash y plantillas)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap" data-lang="fr" lang="fr">
+      <table>
+        <tbody>
+          <tr><th>Plateformes</th><td>Native pour macOS, iOS, iPadOS et watchOS (achat universel)</td></tr>
+          <tr><th>Modèle comptable</th><td>Partie double réelle avec vérification automatique, sans jargon</td></tr>
+          <tr><th>Tarifs</th><td>Livre principal gratuit illimité ; Premium mensuel, annuel (1 mois d’essai) ou <strong>achat unique à vie</strong></td></tr>
+          <tr><th>Import / Export</th><td><strong>Export gratuit</strong> Excel (.xlsx), CSV et sauvegarde chiffrée ; import gratuit depuis 18 apps (YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash et modèles)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap" data-lang="pt" lang="pt-BR">
+      <table>
+        <tbody>
+          <tr><th>Plataformas</th><td>Nativo para macOS, iOS, iPadOS e watchOS (compra universal)</td></tr>
+          <tr><th>Modelo contábil</th><td>Partidas dobradas reais com conferência automática, sem jargão</td></tr>
+          <tr><th>Preços</th><td>Livro principal grátis e ilimitado; Premium mensal, anual (1 mês grátis) ou <strong>compra única vitalícia</strong></td></tr>
+          <tr><th>Importação / Exportação</th><td><strong>Exportação grátis</strong> para Excel (.xlsx), CSV e backup criptografado; importação grátis de 18 apps (YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash e modelos)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap" data-lang="it" lang="it">
+      <table>
+        <tbody>
+          <tr><th>Piattaforme</th><td>Nativa per macOS, iOS, iPadOS e watchOS (acquisto universale)</td></tr>
+          <tr><th>Modello contabile</th><td>Partita doppia reale con verifica automatica, senza gergo contabile</td></tr>
+          <tr><th>Prezzi</th><td>Libro base gratuito e illimitato; Premium mensile, annuale (1 mese di prova) o <strong>acquisto unico a vita</strong></td></tr>
+          <tr><th>Import / Export</th><td><strong>Export gratuito</strong> in Excel (.xlsx), CSV e backup cifrato; import gratuito da 18 app (YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash e modelli)</td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
@@ -141,100 +344,164 @@
     <h2 data-lang="fr" lang="fr">Gratuit et Premium</h2>
     <h2 data-lang="pt" lang="pt-BR">Grátis e Premium</h2>
     <h2 data-lang="it" lang="it">Gratis e Premium</h2>
-    <p data-lang="zh">核心记账能力<strong>免费且不限记录数量</strong>。会员解锁跨设备协作、前瞻分析与重度金融工具。已记录的数据<strong>永远可读、可导出、可备份</strong>——会员到期只关新建入口，不锁数据。</p>
-    <p data-lang="en">The core bookkeeping is <strong>free and unlimited in record count</strong>. Premium unlocks cross-device collaboration, forward-looking analysis, and heavier financial instruments. Data you have already recorded <strong>stays readable, exportable, and backup-able forever</strong> — expiry closes the "create new" entry points, it never locks your data.</p>
-    <p data-lang="de" lang="de">Die Kernfunktionen der Buchführung sind <strong>kostenlos und ohne Begrenzung der Anzahl der Einträge</strong>. Premium schaltet geräteübergreifende Zusammenarbeit, vorausschauende Analysen und anspruchsvollere Finanzinstrumente frei. Bereits erfasste Daten <strong>bleiben für immer lesbar, exportierbar und sicherbar</strong> – ein Ablauf schließt nur die Zugänge zum „Neu erstellen“, er sperrt niemals deine Daten.</p>
-    <p data-lang="es" lang="es">La contabilidad básica es <strong>gratuita y sin límite de registros</strong>. Premium desbloquea la colaboración entre dispositivos, el análisis prospectivo y los instrumentos financieros más complejos. Los datos que ya has registrado <strong>siguen pudiéndose leer, exportar y respaldar para siempre</strong>: el vencimiento cierra los accesos para «crear nuevo», nunca bloquea tus datos.</p>
-    <p data-lang="fr" lang="fr">La tenue de comptes de base est <strong>gratuite et sans limite de nombre d’enregistrements</strong>. Premium débloque la collaboration entre appareils, l’analyse prospective et les instruments financiers plus complexes. Les données déjà enregistrées <strong>restent lisibles, exportables et sauvegardables pour toujours</strong> : l’expiration ferme les points d’accès « créer », elle ne verrouille jamais vos données.</p>
-    <p data-lang="pt" lang="pt-BR">A escrituração essencial é <strong>gratuita e sem limite de número de registros</strong>. O Premium libera a colaboração entre dispositivos, as análises prospectivas e os instrumentos financeiros mais complexos. Os dados que você já registrou <strong>continuam legíveis, exportáveis e passíveis de backup para sempre</strong> — a expiração fecha os pontos de entrada para “criar novo”, mas nunca bloqueia os seus dados.</p>
-    <p data-lang="it" lang="it">La contabilità di base è <strong>gratuita e senza limiti sul numero di registrazioni</strong>. Premium sblocca la collaborazione tra dispositivi, le analisi prospettiche e gli strumenti finanziari più complessi. I dati che hai già registrato <strong>restano leggibili, esportabili e salvabili in backup per sempre</strong>: alla scadenza si chiudono i punti di accesso per «creare nuovo», ma i tuoi dati non vengono mai bloccati.</p>
+    <p data-lang="zh">核心记账、三张报表与数据导入导出<strong>免费且不限记录条数</strong>。会员解锁跨设备同步、贷款/先买后付、多币种与未来资金走势。已记录的数据<strong>永远可读、可导出、可备份</strong>——会员到期只关新建入口，从不锁你的数据。</p>
+    <p data-lang="en">Core bookkeeping, all three statements, and data import/export are <strong>free with unlimited entries</strong>. Premium unlocks private iCloud sync, loans &amp; BNPL, multi-currency, and cash runway/net worth outlook. Data you recorded <strong>stays readable, calculating, and exportable forever</strong> — expiry only closes "create new" entry points.</p>
+    <p data-lang="de" lang="de">Kernbuchführung, alle drei Berichte sowie Import und Export sind <strong>kostenlos und unbegrenzt</strong>. Premium schaltet iCloud-Sync, Kredite &amp; BNPL, Multiwährung sowie Liquiditätsreichweite &amp; Nettovermögensverlauf frei. Erfasste Daten <strong>bleiben für immer les- und exportierbar</strong>.</p>
+    <p data-lang="es" lang="es">La contabilidad básica, los tres estados y la exportación/importación son <strong>gratuitos y sin límite</strong>. Premium desbloquea iCloud, préstamos y BNPL, varias monedas y horizonte de liquidez. Tus datos <strong>siguen siendo legibles y exportables para siempre</strong>.</p>
+    <p data-lang="fr" lang="fr">La comptabilité de base, les trois états ainsi que l’import/export sont <strong>gratuits et illimités</strong>. Premium débloque iCloud, les prêts et BNPL, le multidevise et l’autonomie de trésorerie. Vos données <strong>restent lisibles et exportables à vie</strong>.</p>
+    <p data-lang="pt" lang="pt-BR">A escrituração essencial, as três demonstrações e a importação/exportação são <strong>grátis e ilimitadas</strong>. O Premium libera iCloud, empréstimos e BNPL, várias moedas e fôlego de liquidez. Seus dados <strong>continuam legíveis e exportáveis para sempre</strong>.</p>
+    <p data-lang="it" lang="it">La contabilità base, i tre prospetti e l'import/export sono <strong>gratuiti e illimitati</strong>. Premium sblocca iCloud, prestiti e BNPL, multivaluta e autonomia di liquidità. I tuoi dati <strong>restano leggibili ed esportabili per sempre</strong>.</p>
 
-    <!-- 每种语言各自一整张表。若改成一行里塞多组 <td>，无 JS 时列数会对不上表头，表直接塌掉。 -->
+    <!-- 每种语言各自一整张表，确保无 JS 时结构完整。 -->
     <div class="table-wrap" data-lang="zh">
       <table>
-        <thead><tr><th>免费</th><th>会员</th></tr></thead>
+        <thead><tr><th>免费（不限条数与时长）</th><th>会员（月订 / 年订 / 一次性永久买断）</th></tr></thead>
         <tbody>
           <tr>
-            <td>复式记账流水，不限量<br>资产负债表 · 利润表 · 现金流量表<br>现金 / 储蓄 / 信用卡（含账单周期与分期）<br>其他资产与负债、储值预付账户<br>分类、标签、项目、往来记录<br>月度总预算、收支趋势图<br>备份导出与恢复、恒等式校验</td>
-            <td>iCloud 同步 · 账本共享 · 多账本<br>贷款账户 · 先买后付 · 预付摊销<br>多币种 · 在线汇率<br>前瞻推算（流动性跑道 / 净资产前瞻）<br>分类分析区间与下钻 · 分类预算上限<br>自定义统计方案 · 附件 · 周期交易</td>
+            <td>复式记账、Mac 快速浮窗、小组件与 Apple Watch<br>资产负债表 · 损益表 · 现金流表 · 桑基图 · 资产构成<br>现金 / 定存 / 信用卡（入账日、账期、分期与账单核对）<br>投资持仓（成本法、分红再投、拆并股、转换）与 31 项退休/专项账户<br>往来、垫付报销、多人 AA、互相抵销与退款返利<br>1 条任意范围支出预算 + 收入总预算、发薪日起算、3 个目标、3 条周期<br>18 种来源免费导入、<strong>Excel / CSV 导出</strong>、加密备份、恒等式校验</td>
+            <td>iCloud 私有同步 · 家庭账本共享（受邀免费）· 多账本<br>贷款 / 房贷借据 · 先买后付 · 预付摊销<br>多币种账户与流水 · 在线汇率自动更新<br>流动性跑道 · 净资产 / 总资产 / 总负债走势<br>无限预算 · 无限周期交易 · 无限目标<br>分类分析全区间与下钻 · 自定义报表方案<br>图片 / PDF 附件 · 设备端 AI 助手不限条数</td>
           </tr>
         </tbody>
       </table>
     </div>
     <div class="table-wrap" data-lang="en">
       <table>
-        <thead><tr><th>Free</th><th>Premium</th></tr></thead>
+        <thead><tr><th>Free (Unlimited entries)</th><th>Premium (Monthly / Yearly / Lifetime)</th></tr></thead>
         <tbody>
           <tr>
-            <td>Unlimited double-entry transactions<br>Balance sheet · Income statement · Cash flow<br>Cash / savings / credit cards (cycles &amp; installments)<br>Other assets and liabilities, prepaid accounts<br>Categories, tags, projects, receivables &amp; payables<br>Monthly total budget, income &amp; expense trends<br>Backup export and restore, invariant checks</td>
-            <td>iCloud sync · Book sharing · Multiple books<br>Loan accounts · Buy now, pay later · Prepaid amortization<br>Multi-currency · Online exchange rates<br>Forward outlook (liquidity runway / net worth)<br>Category breakdown ranges &amp; drill-down · Category budget limits<br>Custom statement schemes · Attachments · Recurring transactions</td>
+            <td>Double-entry ledger, Mac quick entry, widgets &amp; Apple Watch<br>Balance Sheet · Profit Statement · Cash Flow · Sankey flow · Composition<br>Cash / term deposits / credit cards (billing &amp; posting dates, installments)<br>Holdings (cost basis, DRIP, splits, exchanges) &amp; 31 retirement presets<br>Settlements, reimbursements, AA splits, mutual offsets &amp; refunds<br>1 expense budget (any scope) + total income budget, 3 goals, 3 recurring<br>18-source import, <strong>Excel (.xlsx) / CSV export</strong>, encrypted backup, identity checks</td>
+            <td>Private iCloud sync · Family book sharing (joining free) · Multiple books<br>Loans &amp; mortgages · Buy now, pay later · Prepaid amortization<br>Multi-currency accounts &amp; entries · Automatic online FX rates<br>Liquidity runway · Net worth / assets / liabilities outlook<br>Unlimited budgets · Unlimited recurring items · Unlimited goals<br>Full-range category drill-down · Custom statement schemes<br>Image / PDF attachments · Unlimited on-device AI assistant</td>
           </tr>
         </tbody>
       </table>
     </div>
     <div class="table-wrap" data-lang="de" lang="de">
       <table>
-        <thead><tr><th>Kostenlos</th><th>Premium</th></tr></thead>
+        <thead><tr><th>Kostenlos (unbegrenzte Buchungen)</th><th>Premium (Monat / Jahr / Einmalkauf)</th></tr></thead>
         <tbody>
           <tr>
-            <td>Unbegrenzte doppelte Buchungen<br>Bilanz · Gewinn- und Verlustrechnung · Kapitalfluss<br>Bargeld / Sparkonten / Kreditkarten (Zyklen &amp; Ratenzahlungen)<br>Sonstige Vermögenswerte und Verbindlichkeiten, Guthabenkonten<br>Kategorien, Tags, Projekte, Forderungen &amp; Verbindlichkeiten<br>Monatliches Gesamtbudget, Einnahmen- &amp; Ausgabentrends<br>Backup-Export und -Wiederherstellung, Invariantenprüfungen</td>
-            <td>iCloud-Synchronisierung · Buchfreigabe · Mehrere Bücher<br>Kreditkonten · Jetzt kaufen, später bezahlen · Abgrenzung von Vorauszahlungen<br>Mehrere Währungen · Online-Wechselkurse<br>Vorausschau (Liquiditätsreichweite / Nettovermögen)<br>Zeiträume &amp; Drilldown in der Kategorieaufschlüsselung · Budgetlimits pro Kategorie<br>Eigene Berichtsschemata · Anhänge · Wiederkehrende Buchungen</td>
+            <td>Doppelte Buchführung, Mac-Schnelleingabe, Widgets &amp; Apple Watch<br>Bilanz · GuV · Kapitalflussrechnung · Sankey-Diagramm · Struktur<br>Bargeld / Festgeld / Kreditkarten (Zyklen, Valuta, Raten, Abgleich)<br>Depots (Einstand, DRIP, Splits, Tausch) &amp; 31 regionale Vorsorgevorlagen<br>Auslagen, Spesen, Splits, gegenseitiges Verrechnen<br>1 Ausgabenbudget (beliebiger Bereich) + Einnahmenbudget, 3 Ziele, 3 Daueraufträge<br>Import aus 18 Quellen, <strong>Excel (.xlsx) / CSV-Export</strong>, verschlüsseltes Backup</td>
+            <td>Privates iCloud-Sync · Familienfreigabe (Beitritt gratis) · Mehrere Bücher<br>Kredite &amp; Hypotheken · Buy now, pay later · Abgrenzungen<br>Multiwährung · Automatische Online-Wechselkurse<br>Liquiditätsreichweite · Nettovermögensverlauf<br>Unbegrenzte Budgets, Daueraufträge &amp; Ziele<br>Volle Kategorie-Detailanalyse · Eigene Berichtsschemata<br>Bild-/PDF-Anhänge · Unbegrenzter On-Device-KI-Assistent</td>
           </tr>
         </tbody>
       </table>
     </div>
     <div class="table-wrap" data-lang="es" lang="es">
       <table>
-        <thead><tr><th>Gratis</th><th>Premium</th></tr></thead>
+        <thead><tr><th>Gratis (sin límite)</th><th>Premium (Mensual / Anual / Vitalicio)</th></tr></thead>
         <tbody>
           <tr>
-            <td>Movimientos de partida doble ilimitados<br>Balance · Estado de resultados · Flujo de caja<br>Efectivo / ahorro / tarjetas de crédito (ciclos y pagos a plazos)<br>Otros activos y pasivos, cuentas prepagadas<br>Categorías, etiquetas, proyectos, cuentas por cobrar y por pagar<br>Presupuesto mensual total, tendencias de ingresos y gastos<br>Exportación y restauración de copias de seguridad, comprobación de invariantes</td>
-            <td>Sincronización con iCloud · Libros compartidos · Varios libros<br>Cuentas de préstamo · Compra ahora, paga después · Amortización de prepagos<br>Varias monedas · Tipos de cambio en línea<br>Perspectiva futura (margen de liquidez / patrimonio neto)<br>Rangos y desglose del análisis por categoría · Límites de presupuesto por categoría<br>Esquemas de estados personalizados · Archivos adjuntos · Movimientos recurrentes</td>
+            <td>Partida doble, entrada rápida en Mac, widgets y Apple Watch<br>Balance · Resultados · Flujo de caja · Sankey<br>Efectivo, depósitos, tarjetas (ciclos y cuotas) e inversiones<br>Reembolsos, gastos compartidos y compensaciones<br>1 presupuesto de gastos + presupuesto de ingresos, 3 metas, 3 recurrentes<br>Importación desde 18 fuentes, <strong>exportación Excel / CSV</strong> y backup cifrado</td>
+            <td>iCloud privado · Libros compartidos · Varios libros<br>Préstamos e hipotecas · BNPL · Amortización de prepagos<br>Varias monedas · Tipos de cambio en línea<br>Horizonte de liquidez y evolución del patrimonio neto<br>Presupuestos, metas y recurrentes ilimitados · Adjuntos y análisis completo</td>
           </tr>
         </tbody>
       </table>
     </div>
     <div class="table-wrap" data-lang="fr" lang="fr">
       <table>
-        <thead><tr><th>Gratuit</th><th>Premium</th></tr></thead>
+        <thead><tr><th>Gratuit (illimité)</th><th>Premium (Mensuel / Annuel / À vie)</th></tr></thead>
         <tbody>
           <tr>
-            <td>Transactions en partie double illimitées<br>Bilan · Compte de résultat · Flux de trésorerie<br>Espèces / épargne / cartes de crédit (cycles &amp; paiements échelonnés)<br>Autres actifs et passifs, comptes prépayés<br>Catégories, étiquettes, projets, créances &amp; dettes<br>Budget mensuel global, tendances des recettes &amp; dépenses<br>Export et restauration de sauvegardes, vérification des invariants</td>
-            <td>Synchronisation iCloud · Partage de livres · Plusieurs livres<br>Comptes de prêt · Paiement différé · Amortissement des prépaiements<br>Multidevise · Taux de change en ligne<br>Perspectives (autonomie de trésorerie / patrimoine net)<br>Plages &amp; exploration détaillée par catégorie · Plafonds de budget par catégorie<br>Schémas d’états personnalisés · Pièces jointes · Transactions récurrentes</td>
+            <td>Partie double, saisie rapide Mac, widgets et Apple Watch<br>Bilan · Résultat · Flux de trésorerie · Sankey<br>Espèces, dépôts, cartes (cycles et mensualités) et placements<br>Notes de frais, partages et compensations<br>1 budget dépenses + budget revenus, 3 objectifs, 3 récurrences<br>Import depuis 18 sources, <strong>export Excel / CSV</strong> et sauvegarde chiffrée</td>
+            <td>Synchro iCloud privée · Partage familial · Plusieurs livres<br>Prêts immobiliers · BNPL · Amortissement des prépaiements<br>Multidevise · Taux de change en ligne<br>Autonomie de trésorerie et évolution du patrimoine<br>Budgets, objectifs et récurrences illimités · Pièces jointes et analyse complète</td>
           </tr>
         </tbody>
       </table>
     </div>
     <div class="table-wrap" data-lang="pt" lang="pt-BR">
       <table>
-        <thead><tr><th>Grátis</th><th>Premium</th></tr></thead>
+        <thead><tr><th>Grátis (ilimitado)</th><th>Premium (Mensal / Anual / Vitalício)</th></tr></thead>
         <tbody>
           <tr>
-            <td>Lançamentos em partidas dobradas ilimitados<br>Balanço patrimonial · Demonstração de resultados · Fluxo de caixa<br>Dinheiro / poupança / cartões de crédito (ciclos &amp; parcelamentos)<br>Outros ativos e passivos, contas pré-pagas<br>Categorias, tags, projetos, contas a receber &amp; a pagar<br>Orçamento mensal total, tendências de receitas &amp; despesas<br>Exportação e restauração de backup, verificações de invariantes</td>
-            <td>Sincronização do iCloud · Compartilhamento de livros · Vários livros<br>Contas de empréstimo · Compre agora, pague depois · Amortização de pré-pagos<br>Várias moedas · Taxas de câmbio on-line<br>Perspectiva futura (fôlego de liquidez / patrimônio líquido)<br>Intervalos de análise por categoria &amp; detalhamento · Limites de orçamento por categoria<br>Esquemas de demonstração personalizados · Anexos · Lançamentos recorrentes</td>
+            <td>Partidas dobradas, entrada rápida no Mac, widgets e Apple Watch<br>Balanço · Resultado · Fluxo de caixa · Sankey<br>Dinheiro, depósitos, cartões (ciclos e parcelas) e investimentos<br>Reembolsos, divisões e compensações<br>1 orçamento de despesas + orçamento de receitas, 3 metas, 3 recorrentes<br>Importação de 18 fontes, <strong>exportação Excel / CSV</strong> e backup criptografado</td>
+            <td>iCloud privado · Compartilhamento familiar · Vários livros<br>Empréstimos e hipotecas · BNPL · Amortização de pré-pagos<br>Várias moedas · Câmbio on-line<br>Fôlego de liquidez e evolução do patrimônio líquido<br>Orçamentos, metas e recorrentes ilimitados · Anexos e análise completa</td>
           </tr>
         </tbody>
       </table>
     </div>
     <div class="table-wrap" data-lang="it" lang="it">
       <table>
-        <thead><tr><th>Gratis</th><th>Premium</th></tr></thead>
+        <thead><tr><th>Gratis (illimitato)</th><th>Premium (Mensile / Annuale / A vita)</th></tr></thead>
         <tbody>
           <tr>
-            <td>Transazioni in partita doppia illimitate<br>Stato patrimoniale · Conto economico · Rendiconto finanziario<br>Contanti / risparmi / carte di credito (cicli &amp; rate)<br>Altre attività e passività, conti prepagati<br>Categorie, tag, progetti, crediti &amp; debiti<br>Budget totale mensile, andamento di entrate &amp; uscite<br>Esportazione e ripristino del backup, controlli delle invarianti</td>
-            <td>Sincronizzazione iCloud · Condivisione dei libri · Più libri<br>Conti di prestito · Compra ora, paga dopo · Ammortamento prepagati<br>Più valute · Tassi di cambio online<br>Prospettiva futura (autonomia di liquidità / patrimonio netto)<br>Intervalli &amp; dettaglio dell'analisi per categoria · Limiti di budget per categoria<br>Schemi di rendiconto personalizzati · Allegati · Transazioni ricorrenti</td>
+            <td>Partita doppia, inserimento rapido Mac, widget e Apple Watch<br>Stato patrimoniale · Conto economico · Flussi di cassa · Sankey<br>Contanti, depositi, carte (cicli e rate) e investimenti<br>Rimborsi, divisioni e compensazioni<br>1 budget spese + budget entrate, 3 obiettivi, 3 ricorrenti<br>Import da 18 fonti, <strong>export Excel / CSV</strong> e backup cifrato</td>
+            <td>Sync iCloud privato · Condivisione familiare · Più libri<br>Mutui e prestiti · BNPL · Ammortamento prepagati<br>Multivaluta · Tassi di cambio online<br>Autonomia di liquidità e andamento del patrimonio netto<br>Budget, obiettivi e ricorrenti illimitati · Allegati e analisi completa</td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <p class="doc-meta" data-lang="zh">会员提供月度、年度自动续订订阅与一次性永久购买，价格以 App Store 展示为准。功能归属可能随版本调整，以应用内展示为准。</p>
-    <p class="doc-meta" data-lang="en">Premium is available as monthly and yearly auto-renewing subscriptions or a one-time lifetime purchase; prices are as shown on the App Store. Feature allocation may change across versions — the app is the source of truth.</p>
-    <p class="doc-meta" data-lang="de" lang="de">Premium ist als monatliches und jährliches, sich automatisch verlängerndes Abonnement oder als einmaliger lebenslanger Kauf erhältlich; es gelten die im App Store angezeigten Preise. Die Zuordnung der Funktionen kann sich von Version zu Version ändern – maßgeblich ist die App.</p>
-    <p class="doc-meta" data-lang="es" lang="es">Premium está disponible como suscripciones mensuales y anuales de renovación automática o como compra única de por vida; los precios son los que se muestran en el App Store. La asignación de funciones puede cambiar entre versiones: la app es la referencia.</p>
-    <p class="doc-meta" data-lang="fr" lang="fr">Premium est proposé sous forme d’abonnements mensuels et annuels à renouvellement automatique ou d’un achat unique à vie ; les prix sont ceux affichés sur l’App Store. La répartition des fonctions peut changer d’une version à l’autre — l’app fait foi.</p>
-    <p class="doc-meta" data-lang="pt" lang="pt-BR">O Premium está disponível como assinaturas mensais e anuais com renovação automática ou como compra vitalícia única; os preços são os exibidos na App Store. A distribuição dos recursos pode mudar de uma versão para outra — o que vale é o que aparece no app.</p>
-    <p class="doc-meta" data-lang="it" lang="it">Premium è disponibile come abbonamento mensile e annuale a rinnovo automatico o come acquisto a vita una tantum; i prezzi sono quelli indicati sull'App Store. La ripartizione delle funzioni può cambiare da una versione all'altra: fa fede l'app.</p>
+    <p class="doc-meta" data-lang="zh">会员提供月度订阅、年度订阅（含 1 个月免费试用）与一次性永久买断，一次购买覆盖 Mac、iPhone、iPad 与 Apple Watch，具体价格以 App Store 展示为准。</p>
+    <p class="doc-meta" data-lang="en">Premium is available as monthly or yearly auto-renewing subscriptions (yearly includes a 1-month free trial) or a one-time lifetime purchase. One Universal Purchase covers Mac, iPhone, iPad, and Apple Watch; prices are shown on the App Store.</p>
+    <p class="doc-meta" data-lang="de" lang="de">Premium ist als Monats- oder Jahresabo (Jahresabo inkl. 1 Monat Testzeitraum) oder als einmaliger Lifetime-Kauf erhältlich und gilt für Mac, iPhone, iPad und Apple Watch; maßgeblich sind die Preise im App Store.</p>
+    <p class="doc-meta" data-lang="es" lang="es">Premium está disponible en suscripción mensual, anual (con 1 mes de prueba gratis) o compra única de por vida, válida para Mac, iPhone, iPad y Apple Watch.</p>
+    <p class="doc-meta" data-lang="fr" lang="fr">Premium est proposé en abonnement mensuel, annuel (avec 1 mois d’essai gratuit) ou en achat unique à vie, valable sur Mac, iPhone, iPad et Apple Watch.</p>
+    <p class="doc-meta" data-lang="pt" lang="pt-BR">O Premium está disponível em assinatura mensal, anual (com 1 mês grátis) ou compra única vitalícia, válida para Mac, iPhone, iPad e Apple Watch.</p>
+    <p class="doc-meta" data-lang="it" lang="it">Premium è disponibile in abbonamento mensile, annuale (con 1 mese di prova gratuita) o come acquisto unico a vita, valido su Mac, iPhone, iPad e Apple Watch.</p>
+  </section>
+
+  <section>
+    <h2 data-lang="zh">常见问题（FAQ）</h2>
+    <h2 data-lang="en">Frequently asked questions</h2>
+    <h2 data-lang="de" lang="de">Häufige Fragen (FAQ)</h2>
+    <h2 data-lang="es" lang="es">Preguntas frecuentes</h2>
+    <h2 data-lang="fr" lang="fr">Questions fréquentes</h2>
+    <h2 data-lang="pt" lang="pt-BR">Perguntas frequentes</h2>
+    <h2 data-lang="it" lang="it">Domande frequenti</h2>
+
+    <div data-lang="zh">
+      <h3>司元和普通流水记账 App、电子表格有什么区别？</h3>
+      <p>普通记账 App 多为单式记账，只算「花了多少」，遇到还信用卡、买基金、房贷本息拆分、替公司垫付报销或跨币种换汇就会账目混乱。司元底层采用严格的复式记账，一笔流水同步生成资产负债表、损益表与现金流表，并自动做恒等式体检；与电子表格相比，它免去了手写公式和跨端维护成本，同时在 Mac、iPhone、iPad 与 Apple Watch 上提供原生交互。</p>
+      <h3>可以一次性买断吗？买了之后 Mac 和 iPhone 都能用吗？</h3>
+      <p>可以。核心记账、三张报表、导入和 Excel/CSV 导出永久免费且不限条数；司元会员除了月订与年订（含 1 个月免费试用），还提供<strong>一次性永久买断</strong>，一次购买在同一个 Apple 账户下的 Mac、iPhone、iPad 与 Apple Watch 之间通用。</p>
+      <h3>需要绑定银行卡或把账本传到开发者的服务器吗？</h3>
+      <p>完全不需要。司元本地优先、无广告、不要求注册账号，也不收集银行账号密码。不开同步时数据只存在你的设备上；开启 iCloud 同步时，数据仅保存在你自己的 Apple 账户私有 iCloud 数据库中。</p>
+      <h3>数据能不能免费导出？可以从别的记账软件迁入吗？</h3>
+      <p>随时免费导出。司元提供免费的 <strong>Excel 工作簿（.xlsx）/ CSV 压缩包导出</strong>以及可选口令加密的完整备份恢复；同时也提供免费的导入向导，支持钱迹、貔貅、支付宝、微信支付、随手记、一木、iCost、YNAB、Monarch、Copilot、Banktivity、Bluecoins、GnuCash 等 18 款来源以及司元通用 Excel/CSV 模板。</p>
+      <h3>司元里的 AI 助手和 Mac 本机 AI 接入怎么保证隐私？</h3>
+      <p>在支持并开启 Apple Intelligence 的设备上，内置 AI 助手完全使用设备端模型运行，数据不离开本机、不经过外部大模型服务器（中国大陆暂不支持）。Mac 版另提供默认关闭的本机 AI 应用接入（MCP），仅由用户在本机显式开启并授权连接，数据同样不经过司元服务器。</p>
+    </div>
+
+    <div data-lang="en">
+      <h3>How is Keel different from simple expense trackers, cloud aggregators, or GnuCash / spreadsheets?</h3>
+      <p>Simple expense trackers only total spending and break down on credit card repayments, asset purchases, mortgage principal/interest splits, reimbursements, or multi-currency transfers. Keel uses true double-entry bookkeeping underneath so your Balance Sheet, Profit Statement, and Cash Flow Statement always agree. Unlike cloud bank-aggregator subscriptions, Keel never requires bank login credentials and offers a one-time lifetime purchase. Compared with traditional desktop-only tools like GnuCash, Keel pairs a modern native macOS interface with iPhone, iPad, and Apple Watch via private iCloud.</p>
+      <h3>Does Keel offer a one-time lifetime purchase, and does it cover both Mac and iPhone?</h3>
+      <p>Yes. The core double-entry ledger, all three financial statements, credit cards, holdings, settlements, imports, and Excel/CSV export are free forever with unlimited entries. Keel Premium is available as a monthly subscription, a yearly subscription (with a 1-month free trial), or a <strong>one-time lifetime unlock</strong> — one Universal Purchase covering Mac, iPhone, iPad, and Apple Watch.</p>
+      <h3>Does Keel require bank logins or store my data on third-party servers?</h3>
+      <p>No. Keel is local-first, has zero ads, requires no account registration, and never asks for bank credentials. With sync off, your ledger lives solely on your device; with iCloud sync enabled, it syncs exclusively through your own Apple Account's private iCloud database.</p>
+      <h3>Can I export to Excel or CSV for free, or migrate from YNAB / Banktivity / GnuCash?</h3>
+      <p>Yes. Exporting your ledger to <strong>Excel (.xlsx) or CSV</strong> and creating password-encrypted full backups are permanently free. Keel also includes free guided migration from YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash, 12 Chinese finance apps &amp; payment platforms, and a universal Excel/CSV template.</p>
+      <h3>How do Keel's AI features protect my privacy?</h3>
+      <p>On devices with Apple Intelligence enabled, Keel's built-in assistant runs entirely on device to answer ledger questions or draft entries from screenshots and text — never touching external AI servers. On macOS, Keel also offers an optional, off-by-default local AI app integration (MCP) configured and authorized locally on your Mac.</p>
+    </div>
+
+    <div data-lang="de" lang="de">
+      <h3>Worin unterscheidet sich Keel von einfachen Haushaltsbüchern oder Tabellenkalkulationen?</h3>
+      <p>Einfache Apps summieren nur Ausgaben und scheitern an Umbuchungen, Wertpapierkäufen, Zins-/Tilgungsplänen, Spesen oder Fremdwährungen. Keel nutzt echte doppelte Buchführung, sodass Bilanz, GuV und Kapitalflussrechnung immer übereinstimmen – nativ auf Mac, iPhone, iPad und Apple Watch.</p>
+      <h3>Gibt es einen Einmalkauf und gilt er für Mac und iPhone?</h3>
+      <p>Ja. Das Kern-Hauptbuch, alle drei Berichte, Import sowie Excel/CSV-Export sind dauerhaft kostenlos und unbegrenzt. Keel Premium gibt es als Monats-/Jahresabo (Jahresabo mit 1 Monat Test) oder als <strong>einmaligen Lifetime-Kauf</strong> – ein Universalkauf für Mac, iPhone, iPad und Apple Watch.</p>
+      <h3>Braucht Keel ein Bank-Login oder eigene Server?</h3>
+      <p>Nein. Keel arbeitet lokal zuerst, ohne Werbung, ohne Konto und ohne Bank-Zugangsdaten. Optionales Sync läuft ausschließlich über deine private iCloud-Datenbank.</p>
+      <h3>Kann ich meine Daten kostenlos als Excel/CSV exportieren oder von YNAB / GnuCash wechseln?</h3>
+      <p>Ja. Excel (.xlsx)/CSV-Export, verschlüsselte Backups und der geführte Import aus YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash sowie Vorlagen sind dauerhaft kostenlos.</p>
+    </div>
+
+    <div data-lang="es" lang="es">
+      <h3>¿Keel ofrece compra única de por vida para Mac y iPhone?</h3>
+      <p>Sí. El libro principal, los tres estados, la importación y la exportación a Excel/CSV son gratis sin límite. Keel Premium ofrece suscripción mensual, anual (1 mes gratis) o compra única de por vida para Mac, iPhone, iPad y Apple Watch, sin acceso bancario ni anuncios.</p>
+    </div>
+    <div data-lang="fr" lang="fr">
+      <h3>Keel propose-t-il un achat à vie couvrant Mac et iPhone ?</h3>
+      <p>Oui. Le livre principal, les trois états, l’import et l’export Excel/CSV sont gratuits sans limite. Keel Premium est disponible en abonnement mensuel, annuel (1 mois d’essai) ou en achat unique à vie couvrant Mac, iPhone, iPad et Apple Watch, sans connexion bancaire ni publicité.</p>
+    </div>
+    <div data-lang="pt" lang="pt-BR">
+      <h3>O Keel oferece compra única vitalícia para Mac e iPhone?</h3>
+      <p>Sim. O livro principal, as três demonstrações, a importação e a exportação Excel/CSV são grátis e ilimitados. O Keel Premium oferece assinatura mensal, anual (1 mês grátis) ou compra única vitalícia para Mac, iPhone, iPad e Apple Watch, sem login bancário nem anúncios.</p>
+    </div>
+    <div data-lang="it" lang="it">
+      <h3>Keel offre un acquisto unico a vita per Mac e iPhone?</h3>
+      <p>Sì. Il libro base, i tre prospetti, l'import e l'export Excel/CSV sono gratuiti e illimitati. Keel Premium è disponibile in abbonamento mensile, annuale (1 mese di prova) o come acquisto unico a vita per Mac, iPhone, iPad e Apple Watch, senza login bancario né pubblicità.</p>
+    </div>
   </section>
 
   <section>
@@ -245,23 +512,23 @@
     <h2 data-lang="fr" lang="fr">Migration et aide</h2>
     <h2 data-lang="pt" lang="pt-BR">Migração e ajuda</h2>
     <h2 data-lang="it" lang="it">Migrazione e assistenza</h2>
-    <p data-lang="zh">支持从钱迹导出的表格导入历史流水，文件完全在设备上解析。遇到问题或想提建议，直接发邮件——这是一个人维护的应用，你的反馈会被真的读到。</p>
-    <p data-lang="en">You can import historical transactions from Qianji's exported spreadsheets; files are parsed entirely on your device. If something breaks or you have a suggestion, just email me — this is a one-person app and your feedback actually gets read.</p>
-    <p data-lang="de" lang="de">Du kannst historische Buchungen aus den exportierten Tabellen von Qianji importieren; die Dateien werden vollständig auf deinem Gerät verarbeitet. Wenn etwas nicht funktioniert oder du einen Vorschlag hast, schreib mir einfach eine E-Mail – das ist eine Ein-Personen-App, und dein Feedback wird wirklich gelesen.</p>
-    <p data-lang="es" lang="es">Puedes importar movimientos históricos desde las hojas de cálculo exportadas de Qianji; los archivos se analizan íntegramente en tu dispositivo. Si algo falla o tienes una sugerencia, escríbeme por correo: es una app de una sola persona y tus comentarios se leen de verdad.</p>
-    <p data-lang="fr" lang="fr">Vous pouvez importer vos transactions passées depuis les tableurs exportés par Qianji ; les fichiers sont analysés entièrement sur votre appareil. Si quelque chose ne fonctionne pas ou si vous avez une suggestion, écrivez-moi simplement : c’est une app développée par une seule personne, et vos retours sont réellement lus.</p>
-    <p data-lang="pt" lang="pt-BR">Você pode importar lançamentos históricos das planilhas exportadas pelo Qianji; os arquivos são processados inteiramente no seu dispositivo. Se algo der errado ou se você tiver uma sugestão, é só me mandar um e-mail — este é um app feito por uma pessoa só, e o seu feedback é lido de verdade.</p>
-    <p data-lang="it" lang="it">Puoi importare le transazioni storiche dai fogli di calcolo esportati da Qianji; i file vengono elaborati interamente sul tuo dispositivo. Se qualcosa non funziona o hai un suggerimento, scrivimi pure: è un'app gestita da una sola persona e il tuo feedback viene letto davvero.</p>
+    <p data-lang="zh">免费支持从 18 款常见记账软件、支付平台账单以及司元通用 Excel/CSV 模板导入历史流水，文件全部在设备本地解析；随时可免费导出为 Excel（.xlsx）或 CSV。遇到问题或想提建议，直接发邮件——这是一个独立开发者维护的应用，你的反馈会被认真阅读。</p>
+    <p data-lang="en">Import historical transactions for free from YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash, 12 additional apps &amp; payment platforms, or Keel's universal Excel/CSV template — all parsed locally on your device. Export to Excel (.xlsx) or CSV anytime for free. If something breaks or you have a suggestion, email me directly — this is an indie app and your feedback actually gets read.</p>
+    <p data-lang="de" lang="de">Importiere historische Buchungen kostenlos aus YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash oder der universellen Excel/CSV-Vorlage – alles wird lokal auf deinem Gerät verarbeitet. Export als Excel (.xlsx) oder CSV ist jederzeit gratis. Bei Fragen oder Wünschen schreib einfach eine E-Mail.</p>
+    <p data-lang="es" lang="es">Importa tu historial gratis desde YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash o la plantilla universal Excel/CSV — todo procesado en tu dispositivo. Exporta a Excel (.xlsx) o CSV gratis cuando quieras. Si necesitas ayuda, escríbeme directamente.</p>
+    <p data-lang="fr" lang="fr">Importez gratuitement votre historique depuis YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash ou le modèle universel Excel/CSV — tout est traité localement. Exportez en Excel (.xlsx) ou CSV gratuitement à tout moment. Pour toute question, écrivez-moi directement.</p>
+    <p data-lang="pt" lang="pt-BR">Importe seu histórico grátis do YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash ou do modelo universal Excel/CSV — tudo processado no seu dispositivo. Exporte para Excel (.xlsx) ou CSV grátis quando quiser. Qualquer dúvida, envie um e-mail.</p>
+    <p data-lang="it" lang="it">Importa gratuitamente lo storico da YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash o dal modello universale Excel/CSV — tutto elaborato localmente. Esporta gratis in Excel (.xlsx) o CSV in qualsiasi momento. Per domande o suggerimenti, scrivimi pure.</p>
     <div class="card-grid">
       <a class="card" href="support/">
         <div class="card-title"><span data-lang="zh">支持与常见问题</span><span data-lang="en">Support &amp; FAQ</span><span data-lang="de">Support &amp; FAQ</span><span data-lang="es">Soporte y preguntas frecuentes</span><span data-lang="fr">Assistance &amp; FAQ</span><span data-lang="pt">Suporte &amp; perguntas frequentes</span><span data-lang="it">Supporto &amp; FAQ</span></div>
-        <div class="card-desc" data-lang="zh">备份与换机、iCloud 同步排查、订阅与恢复购买、联系方式。</div>
-        <div class="card-desc" data-lang="en">Backups and device migration, iCloud sync troubleshooting, subscriptions and restoring purchases, contact.</div>
-        <div class="card-desc" data-lang="de" lang="de">Backups und Gerätewechsel, Fehlerbehebung bei der iCloud-Synchronisierung, Abonnements und Käufe wiederherstellen, Kontakt.</div>
-        <div class="card-desc" data-lang="es" lang="es">Copias de seguridad y cambio de dispositivo, problemas de sincronización con iCloud, suscripciones y restauración de compras, contacto.</div>
-        <div class="card-desc" data-lang="fr" lang="fr">Sauvegardes et changement d’appareil, dépannage de la synchronisation iCloud, abonnements et restauration des achats, contact.</div>
-        <div class="card-desc" data-lang="pt" lang="pt-BR">Backups e migração de dispositivo, solução de problemas da sincronização do iCloud, assinaturas e restauração de compras, contato.</div>
-        <div class="card-desc" data-lang="it" lang="it">Backup e migrazione tra dispositivi, risoluzione dei problemi di sincronizzazione iCloud, abbonamenti e ripristino degli acquisti, contatti.</div>
+        <div class="card-desc" data-lang="zh">备份与换机、iCloud 同步排查、订阅与买断说明、联系方式。</div>
+        <div class="card-desc" data-lang="en">Backups and device migration, iCloud sync troubleshooting, subscriptions &amp; lifetime unlock, contact.</div>
+        <div class="card-desc" data-lang="de" lang="de">Backups und Gerätewechsel, iCloud-Synchronisierung, Abos &amp; Einmalkauf, Kontakt.</div>
+        <div class="card-desc" data-lang="es" lang="es">Copias de seguridad, sincronización con iCloud, suscripciones y compra vitalicia, contacto.</div>
+        <div class="card-desc" data-lang="fr" lang="fr">Sauvegardes, synchronisation iCloud, abonnements et achat à vie, contact.</div>
+        <div class="card-desc" data-lang="pt" lang="pt-BR">Backups, sincronização iCloud, assinaturas e compra vitalícia, contato.</div>
+        <div class="card-desc" data-lang="it" lang="it">Backup, sincronizzazione iCloud, abbonamenti e acquisto a vita, contatti.</div>
       </a>
       <div class="card card-static">
         <div class="card-title"><span data-lang="zh">联系开发者</span><span data-lang="en">Contact</span><span data-lang="de">Kontakt</span><span data-lang="es">Contacto</span><span data-lang="fr">Contact</span><span data-lang="pt">Contato</span><span data-lang="it">Contatti</span></div>
@@ -278,7 +545,7 @@
   <span class="footer-spacer"></span>
   <a href="support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span><span data-lang="de">Support</span><span data-lang="es">Soporte</span><span data-lang="fr">Assistance</span><span data-lang="pt">Suporte</span><span data-lang="it">Supporto</span></a>
   <a href="terms/"><span data-lang="zh">服务条款</span><span data-lang="en">Terms of Service</span><span data-lang="de">Nutzungsbedingungen</span><span data-lang="es">Términos del servicio</span><span data-lang="fr">Conditions d’utilisation</span><span data-lang="pt">Termos de Serviço</span><span data-lang="it">Termini di servizio</span></a>
-  <a href="privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span><span data-lang="de">Datenschutzerklärung</span><span data-lang="es">Política de privacidad</span><span data-lang="fr">Politique de confidentialité</span><span data-lang="pt">Política de Privacidade</span><span data-lang="it">Informativa sulla privacy</span></a>
+  <a href="privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span><span data-lang="de">Datenschutz</span><span data-lang="es">Privacidad</span><span data-lang="fr">Confidentialité</span><span data-lang="pt">Privacidade</span><span data-lang="it">Privacy</span></a>
   <a href="legal/"><span data-lang="zh">法定信息</span><span data-lang="en">Legal notice</span><span data-lang="de">Rechtliche Hinweise</span><span data-lang="es">Aviso legal</span><span data-lang="fr">Mentions légales</span><span data-lang="pt">Aviso Legal</span><span data-lang="it">Note legali</span></a>
 </footer>
 
@@ -295,13 +562,13 @@
   sel.addEventListener('change', function () {
     var next = sel.value;
     if (!TAG[next]) return;
-    var at = location.hash.match(/^#[a-z]{2}-(s\d+)$/);   /* 停在同一条，别把人甩回页首 */
+    var at = location.hash.match(/^#[a-z]{2}-(s\d+)$/);
     d.className = 'lang-' + next;
     d.lang = TAG[next];
     try { localStorage.setItem('site-lang', next); } catch (e) {}
     paint();
     var url = new URL(location.href);
-    if (url.searchParams.has('lang')) url.searchParams.set('lang', next);   /* 带参的地址刷新后别跳回旧语言 */
+    if (url.searchParams.has('lang')) url.searchParams.set('lang', next);
     var target = at && document.getElementById(next + '-' + at[1]);
     if (target) url.hash = '#' + next + '-' + at[1];
     try { history.replaceState(null, '', url.href); } catch (e) {}
