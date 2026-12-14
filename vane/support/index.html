@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>支持 Support · Vane 相风</title>
 <meta name="description" content="相风（Vane）的支持页与常见问题：为什么发出去不动、安卓朋友看到的是静态图、实况存到哪、为什么需要相册权限、锁屏壁纸、恢复购买与家人共享，以及怎么联系开发者。Support and FAQ for Vane, the Live Photo maker for iPhone and iPad.">
+<meta property="og:title" content="支持 Support · Vane 相风">
+<meta property="og:description" content="Support and FAQ for Vane (相风): why a Live Photo won't move, Android Motion Photo, HDR, photo permissions, restoring purchases, and Family Sharing.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gwongsam.github.io/vane/support/">
+<link rel="canonical" href="https://gwongsam.github.io/vane/support/">
 <link rel="icon" href="../logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/legal.css">
 <script>
@@ -43,7 +48,7 @@
 <main>
   <article data-lang="zh" lang="zh-Hans">
     <h1 class="doc-title">支持</h1>
-    <p class="doc-meta"><span>相风 Vane · iPhone 与 iPad</span><span>最后更新：2026 年 9 月 27 日</span></p>
+    <p class="doc-meta"><span>相风 Vane · iPhone 与 iPad</span><span>最后更新：2026 年 12 月 14 日</span></p>
 
     <div class="callout">
       <p class="callout-title">联系开发者</p>
@@ -84,9 +89,9 @@
       <thead><tr><th>一直免费</th><th>Vane Pro（一次性购买）</th></tr></thead>
       <tbody>
         <tr><td>把视频做成实况、重新编辑已有实况</td><td>批量</td></tr>
-        <tr><td>存到任何目的地，一次存多处</td><td>拼图、串成视频、九宫格</td></tr>
-        <tr><td>选段、封面、裁切、文字、速度、声音</td><td>全部相框与色调</td></tr>
-        <tr><td>体检：看一张实况为什么不动</td><td>配乐</td></tr>
+        <tr><td>存到任何目的地，一次存多处（保留 HDR）</td><td>拼图、串成视频、九宫格</td></tr>
+        <tr><td>选段、智能稳帧自动封面、裁切、文字、速度、声音</td><td>8 款相机与风格调色盘、参数条 / 胶片边 / 拍立得相框</td></tr>
+        <tr><td>5 款影调 + 21 款胶片成像、体检诊断</td><td>配乐</td></tr>
         <tr><td>分享扩展、照片编辑扩展、快捷指令</td><td>安卓动态照片、一键修复</td></tr>
       </tbody>
     </table>
@@ -125,13 +130,14 @@
     </ul>
 
     <h2 id="zh-s6">6. 为什么需要相册权限？</h2>
-    <p>相风只和相册打交道，并且<strong>只申请「仅添加照片」这一项权限，从不申请完整相册访问</strong>：</p>
+    <p>相风只在确实需要时按需申请最小相册权限，默认仅需<strong>「仅添加照片」</strong>：</p>
     <ul>
       <li><strong>挑视频不需要权限</strong>：用的是系统照片选择器，只有你选中的那几项会交给相风。</li>
       <li><strong>保存只要「仅添加照片」</strong>：只能往相册里写，不能读。</li>
-      <li><strong>在原图上编辑也不需要权限</strong>：它走的是照片编辑扩展，由系统「照片」App 把那一张交给相风、保存也由「照片」处理，修改随时可以在「照片」里还原。App 里的图库页同样是系统选择器。</li>
+      <li><strong>在原图上编辑也不需要权限</strong>：它走的是照片编辑扩展，由系统「照片」App 把那一张交给相风、保存也由「照片」处理，修改随时可以在「照片」里还原。</li>
+      <li><strong>可选的额外访问（仅按需）</strong>：只有在恢复系统选择器未能传输的源视频，或批量保存时你要把结果存进指定相簿时，才会按需请求相册访问权限，并支持系统的「限制访问」。</li>
     </ul>
-    <p>相风从不申请完整相册访问，也不会自行读取你的相册。所有处理都在设备上完成，不上传——详见<a href="../privacy/#zh-s4">隐私政策第 4 条</a>。</p>
+    <p>相风不会自行扫描或上传你的相册。所有处理都在设备上完成，不上传——详见<a href="../privacy/#zh-s4">隐私政策第 4 条</a>。</p>
 
     <h2 id="zh-s7">7. 设成锁屏壁纸之后不动</h2>
     <p>锁屏壁纸动不动，是 iOS 按一套<strong>未公开的条件</strong>决定的，普通实况设成壁纸经常不动。</p>
@@ -169,7 +175,7 @@
 
   <article data-lang="en" lang="en">
     <h1 class="doc-title">Support</h1>
-    <p class="doc-meta"><span>Vane · iPhone and iPad</span><span>Last updated: 27 September 2026</span></p>
+    <p class="doc-meta"><span>Vane · iPhone and iPad</span><span>Last updated: 14 December 2026</span></p>
 
     <div class="callout">
       <p class="callout-title">Contact the developer</p>
@@ -210,9 +216,9 @@
       <thead><tr><th>Always free</th><th>Vane Pro (one-time purchase)</th></tr></thead>
       <tbody>
         <tr><td>Turn videos into Live Photos, re-edit existing ones</td><td>Batch</td></tr>
-        <tr><td>Save to any destination, several at once</td><td>Collage, sequence, and 9-grid</td></tr>
-        <tr><td>Trim, cover, crop, text, speed, sound</td><td>Every frame and look</td></tr>
-        <tr><td>Check: find out why a Live Photo won't move</td><td>Music</td></tr>
+        <tr><td>Save to any destination, several at once (with HDR)</td><td>Collage, sequence, and 9-grid</td></tr>
+        <tr><td>Trim, smart Auto cover, crop, text, speed, sound</td><td>8 Cameras &amp; Pro palettes, EXIF / film / instant frames</td></tr>
+        <tr><td>5 Tones + 21 film stocks, Check diagnostics</td><td>Music</td></tr>
         <tr><td>Share extension, Photos editing extension, Shortcuts</td><td>Android Motion Photo, one-tap repair</td></tr>
       </tbody>
     </table>
@@ -251,13 +257,14 @@
     </ul>
 
     <h2 id="en-s6">6. Why does it need photo access?</h2>
-    <p>Vane only works with your photo library, and <strong>requests only "Add Photos Only" — never full library access</strong>:</p>
+    <p>Vane requests minimal photo permissions on demand — defaulting to <strong>"Add Photos Only"</strong>:</p>
     <ul>
       <li><strong>Picking videos needs no permission</strong>: it uses the system photo picker, so only the items you select are handed to Vane.</li>
       <li><strong>Saving needs only "Add Photos Only"</strong>: it can write to your library but cannot read it.</li>
-      <li><strong>Editing an original needs no permission either</strong>: it goes through the Photos editing extension, where the Photos app hands the item to Vane and saves the result itself; edits can be reverted in Photos at any time. The library view inside the app is the system picker too.</li>
+      <li><strong>Editing an original needs no permission either</strong>: it goes through the Photos editing extension, where the Photos app hands the item to Vane and saves the result itself; edits can be reverted in Photos at any time.</li>
+      <li><strong>Optional library access (on demand only)</strong>: requested only when recovering a source video that the system picker could not transfer, or when choosing an output album for batch saving. Limited Access is supported.</li>
     </ul>
-    <p>Vane never requests full library access and never reads your library on its own. All processing happens on the device and nothing is uploaded — see <a href="../privacy/#en-s4">section 4 of the Privacy Policy</a>.</p>
+    <p>Vane never scans or uploads your photo library. All processing happens on your device — see <a href="../privacy/#en-s4">section 4 of the Privacy Policy</a>.</p>
 
     <h2 id="en-s7">7. It doesn't move as a Lock Screen wallpaper</h2>
     <p>Whether a Lock Screen wallpaper moves is decided by iOS using <strong>undocumented checks</strong>, and ordinary Live Photos often stay still there.</p>

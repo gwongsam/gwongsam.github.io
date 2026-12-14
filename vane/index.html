@@ -3,12 +3,116 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vane 相风 · 做出来就能用的实况，发到哪儿都会动</title>
-<meta name="description" content="相风（Vane）把视频做成实况（Live Photo），也能重新编辑已有的实况：先选要发到哪，按那里的规则做；那里不播实况，就换成它认的视频、GIF 或安卓动态照片，并说清为什么。全部在 iPhone / iPad 上完成。Vane makes Live Photos that play wherever you post — pick the destination first, and it follows that platform's rules.">
+<title>Vane 相风 · 视频转实况照片与多平台发布编辑器（iPhone / iPad）</title>
+<meta name="description" content="相风（Vane）是专为 iPhone 与 iPad 打造的目的地优先视频转实况（Live Photo）与实况照片编辑器：内置 18 项平台规则、保留 HDR 与原片画质、21 款免费胶片成像、智能最稳帧自动封面、真机 EXIF 参数条相框、实况体检修复与拼图——无水印、无广告、无订阅（一次性买断），100% 本地离线处理。Destination-first Video to Live Photo converter and Live Photo editor for iPhone and iPad — 18 platform rules, HDR preservation, 21 free film looks, smart steadiest-frame Auto cover, animated EXIF frames, Check &amp; Fix, no watermark, no ads, no subscription (one-time Pro purchase), 100% on-device.">
+<meta property="og:title" content="Vane 相风 · Video to Live Photo Converter &amp; Editor for iPhone &amp; iPad">
+<meta property="og:description" content="Live Photos that play wherever you post. Destination-first rules for 18 platforms, HDR preservation, 21 free film looks, smart Auto cover, Check &amp; Fix, zero watermark, no ads, one-time purchase, 100% on-device.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gwongsam.github.io/vane/">
+<link rel="canonical" href="https://gwongsam.github.io/vane/">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/legal.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Vane (相风)",
+      "alternateName": ["相风", "相风·视频转实况", "Vane: Video to Live Photo"],
+      "url": "https://gwongsam.github.io/vane/",
+      "downloadUrl": "https://apps.apple.com/app/id6816583248",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "iOS 26+, iPadOS 26+",
+      "inLanguage": ["en", "zh-Hans", "zh-Hant", "ja", "ko", "de", "es", "fr", "pt-BR", "it", "ar", "da", "fi", "id", "nb", "nl", "pl", "sv", "th", "tr", "vi"],
+      "description": "Destination-first Video to Live Photo converter and Live Photo editor for iPhone and iPad. Follows verified platform rules across 18 destinations, preserves HDR and original metadata, includes 5 Tones and 21 free film stocks, smart steadiest-frame Auto cover, animated EXIF & instant-film frames, Live Collage, and Check & Fix diagnostics. Free single-item editing with no watermark or ads, optional one-time Vane Pro purchase (no subscription) with Family Sharing, and 100% offline on-device processing.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free Core Editor",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Unlimited single-item video-to-Live-Photo conversion, Live Photo re-editing, saving to any destination (including multi-destination export), video/GIF export, smart Auto cover, HDR preservation on save to Photos, 5 Tones + 21 Film stocks, Check diagnostics, Share & Photos extensions, and Shortcuts — no watermark, no ads."
+        },
+        {
+          "@type": "Offer",
+          "name": "Vane Pro (One-Time Purchase)",
+          "priceCurrency": "USD",
+          "description": "One-time non-consumable purchase, never a subscription, with Family Sharing included. Unlocks Batch export, Live Collage / Sequence / 9-Grid, 8 Cameras & Pro color palettes, animated camera EXIF info bar / film strip / diamond-embossed instant-film frames, custom music, Android Motion Photo export, and one-tap non-destructive repair."
+        }
+      ],
+      "featureList": [
+        "Destination-first workflow with 18 built-in platform presets (Photos, WhatsApp, Telegram, Instagram Reels & Stories, TikTok, YouTube Shorts, Snapchat, Pinterest, X, Android Motion Photo, WeChat Moments & Chat, Xiaohongshu/rednote, Weibo, Douyin), each citing its source and verification date",
+        "Automatic format fallback (video or GIF: once, loop, bounce, reverse) when a target platform does not play Live Photos, with transparent explanations and zero silent trimming or speed-ups",
+        "Smart Auto cover picker that selects the steadiest, sharpest frame near the start or middle at full source resolution to avoid handheld motion blur",
+        "HDR highlight preservation when saving Live Photos, Looks, supported frames, and Collages to Apple Photos; preserves original color by default for social sharing",
+        "Render & Color engine featuring 5 Tones and 21 spektrafilm-derived film stocks (free), 8 vintage & instant Cameras (Pro), and a two-axis color palette with skin-tone protection",
+        "Animated frames that remain real Live Photos: white border (free), real source-EXIF camera & lens info bar, film border, and diamond-embossed instant-film prints (Pro)",
+        "Check & Fix tool that diagnoses in plain language why a Live Photo will not move once posted (free) and saves a non-destructive repaired copy in one tap (Pro)",
+        "Multi-item creation: Live Collage (every tile moves), Sequence with fade transitions, Batch processing, and 9-Grid (Pro)",
+        "Deep iOS & iPadOS integration: Share extension, Photos editing extension, Shortcuts 'Make a Live Photo' action, Split View, Stage Manager, and 21 UI languages",
+        "100% on-device privacy: no accounts, no servers, no analytics, no ads, no tracking, no third-party SDKs, and no watermark"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Vane add watermarks or require a subscription to convert videos to Live Photos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Vane's free version lets you convert videos to Live Photos, re-edit existing Live Photos, apply 5 Tones and 21 film stocks, run Check diagnostics, and save one item at a time to any destination with no watermark, no ads, and no usage limits. Vane Pro is a one-time purchase (never a subscription) with Family Sharing included, unlocking Batch, Live Collage, Sequence, 9-Grid, 8 Cameras & Pro palettes, EXIF/film/instant frames, music, Android Motion Photo, and one-tap repair."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why doesn't my Live Photo move after posting to WhatsApp, Instagram, TikTok, WeChat, or Xiaohongshu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each platform enforces different Live Photo rules: some play Live Photos only within specific duration or aspect-ratio limits, some flatten them into static images, and others only accept video or GIF. Vane asks for your destination first and builds a compliant file using rules with cited sources and verification dates. You can also run Vane's free Check tool on any existing Live Photo to see exactly why it won't move."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Vane preserve HDR, full cover resolution, capture date, location, and camera EXIF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Vane preserves HDR highlights when saving Live Photos, looks, supported frames, and collages to Apple Photos, extracts the cover frame at full source resolution (using smart Auto steadiness detection to avoid handheld blur), and carries over the source video's original capture date, location, and camera EXIF details so it lands on the right day in your library (date and location can be turned off in Settings)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I send a Live Photo so Android friends see it move instead of a static picture?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Apple Live Photos are not natively recognized on most Android phones. In Vane, you can either choose Android Motion Photo (Vane Pro) to export a single JPEG with embedded video and send it as a file, or select WhatsApp / Telegram as your destination so Vane produces a format those messaging apps play directly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is Vane different from other Video to Live Photo apps like intoLive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unlike subscription-heavy or watermarked converters that simply bundle a still and clip together, Vane is destination-first (18 verified platform rules with transparent adjustments), keeps single-item conversion and 21 film stocks permanently free with no watermark or ads, offers a one-time Pro purchase with Family Sharing instead of a subscription, includes a free Check diagnostics tool for broken Live Photos, and runs 100% offline with zero servers or third-party SDKs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Vane upload my videos or require an account or full photo library access?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Vane has no accounts, no servers, no analytics, no ads, and no third-party SDKs—all video and Live Photo processing happens 100% on your iPhone or iPad. Importing uses the system photo picker (no library permission required), saving asks only for Add Photos Only permission, and optional library access is requested only when recovering a source video or choosing an output album for batch saving."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <script>
-/* 在首帧前定语言，避免中英文闪一下。无 JS 时 <html> 不带 class，两种语言都显示。 */
+/* 在首帧前定语言，避免中英文闪一下。无 JS 时 <html> 不带 class，两种语言都显示——
+   静态抓取器与搜索引擎在无脚本时依然完整可读。 */
 (function () {
   var d = document.documentElement, lang = null;
   try {
@@ -42,9 +146,9 @@
   <div class="hero">
     <img class="hero-mark" src="logo.svg" alt="" width="62" height="62">
     <h1>Vane <span class="hero-alt">相风</span></h1>
-    <p data-lang="zh"><strong>做出来就能用的实况，发到哪儿都会动。</strong><br>先选要发到哪，按那里的规则做；那里不播实况，就换成它认的格式，并告诉你为什么。</p>
-    <p data-lang="en"><strong>Live Photos that play wherever you post.</strong><br>Pick where it's going first, and Vane follows that platform's rules. If a platform doesn't play Live Photos, you get the format it does accept — and the reason why.</p>
-    <p class="hero-badge"><span data-lang="zh">即将上架 App Store · iPhone 与 iPad · 需要 iOS 26</span><span data-lang="en">Coming to the App Store · iPhone and iPad · Requires iOS 26</span></p>
+    <p data-lang="zh">专为 <strong>iPhone 与 iPad</strong> 打造的<strong>目的地优先视频转实况（Live Photo）编辑器</strong>。<br>先选要发到哪，按那里的规则做并保留 HDR 与原片画质；无水印、无广告、无订阅（一次性买断），100% 本机离线处理。</p>
+    <p data-lang="en">A destination-first <strong>Video to Live Photo converter &amp; editor</strong> for <strong>iPhone and iPad</strong>.<br>Pick where you're posting first so it follows that platform's rules with HDR and full quality — no watermark, no ads, no subscription (one-time buyout), 100% on-device.</p>
+    <p class="hero-badge"><a href="https://apps.apple.com/app/id6816583248"><span data-lang="zh">在 App Store 下载（iPhone / iPad · 需要 iOS 26）</span><span data-lang="en">Download on the App Store (iPhone · iPad · Requires iOS 26)</span></a></p>
   </div>
 
   <section>
@@ -52,67 +156,132 @@
     <h2 data-lang="en">What it is</h2>
     <div class="card-grid">
       <div class="card card-static">
-        <div class="card-title" data-lang="zh">目的地优先</div>
-        <div class="card-title" data-lang="en">Destination first</div>
-        <div class="card-desc" data-lang="zh">把一段视频做成实况，或者重新编辑一张已有的实况。动手之前先选要发到哪——长度、画幅、封面都按那里的规则来；那里不播实况，就换成视频、GIF 或安卓动态照片，并把原因写清楚。</div>
-        <div class="card-desc" data-lang="en">Turn a video into a Live Photo, or re-edit one you already have. Choose the destination before anything else — length, framing, and cover follow that platform's rules. Where Live Photos don't play, you get a video, a GIF, or an Android Motion Photo instead, with the reason spelled out.</div>
+        <div class="card-title" data-lang="zh">目的地优先与 18 项平台规则</div>
+        <div class="card-title" data-lang="en">Destination-first &amp; 18 platform rules</div>
+        <div class="card-desc" data-lang="zh">把视频做成实况，或重新编辑已有的实况。动手前先选发往哪里——时长、画幅与分辨率全按该平台规则来，每条规则标注来源与核对日期；那里不播实况，就自动换成它收的视频、GIF 或安卓动态照片，并说清原因，绝不偷偷剪短或加速。</div>
+        <div class="card-desc" data-lang="en">Turn a video into a Live Photo, or re-edit one you already have. Choose the destination first so duration, ratio, and resolution follow verified rules (with source and check date). Where Live Photos don't play, you get a video, GIF, or Android Motion Photo with clear reasons—no silent trimming or speed-ups.</div>
       </div>
       <div class="card card-static">
-        <div class="card-title" data-lang="zh">一次做好，存到好几处</div>
-        <div class="card-title" data-lang="en">Make once, save for several</div>
-        <div class="card-desc" data-lang="zh">选段、封面、裁切、调色、相框、文字、速度、声音与配乐，一个编辑器里做完。一次保存可以同时出给好几个目的地，每一份各按各的规则。</div>
-        <div class="card-desc" data-lang="en">Trim, cover, crop, color, frames, text, speed, sound and music — all in one editor. A single save can produce versions for several destinations at once, each made to its own rules.</div>
+        <div class="card-title" data-lang="zh">HDR、21 款免费胶片与智能稳帧封面</div>
+        <div class="card-title" data-lang="en">HDR, 21 free film looks &amp; smart Auto cover</div>
+        <div class="card-desc" data-lang="zh">自动封面会挑开头或正中最稳、拖影最少的一帧，按原片分辨率取图；支持随时暂停/继续预览。保存到「照片」时保留 HDR 高光；内置 5 款影调与 21 款胶片（免费）、8 款复古与拍立得相机（Pro）、肤色保护调色盘，以及读自原片 EXIF 的参数条与会动的拍立得相框。</div>
+        <div class="card-desc" data-lang="en">Smart Auto cover selects the steadiest, sharpest frame at full source resolution, with pause/resume preview anytime. Preserves HDR when saving to Photos. Includes 5 Tones and 21 film stocks (free), 8 vintage &amp; instant Cameras (Pro), a skin-tone-safe palette, and animated real-EXIF info-bar &amp; instant-film frames.</div>
       </div>
       <div class="card card-static">
-        <div class="card-title" data-lang="zh">体检：为什么不动</div>
-        <div class="card-title" data-lang="en">Check: why it won't move</div>
-        <div class="card-desc" data-lang="zh">一张实况发出去不动，体检会告诉你卡在哪，并能另存一份修好的。平台规则页列出每条规则的来源与核对日期，不凭感觉。</div>
-        <div class="card-desc" data-lang="en">When a Live Photo arrives as a still, Check tells you where it went wrong and can save a repaired copy. The platform rules page lists a source and a verification date for every rule.</div>
+        <div class="card-title" data-lang="zh">体检修复与多张实况创作</div>
+        <div class="card-title" data-lang="en">Check &amp; Fix, Collage, Sequence &amp; Batch</div>
+        <div class="card-desc" data-lang="zh">一张实况发出去不动，免费「体检」用大白话告诉你卡在哪，Pro 一键另存修好的副本且不碰原图。还能一次编辑存给多个平台，或用实况拼图（每格都会动）、串成视频、批量与九宫格一次完成创作。</div>
+        <div class="card-desc" data-lang="en">When a Live Photo arrives as a still, free Check explains in plain words why it won't move, and Pro saves a repaired copy without touching the original. Save one edit to multiple destinations at once, or create Live Collages (every tile moves), Sequences, Batches, and 9-Grids.</div>
+      </div>
+      <div class="card card-static">
+        <div class="card-title" data-lang="zh">无水印、无订阅、全本机离线隐私</div>
+        <div class="card-title" data-lang="en">No watermark, no subscription, 100% offline</div>
+        <div class="card-desc" data-lang="zh">单张制作、编辑与存到任意目的地永久免费，无水印、无广告、不限次数。Vane Pro 是一次性买断、绝非订阅、支持家人共享。没有账号、没有服务器、没有第三方 SDK，视频与实况永远留在你自己的设备上。</div>
+        <div class="card-desc" data-lang="en">Single-item creation, editing, and saving to any destination are free forever—no watermark, no ads, no limits. Vane Pro is a one-time purchase (never a subscription) with Family Sharing. No accounts, no servers, no third-party SDKs: your media stays 100% on your device.</div>
       </div>
     </div>
   </section>
 
   <section>
-    <h2 data-lang="zh">能发到哪</h2>
-    <h2 data-lang="en">Where it can go</h2>
-    <p data-lang="zh">照片、WhatsApp、Telegram、Instagram Reels 与快拍、TikTok、YouTube Shorts、Snapchat、Pinterest、X、安卓动态照片、微信朋友圈、微信聊天、小红书、微博、抖音。</p>
-    <p data-lang="en">Photos, WhatsApp, Telegram, Instagram Reels and Stories, TikTok, YouTube Shorts, Snapchat, Pinterest, X, Android Motion Photo, WeChat Moments, WeChat chats, Xiaohongshu, Weibo, and Douyin.</p>
-
-    <!-- 两种语言各自一整张表。若改成一行里塞 4 个 <td>，无 JS 时 4 列会对上 2 个表头，表直接塌掉。 -->
+    <h2 data-lang="zh">产品规格一览</h2>
+    <h2 data-lang="en">At a glance</h2>
     <div class="table-wrap" data-lang="zh">
       <table>
-        <thead><tr><th>工具</th><th>做什么</th></tr></thead>
         <tbody>
-          <tr><td>编辑器</td><td>选段、封面（按原分辨率取帧）、裁切、调色（色调、胶片滤镜、调色盘）、相框（白边、参数条、胶片边、拍立得相纸等）、文字、速度、声音与配乐</td></tr>
-          <tr><td>体检</td><td>说清一张实况为什么发出去不动，并能另存一份修好的</td></tr>
-          <tr><td>拼图 · 串成视频 · 批量</td><td>几张实况拼成一张、串成一段视频，或一次处理一批</td></tr>
-          <tr><td>从别处直接做</td><td>分享扩展、照片编辑扩展，以及快捷指令「做成实况」</td></tr>
-          <tr><td>实验室</td><td>设置里默认关闭：锁屏版本、补帧、超分等尝试性的功能，不承诺结果</td></tr>
+          <tr><th>支持平台</th><td>iPhone 与 iPad（需要 iOS 26 / iPadOS 26+，支持分屏与台前调度）</td></tr>
+          <tr><th>支持目的地（18 项）</th><td>照片、照片（视频）、WhatsApp、Telegram、Instagram Reels 与快拍、TikTok、YouTube Shorts、Snapchat、Pinterest、X、安卓动态照片、微信朋友圈、微信聊天、小红书、微博、抖音，以及实验室锁屏版本</td></tr>
+          <tr><th>画质与色彩</th><td>按原片分辨率自动挑最稳帧作封面；存至「照片」保留 HDR 高光（含调色、支持的相框与拼图）；社交分享默认保留原色（可选标准色彩）；HEIC + HEVC（可选 H.264）；默认保留拍摄时间、地点与 EXIF（可关）</td></tr>
+          <tr><th>成像与相框</th><td>5 款影调 + 21 款胶片（免费）、8 款复古与拍立得相机（Pro）、肤色保护两轴调色盘；白边相框（免费）、真机 EXIF 参数条 / 胶片边 / 菱格压纹拍立得相纸（Pro，存后依然会动）</td></tr>
+          <tr><th>定价与买断</th><td>单张制作、编辑、任意目的地保存与体检<strong>永久免费（无水印、无广告、不限次数）</strong>；Vane Pro 为<strong>一次性买断</strong>（非订阅），支持家人共享</td></tr>
+          <tr><th>隐私与语言</th><td>100% 本机处理，无账号、无服务器、无统计、无广告、无第三方 SDK；系统照片选择器导入，默认仅申请「仅添加照片」；内置 <strong>21 种界面语言</strong></td></tr>
         </tbody>
       </table>
     </div>
     <div class="table-wrap" data-lang="en">
       <table>
-        <thead><tr><th>Tool</th><th>What it does</th></tr></thead>
         <tbody>
-          <tr><td>Editor</td><td>Trim, cover (taken from the frame at full resolution), crop, color (looks, film filters, palette), frames (white border, info strip, film border, instant-film paper, and more), text, speed, sound and music</td></tr>
-          <tr><td>Check</td><td>Explains why a Live Photo won't play once posted, and can save a repaired copy</td></tr>
-          <tr><td>Collage · Sequence · Batch</td><td>Combine Live Photos into one, string them into a video, or process a whole batch</td></tr>
-          <tr><td>Start from elsewhere</td><td>A Share extension, a Photos editing extension, and the "Make Live Photo" shortcut</td></tr>
-          <tr><td>Experiments</td><td>Off by default in Settings: a Lock Screen version, frame interpolation, upscaling, and other trials — no promises about results</td></tr>
+          <tr><th>Platforms</th><td>iPhone and iPad (requires iOS 26 / iPadOS 26+, with Split View and Stage Manager)</td></tr>
+          <tr><th>Destinations (18 presets)</th><td>Photos, Photos (Video), WhatsApp, Telegram, Instagram Reels &amp; Stories, TikTok, YouTube Shorts, Snapchat, Pinterest, X, Android Motion Photo, WeChat Moments &amp; Chat, Xiaohongshu (rednote), Weibo, Douyin, plus experimental Lock Screen version</td></tr>
+          <tr><th>Quality &amp; HDR</th><td>Full-resolution smart Auto cover (steadiest frame); HDR preserved on Photos export (including Looks, supported frames &amp; Collage); original color kept by default for social sharing; HEIC + HEVC (H.264 option); original capture date, place &amp; EXIF preserved (toggleable)</td></tr>
+          <tr><th>Rendering &amp; Frames</th><td>5 Tones + 21 film stocks (free), 8 vintage &amp; instant Cameras (Pro), two-axis skin-tone-safe palette; white border (free), real camera EXIF info bar / film border / diamond-embossed instant prints (Pro, still move as Live Photos)</td></tr>
+          <tr><th>Pricing &amp; Buyout</th><td>Single-item creation, editing, saving to any destination &amp; Check diagnostics are <strong>free forever (no watermark, no ads, unlimited)</strong>; Vane Pro is a <strong>one-time purchase</strong> (no subscription) with Family Sharing</td></tr>
+          <tr><th>Privacy &amp; Languages</th><td>100% on-device; no account, no servers, no analytics, no ads, no third-party SDKs; system photo picker import &amp; Add Photos Only by default; <strong>21 interface languages</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-lang="zh">免费与 Vane Pro</h2>
+    <h2 data-lang="en">Free and Vane Pro</h2>
+    <p data-lang="zh"><strong>免费版完整可用，无水印、无广告、不限次数。</strong>Vane Pro 是一次性购买，<strong>不是订阅</strong>，没有自动续费，支持 Apple 家人共享，价格以 App 内显示为准。</p>
+    <p data-lang="en"><strong>The free version is complete with no watermark, no ads, and no usage limits.</strong> Vane Pro is a one-time purchase — <strong>never a subscription</strong>, no renewals, with Apple Family Sharing included. See the app for local pricing.</p>
+
+    <div class="table-wrap" data-lang="zh">
+      <table>
+        <thead><tr><th>永久免费（无水印 · 无广告 · 不限次数）</th><th>Vane Pro（一次性永久买断 · 支持家人共享）</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>视频转实况、重新编辑已有实况（单张制作不限次）<br>全部 18 项平台规则、多目的地一次保存、视频 / GIF 导出<br>选段、智能最稳帧自动封面、暂停/继续预览、任意裁切<br>保存至「照片」保留 HDR、保留原拍摄时间 / 地点 / EXIF<br>5 款影调 + 21 款胶片成像、基础色调、标准 / 黑白调色盘<br>白边相框、文字、变速（0.5× / 2×）、原声开关<br>「体检」诊断为什么发出去不动<br>分享扩展、照片编辑扩展、快捷指令「做成实况」</td>
+            <td>批量处理（一整组统一目的地一次做完）<br>实况拼图（每格都会动）· 串成视频（带淡入淡出）· 九宫格<br>8 款复古与拍立得相机成像 · 6 款风格调色盘 · 负片 / 冰蓝色调<br>会动的 EXIF 机身镜头参数条 · 胶片边 · 菱格压纹拍立得 / 宝丽来相纸<br>用你自己的本地音频或视频原声给实况配乐<br>安卓动态照片（内嵌视频的 JPEG，按文件发送）<br>体检一键修复（无损另存修好的副本，原图不动）</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap" data-lang="en">
+      <table>
+        <thead><tr><th>Free forever (No watermark · No ads · Unlimited)</th><th>Vane Pro (One-time purchase · Family Sharing)</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Convert videos to Live Photos &amp; re-edit existing Live Photos (one at a time)<br>All destination rules, multi-destination save, video &amp; GIF export<br>Trim, smart steadiest-frame Auto cover, pause/resume preview, free crop<br>HDR preservation on Photos save; original date, location &amp; EXIF preserved<br>5 Tones + 21 film stocks, core looks, standard &amp; monochrome palettes<br>White border frame, text, speed (0.5× / 2×), original sound toggle<br>Check diagnostics ("why won't it move?")<br>Share extension, Photos editing extension, Shortcuts "Make a Live Photo"</td>
+            <td>Batch processing (convert a whole set to the same destination)<br>Live Collage (every tile moves) · Sequence (fade transitions) · 9-Grid<br>8 vintage &amp; instant Cameras · 6 Pro color palettes · Negative &amp; Ice Blue looks<br>Animated camera &amp; lens EXIF info bar · film strip · instant-film prints<br>Custom soundtrack from your own audio files or another video<br>Android Motion Photo (JPEG with embedded video, send as file)<br>One-tap non-destructive repair in Check &amp; Fix (original untouched)</td>
+          </tr>
         </tbody>
       </table>
     </div>
 
-    <p class="doc-meta" data-lang="zh">「相风」是风向标的古名——汉代的相风铜乌「遇风乃动」；「相」也是照相的相。界面语言：English、简体中文、繁體中文、日本語、한국어、Deutsch、Español、Português (Brasil)。需要 iOS 26 或更高版本。</p>
-    <p class="doc-meta" data-lang="en">The Chinese name, 相风, is an ancient word for a weather vane — the bronze crow of the Han dynasty that "moves when the wind comes." 相 is also the first character of "photograph." Available in English, Simplified Chinese, Traditional Chinese, Japanese, Korean, German, Spanish, and Portuguese (Brazil). Requires iOS 26 or later.</p>
+    <p class="doc-meta" data-lang="zh">「相风」是风向标的古名——汉代的相风铜乌「遇风乃动」；「相」也是照相的相。内置 21 种界面语言：English、简体中文、繁體中文、日本語、한국어、Deutsch、Español、Français、Italiano、Português (Brasil)、العربية、Dansk、Suomi、Bahasa Indonesia、Norsk Bokmål、Nederlands、Polski、Svenska、ไทย、Türkçe、Tiếng Việt。需要 iOS 26 或更高版本。</p>
+    <p class="doc-meta" data-lang="en">The Chinese name, 相风, is an ancient word for a weather vane — the bronze crow of the Han dynasty that "moves when the wind comes." 相 is also the first character of "photograph." Available in 21 interface languages (English, Simplified &amp; Traditional Chinese, Japanese, Korean, German, Spanish, French, Italian, Brazilian Portuguese, Arabic, Danish, Finnish, Indonesian, Norwegian, Dutch, Polish, Swedish, Thai, Turkish, and Vietnamese). Requires iOS 26 or later.</p>
   </section>
 
   <section>
-    <h2 data-lang="zh">价格与隐私</h2>
-    <h2 data-lang="en">Pricing and privacy</h2>
-    <p data-lang="zh"><strong>免费版一张一张地做、改、存到任何目的地，无水印、无广告、不限次数。</strong>Vane Pro 是一次性购买，不是订阅，支持家人共享：解锁批量、拼图 / 串联 / 九宫格、全部相框与色调、配乐、安卓动态照片与一键修复（体检本身免费）。价格以 App 内显示为准。<strong>没有账号、没有服务器、没有统计、没有广告、没有追踪</strong>：所有处理都在你的设备上完成，你的视频与实况不会被上传。</p>
-    <p data-lang="en"><strong>The free version makes, edits, and saves one at a time, to any destination — no watermark, no ads, no limits.</strong> Vane Pro is a one-time purchase, not a subscription, and supports Family Sharing. It unlocks batch, collage / sequence / 9-grid, every frame and look, music, Android Motion Photo, and one-tap repair (Check itself stays free). See the app for the price. <strong>No accounts, no servers, no analytics, no ads, no tracking</strong>: everything is processed on your device, and your videos and Live Photos are never uploaded.</p>
+    <h2 data-lang="zh">常见问题（FAQ）</h2>
+    <h2 data-lang="en">Frequently asked questions</h2>
+
+    <div data-lang="zh">
+      <h3>相风转实况有水印、广告或订阅收费吗？</h3>
+      <p>都没有。相风免费版即可单张把视频转成实况或重编已有实况，支持存到全部目的地，包含 5 款影调、21 款胶片与实况体检，<strong>永久无水印、无广告、不限次数</strong>。需要批量、拼图 / 串联 / 九宫格、参数条与拍立得相框、8 款相机成像、配乐、安卓动态照片或一键修复时，可以<strong>一次性买断 Vane Pro</strong>，没有订阅，并支持家人共享。</p>
+      <h3>为什么我做的实况发到微信朋友圈、小红书、WhatsApp 或 Instagram 后不动了？</h3>
+      <p>不同平台对实况的时长、画幅、编码和上传方式要求完全不同：有的平台只认合规实况，有的会把它压成静态图，有的只收视频或 GIF。相风在动手前就先选定目的地，按带来源和核对日期的规则输出；遇到已发出去不动的实况，也可以用免费的「体检」直接查出原因，不再盲猜。</p>
+      <h3>转换后会丢 HDR、变糊，或者丢失拍摄时间和相机信息吗？</h3>
+      <p>不会。相风按原片分辨率抽取封面，默认使用智能稳帧算法在开头或正中挑最清晰的一帧，避免手持拍糊；保存到「照片」时，实况、调色、支持的相框和拼图均可保留 HDR 高光；默认完整保留源视频的拍摄时间、地点与相机 EXIF，让成品落在相册原本那一天（拍摄时间与地点可在设置里关闭）。</p>
+      <h3>怎么把实况发给安卓手机的朋友，让他们看到的也能动？</h3>
+      <p>Apple 实况格式在多数安卓机上会显示为静态图。相风提供两种做法：在 Vane Pro 中选择「安卓（动态照片）」，导出内嵌视频的单张 JPEG 并<strong>按文件发送</strong>；或者直接选择 WhatsApp / Telegram 目的地，导出对方聊天软件可直接播放的格式。</p>
+      <h3>相风和 intoLive 等其他视频转实况 App 有什么区别？</h3>
+      <p>很多同类工具只做简单封装，且带有导出水印、广告或高价订阅。相风主打「目的地优先」（18 项平台规则透明可核对，不偷偷剪短或加速），单张转换与 21 款胶片永久免费且无水印，Vane Pro 坚持一次性买断与家人共享，内置免费「体检」排查实况不动的原因，并且 100% 本地离线运行、零服务器、零第三方 SDK。</p>
+      <h3>需要注册账号或上传视频吗？相册权限怎么用？</h3>
+      <p>不需要账号，也没有服务器，不会上传你的任何视频或实况。挑选素材使用系统照片选择器，无需相册权限；保存成品默认只需要「仅添加照片」权限；仅在恢复系统选择器无法传输的原片，或批量保存时指定相簿时，才按需申请额外相册权限（支持「限制访问」）。</p>
+    </div>
+
+    <div data-lang="en">
+      <h3>Does Vane add watermarks, show ads, or require a subscription?</h3>
+      <p>No. The free version lets you convert videos to Live Photos, re-edit existing Live Photos, use 5 Tones and 21 film stocks, run Check diagnostics, and save one item at a time to any destination with <strong>no watermark, no ads, and no limits</strong>. Vane Pro is a <strong>one-time purchase</strong> (never a subscription) with Family Sharing included, unlocking Batch, Live Collage, Sequence, 9-Grid, 8 Cameras &amp; Pro palettes, animated EXIF/film/instant frames, music, Android Motion Photo, and one-tap repair.</p>
+      <h3>Why doesn't my Live Photo move after posting to WhatsApp, Instagram, TikTok, WeChat, or Xiaohongshu?</h3>
+      <p>Platforms handle Live Photos very differently—some enforce strict duration or ratio rules, some flatten them into stills, and others accept only video or GIF. Vane starts by asking where you're posting and builds a compliant file from rules with cited sources and verification dates. You can also drop any broken Live Photo into Vane's free Check tool to see in plain language why it won't move.</p>
+      <h3>Does Vane preserve HDR, full cover quality, capture date, location, and camera EXIF?</h3>
+      <p>Yes. Vane extracts covers at full source resolution and defaults to smart Auto cover selection (picking the steadiest frame near the start or middle to avoid handheld blur). Saving Live Photos, Looks, supported frames, and Collages to Photos preserves HDR highlights. Original capture date, place, and camera EXIF travel with the result so it lands on the right day in your library (date and place can be turned off in Settings).</p>
+      <h3>How can I send a Live Photo so Android friends see it move?</h3>
+      <p>Most Android phones show Apple Live Photos as still images. In Vane, you can either pick "Android (Motion Photo)" (Vane Pro) to create a single JPEG with embedded video and send it <strong>as a file</strong>, or pick WhatsApp / Telegram as the destination so Vane produces a format those apps play natively.</p>
+      <h3>How is Vane different from other Video to Live Photo apps like intoLive?</h3>
+      <p>Many converters just bundle a still and video behind watermarks, ads, or recurring subscriptions. Vane is destination-first (18 verified platform rules with transparent adjustments), keeps single-item conversion and 21 film stocks permanently free with zero watermarks or ads, offers a one-time Pro purchase with Family Sharing, includes free Check diagnostics, and runs 100% offline with zero servers or third-party SDKs.</p>
+      <h3>Does Vane upload my videos or require an account or full photo library access?</h3>
+      <p>No. There are no accounts, no servers, no analytics, no ads, and no third-party SDKs—everything runs 100% on your iPhone or iPad. Picking videos uses the system photo picker (no permission needed); saving requests only "Add Photos Only." Optional library access is requested only on demand when recovering a source video or choosing a batch output album, and Limited Access is supported.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-lang="zh">支持、隐私与联系</h2>
+    <h2 data-lang="en">Support, privacy &amp; contact</h2>
     <div class="card-grid">
       <a class="card" href="support/">
         <div class="card-title"><span data-lang="zh">支持与常见问题</span><span data-lang="en">Support &amp; FAQ</span></div>
@@ -121,8 +290,8 @@
       </a>
       <a class="card" href="privacy/">
         <div class="card-title"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></div>
-        <div class="card-desc" data-lang="zh">没有服务器、没有第三方代码；只要「仅添加照片」一项权限；做出来的实况里带着哪些原片信息。</div>
-        <div class="card-desc" data-lang="en">No servers, no third-party code; only the "Add Photos Only" permission; and exactly what original details your Live Photos carry.</div>
+        <div class="card-desc" data-lang="zh">没有服务器、没有第三方代码；按需相册权限说明；做出来的实况里带着哪些原片信息。</div>
+        <div class="card-desc" data-lang="en">No servers, no third-party code; on-demand photo permissions; and exactly what original details your Live Photos carry.</div>
       </a>
       <div class="card card-static">
         <div class="card-title"><span data-lang="zh">联系开发者</span><span data-lang="en">Contact</span></div>
