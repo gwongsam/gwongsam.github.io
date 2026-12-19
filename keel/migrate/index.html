@@ -1,0 +1,253 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>18 款软件迁移与导出指南 Migration &amp; Export · Keel 司元</title>
+<meta name="description" content="Keel（司元）免费支持从 YNAB、Monarch、Copilot、Banktivity、Bluecoins、GnuCash、钱迹、支付宝、微信支付、iCost、随手记、一木、挖财、薄荷、Cookie、木木、咔皮、貔貅及通用模板本地导入，并永久免费导出 Excel/CSV 与加密备份。Free local migration from 18 finance apps &amp; payment platforms plus free Excel/CSV export.">
+<meta property="og:title" content="18-App Migration &amp; Export Guide · Keel 司元">
+<meta property="og:description" content="Exact import formats, caveats, and free Excel/CSV export guide for Keel across 18 apps including YNAB, Monarch, Copilot, Banktivity, GnuCash, Qianji, Alipay, and WeChat Pay.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://gwongsam.github.io/keel/migrate/">
+<link rel="canonical" href="https://gwongsam.github.io/keel/migrate/">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/legal.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which finance apps can I migrate from into Keel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Keel includes free guided import for 18 apps and payment platforms: YNAB (direct API), Monarch, Copilot, Banktivity (QIF), Bluecoins, GnuCash, Qianji, Wacai, Sprouts, Feidee, Yimu, iCost, Cookie, Mumu, Kappi, Pixiu, Alipay, and WeChat Pay — plus a universal Excel/CSV template."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does YNAB direct import handle my access token?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Keel reads directly from YNAB's API in one direction without passing through any Keel server. Your personal access token stays only in device memory during the import and is cleared immediately afterward — never written to disk, iCloud, or backups."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I export my Keel data to Excel or CSV for free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Exporting your ledger to Excel (.xlsx) or CSV archives and creating password-encrypted .bfbackup archives are permanently free with no entry limit."
+      }
+    }
+  ]
+}
+</script>
+<script>
+/* 在首帧前定语言，避免中英文闪一下。无 JS 时 <html> 不带 class，两种语言都显示。 */
+(function () {
+  var d = document.documentElement, lang = null;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || q === 'en') { lang = q; localStorage.setItem('site-lang', q); }
+    else if (location.hash.indexOf('#en-') === 0) lang = 'en';
+    else if (location.hash.indexOf('#zh-') === 0) lang = 'zh';
+    else lang = localStorage.getItem('site-lang');
+  } catch (e) {}
+  if (lang !== 'zh' && lang !== 'en') {
+    lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+  }
+  d.className = 'lang-' + lang;
+  d.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+})();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../">
+    <img class="brand-mark" src="../logo.svg" alt="" width="22" height="22">
+    Keel <span class="brand-sub">司元</span>
+  </a>
+  <nav class="doc-nav">
+    <a href="../guides/"><span data-lang="zh">指南</span><span data-lang="en">Guides</span></a>
+    <a href="./" aria-current="page"><span data-lang="zh">迁移</span><span data-lang="en">Migrate</span></a>
+    <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+    <a href="../mcp/">MCP</a>
+    <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  </nav>
+  <button class="lang-toggle" id="langToggle" type="button" hidden>EN</button>
+</header>
+
+<main>
+  <article data-lang="zh" lang="zh-Hans">
+    <h1 class="doc-title">18 款软件迁移与导出指南</h1>
+    <p class="doc-meta"><span>Keel（司元）数据迁入、免费导出与加密备份</span><span>最后更新：2026-12-19</span></p>
+
+    <div class="callout">
+      <p class="callout-title">核心承诺</p>
+      <ul>
+        <li><strong>免费迁入：</strong>内置 <strong>18 款记账软件与支付平台</strong> + 司元通用表格模板，全部免费且不限条数。</li>
+        <li><strong>本地解析：</strong>导入文件只在你的设备上解析，不会上传到开发者服务器（YNAB 直连仅在设备内存中持令牌单向读取，用完即清）。</li>
+        <li><strong>可撤回、防重复：</strong>支持跨来源去重；导入结果不满意可在「导入批次」里整批撤回并解除去重键，方便重导。</li>
+        <li><strong>免费带走：</strong>导出 Excel（<code>.xlsx</code>）/ CSV 与口令加密完整备份（<code>.bfbackup</code>）永久免费。</li>
+      </ul>
+    </div>
+
+    <h2 id="zh-s1">1. 国内常见记账软件与支付平台（12 家）</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>来源</th><th>支持格式与实测注意事项</th></tr></thead>
+        <tbody>
+          <tr><td><strong>钱迹</strong></td><td>读钱迹导出的 xlsx（旧版 csv 也认）。账户、分类、转账与还款都会按文件里的结构还原。</td></tr>
+          <tr><td><strong>挖财记账</strong></td><td>读挖财导出的 xlsx。⚠️ 挖财的账单导出只发到你的邮箱，不落在手机上——要先去邮箱把附件取回来。</td></tr>
+          <tr><td><strong>薄荷记账</strong></td><td>读薄荷导出的流水文件。⚠️ 借贷记录在薄荷里只是「转账」下的几个分类，可能会被当成普通转账导入。给借出、借入单独建过账户的话，匹配账户时把它选成「往来对象…」。</td></tr>
+          <tr><td><strong>随手记</strong></td><td>读随手记导出的 xlsx。⚠️ 跨币种转账在导出时原币已经丢了，只剩折算后的数。</td></tr>
+          <tr><td><strong>一木记账</strong></td><td>读一木导出的流水文件。⚠️ 一木导出的是旧版 Excel（.xls），需要你先另存为 .xlsx 或 .csv。</td></tr>
+          <tr><td><strong>iCost</strong></td><td>读 iCost「账单导出」得到的 xlsx，中文、英文界面导出的都认。转账、借贷、退款与报销按类型还原。⚠️ 分期计划、账户期初余额不在导出里，只能搬流水。</td></tr>
+          <tr><td><strong>Cookie 记账</strong></td><td>读 Cookie 记账导出的 CSV。转账与借贷在导出里是一出一进两条，会自动配回一笔；退款、报销会挂回原来那笔支出。</td></tr>
+          <tr><td><strong>木木记账</strong></td><td>读木木记账「账单导出」得到的 xlsx，界面是哪种语言导出来都一样。⚠️ 借入 / 借出 / 还款 / 收款这四类账单木木一条都不导出，导完要在 Keel 里重建。</td></tr>
+          <tr><td><strong>咔皮记账</strong></td><td>读咔皮记账「账单导出」得到的 xlsx。咔皮的导出有两张表——收支账单与内部转账，两张都会读进来。⚠️ 记账时填的「优惠」和「待报销」一列都不在文件里，导完要自己重建。</td></tr>
+          <tr><td><strong>貔貅记账</strong></td><td>读取貔貅交易 CSV，支持收支、退款、双账户转账和明确借贷；复杂行可核对补录。</td></tr>
+          <tr><td><strong>支付宝</strong></td><td>读支付宝的交易明细（CSV）。⚠️ 它记的是支付通道流水而不是账本：用银行卡付的那些会归到银行卡名下，需要你在账户匹配页指认一次。</td></tr>
+          <tr><td><strong>微信支付</strong></td><td>读微信支付的账单流水文件（Excel）。⚠️ 微信账单没有分类，我们会按商户名推测，导入前请在分类映射页过一眼。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="zh-s2">2. 海外常见财务软件（6 家）</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>来源</th><th>支持格式与实测注意事项</th></tr></thead>
+        <tbody>
+          <tr><td><strong>YNAB</strong></td><td>直连 YNAB 读取，不需要先导出文件。转账的两端、拆分的每一条腿都能原样带过来。</td></tr>
+          <tr><td><strong>Monarch</strong></td><td>读 Monarch 导出的交易 CSV。自带稳定行编号，所以同一份文件重复导入不会产生重复流水。</td></tr>
+          <tr><td><strong>Copilot</strong></td><td>读 Copilot 导出的交易 CSV。内部转账会自动配成一笔。</td></tr>
+          <tr><td><strong>Banktivity</strong></td><td>读 Banktivity 的 QIF 导出（一个账户一份文件，全选进来）。⚠️ 不要用它的 CSV 导出，那个出口有缺陷。</td></tr>
+          <tr><td><strong>Bluecoins</strong></td><td>读 Bluecoins 从交易页导出的 CSV。⚠️ 注意不是官网那份「导入模板」，两者对不上。</td></tr>
+          <tr><td><strong>GnuCash</strong></td><td>读 GnuCash 的账本文件。复式结构直接带过来，科目树会自动建成账户、账户组与分类。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="zh-s3">3. 通用表格模板（列表之外的任意软件）</h2>
+    <p><strong>司元模板：</strong>把其他 App 或表格的数据转成司元模板，再导入。入口在 <strong>设置 › 导入与导出 › 从其他应用导入</strong>，可在应用内直接导出空白模板后填入历史流水导入。</p>
+
+    <h2 id="zh-s4">4. 免费导出 Excel / CSV 与完整加密备份</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>方式</th><th>适用场景</th><th>路径与说明</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Excel（.xlsx）/ CSV 导出</strong></td><td>自行数据分析、留存通用表格或迁往其他软件</td><td><strong>设置 › 导入与导出 › 导出表格</strong>，选账本、时间范围与格式。永久免费，不能用于还原司元。</td></tr>
+          <tr><td><strong>司元完整备份（.bfbackup）</strong></td><td>换新设备迁移、本地/网盘完整归档</td><td><strong>设置 › 导入与导出 › 司元备份 › 导出司元备份</strong>。包含账本、复式分录、贷款/分期计划、预算、持仓、汇率与设置；可选口令 AES 加密（口令请用密码管理器保管，忘记无法找回）。</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </article>
+
+  <article data-lang="en" lang="en">
+    <h1 class="doc-title">18-App Migration &amp; Export Guide</h1>
+    <p class="doc-meta"><span>Free local import, free Excel/CSV export &amp; encrypted backups</span><span>Last updated: 2026-12-19</span></p>
+
+    <div class="callout">
+      <p class="callout-title">Key guarantees</p>
+      <ul>
+        <li><strong>Free guided migration:</strong> <strong>18 apps &amp; payment platforms</strong> plus Keel's universal template — permanently free with unlimited rows.</li>
+        <li><strong>100% on-device parsing:</strong> files are parsed locally and never uploaded to any server of ours (for YNAB direct import, your personal access token stays in device memory only and is cleared immediately after reading).</li>
+        <li><strong>Deduplication &amp; clean undo:</strong> cross-source duplicate protection is built in, and any import batch can be withdrawn cleanly to reimport.</li>
+        <li><strong>Permanent free exit:</strong> Excel (<code>.xlsx</code>) / CSV export and password-encrypted <code>.bfbackup</code> full backups are free forever.</li>
+      </ul>
+    </div>
+
+    <h2 id="en-s1">1. International finance apps (6 sources)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Source</th><th>Format &amp; practical caveats</th></tr></thead>
+        <tbody>
+          <tr><td><strong>YNAB</strong></td><td>Reads straight from YNAB, no export file needed. Both sides of a transfer and every leg of a split come across intact.</td></tr>
+          <tr><td><strong>Monarch</strong></td><td>Reads Monarch&#x27;s transaction CSV. It carries a stable row id, so importing the same file twice will not duplicate anything.</td></tr>
+          <tr><td><strong>Copilot</strong></td><td>Reads Copilot&#x27;s transaction CSV. Internal transfers are paired back into single transactions.</td></tr>
+          <tr><td><strong>Banktivity</strong></td><td>Reads Banktivity&#x27;s QIF export (one file per account — select them all). ⚠️ Do not use its CSV export; that outlet is broken.</td></tr>
+          <tr><td><strong>Bluecoins</strong></td><td>Reads the CSV exported from the Bluecoins transactions screen. ⚠️ Not the “import template” from their website — the two do not match.</td></tr>
+          <tr><td><strong>GnuCash</strong></td><td>Reads a GnuCash book file. The double-entry structure comes across directly and the account tree becomes accounts, groups and categories.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="en-s2">2. Chinese finance apps &amp; payment platforms (12 sources)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Source</th><th>Format &amp; practical caveats</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Qianji</strong></td><td>Reads Qianji&#x27;s xlsx export (older csv exports work too). Accounts, categories, transfers and repayments are reconstructed from the file.</td></tr>
+          <tr><td><strong>Wacai</strong></td><td>Reads Wacai&#x27;s xlsx export. ⚠️ Wacai only emails the export — it never lands on the phone, so fetch the attachment from your inbox first.</td></tr>
+          <tr><td><strong>Sprouts</strong></td><td>Reads Sprouts&#x27; transaction export. ⚠️ Lending records are only categories under “transfer” in Sprouts, so they may come across as ordinary transfers. If you kept a separate account for money lent or borrowed, pick “Counterparty…” for it when matching accounts.</td></tr>
+          <tr><td><strong>Feidee</strong></td><td>Reads Feidee&#x27;s xlsx export. ⚠️ Cross-currency transfers lose their original currency in the export; only the converted figure remains.</td></tr>
+          <tr><td><strong>Yimu</strong></td><td>Reads Yimu&#x27;s transaction export. ⚠️ Yimu writes the legacy Excel format (.xls), so save it as .xlsx or .csv first.</td></tr>
+          <tr><td><strong>iCost</strong></td><td>Reads the xlsx from iCost&#x27;s Export Data, whether iCost runs in Chinese or English. Transfers, lending, refunds and reimbursements are rebuilt by type. ⚠️ Installment plans and opening balances are not in the export — only the transactions come across.</td></tr>
+          <tr><td><strong>Cookie</strong></td><td>Reads Cookie&#x27;s bill export (CSV). Transfers and lending are written as an out-row plus an in-row; they are paired back into single transactions, and refunds and reimbursements are attached to the original expense.</td></tr>
+          <tr><td><strong>Mumu</strong></td><td>Reads the xlsx from Mumu&#x27;s Bill export — the file is identical whichever language Mumu runs in. ⚠️ Mumu exports none of its lending records (borrowed, lent, repaid, collected); rebuild those in Keel afterwards.</td></tr>
+          <tr><td><strong>Kappi</strong></td><td>Reads the xlsx from Kappi&#x27;s Export Bills. A Kappi export holds two sheets — income/expense and internal transfers — and both are read. ⚠️ The discount and awaiting-reimbursement details you enter in Kappi are in neither sheet; rebuild those in Keel afterwards.</td></tr>
+          <tr><td><strong>Pixiu</strong></td><td>Reads Pixiu CSV income, expenses, refunds, transfers with both accounts, and explicit loans. Complex rows can be reviewed and repaired.</td></tr>
+          <tr><td><strong>Alipay</strong></td><td>Reads Alipay&#x27;s transaction detail export (CSV). ⚠️ It records payment-rail activity, not a ledger: anything paid by bank card belongs to that card, so you&#x27;ll map each channel once.</td></tr>
+          <tr><td><strong>WeChat Pay</strong></td><td>Reads WeChat Pay&#x27;s bill export (Excel). ⚠️ WeChat bills carry no categories, so we infer them from merchant names — review them on the category mapping step.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="en-s3">3. Universal spreadsheet template (any other app)</h2>
+    <p><strong>Keel template:</strong> Turn data from any app or spreadsheet into Keel&#x27;s template, then import it. Open <strong>Settings › Import &amp; Export › Import from Another App</strong> to export a blank template and import rows from any spreadsheet or custom export.</p>
+
+    <h2 id="en-s4">4. Free Excel / CSV export &amp; full encrypted backups</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Format</th><th>Best for</th><th>Where to find it</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Excel (.xlsx) / CSV archive</strong></td><td>External analysis, archival spreadsheets, or switching to other software</td><td><strong>Settings › Import &amp; Export › Export Spreadsheet</strong>. Permanently free with unlimited entries. Note: spreadsheets cannot restore a Keel database.</td></tr>
+          <tr><td><strong>Keel Backup (.bfbackup)</strong></td><td>Moving to a new device or keeping a complete encrypted archive</td><td><strong>Settings › Import &amp; Export › Keel Backup › Export Keel Backup</strong>. Includes books, double-entry postings, loan/installment schedules, budgets, holdings, rates, and settings. Optional AES passphrase encryption (cannot be recovered if forgotten).</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <span>Keel · 司元</span>
+  <span class="footer-spacer"></span>
+  <a href="../"><span data-lang="zh">主页</span><span data-lang="en">Home</span></a>
+  <a href="../guides/"><span data-lang="zh">指南</span><span data-lang="en">Guides</span></a>
+  <a href="../migrate/"><span data-lang="zh">迁移</span><span data-lang="en">Migrate</span></a>
+  <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+  <a href="../mcp/">MCP</a>
+  <a href="../changelog/"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
+  <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, btn = document.getElementById('langToggle');
+  if (!btn) return;
+  function current() { return d.classList.contains('lang-en') ? 'en' : 'zh'; }
+  function paint() {
+    var zh = current() === 'zh';
+    btn.textContent = zh ? 'EN' : '中文';
+    btn.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+  }
+  paint();
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var next = current() === 'zh' ? 'en' : 'zh';
+    d.className = 'lang-' + next;
+    d.lang = next === 'zh' ? 'zh-Hans' : 'en';
+    try { localStorage.setItem('site-lang', next); } catch (e) {}
+    paint();
+    var url = new URL(location.href);
+    if (url.searchParams.has('lang')) url.searchParams.set('lang', next);
+    try { history.replaceState(null, '', url.href); } catch (e) {}
+  });
+})();
+</script>
+
+</body>
+</html>

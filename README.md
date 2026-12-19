@@ -91,6 +91,15 @@ keel/guides/
   `site.gwongsam.net` 国内外都能开：Cloudflare 上 CNAME `site` → `site.gwongsam.net.pages.dnsoe7.com`（必须 DNS only）、
   TXT `edgeonereclaim.site`（归属权验证），HTTPS 用 EdgeOne 免费证书。
 
+## Keel 专题资料同步与 AI 搜索索引
+
+全站根目录提供 `robots.txt`、`sitemap.xml` 与 `llms.txt`。Keel 下的 `keel/migrate/`、`keel/guides/index.html`、`keel/mcp/`、`keel/changelog/` 与 `keel/llms-full.txt` 直接由 Keel 仓库的导出脚本从单一事实源生成，避免网页与 App 漂移：
+
+```bash
+python3 ../Keel/scripts/export-web-docs.py --site .
+python3 ../Keel/scripts/export-web-docs.py --site . --check
+```
+
 ## GitHub Pages 设置
 
 仓库名就是 `gwongsam.github.io`（用户站），**Settings → Pages** → Source 选 **Deploy from a branch** → 分支 `main`、目录 `/ (root)`。站点在根路径提供服务，因此 `keel/` 子目录的地址与仓库改名前的项目站地址完全一致。
@@ -106,8 +115,15 @@ keel/guides/
 | Cairn | 隐私政策 | `https://gwongsam.github.io/cairn/privacy/` |
 | Keel | 首页（产品介绍） | `https://gwongsam.github.io/keel/` |
 | Keel | 支持与常见问题 | `https://gwongsam.github.io/keel/support/` |
+| Keel | 18 款软件迁移与导出指南 | `https://gwongsam.github.io/keel/migrate/` |
+| Keel | 对比与适用边界 | `https://gwongsam.github.io/keel/compare/` |
+| Keel | Mac 本机 AI 接入（MCP） | `https://gwongsam.github.io/keel/mcp/` |
+| Keel | 使用指南目录（41 篇 + 快捷指令） | `https://gwongsam.github.io/keel/guides/` |
+| Keel | 版本更新日志 | `https://gwongsam.github.io/keel/changelog/` |
+| Keel | AI / 纯文本完整规格表 | `https://gwongsam.github.io/keel/llms-full.txt` |
 | Keel | 服务条款 | `https://gwongsam.github.io/keel/terms/` |
 | Keel | 隐私政策 | `https://gwongsam.github.io/keel/privacy/` |
+| Keel | 法定信息 | `https://gwongsam.github.io/keel/legal/` |
 | Keel | 教程：动账短信用豆包识别 | `https://gwongsam.github.io/keel/guides/doubao-message/` |
 | Keel | 教程：轻点背面用豆包记一笔 | `https://gwongsam.github.io/keel/guides/doubao-back-tap/` |
 | Keel | 教程：银行通知用豆包识别 | `https://gwongsam.github.io/keel/guides/doubao-notification/` |

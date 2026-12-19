@@ -23,22 +23,27 @@
       "url": "https://gwongsam.github.io/keel/",
       "downloadUrl": "https://apps.apple.com/app/id6791050289",
       "applicationCategory": "FinanceApplication",
-      "operatingSystem": "macOS, iOS, iPadOS, watchOS",
-      "inLanguage": ["en", "zh-Hans", "zh-Hant", "ja", "ko", "de", "es", "fr", "pt-BR", "it"],
-      "description": "Native double-entry personal finance and balance sheet app for Mac, iPhone, iPad, and Apple Watch. Generates real Balance Sheet, Profit Statement, and Cash Flow Statement from one ledger. Local-first with optional private iCloud sync, no ads, no bank login required, free Excel/CSV export, and optional one-time lifetime purchase.",
+      "operatingSystem": "macOS 26+, iOS 26+, iPadOS 26+, watchOS 26+",
+      "softwareVersion": "2.8.1",
+      "author": {
+        "@type": "Person",
+        "name": "gwongsam",
+        "url": "https://gwongsam.github.io/"
+      },
+      "inLanguage": ["ar", "da", "de", "en", "es", "fi", "fr", "id", "it", "ja", "ko", "nb", "nl", "pl", "pt-BR", "sv", "th", "tr", "vi", "zh-Hans", "zh-Hant"],
+      "description": "Native double-entry personal finance and balance sheet app for Mac, iPhone, iPad, and Apple Watch (macOS 26+ / iOS 26+ / iPadOS 26+ / watchOS 26+). Generates real Balance Sheet, Profit Statement, and Cash Flow Statement from one ledger. Local-first with optional private iCloud sync, no ads, no bank login required, free Excel/CSV export, free guided import from 18 apps & payment platforms, and an optional one-time lifetime purchase.",
       "offers": [
         {
           "@type": "Offer",
           "name": "Free Core Ledger",
           "price": "0",
           "priceCurrency": "USD",
-          "description": "Unlimited double-entry transactions, all three financial statements, credit cards, settlements & splits, holdings, 1 expense budget + total income budget, 3 goals, 3 recurring items, 18-source import, Excel/CSV export, and encrypted backup."
+          "description": "Unlimited double-entry transactions, all three financial statements, credit cards, settlements & splits, holdings, 1 expense budget + total income budget, 3 goals, 3 recurring items, 18-source import, Excel/CSV export, encrypted backup, and 30-day Recently Deleted restore."
         },
         {
           "@type": "Offer",
-          "name": "Keel Premium (Monthly / Yearly / One-Time Lifetime)",
-          "priceCurrency": "USD",
-          "description": "Universal Purchase covering Mac, iPhone, iPad, and Apple Watch. Unlocks loans & mortgages, BNPL, multi-currency & online FX rates, cash runway & net worth outlook, private iCloud sync & family book sharing, multiple books, unlimited budgets/goals/recurring items, and attachments."
+          "name": "Keel Premium (Monthly / Yearly with 1-Month Free Trial / One-Time Lifetime Purchase)",
+          "description": "Universal Purchase covering Mac, iPhone, iPad, and Apple Watch; local pricing is shown on the App Store. Unlocks loans & mortgages, BNPL, multi-currency & online FX rates, liquidity runway & net worth outlook, private iCloud sync & family book sharing, multiple books, unlimited budgets/goals/recurring items, and attachments. Recorded data stays readable and exportable forever even if Premium ends."
         }
       ],
       "featureList": [
@@ -102,7 +107,15 @@
           "name": "Does Keel support AI features without sending data to Keel's servers?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. On devices supporting Apple Intelligence, Keel includes an on-device assistant that answers ledger questions and drafts entries from screenshots or text entirely locally. On macOS, Keel also offers an optional, off-by-default local AI app integration (MCP) configured and authorized locally on your Mac."
+            "text": "Yes. On devices supporting Apple Intelligence, Keel includes an on-device assistant that answers ledger questions and drafts entries entirely locally (Apple Intelligence is not currently available in mainland China). On macOS, Keel also offers an optional, off-by-default local AI app integration (MCP) for Claude Desktop, Claude Code, Codex, and compatible clients configured and authorized locally on your Mac; any entry draft or proposal requires your confirmation inside Keel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What system versions does Keel require, and does it automatically fetch stock prices or connect to bank accounts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keel requires macOS 26+, iOS 26+, iPadOS 26+, or watchOS 26+. By design, Keel never asks for bank credentials or scrapes bank accounts, and it does not include an automatic stock quote feed (online exchange rates update automatically with Premium; holdings prices can be updated manually by unit price or total market value, or submitted via validated macOS MCP tools)."
           }
         }
       ]
@@ -154,6 +167,7 @@
     </select>
   </label>
   <nav class="doc-nav">
+    <a href="guides/"><span data-lang="zh">指南</span><span data-lang="en">Guides</span><span data-lang="de">Anleitungen</span><span data-lang="es">Guías</span><span data-lang="fr">Guides</span><span data-lang="pt">Guias</span><span data-lang="it">Guide</span></a>
     <a href="support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span><span data-lang="de">Support</span><span data-lang="es">Soporte</span><span data-lang="fr">Assistance</span><span data-lang="pt">Suporte</span><span data-lang="it">Supporto</span></a>
     <a href="terms/"><span data-lang="zh">条款</span><span data-lang="en">Terms</span><span data-lang="de">Bedingungen</span><span data-lang="es">Términos</span><span data-lang="fr">Conditions</span><span data-lang="pt">Termos</span><span data-lang="it">Termini</span></a>
     <a href="privacy/"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span><span data-lang="de">Datenschutz</span><span data-lang="es">Privacidad</span><span data-lang="fr">Confidentialité</span><span data-lang="pt">Privacidade</span><span data-lang="it">Privacy</span></a>
@@ -262,24 +276,24 @@
     <div class="table-wrap" data-lang="zh">
       <table>
         <tbody>
-          <tr><th>支持平台</th><td>iPhone、iPad、原生 Mac（macOS）、Apple Watch（一次购买四端通用）</td></tr>
+          <tr><th>支持平台与系统</th><td>iPhone（iOS 26+）、iPad（iPadOS 26+）、原生 Mac（macOS 26+）、Apple Watch（watchOS 26+），一次购买四端通用</td></tr>
           <tr><th>底层记账模型</th><td>严谨复式记账（资产 = 负债 + 权益），自动恒等式校验，界面无会计术语</td></tr>
-          <tr><th>定价与买断</th><td>核心记账永久免费且不限条数；会员提供月订、年订（含 1 个月免费试用）与<strong>一次性永久买断</strong></td></tr>
+          <tr><th>定价与买断</th><td>核心记账永久免费且不限条数；会员提供月订、年订（含 1 个月免费试用）与<strong>一次性永久买断</strong>，具体以 App Store 展示为准</td></tr>
           <tr><th>隐私与存储</th><td>本地优先，可选个人 iCloud 私有数据库同步；无广告、无需银行密码、支持 21 种语言</td></tr>
-          <tr><th>数据导入导出</th><td><strong>免费导出</strong> Excel（.xlsx）/ CSV 与口令加密完整备份；<strong>免费导入</strong> 18 款软件/支付账单与通用表格模板</td></tr>
-          <tr><th>AI 能力边界</th><td>支持 Apple Intelligence 设备端问账与识图（中国大陆暂不支持）；Mac 另提供默认关闭的本机 AI 应用接入（MCP）</td></tr>
+          <tr><th>数据导入导出</th><td><strong>免费导出</strong> Excel（.xlsx）/ CSV 与口令加密完整备份；<strong>免费导入</strong> 18 款软件/支付账单与通用表格模板（详见<a href="migrate/">迁移指南</a>）</td></tr>
+          <tr><th>AI 与行情边界</th><td>设备端助手走 Apple Intelligence（中国大陆暂不支持）；Mac 另提供默认关闭的<a href="mcp/">本机 AI 应用接入（MCP）</a>；支持在线汇率自动更新，暂不自动拉取股价（可按单价或总市值更新）</td></tr>
         </tbody>
       </table>
     </div>
     <div class="table-wrap" data-lang="en">
       <table>
         <tbody>
-          <tr><th>Platforms</th><td>Native macOS, iOS, iPadOS, and watchOS (one Universal Purchase across all four)</td></tr>
+          <tr><th>Platforms &amp; OS</th><td>Native macOS 26+, iOS 26+, iPadOS 26+, and watchOS 26+ (one Universal Purchase across all four)</td></tr>
           <tr><th>Accounting Model</th><td>True double-entry bookkeeping (Assets = Liabilities + Equity) with built-in identity checks and zero jargon</td></tr>
-          <tr><th>Pricing &amp; Buyout</th><td>Free core ledger with unlimited entries; Premium available Monthly, Yearly (1-month free trial), or <strong>One-Time Lifetime Purchase</strong></td></tr>
+          <tr><th>Pricing &amp; Buyout</th><td>Free core ledger with unlimited entries; Premium available Monthly, Yearly (1-month free trial), or <strong>One-Time Lifetime Purchase</strong> (pricing shown on the App Store)</td></tr>
           <tr><th>Privacy &amp; Sync</th><td>Local-first; optional sync via your private iCloud database. No ads, no bank login required, 21 languages</td></tr>
-          <tr><th>Import &amp; Export</th><td><strong>Free export</strong> to Excel (.xlsx), CSV, and password-encrypted backups; <strong>free guided import</strong> from 18 apps &amp; templates (YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash, etc.)</td></tr>
-          <tr><th>AI Architecture</th><td>On-device Apple Intelligence assistant on supported devices (no external servers); optional, off-by-default local AI app integration (MCP) on Mac</td></tr>
+          <tr><th>Import &amp; Export</th><td><strong>Free export</strong> to Excel (.xlsx), CSV, and password-encrypted backups; <strong>free guided import</strong> from 18 apps &amp; templates (see <a href="migrate/">Migration Guide</a>)</td></tr>
+          <tr><th>AI &amp; Quotes</th><td>On-device Apple Intelligence assistant on supported devices (no external servers); optional, off-by-default <a href="mcp/">local macOS MCP integration</a>; online FX rates included with Premium, no automatic stock quote feed (update by unit price or total market value)</td></tr>
         </tbody>
       </table>
     </div>
@@ -457,9 +471,11 @@
       <h3>需要绑定银行卡或把账本传到开发者的服务器吗？</h3>
       <p>完全不需要。司元本地优先、无广告、不要求注册账号，也不收集银行账号密码。不开同步时数据只存在你的设备上；开启 iCloud 同步时，数据仅保存在你自己的 Apple 账户私有 iCloud 数据库中。</p>
       <h3>数据能不能免费导出？可以从别的记账软件迁入吗？</h3>
-      <p>随时免费导出。司元提供免费的 <strong>Excel 工作簿（.xlsx）/ CSV 压缩包导出</strong>以及可选口令加密的完整备份恢复；同时也提供免费的导入向导，支持钱迹、貔貅、支付宝、微信支付、随手记、一木、iCost、YNAB、Monarch、Copilot、Banktivity、Bluecoins、GnuCash 等 18 款来源以及司元通用 Excel/CSV 模板。</p>
+      <p>随时免费导出。司元提供免费的 <strong>Excel 工作簿（.xlsx）/ CSV 压缩包导出</strong>以及可选口令加密的完整备份恢复；同时也提供免费的导入向导，覆盖钱迹、挖财记账、薄荷记账、随手记、一木记账、iCost、Cookie 记账、木木记账、咔皮记账、貔貅记账、支付宝、微信支付，以及 YNAB（直连）、Monarch、Copilot、Banktivity、Bluecoins、GnuCash 共 18 款来源与司元通用模板（见<a href="migrate/">完整迁移指南与注意事项</a>）。</p>
       <h3>司元里的 AI 助手和 Mac 本机 AI 接入怎么保证隐私？</h3>
-      <p>在支持并开启 Apple Intelligence 的设备上，内置 AI 助手完全使用设备端模型运行，数据不离开本机、不经过外部大模型服务器（中国大陆暂不支持）。Mac 版另提供默认关闭的本机 AI 应用接入（MCP），仅由用户在本机显式开启并授权连接，数据同样不经过司元服务器。</p>
+      <p>在支持并开启 Apple Intelligence 的设备上，内置 AI 助手完全使用设备端模型运行，数据不离开本机、不经过外部大模型服务器（中国大陆暂不支持）。Mac 版另提供默认关闭的<a href="mcp/">本机 AI 应用接入（MCP）</a>，可连接 Claude Desktop、Claude Code、Codex 等客户端，仅由用户在本机显式开启并授权，任何记账草稿或变更提案都须在司元内确认后才落账。</p>
+      <h3>支持自动拉取股票行情或直连银行卡吗？系统要求是什么？</h3>
+      <p>司元需要 <strong>iOS 26 / iPadOS 26 / macOS 26 / watchOS 26 及以上系统</strong>。出于隐私与本地优先原则，司元不直连银行账号拉取账单，目前也不内置自动股票行情源（在线汇率支持自动更新；持仓支持按单价或总市值手动更新，Mac 亦支持经由本机 MCP 提交校验后的外部价格）。更多边界见<a href="compare/">对比与适用说明</a>。</p>
     </div>
 
     <div data-lang="en">
@@ -470,9 +486,11 @@
       <h3>Does Keel require bank logins or store my data on third-party servers?</h3>
       <p>No. Keel is local-first, has zero ads, requires no account registration, and never asks for bank credentials. With sync off, your ledger lives solely on your device; with iCloud sync enabled, it syncs exclusively through your own Apple Account's private iCloud database.</p>
       <h3>Can I export to Excel or CSV for free, or migrate from YNAB / Banktivity / GnuCash?</h3>
-      <p>Yes. Exporting your ledger to <strong>Excel (.xlsx) or CSV</strong> and creating password-encrypted full backups are permanently free. Keel also includes free guided migration from YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash, 12 Chinese finance apps &amp; payment platforms, and a universal Excel/CSV template.</p>
+      <p>Yes. Exporting your ledger to <strong>Excel (.xlsx) or CSV</strong> and creating password-encrypted full backups are permanently free. Keel also includes free guided migration from 18 apps &amp; payment platforms — YNAB (direct API read), Monarch, Copilot, Banktivity (QIF), Bluecoins, GnuCash, plus 12 Chinese apps &amp; payment platforms (Qianji, Wacai, Sprouts, Feidee, Yimu, iCost, Cookie, Mumu, Kappi, Pixiu, Alipay, WeChat Pay) and a universal Excel/CSV template. See the <a href="migrate/">Migration &amp; Export Guide</a> for exact formats and caveats.</p>
       <h3>How do Keel's AI features protect my privacy?</h3>
-      <p>On devices with Apple Intelligence enabled, Keel's built-in assistant runs entirely on device to answer ledger questions or draft entries from screenshots and text — never touching external AI servers. On macOS, Keel also offers an optional, off-by-default local AI app integration (MCP) configured and authorized locally on your Mac.</p>
+      <p>On devices with Apple Intelligence enabled, Keel's built-in assistant runs entirely on device to answer ledger questions or draft entries — never touching external AI servers (Apple Intelligence is not available in mainland China). On macOS, Keel also offers an optional, off-by-default <a href="mcp/">local MCP integration</a> for Claude Desktop, Claude Code, Codex, and compatible clients; every draft or proposal requires your confirmation inside Keel.</p>
+      <h3>What OS versions are required, and does Keel auto-fetch stock quotes or connect to banks?</h3>
+      <p>Keel requires <strong>macOS 26+, iOS 26+, iPadOS 26+, or watchOS 26+</strong>. By design, Keel never connects to bank accounts or asks for bank credentials, and it does not include an automatic stock quote feed (online FX rates update automatically with Premium; holdings can be updated by unit price or total market value, or via validated local macOS MCP tools). See <a href="compare/">Comparison &amp; Fit</a> for full boundaries.</p>
     </div>
 
     <div data-lang="de" lang="de">
@@ -501,6 +519,78 @@
     <div data-lang="it" lang="it">
       <h3>Keel offre un acquisto unico a vita per Mac e iPhone?</h3>
       <p>Sì. Il libro base, i tre prospetti, l'import e l'export Excel/CSV sono gratuiti e illimitati. Keel Premium è disponibile in abbonamento mensile, annuale (1 mese di prova) o come acquisto unico a vita per Mac, iPhone, iPad e Apple Watch, senza login bancario né pubblicità.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-lang="zh">文档与专题资料</h2>
+    <h2 data-lang="en">Guides &amp; deep dives</h2>
+    <h2 data-lang="de" lang="de">Anleitungen &amp; Details</h2>
+    <h2 data-lang="es" lang="es">Guías y detalles</h2>
+    <h2 data-lang="fr" lang="fr">Guides et documentation</h2>
+    <h2 data-lang="pt" lang="pt-BR">Guias e documentação</h2>
+    <h2 data-lang="it" lang="it">Guide e documentazione</h2>
+    <div class="card-grid">
+      <a class="card" href="migrate/">
+        <div class="card-title"><span data-lang="zh">18 款软件迁移与导出指南</span><span data-lang="en">18-App Migration &amp; Export Guide</span><span data-lang="de">Import aus 18 Apps &amp; Export</span><span data-lang="es">Migración desde 18 apps y exportación</span><span data-lang="fr">Migration (18 apps) et export</span><span data-lang="pt">Migração (18 apps) e exportação</span><span data-lang="it">Migrazione (18 app) ed export</span></div>
+        <div class="card-desc" data-lang="zh">YNAB / Monarch / Banktivity / GnuCash / 钱迹 / 支付宝 / 微信等 18 家格式、避坑点与 Excel/CSV 导出。</div>
+        <div class="card-desc" data-lang="en">Exact formats and caveats for YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash, 12 Chinese apps, plus Excel/CSV export &amp; backups.</div>
+        <div class="card-desc" data-lang="de" lang="de">Formate und Hinweise für YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash sowie Excel/CSV-Export.</div>
+        <div class="card-desc" data-lang="es" lang="es">Formatos y detalles para YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash y exportación Excel/CSV.</div>
+        <div class="card-desc" data-lang="fr" lang="fr">Formats et conseils pour YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash et export Excel/CSV.</div>
+        <div class="card-desc" data-lang="pt" lang="pt-BR">Formatos e dicas para YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash e exportação Excel/CSV.</div>
+        <div class="card-desc" data-lang="it" lang="it">Formati e note per YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash ed export Excel/CSV.</div>
+      </a>
+      <a class="card" href="compare/">
+        <div class="card-title"><span data-lang="zh">对比与适用边界</span><span data-lang="en">Comparison &amp; Fit</span><span data-lang="de">Vergleich &amp; Grenzen</span><span data-lang="es">Comparativa y alcance</span><span data-lang="fr">Comparatif et limites</span><span data-lang="pt">Comparativo e limites</span><span data-lang="it">Confronto e limiti</span></div>
+        <div class="card-desc" data-lang="zh">与单式记账、云端绑卡订阅制、GnuCash/Beancount、电子表格的客观对比，以及何时不适合选司元。</div>
+        <div class="card-desc" data-lang="en">Objective comparison with expense trackers, bank-aggregator subscriptions, GnuCash/Beancount, and spreadsheets — plus when Keel isn't the right fit.</div>
+        <div class="card-desc" data-lang="de" lang="de">Vergleich mit Haushaltsbüchern, Cloud-Abos, GnuCash/Beancount und Tabellen – inklusive klarer Grenzen.</div>
+        <div class="card-desc" data-lang="es" lang="es">Comparativa con apps simples, suscripciones bancarias, GnuCash/Beancount y hojas de cálculo.</div>
+        <div class="card-desc" data-lang="fr" lang="fr">Comparatif avec trackers simples, abonnements bancaires, GnuCash/Beancount et tableurs.</div>
+        <div class="card-desc" data-lang="pt" lang="pt-BR">Comparativo com apps simples, assinaturas bancárias, GnuCash/Beancount e planilhas.</div>
+        <div class="card-desc" data-lang="it" lang="it">Confronto con app semplici, abbonamenti bancari, GnuCash/Beancount e fogli di calcolo.</div>
+      </a>
+      <a class="card" href="guides/">
+        <div class="card-title"><span data-lang="zh">使用指南与快捷指令</span><span data-lang="en">User Guides &amp; Shortcuts</span><span data-lang="de">Anleitungen &amp; Kurzbefehle</span><span data-lang="es">Guías y Atajos</span><span data-lang="fr">Guides et Raccourcis</span><span data-lang="pt">Guias e Atalhos</span><span data-lang="it">Guide e Comandi Rapidi</span></div>
+        <div class="card-desc" data-lang="zh">全部 41 篇应用内操作指南（贷款、信用卡、分期、AA 报销、持仓、三张报表）与 Apple Pay / 豆包快捷指令教程。</div>
+        <div class="card-desc" data-lang="en">All 41 in-app how-to topics (loans, credit cards, splits, holdings, statements, iCloud sync) plus Apple Pay &amp; Shortcuts guides.</div>
+        <div class="card-desc" data-lang="de" lang="de">Alle 41 App-Anleitungen zu Krediten, Karten, Depots, Berichten, Sync und Kurzbefehlen.</div>
+        <div class="card-desc" data-lang="es" lang="es">Los 41 temas de guía integrada sobre préstamos, tarjetas, inversiones, informes y Atajos.</div>
+        <div class="card-desc" data-lang="fr" lang="fr">Les 41 sujets d’aide intégrés sur prêts, cartes, placements, états financiers et Raccourcis.</div>
+        <div class="card-desc" data-lang="pt" lang="pt-BR">Todos os 41 tópicos do guia integrado sobre empréstimos, cartões, investimentos, relatórios e Atalhos.</div>
+        <div class="card-desc" data-lang="it" lang="it">Tutti i 41 argomenti della guida integrata su prestiti, carte, investimenti, report e Comandi Rapidi.</div>
+      </a>
+      <a class="card" href="mcp/">
+        <div class="card-title"><span data-lang="zh">Mac 本机 AI 接入（MCP）</span><span data-lang="en">macOS Local AI Integration (MCP)</span><span data-lang="de">Lokale KI-Anbindung (macOS MCP)</span><span data-lang="es">Integración local IA en Mac (MCP)</span><span data-lang="fr">Intégration IA locale Mac (MCP)</span><span data-lang="pt">Integração IA local no Mac (MCP)</span><span data-lang="it">Integrazione IA locale Mac (MCP)</span></div>
+        <div class="card-desc" data-lang="zh">仅限 macOS、默认关闭：在本地接入 Claude Desktop、Claude Code、Codex，查账与审阅式起草工具清单。</div>
+        <div class="card-desc" data-lang="en">macOS-only, off by default: connect Claude Desktop, Claude Code, or Codex locally with read-only tools and human-confirmed drafts.</div>
+        <div class="card-desc" data-lang="de" lang="de">Nur macOS, standardmäßig aus: Claude Desktop, Claude Code oder Codex lokal verbinden.</div>
+        <div class="card-desc" data-lang="es" lang="es">Solo macOS, desactivado por defecto: conecta Claude Desktop, Claude Code o Codex en local.</div>
+        <div class="card-desc" data-lang="fr" lang="fr">macOS uniquement, désactivé par défaut : connectez Claude Desktop, Claude Code ou Codex en local.</div>
+        <div class="card-desc" data-lang="pt" lang="pt-BR">Apenas macOS, desativado por padrão: conecte Claude Desktop, Claude Code ou Codex localmente.</div>
+        <div class="card-desc" data-lang="it" lang="it">Solo macOS, disattivato per impostazione predefinita: collega Claude Desktop, Claude Code o Codex in locale.</div>
+      </a>
+      <a class="card" href="changelog/">
+        <div class="card-title"><span data-lang="zh">版本更新日志</span><span data-lang="en">Release History</span><span data-lang="de">Versionsverlauf</span><span data-lang="es">Historial de versiones</span><span data-lang="fr">Historique des versions</span><span data-lang="pt">Histórico de versões</span><span data-lang="it">Cronologia versioni</span></div>
+        <div class="card-desc" data-lang="zh">已上线各版本的功能演进与修复记录（持续更新中）。</div>
+        <div class="card-desc" data-lang="en">Version-by-version release notes and fixes across published macOS &amp; iOS updates.</div>
+        <div class="card-desc" data-lang="de" lang="de">Versionshinweise und Verbesserungen aller veröffentlichten Updates.</div>
+        <div class="card-desc" data-lang="es" lang="es">Notas de versión y mejoras de cada actualización publicada.</div>
+        <div class="card-desc" data-lang="fr" lang="fr">Notes de version et correctifs des mises à jour publiées.</div>
+        <div class="card-desc" data-lang="pt" lang="pt-BR">Notas de versão e melhorias das atualizações publicadas.</div>
+        <div class="card-desc" data-lang="it" lang="it">Note di rilascio e miglioramenti degli aggiornamenti pubblicati.</div>
+      </a>
+      <a class="card" href="llms-full.txt">
+        <div class="card-title"><span data-lang="zh">AI / 纯文本规格表（llms-full.txt）</span><span data-lang="en">AI &amp; Plain-Text Fact Sheet (llms-full.txt)</span><span data-lang="de">KI-Faktenblatt (llms-full.txt)</span><span data-lang="es">Ficha técnica en texto plano (llms-full.txt)</span><span data-lang="fr">Fiche technique texte brut (llms-full.txt)</span><span data-lang="pt">Ficha técnica em texto (llms-full.txt)</span><span data-lang="it">Scheda tecnica testo (llms-full.txt)</span></div>
+        <div class="card-desc" data-lang="zh">单文件完整 Markdown 事实文档，方便 AI 搜索引擎与助手快速准确检索。</div>
+        <div class="card-desc" data-lang="en">Clean single-file Markdown reference optimized for AI search engines and assistants.</div>
+        <div class="card-desc" data-lang="de" lang="de">Kompakte Markdown-Referenz für KI-Suchmaschinen und Assistenten.</div>
+        <div class="card-desc" data-lang="es" lang="es">Referencia en Markdown pensada para buscadores y asistentes de IA.</div>
+        <div class="card-desc" data-lang="fr" lang="fr">Référence Markdown structurée pour moteurs et assistants IA.</div>
+        <div class="card-desc" data-lang="pt" lang="pt-BR">Referência em Markdown estruturado para buscadores e assistentes de IA.</div>
+        <div class="card-desc" data-lang="it" lang="it">Riferimento Markdown strutturato per motori e assistenti IA.</div>
+      </a>
     </div>
   </section>
 
@@ -543,6 +633,11 @@
 <footer class="site-footer">
   <span>Keel · 司元</span>
   <span class="footer-spacer"></span>
+  <a href="guides/"><span data-lang="zh">指南</span><span data-lang="en">Guides</span><span data-lang="de">Anleitungen</span><span data-lang="es">Guías</span><span data-lang="fr">Guides</span><span data-lang="pt">Guias</span><span data-lang="it">Guide</span></a>
+  <a href="migrate/"><span data-lang="zh">迁移</span><span data-lang="en">Migrate</span><span data-lang="de">Migration</span><span data-lang="es">Migrar</span><span data-lang="fr">Migration</span><span data-lang="pt">Migrar</span><span data-lang="it">Migra</span></a>
+  <a href="compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span><span data-lang="de">Vergleich</span><span data-lang="es">Comparar</span><span data-lang="fr">Comparer</span><span data-lang="pt">Comparar</span><span data-lang="it">Confronto</span></a>
+  <a href="mcp/">MCP</a>
+  <a href="changelog/"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span><span data-lang="de">Änderungen</span><span data-lang="es">Cambios</span><span data-lang="fr">Versions</span><span data-lang="pt">Versões</span><span data-lang="it">Novità</span></a>
   <a href="support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span><span data-lang="de">Support</span><span data-lang="es">Soporte</span><span data-lang="fr">Assistance</span><span data-lang="pt">Suporte</span><span data-lang="it">Supporto</span></a>
   <a href="terms/"><span data-lang="zh">服务条款</span><span data-lang="en">Terms of Service</span><span data-lang="de">Nutzungsbedingungen</span><span data-lang="es">Términos del servicio</span><span data-lang="fr">Conditions d’utilisation</span><span data-lang="pt">Termos de Serviço</span><span data-lang="it">Termini di servizio</span></a>
   <a href="privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span><span data-lang="de">Datenschutz</span><span data-lang="es">Privacidad</span><span data-lang="fr">Confidentialité</span><span data-lang="pt">Privacidade</span><span data-lang="it">Privacy</span></a>

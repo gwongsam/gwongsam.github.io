@@ -5,9 +5,47 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>动账短信用豆包识别 · Keel 司元</title>
 <meta name="description" content="收到银行动账短信时，用手机上的豆包识别，再送进司元的待处理。逐步截图与演示视频（iOS 26 / iOS 27）。">
+<meta property="og:title" content="动账短信用豆包识别 · Keel 司元">
+<meta property="og:description" content="收到银行动账短信时自动由豆包识别，并送进司元「待处理」队列，确认后才落账。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://gwongsam.github.io/keel/guides/doubao-message/">
+<link rel="canonical" href="https://gwongsam.github.io/keel/guides/doubao-message/">
 <link rel="icon" href="../../logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../../assets/legal.css">
 <link rel="stylesheet" href="../guide.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HowTo",
+      "name": "动账短信用豆包识别（Keel 司元）",
+      "description": "收到银行动账短信时，通过 iOS 快捷指令自动化将短信交由豆包识别，再送进司元「待处理」队列等待确认记账。",
+      "inLanguage": "zh-Hans",
+      "step": [
+        { "@type": "HowToStep", "position": 1, "name": "在司元 App 内添加快捷指令", "text": "打开司元，点首页右上角齿轮 › 助手、Siri 与快捷指令 › 用豆包识别 › 动账短信 › 添加到快捷指令。" },
+        { "@type": "HowToStep", "position": 2, "name": "为该快捷指令配置信息触发条件", "text": "直接在「动账短信用豆包识别」快捷指令内部添加信息自动化触发条件，填入银行短信号码（如 95555、95588），并保持立即运行（关闭运行前确认）。" },
+        { "@type": "HowToStep", "position": 3, "name": "手动运行一次完成授权", "text": "在快捷指令列表手动运行一次并允许使用司元和豆包，之后收到银行动账短信即可自动进入司元待处理队列。" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "为什么提示「递进来的东西是空的」？",
+          "acceptedAnswer": { "@type": "Answer", "text": "因为触发条件没有加在「动账短信用豆包识别」这条快捷指令内部，而是另建了一条快捷指令去运行它，导致短信正文没有传进去。把触发条件直接加在该快捷指令本身即可。" }
+        },
+        {
+          "@type": "Question",
+          "name": "银行动账短信识别会发给豆包什么内容？",
+          "acceptedAnswer": { "@type": "Answer", "text": "仅发送短信正文以及你在司元里的收支分类名称；你在司元里的账户名称和账本内容不会发出。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -17,6 +55,7 @@
     Keel <span class="brand-sub">司元</span>
   </a>
   <nav class="doc-nav">
+    <a href="../">指南</a>
     <a href="../../support/">支持</a>
     <a href="../../privacy/">隐私</a>
   </nav>
@@ -211,6 +250,8 @@
 </main>
 
 <footer class="site-footer">
+  <a href="../">全部使用指南</a>
+  <span class="footer-spacer"></span>
   <a href="../../support/">支持与反馈</a>
 </footer>
 

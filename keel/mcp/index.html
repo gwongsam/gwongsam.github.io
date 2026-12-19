@@ -1,0 +1,279 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mac 本机 AI 应用接入（MCP） macOS MCP · Keel 司元</title>
+<meta name="description" content="Keel（司元）macOS 版内置默认关闭的本机 MCP 协议接入，支持 Claude Desktop、Claude Code、Codex 与标准 MCP 客户端，提供 20+ 只读查账分析工具与人工确认起草/提案机制。macOS-only local MCP integration for Keel with read-only financial statement tools and human-confirmed drafts.">
+<meta property="og:title" content="macOS Local AI Integration (MCP) · Keel 司元">
+<meta property="og:description" content="Connect Keel on macOS locally to Claude Desktop, Claude Code, or Codex via MCP — off by default, zero Keel servers, human-confirmed writes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://gwongsam.github.io/keel/mcp/">
+<link rel="canonical" href="https://gwongsam.github.io/keel/mcp/">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/legal.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Keel provide a local MCP server for Claude Desktop, Claude Code, or Codex?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, on macOS only and off by default. Keel includes a built-in local MCP stdio bridge exposing 22 read-only ledger & statement tools and 7 human-reviewed draft, proposal, and validated price-update tools. It supports Claude Desktop, Claude Code, Codex, and standard mcpServers JSON clients."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can an MCP AI client directly modify my Keel ledger without confirmation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Read-only grants cannot initiate drafts or proposals, and even with draft or proposal permissions, Keel opens the draft or review sheet inside the app so you must confirm before anything is posted."
+      }
+    }
+  ]
+}
+</script>
+<script>
+/* 在首帧前定语言，避免中英文闪一下。无 JS 时 <html> 不带 class，两种语言都显示。 */
+(function () {
+  var d = document.documentElement, lang = null;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || q === 'en') { lang = q; localStorage.setItem('site-lang', q); }
+    else if (location.hash.indexOf('#en-') === 0) lang = 'en';
+    else if (location.hash.indexOf('#zh-') === 0) lang = 'zh';
+    else lang = localStorage.getItem('site-lang');
+  } catch (e) {}
+  if (lang !== 'zh' && lang !== 'en') {
+    lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+  }
+  d.className = 'lang-' + lang;
+  d.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+})();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../">
+    <img class="brand-mark" src="../logo.svg" alt="" width="22" height="22">
+    Keel <span class="brand-sub">司元</span>
+  </a>
+  <nav class="doc-nav">
+    <a href="../guides/"><span data-lang="zh">指南</span><span data-lang="en">Guides</span></a>
+    <a href="../migrate/"><span data-lang="zh">迁移</span><span data-lang="en">Migrate</span></a>
+    <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+    <a href="./" aria-current="page">MCP</a>
+    <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  </nav>
+  <button class="lang-toggle" id="langToggle" type="button" hidden>EN</button>
+</header>
+
+<main>
+  <article data-lang="zh" lang="zh-Hans">
+    <h1 class="doc-title">Mac 本机 AI 应用接入（MCP）</h1>
+    <p class="doc-meta"><span>仅限 macOS · 默认关闭 · 免费开放</span><span>最后更新：2026-12-19</span></p>
+
+    <div class="callout">
+      <p class="callout-title">安全与隐私边界（先看这四条）</p>
+      <ul>
+        <li><strong>仅限 macOS、默认关闭：</strong>iOS 与 iPadOS 版本不包含此通道。在 Mac 设置窗口的「助手与接入」中阅读说明并显式授权后才会启用。</li>
+        <li><strong>无开发者服务器：</strong>Keel 主程序直接充当本机 stdio 转发，仅在本机回环与你授权的客户端通信，数据不经过 Keel 开发者。</li>
+        <li><strong>对话数据流向你选择的 AI 服务商：</strong>一旦授权本机 AI 客户端（如 Claude Desktop、Claude Code、Codex），随对话查询的账本数据会发送给该客户端连接的服务商，适用其隐私政策；可随时在设置里查看访问记录或一键撤销授权。</li>
+        <li><strong>人工审阅与可撤回：</strong>默认情况下任何记账草稿（<code>record_draft</code>）、批量修改提案（<code>propose_changes</code>）或标签分组提案（<code>propose_tag_groups</code>）都必须在 Keel 应用内由你核对确认后才会生效；所有批量应用均支持整批撤回。</li>
+      </ul>
+    </div>
+
+    <h2 id="zh-s1">1. 支持哪些客户端？怎么接入？</h2>
+    <p>打开 Mac 版 Keel 的<strong>设置 › 助手与接入</strong>，应用内提供一键添加到 Claude、Codex 及查看手动配置片段。由于端口与令牌由运行中的 Keel 在本机动态交接，手动配置只需填写主程序路径与参数 <code>mcp</code>（无需手写端口或密钥）：</p>
+    <ul>
+      <li><strong>Claude Code（user 作用域）：</strong><br><code>claude mcp add --scope user keel -- &#x27;/Applications/Keel.app/Contents/MacOS/Keel&#x27; mcp</code></li>
+      <li><strong>Codex（<code>~/.codex/config.toml</code>）：</strong><pre><code>[mcp_servers.keel]
+command = &quot;/Applications/Keel.app/Contents/MacOS/Keel&quot;
+args = [&quot;mcp&quot;]</code></pre></li>
+      <li><strong>标准 MCP JSON（Cursor / VS Code / Windsurf 等）：</strong><pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;keel&quot;: {
+      &quot;command&quot;: &quot;/Applications/Keel.app/Contents/MacOS/Keel&quot;,
+      &quot;args&quot;: [&quot;mcp&quot;]
+    }
+  }
+}</code></pre></li>
+    </ul>
+    <p class="aside">如果你的 Keel 不在 <code>/Applications/Keel.app</code>，请直接复制 Mac 版 Keel「设置 › 助手与接入 › 手动配置」里生成的实际路径。</p>
+
+    <h2 id="zh-s2">2. 只读查询与分析工具（22 个）</h2>
+    <p>按最小权限原则，只读档接入仅暴露查询工具，金额全部以高精度字符串返回：</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>工具名</th><th>权限档</th><th>说明（来自协议工具目录）</th></tr></thead>
+        <tbody>
+          <tr><td><code>list_price_targets</code></td><td>只读</td><td>List the user&#x27;s open quantity holdings as deduplicated price series. Keel does not fetch quotes. Return the target handle with each quote; currencies must match.</td></tr>
+          <tr><td><code>accounts_overview</code></td><td>只读</td><td>List every account with its type and current balance.</td></tr>
+          <tr><td><code>account_balance</code></td><td>只读</td><td>Get one account&#x27;s balance by (partial) name.</td></tr>
+          <tr><td><code>net_worth</code></td><td>只读</td><td>Get total assets, total liabilities, and net worth.</td></tr>
+          <tr><td><code>balance_composition</code></td><td>只读</td><td>Describe what makes up the user&#x27;s assets, liabilities, or net worth on a given day, by account kind, asset class, liquidity, maturity, institution, account, or currency. Net worth offers the equation assets = liabilities + net worth, equity sources, and net amounts by institution or currency. Describes only the user&#x27;s own recorded amounts; does not give allocation advice. Defaults: side assets, dimension kind (equation for net_worth), date today, scope all. Assets support kind, asset_class, liquidity, institution, account, currency; liabilities support kind, maturity, institution, account, currency; net_worth supports equation, sources, institution_net, currency_net. Liquidity and maturity are available only today. Scope presets affect only their respective side; scope does not apply to sources, which describes the whole ledger.</td></tr>
+          <tr><td><code>cash_flow_summary</code></td><td>只读</td><td>Net (income minus spending), income, spending, and the top income and spending categories for a calendar month (&quot;what&#x27;s my net this month&quot;). Pass tag and/or project to narrow it to entries carrying that tag or belonging to that project (&quot;what did the baby cost us last month&quot;).</td></tr>
+          <tr><td><code>search_entries</code></td><td>只读</td><td>Search journal entries. Give a keyword, a tag, a project, a source, or any combination; with no keyword it lists that scope&#x27;s entries, newest first. Each line ends with the entry&#x27;s id, which propose_changes needs.</td></tr>
+          <tr><td><code>budgets_and_commitments</code></td><td>只读</td><td>Budget progress plus every scheduled or estimated cash commitment due within 30 days: loan and installment repayments, card statements, BNPL charges, recurring bills and transfers, settlements. Each item is marked scheduled (fixed by contract or plan) or estimated (amount still open). Goals with a deadline report thisMonth: this month&#x27;s share of what is left (fixed on the 1st, shared equally across the remaining months) and how much has been set aside so far. isFixedAmount means the user set this month&#x27;s amount themselves; goals without a deadline only report thisMonth in months the user set.</td></tr>
+          <tr><td><code>cash_outlook</code></td><td>只读</td><td>Cash outlook for the coming weeks, computed only from the user&#x27;s own accounts, plans, bills and budget (no market or behaviour modelling): current cash, lowest projected point, safety line, and the scheduled vs estimated inflow/outflow totals inside the default window. Current cash is money available now: cash and checking accounts plus accounts and money-market fund holdings marked as cash equivalents, excluding anything locked by an access rule.</td></tr>
+          <tr><td><code>list_entries</code></td><td>只读</td><td>List journal entries, newest first, filtered by any combination of: date range (from/to, inclusive), account, category (includes its subcategories), kind, amount range, tag, project and source. Returns up to limit rows (default 50, max 100) plus nextCursor when more remain — pass it back as cursor to get the next page. Use this for analysis over a period; use search_entries for keyword search.</td></tr>
+          <tr><td><code>get_entry</code></td><td>只读</td><td>Everything about one journal entry by id (from list_entries or search_entries): accounts, category, tags, project, note, how it entered the ledger, attachments count, and every double-entry leg.</td></tr>
+          <tr><td><code>list_categories</code></td><td>只读</td><td>The category trees (top-level categories with their subcategories) and how often each is used. Use the exact names from here when filtering or proposing a category. Without kind it returns both trees: expense in categories, income in incomeCategories. Income categories the user counts as passive income in Keel carry passiveIncome: true.</td></tr>
+          <tr><td><code>get_app_guide</code></td><td>只读</td><td>How to use the Keel app, where its features are, and whether membership is required. Contains no ledger data. Call this first for how-to or where-is questions; never invent screen or button paths. Give topic for a full article (takes precedence over query), query in any language for up to three matches, or neither for the grouped directory. Content follows the app language; paths cover Mac and iPhone.</td></tr>
+          <tr><td><code>list_tags</code></td><td>只读</td><td>Every tag with how many entries carry it, when it was last used, its income and spending this calendar month, and the group the user filed it under. An entry with two tags counts under both, so the tag rows do not add up to the month&#x27;s totals. `groups` lists the user&#x27;s tag groups; there an entry counts once per group even if it carries several of the group&#x27;s tags. To list a group&#x27;s entries, filter list_entries by the group&#x27;s tag names.</td></tr>
+          <tr><td><code>list_projects</code></td><td>只读</td><td>Every project that is not archived, with its status, dates, spending, income and budget.</td></tr>
+          <tr><td><code>income_statement</code></td><td>只读</td><td>Income and spending for any period, broken down by category and subcategory, with the same-length previous period&#x27;s totals for comparison. Defaults to the current calendar month. Tag, project and source narrow it like in cash_flow_summary.</td></tr>
+          <tr><td><code>net_worth_history</code></td><td>只读</td><td>Month-end assets, liabilities and net worth for the last N months (the current month is as of now).</td></tr>
+          <tr><td><code>category_trend</code></td><td>只读</td><td>Monthly totals of one category (including its subcategories) for the last N months — spending for an expense category, income for an income category.</td></tr>
+          <tr><td><code>account_detail</code></td><td>只读</td><td>Details of one account by (partial) name: balance and type, plus what matters for that type — credit card statement, due date, limit and unbilled charges; loan principal and next payment; stored-value expiry; holdings inside an investment account.</td></tr>
+          <tr><td><code>holdings</code></td><td>只读</td><td>Every open holding (stocks, funds, crypto, property…) with market value, cost and unrealized gain, plus the totals.</td></tr>
+          <tr><td><code>recurring_items</code></td><td>只读</td><td>Recurring items the user set up (subscriptions, salary, rent, regular transfers, regular lending or repayments with a person): amount, schedule, next date, and whether paused. `frequency` and `every` give the period; `pattern` says which day in it: every_day; weekdays (weekly, one or more); month_days (one to four; -1 = last day; 29 or 30 fall on the last day of shorter months); weekday_of_month (ordinal 1-4, or -1 = last); date (yearly); weekday_of_year (yearly: month 1-12 with ordinal and weekday). When `shift` is present, a date falling on a Saturday or Sunday moves to the Friday before (prev) or the Monday after (next). `cadence` is the same rule in words, as Keel shows it. Lending items carry `settlement` with the person, the action and, for collect / repay, what is still owed.</td></tr>
+          <tr><td><code>list_books</code></td><td>只读</td><td>The user&#x27;s ledgers (books) and which one is current. Every other tool reads the current book only.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="zh-s3">3. 审阅式起草、提案与外部行情工具（7 个）</h2>
+    <p>注：Keel 本身不内置自动拉取股票行情；但如果你在 Mac 上使用本机 AI 工具或脚本获取外部行情，可通过 <code>list_price_targets</code> 与 <code>update_prices</code> 提交经独立校验的价格更新批次。</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>工具名</th><th>权限档</th><th>说明（来自协议工具目录）</th></tr></thead>
+        <tbody>
+          <tr><td><code>update_prices</code></td><td>起草（需人工确认）</td><td>Submit up to 500 external quotes, independently validated. Review is the default; explicitly enabled connections apply clean quotes immediately and queue flagged quotes. Never guess a price, convert its currency, or quote a related/reference instrument.</td></tr>
+          <tr><td><code>get_price_update_status</code></td><td>起草（需人工确认）</td><td>Look up a price update batch on this device: pending, applied (including revoke counts), discarded, or not_found.</td></tr>
+          <tr><td><code>record_draft</code></td><td>起草（需人工确认）</td><td>Draft a ledger entry (expense/income/transfer). Opens a pre-filled form inside Keel; the user reviews and saves there by default. If the user enabled direct recording for this app in Keel, expenses and income within their limits are recorded immediately and await their review. For expenses, reimbursement names who will repay you and optionally the reimbursable amount.</td></tr>
+          <tr><td><code>propose_changes</code></td><td>提案（需人工审阅）</td><td>Propose a batch of changes for the user to review inside Keel: edit existing entries (change the category, add or remove tags, set the note, assign or clear the project) and/or add new entries. Nothing is written until the user reviews the list in Keel and applies it; they can leave items out and can undo the whole batch later. Take entry ids from search_entries. Up to 200 changes per proposal. Amounts, dates and accounts of existing entries cannot be changed this way.</td></tr>
+          <tr><td><code>propose_tag_groups</code></td><td>提案（需人工审阅）</td><td>Propose how to organize the user&#x27;s tags into groups, for the user to review inside Keel: which groups to create and which ungrouped tags go into which group (an existing group or a new one). Groups only help the user find tags; they don&#x27;t rename tags or change any entry. Nothing changes until the user reviews it in Keel, where they can untick tags or whole groups, and they can undo the whole batch later. Only tags without a group can be filed (list_tags shows each tag&#x27;s group); groups can&#x27;t be renamed or deleted this way. Use tag names exactly as list_tags returns them. Up to 200 tags per proposal.</td></tr>
+          <tr><td><code>get_draft_status</code></td><td>起草（需人工确认）</td><td>Whether the user saved a form opened by record_draft. saved includes the new entry&#x27;s id; discarded means they closed it without saving; pending means it is still open; unknown means Keel no longer remembers that draft (for example after a restart).</td></tr>
+          <tr><td><code>get_proposal_status</code></td><td>提案（需人工审阅）</td><td>What happened to a proposal from propose_changes or propose_tag_groups: pending (still waiting for review), applied (with how many entries it touched, or how many tags it filed, and whether it was later undone), or not_found (discarded, or never existed).</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </article>
+
+  <article data-lang="en" lang="en">
+    <h1 class="doc-title">macOS Local AI Integration (MCP)</h1>
+    <p class="doc-meta"><span>macOS only · Off by default · Free</span><span>Last updated: 2026-12-19</span></p>
+
+    <div class="callout">
+      <p class="callout-title">Privacy &amp; safety boundaries</p>
+      <ul>
+        <li><strong>macOS-only, off by default:</strong> iOS and iPadOS builds do not include this channel. You must explicitly review the disclosure and authorize connections in macOS Settings › AI &amp; Integrations.</li>
+        <li><strong>No developer servers:</strong> the Keel app binary itself acts as the local stdio bridge over loopback — nothing passes through any Keel server.</li>
+        <li><strong>Provider boundary:</strong> once you authorize a local client (Claude Desktop, Claude Code, Codex, etc.), ledger data queried in conversation is sent to the AI provider configured in that client under its privacy policy. You can inspect access logs and revoke any grant at any time.</li>
+        <li><strong>Human-in-the-loop &amp; undoable writes:</strong> by default, entry drafts (<code>record_draft</code>), batch edit proposals (<code>propose_changes</code>), and tag group proposals (<code>propose_tag_groups</code>) require your explicit confirmation inside Keel, and applied batches can be undone in one step.</li>
+      </ul>
+    </div>
+
+    <h2 id="en-s1">1. Supported clients &amp; setup</h2>
+    <p>Open <strong>Settings › AI &amp; Integrations</strong> in Keel for macOS for guided setup packages (Claude Desktop, Codex) or manual snippets. No static port or secret token is needed — the running Keel app hands off local credentials automatically using just the executable path and the <code>mcp</code> argument:</p>
+    <ul>
+      <li><strong>Claude Code (user scope):</strong><br><code>claude mcp add --scope user keel -- &#x27;/Applications/Keel.app/Contents/MacOS/Keel&#x27; mcp</code></li>
+      <li><strong>Codex (<code>~/.codex/config.toml</code>):</strong><pre><code>[mcp_servers.keel]
+command = &quot;/Applications/Keel.app/Contents/MacOS/Keel&quot;
+args = [&quot;mcp&quot;]</code></pre></li>
+      <li><strong>Standard MCP JSON (Cursor, VS Code, Windsurf, etc.):</strong><pre><code>{
+  &quot;mcpServers&quot;: {
+    &quot;keel&quot;: {
+      &quot;command&quot;: &quot;/Applications/Keel.app/Contents/MacOS/Keel&quot;,
+      &quot;args&quot;: [&quot;mcp&quot;]
+    }
+  }
+}</code></pre></li>
+    </ul>
+    <p class="aside">If Keel is installed elsewhere, copy the exact path shown inside Keel's macOS Settings › AI &amp; Integrations › Manual Setup pane.</p>
+
+    <h2 id="en-s2">2. Read-only query &amp; analysis tools (22)</h2>
+    <p>Read-only grants expose only query tools; monetary figures are returned as exact decimal strings:</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Tool</th><th>Tier</th><th>Description</th></tr></thead>
+        <tbody>
+          <tr><td><code>list_price_targets</code></td><td>Read-only</td><td>List the user&#x27;s open quantity holdings as deduplicated price series. Keel does not fetch quotes. Return the target handle with each quote; currencies must match.</td></tr>
+          <tr><td><code>accounts_overview</code></td><td>Read-only</td><td>List every account with its type and current balance.</td></tr>
+          <tr><td><code>account_balance</code></td><td>Read-only</td><td>Get one account&#x27;s balance by (partial) name.</td></tr>
+          <tr><td><code>net_worth</code></td><td>Read-only</td><td>Get total assets, total liabilities, and net worth.</td></tr>
+          <tr><td><code>balance_composition</code></td><td>Read-only</td><td>Describe what makes up the user&#x27;s assets, liabilities, or net worth on a given day, by account kind, asset class, liquidity, maturity, institution, account, or currency. Net worth offers the equation assets = liabilities + net worth, equity sources, and net amounts by institution or currency. Describes only the user&#x27;s own recorded amounts; does not give allocation advice. Defaults: side assets, dimension kind (equation for net_worth), date today, scope all. Assets support kind, asset_class, liquidity, institution, account, currency; liabilities support kind, maturity, institution, account, currency; net_worth supports equation, sources, institution_net, currency_net. Liquidity and maturity are available only today. Scope presets affect only their respective side; scope does not apply to sources, which describes the whole ledger.</td></tr>
+          <tr><td><code>cash_flow_summary</code></td><td>Read-only</td><td>Net (income minus spending), income, spending, and the top income and spending categories for a calendar month (&quot;what&#x27;s my net this month&quot;). Pass tag and/or project to narrow it to entries carrying that tag or belonging to that project (&quot;what did the baby cost us last month&quot;).</td></tr>
+          <tr><td><code>search_entries</code></td><td>Read-only</td><td>Search journal entries. Give a keyword, a tag, a project, a source, or any combination; with no keyword it lists that scope&#x27;s entries, newest first. Each line ends with the entry&#x27;s id, which propose_changes needs.</td></tr>
+          <tr><td><code>budgets_and_commitments</code></td><td>Read-only</td><td>Budget progress plus every scheduled or estimated cash commitment due within 30 days: loan and installment repayments, card statements, BNPL charges, recurring bills and transfers, settlements. Each item is marked scheduled (fixed by contract or plan) or estimated (amount still open). Goals with a deadline report thisMonth: this month&#x27;s share of what is left (fixed on the 1st, shared equally across the remaining months) and how much has been set aside so far. isFixedAmount means the user set this month&#x27;s amount themselves; goals without a deadline only report thisMonth in months the user set.</td></tr>
+          <tr><td><code>cash_outlook</code></td><td>Read-only</td><td>Cash outlook for the coming weeks, computed only from the user&#x27;s own accounts, plans, bills and budget (no market or behaviour modelling): current cash, lowest projected point, safety line, and the scheduled vs estimated inflow/outflow totals inside the default window. Current cash is money available now: cash and checking accounts plus accounts and money-market fund holdings marked as cash equivalents, excluding anything locked by an access rule.</td></tr>
+          <tr><td><code>list_entries</code></td><td>Read-only</td><td>List journal entries, newest first, filtered by any combination of: date range (from/to, inclusive), account, category (includes its subcategories), kind, amount range, tag, project and source. Returns up to limit rows (default 50, max 100) plus nextCursor when more remain — pass it back as cursor to get the next page. Use this for analysis over a period; use search_entries for keyword search.</td></tr>
+          <tr><td><code>get_entry</code></td><td>Read-only</td><td>Everything about one journal entry by id (from list_entries or search_entries): accounts, category, tags, project, note, how it entered the ledger, attachments count, and every double-entry leg.</td></tr>
+          <tr><td><code>list_categories</code></td><td>Read-only</td><td>The category trees (top-level categories with their subcategories) and how often each is used. Use the exact names from here when filtering or proposing a category. Without kind it returns both trees: expense in categories, income in incomeCategories. Income categories the user counts as passive income in Keel carry passiveIncome: true.</td></tr>
+          <tr><td><code>get_app_guide</code></td><td>Read-only</td><td>How to use the Keel app, where its features are, and whether membership is required. Contains no ledger data. Call this first for how-to or where-is questions; never invent screen or button paths. Give topic for a full article (takes precedence over query), query in any language for up to three matches, or neither for the grouped directory. Content follows the app language; paths cover Mac and iPhone.</td></tr>
+          <tr><td><code>list_tags</code></td><td>Read-only</td><td>Every tag with how many entries carry it, when it was last used, its income and spending this calendar month, and the group the user filed it under. An entry with two tags counts under both, so the tag rows do not add up to the month&#x27;s totals. `groups` lists the user&#x27;s tag groups; there an entry counts once per group even if it carries several of the group&#x27;s tags. To list a group&#x27;s entries, filter list_entries by the group&#x27;s tag names.</td></tr>
+          <tr><td><code>list_projects</code></td><td>Read-only</td><td>Every project that is not archived, with its status, dates, spending, income and budget.</td></tr>
+          <tr><td><code>income_statement</code></td><td>Read-only</td><td>Income and spending for any period, broken down by category and subcategory, with the same-length previous period&#x27;s totals for comparison. Defaults to the current calendar month. Tag, project and source narrow it like in cash_flow_summary.</td></tr>
+          <tr><td><code>net_worth_history</code></td><td>Read-only</td><td>Month-end assets, liabilities and net worth for the last N months (the current month is as of now).</td></tr>
+          <tr><td><code>category_trend</code></td><td>Read-only</td><td>Monthly totals of one category (including its subcategories) for the last N months — spending for an expense category, income for an income category.</td></tr>
+          <tr><td><code>account_detail</code></td><td>Read-only</td><td>Details of one account by (partial) name: balance and type, plus what matters for that type — credit card statement, due date, limit and unbilled charges; loan principal and next payment; stored-value expiry; holdings inside an investment account.</td></tr>
+          <tr><td><code>holdings</code></td><td>Read-only</td><td>Every open holding (stocks, funds, crypto, property…) with market value, cost and unrealized gain, plus the totals.</td></tr>
+          <tr><td><code>recurring_items</code></td><td>Read-only</td><td>Recurring items the user set up (subscriptions, salary, rent, regular transfers, regular lending or repayments with a person): amount, schedule, next date, and whether paused. `frequency` and `every` give the period; `pattern` says which day in it: every_day; weekdays (weekly, one or more); month_days (one to four; -1 = last day; 29 or 30 fall on the last day of shorter months); weekday_of_month (ordinal 1-4, or -1 = last); date (yearly); weekday_of_year (yearly: month 1-12 with ordinal and weekday). When `shift` is present, a date falling on a Saturday or Sunday moves to the Friday before (prev) or the Monday after (next). `cadence` is the same rule in words, as Keel shows it. Lending items carry `settlement` with the person, the action and, for collect / repay, what is still owed.</td></tr>
+          <tr><td><code>list_books</code></td><td>Read-only</td><td>The user&#x27;s ledgers (books) and which one is current. Every other tool reads the current book only.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="en-s3">3. Draft, proposal &amp; validated quote tools (7)</h2>
+    <p>Note: Keel itself does not fetch stock quotes automatically. Mac users can optionally use <code>list_price_targets</code> and <code>update_prices</code> from a local AI workflow or script to submit externally fetched quotes for independent validation and review.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Tool</th><th>Tier</th><th>Description</th></tr></thead>
+        <tbody>
+          <tr><td><code>update_prices</code></td><td>Draft (human-confirmed)</td><td>Submit up to 500 external quotes, independently validated. Review is the default; explicitly enabled connections apply clean quotes immediately and queue flagged quotes. Never guess a price, convert its currency, or quote a related/reference instrument.</td></tr>
+          <tr><td><code>get_price_update_status</code></td><td>Draft (human-confirmed)</td><td>Look up a price update batch on this device: pending, applied (including revoke counts), discarded, or not_found.</td></tr>
+          <tr><td><code>record_draft</code></td><td>Draft (human-confirmed)</td><td>Draft a ledger entry (expense/income/transfer). Opens a pre-filled form inside Keel; the user reviews and saves there by default. If the user enabled direct recording for this app in Keel, expenses and income within their limits are recorded immediately and await their review. For expenses, reimbursement names who will repay you and optionally the reimbursable amount.</td></tr>
+          <tr><td><code>propose_changes</code></td><td>Proposal (human-reviewed)</td><td>Propose a batch of changes for the user to review inside Keel: edit existing entries (change the category, add or remove tags, set the note, assign or clear the project) and/or add new entries. Nothing is written until the user reviews the list in Keel and applies it; they can leave items out and can undo the whole batch later. Take entry ids from search_entries. Up to 200 changes per proposal. Amounts, dates and accounts of existing entries cannot be changed this way.</td></tr>
+          <tr><td><code>propose_tag_groups</code></td><td>Proposal (human-reviewed)</td><td>Propose how to organize the user&#x27;s tags into groups, for the user to review inside Keel: which groups to create and which ungrouped tags go into which group (an existing group or a new one). Groups only help the user find tags; they don&#x27;t rename tags or change any entry. Nothing changes until the user reviews it in Keel, where they can untick tags or whole groups, and they can undo the whole batch later. Only tags without a group can be filed (list_tags shows each tag&#x27;s group); groups can&#x27;t be renamed or deleted this way. Use tag names exactly as list_tags returns them. Up to 200 tags per proposal.</td></tr>
+          <tr><td><code>get_draft_status</code></td><td>Draft (human-confirmed)</td><td>Whether the user saved a form opened by record_draft. saved includes the new entry&#x27;s id; discarded means they closed it without saving; pending means it is still open; unknown means Keel no longer remembers that draft (for example after a restart).</td></tr>
+          <tr><td><code>get_proposal_status</code></td><td>Proposal (human-reviewed)</td><td>What happened to a proposal from propose_changes or propose_tag_groups: pending (still waiting for review), applied (with how many entries it touched, or how many tags it filed, and whether it was later undone), or not_found (discarded, or never existed).</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <span>Keel · 司元</span>
+  <span class="footer-spacer"></span>
+  <a href="../"><span data-lang="zh">主页</span><span data-lang="en">Home</span></a>
+  <a href="../guides/"><span data-lang="zh">指南</span><span data-lang="en">Guides</span></a>
+  <a href="../migrate/"><span data-lang="zh">迁移</span><span data-lang="en">Migrate</span></a>
+  <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+  <a href="../mcp/">MCP</a>
+  <a href="../changelog/"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
+  <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, btn = document.getElementById('langToggle');
+  if (!btn) return;
+  function current() { return d.classList.contains('lang-en') ? 'en' : 'zh'; }
+  function paint() {
+    var zh = current() === 'zh';
+    btn.textContent = zh ? 'EN' : '中文';
+    btn.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+  }
+  paint();
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var next = current() === 'zh' ? 'en' : 'zh';
+    d.className = 'lang-' + next;
+    d.lang = next === 'zh' ? 'zh-Hans' : 'en';
+    try { localStorage.setItem('site-lang', next); } catch (e) {}
+    paint();
+    var url = new URL(location.href);
+    if (url.searchParams.has('lang')) url.searchParams.set('lang', next);
+    try { history.replaceState(null, '', url.href); } catch (e) {}
+  });
+})();
+</script>
+
+</body>
+</html>

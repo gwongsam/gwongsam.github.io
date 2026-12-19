@@ -1,0 +1,496 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>版本更新日志 Release History · Keel 司元</title>
+<meta name="description" content="Keel（司元）已发布版本更新日志（最新 v2.8.1）：复式记账、三张报表、信用卡、贷款、多币种、预算与同步的持续迭代记录。Published release history and changelog for Keel on Mac, iPhone, iPad, and Apple Watch.">
+<meta property="og:title" content="Release History (Latest v2.8.1) · Keel 司元">
+<meta property="og:description" content="Published release notes and ongoing product updates for Keel (司元) on macOS, iOS, iPadOS, and watchOS.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://gwongsam.github.io/keel/changelog/">
+<link rel="canonical" href="https://gwongsam.github.io/keel/changelog/">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/legal.css">
+<script>
+/* 在首帧前定语言，避免中英文闪一下。无 JS 时 <html> 不带 class，两种语言都显示。 */
+(function () {
+  var d = document.documentElement, lang = null;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || q === 'en') { lang = q; localStorage.setItem('site-lang', q); }
+    else if (location.hash.indexOf('#en-') === 0) lang = 'en';
+    else if (location.hash.indexOf('#zh-') === 0) lang = 'zh';
+    else lang = localStorage.getItem('site-lang');
+  } catch (e) {}
+  if (lang !== 'zh' && lang !== 'en') {
+    lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+  }
+  d.className = 'lang-' + lang;
+  d.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+})();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../">
+    <img class="brand-mark" src="../logo.svg" alt="" width="22" height="22">
+    Keel <span class="brand-sub">司元</span>
+  </a>
+  <nav class="doc-nav">
+    <a href="../guides/"><span data-lang="zh">指南</span><span data-lang="en">Guides</span></a>
+    <a href="../migrate/"><span data-lang="zh">迁移</span><span data-lang="en">Migrate</span></a>
+    <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+    <a href="../mcp/">MCP</a>
+    <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  </nav>
+  <button class="lang-toggle" id="langToggle" type="button" hidden>EN</button>
+</header>
+
+<main>
+  <article data-lang="zh" lang="zh-Hans">
+    <h1 class="doc-title">版本更新日志</h1>
+    <p class="doc-meta"><span>当前已上线最新版本：v2.8.1（Mac / iPhone / iPad / Apple Watch）</span><span>最后更新：2026-12-19</span></p>
+    <p>本页同步自 Keel（司元）已发布的 App Store 版本更新说明，便于查阅持续迭代记录与功能演进。完整历史提交与早期 1.0–1.10 首发版本亦保留在开发记录中。</p>
+
+    <h2 id="zh-v2-8-1">v2.8.1 <small style="font-weight:400;color:var(--text-muted)">(2026-12-17)</small></h2>
+    <ul>
+      <li>修复：修改带「往来」的账目（例如重新分配 AA、把代付改回自己付）之后，新记的账可能没有存上，重开 App 就不见了。以后万一有改动没存上，App 会当面提示，并告诉你怎么处理。</li>
+      <li>修复：账目很多（约 8,000 笔以上）时，余额可能突然全部不对、贷款误报逾期，重开 App 才恢复。</li>
+      <li>贷款：同一个账户可以补录多笔「已经在还的」；分次还本的日期按合同末期往前推算，也可以自己改「下次还本」；同一期还款记了两遍时会提醒「还款记重」，可以一键去重，不再误报已结清。</li>
+      <li>预算「按现金」的明细写清每笔还款算进多少、哪些没算；提前还的钱会抵掉后来入账的那一期。</li>
+      <li>「流动性跑道」的推算消费，每一期正好等于那一期的预算；设了「每月起始日」的，明细也按这个日子分期。</li>
+    </ul>
+
+    <h2 id="zh-v2-8-0">v2.8.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-16)</small></h2>
+    <ul>
+      <li>拆分过的消费可以「发起退款」和「记一笔返利」：勾选退的是哪几项，一次分到几个到账账户；含垫付、AA 和别人代付的拆分也能退，往来里的欠款会跟着减少。</li>
+      <li>贷款期表更准：「变更利率」、提前还款等重排之后，已经付过的期不再变回「已逾期」，「展期免付」的几期也不再被重新摊上钱；之前受影响的借据更新后自动恢复。</li>
+      <li>预算「按现金」口径补全分期：信用卡分期和先买后付按每期实际付款算进来，不再漏算或提前算。</li>
+      <li>信用卡「到期未清自动转分期」只管开启之后到期的账单，补记的历史账单不再被转；删除它生成的分期时，可以一并关掉这条规则。</li>
+      <li>共享账本的共享信息出问题时，所有者照常可以记账，缺失的共享信息会自动补回；同时修复切到后台再回来后，iCloud 同步可能长时间不动的问题。</li>
+    </ul>
+
+    <h2 id="zh-v2-7-1">v2.7.1 <small style="font-weight:400;color:var(--text-muted)">(2026-12-15)</small></h2>
+    <ul>
+      <li>修复信用卡上一期账单没还清时，无法对较新一期账单办理「账单分期」的问题。</li>
+      <li>「账单分期」新增「连同其余欠款」：银行把没还清的账单和之后新刷的消费合成一笔分期时，可以照实记一笔。</li>
+    </ul>
+
+    <h2 id="zh-v2-7-0">v2.7.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-14)</small></h2>
+    <ul>
+      <li>信用卡支持单期「调整出账日」：银行因节假日等临时改了某一期账单日时，可在账单详情里单独调整或恢复为原定日；「账单日与还款日」页面可一览规则段与单期例外，更改出账规则前会列出对分期、核对与例外的影响。</li>
+      <li>信用卡分期跟着账单走：单期调整或修改出账规则时，卡分期会自动重排；之前改过出账日导致分期没跟上的，可在「账单日与还款日」里使用「对齐出账日」一键接回。双币种卡支持按币种逐桶重算。</li>
+      <li>「流动性跑道」与现金流推算计入「已到期未还」：已过到期日尚未结清的贷款、分期、信用卡账单与应付往来不再从现金线、净资产走势与预算已排期中消失；改期到未来的期次也会正常显示。</li>
+      <li>「总览」首帧加载更完整：本月收支的按计划数据、收入预算条、跑道摘要与收件箱入口纳入冷启动缓存，打开应用不再延迟补出。</li>
+      <li>修复共享账本合并与凭证分类一致性问题：旧版本成员重存时不再覆盖新版本字段，成交价观测行合并更稳定，无损益科目的调整、权益变动与只还本金凭证的分类与图标在重启前后保持一致。</li>
+    </ul>
+
+    <h2 id="zh-v2-6-1">v2.6.1 <small style="font-weight:400;color:var(--text-muted)">(2026-12-13)</small></h2>
+    <ul>
+      <li>修复从现金流表或往来对象页打开「添加往来记录」时 App 闪退的问题。</li>
+    </ul>
+
+    <h2 id="zh-v2-6-0">v2.6.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-12)</small></h2>
+    <ul>
+      <li>周期交易改用「记一笔」的表单：新建、编辑周期交易和平时记账填的是同一张表，还能在记一笔和往来之间切换；目标的「每月自动转入」也一样。</li>
+      <li>贷款还款方式新增「分次还本」：每期付息，每隔几期还一次本金（例如按月付息、按年还本）。这类贷款提前还款时，可以选「抵最近一次还本」「各次还本等比例减少」或「从最后一期往前抵」。</li>
+      <li>标签可以「隐藏」：隐藏的标签不再出现在记账时的候选里，已经用了它的流水、筛选和统计都不变。</li>
+      <li>共享账本：邀请链接已经被人用过时，可以向所有者「申请加入」，所有者批准时选择可编辑或仅查看。有人申请、有新成员加入、申请获批时会收到通知，可在「设置 › 通知 › 共享账本」里关闭。</li>
+      <li>附件同步新增「自动下载附件」开关（默认关）：打开后，其他设备上添加的附件会自动下载到这台设备。</li>
+      <li>改进 iCloud 同步的稳定性和同步状态的提示。</li>
+    </ul>
+
+    <h2 id="zh-v2-5-2">v2.5.2 <small style="font-weight:400;color:var(--text-muted)">(2026-12-09)</small></h2>
+    <ul>
+      <li>修复 iCloud 账号在中国大陆的用户无法生成共享账本邀请链接的问题。邀请改为一人一链：每条邀请链接只能让一个人加入，邀请几个人就生成几条。</li>
+      <li>修复邀请没成功后，私有账本的同步状态一直显示「失败」的问题。升级后会自动恢复。</li>
+      <li>已经用旧版公开链接共享的账本照常可用，也可以在「邀请成员」里改用一人一链。</li>
+    </ul>
+
+    <h2 id="zh-v2-5-1">v2.5.1 <small style="font-weight:400;color:var(--text-muted)">(2026-12-08)</small></h2>
+    <ul>
+      <li>修复附件同步：升级到 2.5.0 后，有的设备上的附件在其他设备上看不到。升级这一版后，这些附件会自动重新同步回来。请把每台设备都升级到这一版。</li>
+      <li>「账目体检」不再把中途被系统取消的附件同步报成失败。</li>
+    </ul>
+
+    <h2 id="zh-v2-5-0">v2.5.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-06)</small></h2>
+    <ul>
+      <li>附件同步更可靠：只存在某一台设备上的附件会自动补传到 iCloud，其他设备的「附件管理」里也能看到；在一台设备上「上传本机数据」不再删掉别的设备的附件。</li>
+      <li>睡眠或已删除的账户还欠着钱时，还款、提前还款、账单分期等表单会先说明这个账户不再收新的流水，并可以就地「唤醒」或「恢复」，不再只提示参数无效。</li>
+      <li>「先买后付」不再列出一分不欠的睡眠和已删除账户；还欠着的照常列出，标明状态并排在最后。</li>
+      <li>改进 iCloud 同步的稳定性。请把每台设备都升级到这一版：附件在哪台设备上，要那台升级后才能补传。</li>
+    </ul>
+
+    <h2 id="zh-v2-4-0">v2.4.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-05)</small></h2>
+    <ul>
+      <li>「流动性跑道」和 App 里其他地方的「随时能动的钱」统一了口径：标为「现金等价物」的持仓（如货币基金）也算进当前现金。添加常见的货币基金钱包账户时默认标为现金等价物，投资账户在建账页就能打开这个开关；早先建成投资账户的货币基金，会在跑道里提示你选择是否算进现金。</li>
+      <li>「校正借据」：重新约定过还款计划的贷款也能用了；账户改成贷款之前按普通流水记下的还款转账，不再被当成没有关联借据的转账。</li>
+      <li>用一笔负债去还另一笔（例如用信用卡还先买后付）时，被还掉那部分的消费分类会跟到付款这一边，预算里不再出现一大块无法归类的金额；「账目体检」里相应的提示也改成说清来源和处理办法。</li>
+    </ul>
+
+    <h2 id="zh-v2-3-0">v2.3.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-02)</small></h2>
+    <ul>
+      <li>周期交易的排期更灵活：每月、每周可以选多天，可以设「遇周末提前」「遇周末顺延」，还支持每月、每年的第几个星期几。</li>
+      <li>项目详情新增「别人还欠你」「你还欠别人」：项目里的垫付、AA、别人代付和借出借入按人列出，还差多少一目了然。</li>
+      <li>「钱包通知」：配合快捷指令的通知自动化，在 App 内或网页里用 Apple Pay 付款也能自动送进「待处理」，并按你以往的记法建议分类。「交易通知」会自动跳过明显不是交易的通知。</li>
+      <li>按日计息的借款可以把「利息取整」设为「舍去零头」，和部分平台的账单逐期对齐；外币记账也能拆分；先买后付订单可以用循环额度的先买后付账户付款，用信用卡付的分期订单会照常计入卡的账单。</li>
+      <li>修复点开提醒通知时 App 闪退，以及修改双币种信用卡后保存不了等问题。</li>
+      <li>请把每台设备都升级到这一版：老版本可能无法正确显示或修改新的排期规则。</li>
+    </ul>
+
+    <h2 id="zh-v2-2-2">v2.2.2 <small style="font-weight:400;color:var(--text-muted)">(2026-12-01)</small></h2>
+    <ul>
+      <li>改进多设备 iCloud 同步：一台设备重新上传数据之后，其他设备不会再把那之前的旧数据传回 iCloud。请把每台设备都升级到这一版。</li>
+      <li>修复用司元模板导入含转托管的持仓记录时，转出后留下的持仓成本有时算错的问题。</li>
+    </ul>
+
+    <h2 id="zh-v2-2-1">v2.2.1 <small style="font-weight:400;color:var(--text-muted)">(2026-11-29)</small></h2>
+    <ul>
+      <li>修复 iCloud 同步的又一个问题：一台设备重新上传数据期间，另一台设备中途重新打开，可能把还没接收完整的账本写回 iCloud。请把每台设备都升级到这一版。</li>
+      <li>修复自己的账本在恢复备份或多设备同步后提示没有记账权限、无法记账的问题。</li>
+      <li>修复关闭 iCloud 同步并删除 iCloud 副本后，附件记录被清空、附件管理显示为空的问题（附件文件本身没有被删除）。</li>
+      <li>暂时不能记账时，提示会说明真实原因（例如同步已暂停、正在重新读取数据）。</li>
+    </ul>
+
+    <h2 id="zh-v2-2-0">v2.2.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-28)</small></h2>
+    <ul>
+      <li>修复多设备 iCloud 同步的一个严重问题：一台设备上刚记的流水、新建的账户或资产，可能被另一台停在后台的设备当成删除同步回来。请把每台设备都升级到这一版。</li>
+      <li>借据还款：记一笔还款时会自动带出本期的手续费，合计与本期应还一致。</li>
+      <li>附件管理：恢复备份后不再把还在的附件报成缺失；移除记录后会告诉你结果。</li>
+      <li>数据维护里可以看到旧库副本自动清理的记录。</li>
+    </ul>
+
+    <h2 id="zh-v2-1-0">v2.1.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-26)</small></h2>
+    <ul>
+      <li>持仓转换：基金转换、换股、币币兑换可以记成一笔转换，按市值或按成本两种口径，转出、转入一起记、一起改。司元模板导入与表格导出也补上了资产记录。</li>
+      <li>收入也能拆分出往来：代收、收回、赊账、扣还，往来余额跟着变。做完活还没收到钱，记收入时账户选「别人赊账…」；周期收入也能带代收、赊账。</li>
+      <li>退款可以退到别的币种的账户；现金分期也能「每月同一天」入账；贷款首期多一种「整期加零头」的计息；订阅中可以直接改为永久会员。</li>
+      <li>请把每台设备都升级到这一版：老版本可能无法正确显示或修改这些新记录。</li>
+    </ul>
+
+    <h2 id="zh-v2-0-0">v2.0.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-23)</small></h2>
+    <ul>
+      <li>全新的 iCloud 同步引擎已随本版装好，之后分批开启；开启前同步方式照旧，你不需要做任何事。</li>
+      <li>修复：流水很多的账本里，第一次共享、重新共享或再次邀请一本账时，参与者收到的账本可能缺少部分月份。</li>
+    </ul>
+
+    <h2 id="zh-v1-19-0">v1.19.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-22)</small></h2>
+    <ul>
+      <li>贷款页的账户卡重新排版：只有一笔借据的账户一张卡讲完，多笔借据的分成账户与借据两层；大数写明是「剩余本金」，未到期利息单列一行，下期应还拆成本金与利息。</li>
+      <li>修复：流水很多的账本里，共享账本的改动、首次共享的上传与「全部账本」备份可能不完整。</li>
+    </ul>
+
+    <h2 id="zh-v1-18-0">v1.18.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-21)</small></h2>
+    <ul>
+      <li>先买后付订单建好后，备注、项目和标签都能改：递延订单与分期订单的详情页新增「详情」卡（Mac 在检查器里）；改项目或标签时，订单名下的流水一并跟上。</li>
+      <li>修复：从搜索结果打开一笔流水后点「备注」，App 可能卡死无响应；新建账本、往来对象和编辑标签等一打开就弹键盘的窗口也一并改稳。</li>
+    </ul>
+
+    <h2 id="zh-v1-17-0">v1.17.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-20)</small></h2>
+    <ul>
+      <li>到期提醒补全：「设置 › 通知」新增还款日（信用卡账单、贷款与先买后付每一期）、往来到期、储值与预付到期，还清或用完就不再提醒；末尾可选提醒时间。</li>
+      <li>新增「设置 › 通用 › 币种显示」：符号或代码两档。符号档下欧元、英镑、卢布、韩元、卢比写 €、£、₽、₩、₹，不再混着写代码。</li>
+      <li>信用卡按入账日分期时，账单月卡尾的期末余额与「全部账单」对得上；账户选择器里的外币账户按当下汇率折合本位币，与资产负债表同一个数。</li>
+      <li>资产负债表走势图的区间重启后保留；换语言或色板后停在原页；Mac 点侧栏立即高亮，换页更快。</li>
+    </ul>
+
+    <h2 id="zh-v1-16-0">v1.16.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-19)</small></h2>
+    <ul>
+      <li>「净值与现金」图重新设计：从左到右读「从哪来 → 本期 → 去了哪」，与「资金流向」同一种画法。两张图的每一股都标出正负号，点开就是各账户的份额。</li>
+      <li>损益表与现金流量表可按账户核对：各账户加起来恒等于页顶的大数，点进账户能看到它这一期的来龙去脉。</li>
+      <li>数字键盘点或滑动键盘以外的任何地方就收起，点到的按钮照常生效；正在输入的金额框不再被底部按钮挡住。</li>
+      <li>设了收入预算后，总览的「本月预算」卡照常显示，收入预算移到预算页「更多」里；从助手跳转设置页不再出现空白页。</li>
+    </ul>
+
+    <h2 id="zh-v1-15-0">v1.15.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-17)</small></h2>
+    <ul>
+      <li>损益表与现金流量表的图统一画法：点中柱子可拆开看流入、流出与净额；现金流量表新增「资金流向」图。全 App 图表的纵轴统一放到右侧。</li>
+      <li>「半年偿付」与「30 天内要还的」计入逾期款项和按月出账的先买后付账单；资不抵债时自有比例如实显示负数。</li>
+      <li>信用卡分期可选「每期入账」方式（出账日或每月同一天），也能设置「每期本金取整」，期表与发卡方一致。</li>
+      <li>持仓更新价格可直接填总市值，转托管与数量调整重新设计；快捷指令名字带上「司元」，在指令库显示 App 图标。</li>
+    </ul>
+
+    <h2 id="zh-v1-14-0">v1.14.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-14)</small></h2>
+    <ul>
+      <li>收入与支出同等看待：总览以「本月收支」开场，收入、支出、结余并排；分类分析、项目与标签都能看结余。</li>
+      <li>新增收入预算：预算分收入、支出两节，按计划看本月结余。请把每台设备都升级到这一版，收入预算才会在各设备上显示。</li>
+      <li>小组件、Apple Watch、Siri 与助手改以结余开场。</li>
+      <li>时间范围选择器可直接选年月、一键回到今天；分期、贷款、先买后付等日期可选到时分，并修复部分导入记录日期差一天的问题。</li>
+    </ul>
+
+    <h2 id="zh-v1-13-0">v1.13.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-13)</small></h2>
+    <ul>
+      <li>拆分支出时可选「偿还」「抵账」：顺手还钱，或用对方欠你的钱抵掉一部分，往来余额随之更新。请把每台设备都升级到这一版。</li>
+      <li>时间范围选择器新增按月、按年选择；分类分析可查看一级分类及全部子类的流水。</li>
+      <li>标签选择器可直接新建分组，并修复多台设备调整后标签分组丢失的问题；购买页新增「兑换代码」入口。</li>
+      <li>修复系统语言与 App 语言不同时部分文字显示异常，并改进预算、资产交易与周期记账。</li>
+    </ul>
+
+    <h2 id="zh-v1-12-1">v1.12.1 <small style="font-weight:400;color:var(--text-muted)">(2026-11-10)</small></h2>
+    <ul>
+      <li>还款与提前还款支持调整日期和具体时间。</li>
+      <li>往来跨币种处理分为转账和约定两步，差额原因更清楚。</li>
+      <li>改进会员开通、恢复购买及 Mac 权益同步，优化多语言文案和流水详情。</li>
+    </ul>
+
+    <h2 id="zh-v1-12-0">v1.12.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-07)</small></h2>
+    <ul>
+      <li>新增表格导出与司元模板导入，方便整理和迁移流水。</li>
+      <li>每月起始日现统一用于报表、流水与总览；净资产走势可切换总资产和总负债。</li>
+      <li>自动备份可另存到自选文件夹；支持修改贷款与先买后付还款日期，并修复分类删除和多币种显示问题。</li>
+      <li>修复提前还清借据后的体检误报与状态显示。</li>
+    </ul>
+
+    <h2 id="zh-v1-11-0">v1.11.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-05)</small></h2>
+    <ul>
+      <li>新增计划总览，集中查看计划收支、还款与未到期利息。</li>
+      <li>往来收付支持跨币种，改进净资产走势和资产构成展示。</li>
+      <li>新增 11 门语言，修复退款金额编辑、账单重新导入及 iCloud 恢复问题。</li>
+    </ul>
+  </article>
+
+  <article data-lang="en" lang="en">
+    <h1 class="doc-title">Release History</h1>
+    <p class="doc-meta"><span>Latest published version: v2.8.1 (Mac / iPhone / iPad / Apple Watch)</span><span>Last updated: 2026-12-19</span></p>
+    <p>Published App Store release notes for Keel (司元), synced directly from published version tags.</p>
+
+    <h2 id="en-v2-8-1">v2.8.1 <small style="font-weight:400;color:var(--text-muted)">(2026-12-17)</small></h2>
+    <ul>
+      <li>Fixed: after editing an entry linked to Settlement, such as re-splitting a shared bill, entries recorded later might not be saved and could be gone after reopening the app. If a change ever can’t be saved, Keel now tells you right away and shows what to do.</li>
+      <li>Fixed: in books with many entries (about 8,000 or more), balances could suddenly all be wrong and loans could show as overdue until the app was reopened.</li>
+      <li>Loans: one account can now hold several “Already Repaying” loans. Principal dates are worked out from the end of the contract, and you can set “Next principal” yourself. If a repayment was recorded twice, Keel points out “Duplicate repayments” and removes the extras in one tap, instead of showing the loan as paid off.</li>
+      <li>“When paid” budgets show how much of each repayment counts and what doesn’t, and money paid early now covers the installment posted later.</li>
+      <li>Liquidity Runway: estimated spending in each period now matches that period’s budget exactly, and periods follow “Month Starts On”.</li>
+      <li>Corrected wrong translations of periods and due dates in 11 languages.</li>
+    </ul>
+
+    <h2 id="en-v2-8-0">v2.8.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-16)</small></h2>
+    <ul>
+      <li>Refunds and cashback for split expenses: “Start Refund” and “Record Cashback” now work on splits. Tick what was refunded and send it to several accounts at once. Splits with fronted or shared amounts work too, and what’s owed in Settlement goes down accordingly.</li>
+      <li>More accurate loan schedules: after “Change Rate”, a prepayment or another reschedule, periods you already paid no longer turn overdue, and “Payment holiday” periods are no longer charged again. Loans affected earlier are repaired automatically after updating.</li>
+      <li>“When paid” budgets now count installments properly: card installments and pay-later orders are counted payment by payment, no longer missed or counted early.</li>
+      <li>“Auto-convert overdue balance to installments” only applies to statements due after you turn it on, so past statements you enter later stay as they are. When you delete an installment it created, you can turn the rule off at the same time.</li>
+      <li>If sharing information for a shared book goes wrong, the owner can keep recording, and missing information is restored automatically. Also fixed: iCloud sync could stall for a long time after the app returned from the background.</li>
+    </ul>
+
+    <h2 id="en-v2-7-1">v2.7.1 <small style="font-weight:400;color:var(--text-muted)">(2026-12-15)</small></h2>
+    <ul>
+      <li>Fixed: a Bill Installment couldn’t be recorded on a newer statement while an earlier one was still unpaid.</li>
+      <li>Bill Installment adds “Include the Rest Owed”, for when the bank combines an unpaid statement and later purchases into one installment plan.</li>
+    </ul>
+
+    <h2 id="en-v2-7-0">v2.7.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-14)</small></h2>
+    <ul>
+      <li>Single-statement closing date adjustments for credit cards: when your bank moves a closing date for a holiday or weekend, use “Adjust Closing Date” in the statement details to adjust that statement or restore the usual day. “Statement &amp; Due Dates” now shows rule segments alongside single-statement exceptions, and previews impacts on installments, reconciliations, and exceptions before saving changes.</li>
+      <li>Credit card installments stay aligned with statements: adjusting a closing date or changing billing rules automatically reschedules linked card installments, and “Align to Closing Dates” in “Statement &amp; Due Dates” catches up earlier installments that fell out of step. Multi-currency cards recalculate per currency bucket.</li>
+      <li>“Due and Unpaid” obligations in “Liquidity Runway” and projections: overdue unpaid loans, BNPL orders, credit statements, and payables now remain reflected in your cash line, net worth trend, and scheduled budgets; rescheduled future periods stay visible.</li>
+      <li>Complete first frame on “Overview”: planned income and expense figures, income budget bars, runway summary, and inbox entries are now cached for cold launch so cards render immediately without late pop-in.</li>
+      <li>Shared book and ledger reliability fixes: prevented older app versions from overwriting newer fields during shared book merges, stabilized trade price observation merges, and kept categories and icons consistent across restarts for adjustments, equity changes, and principal-only entries.</li>
+    </ul>
+
+    <h2 id="en-v2-6-1">v2.6.1 <small style="font-weight:400;color:var(--text-muted)">(2026-12-13)</small></h2>
+    <ul>
+      <li>Fixed a crash when opening Add Settlement Record from Cash Flow or a counterparty’s page.</li>
+    </ul>
+
+    <h2 id="en-v2-6-0">v2.6.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-12)</small></h2>
+    <ul>
+      <li>Recurring transactions now use the same form as Record: creating or editing one works just like recording a transaction, and you can switch between Record and Settlement. A goal’s “Transfer Monthly” works the same way.</li>
+      <li>New loan repayment method, “Periodic principal”: interest every period, principal repaid every few periods (for example, interest monthly and principal yearly). When you prepay such a loan, choose “Nearest Principal First”, “Every Principal Pro Rata” or “Last Principal First”.</li>
+      <li>Tags can now be hidden: hidden tags are no longer suggested when you record. Transactions that already have them, filters and statistics stay the same.</li>
+      <li>Shared books: if an invitation link has already been used, you can “Request to Join” and the owner chooses Can Edit or View Only when approving. You’re notified when someone asks to join, a new member joins, or your request is approved; turn this off in Settings › Notifications › Shared Books.</li>
+      <li>New “Download Attachments Automatically” option for attachment sync (off by default): when on, attachments added on your other devices download to this device automatically.</li>
+      <li>Improved iCloud sync reliability and clearer sync status messages.</li>
+    </ul>
+
+    <h2 id="en-v2-5-2">v2.5.2 <small style="font-weight:400;color:var(--text-muted)">(2026-12-09)</small></h2>
+    <ul>
+      <li>Fixed: people whose iCloud account is in mainland China couldn&#x27;t create invitation links for shared books. Invitations now use one link per person: each invitation link lets one person join, so create one for each person you invite.</li>
+      <li>Fixed: after an invitation attempt failed, a private book could keep showing its sync status as “Failed”. It recovers automatically after this update.</li>
+      <li>Books already shared with an older public link keep working, and you can switch to one link per person under Invite Members.</li>
+    </ul>
+
+    <h2 id="en-v2-5-1">v2.5.1 <small style="font-weight:400;color:var(--text-muted)">(2026-12-08)</small></h2>
+    <ul>
+      <li>Fixed attachment sync: after updating to 2.5.0, some attachments added on one device didn&#x27;t appear on your other devices. After this update they sync back automatically. Please update every device to this version.</li>
+      <li>Book Health no longer reports attachment syncs that the system paused or cancelled as failures.</li>
+    </ul>
+
+    <h2 id="en-v2-5-0">v2.5.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-06)</small></h2>
+    <ul>
+      <li>Attachments sync more reliably: attachments that were only on one device are now uploaded to iCloud automatically and show up in Attachments on your other devices. “Upload Local Data” on one device no longer removes the attachments of the others.</li>
+      <li>When a dormant or deleted account still has money owed, repayment, prepayment, installment and similar forms now explain that the account no longer takes new transactions and offer “Wake” or “Restore” right there, instead of only showing an error.</li>
+      <li>Buy Now Pay Later no longer lists dormant or deleted accounts that owe nothing; those that still owe stay listed, labeled and at the bottom.</li>
+      <li>iCloud sync stability improvements. Please update every device to this version: an attachment can only be re-uploaded from the device that has it.</li>
+    </ul>
+
+    <h2 id="en-v2-4-0">v2.4.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-05)</small></h2>
+    <ul>
+      <li>“Liquidity Runway” now counts cash the same way as the rest of the app: holdings marked “Cash Equivalent”, such as money market funds, are part of your current cash. Common money market wallets are marked as cash equivalents when you add them, investment accounts have the switch right on their setup page, and older money market fund accounts are pointed out on the runway so you can decide.</li>
+      <li>“Correct Drawdown” now works for loans whose repayment plan was renegotiated, and repayment transfers recorded before an account became a loan are no longer flagged as unlinked.</li>
+      <li>When you pay off one debt with another, such as a pay-later account with a credit card, the categories of what was paid off move to the paying side, so the budget no longer shows a large uncategorized share. The related “Book Health” tip now explains where it comes from and what to do.</li>
+    </ul>
+
+    <h2 id="en-v2-3-0">v2.3.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-02)</small></h2>
+    <ul>
+      <li>More flexible recurring schedules: pick several days a month or a week, move dates that land on a weekend (“Weekends → Friday” or “Weekends → Monday”), or repeat on the Nth weekday of a month or year.</li>
+      <li>Project details now show “Owed to you” and “You owe”: money you fronted, split, had paid for you, lent or borrowed in the project, listed by person with what’s still outstanding.</li>
+      <li>“Wallet notifications”: with a Shortcuts notification automation, Apple Pay payments made in apps and on the web come into “To Do” too, with a category suggested from how you’ve recorded before. “Transaction notifications” now skips notifications that clearly aren’t transactions.</li>
+      <li>Loans with daily interest can set “Interest rounding” to “Round down” to match lenders that round interest down; foreign-currency entries can be split; pay-later orders can be paid from a revolving pay-later account, and installment orders paid by credit card now show up on the card’s statement.</li>
+      <li>Fixes a crash when tapping a reminder notification, and edits to a dual-currency credit card failing to save.</li>
+      <li>Please update every device to this version: older versions may not show or edit the new schedule rules correctly.</li>
+    </ul>
+
+    <h2 id="en-v2-2-2">v2.2.2 <small style="font-weight:400;color:var(--text-muted)">(2026-12-01)</small></h2>
+    <ul>
+      <li>Improves iCloud sync across devices: after one device re-uploads its data, your other devices no longer send the older data back to iCloud. Please update every device to this version.</li>
+      <li>Fixes the cost of the remaining holding sometimes being calculated incorrectly when importing holding records that include a holding transfer from a Keel template.</li>
+    </ul>
+
+    <h2 id="en-v2-2-1">v2.2.1 <small style="font-weight:400;color:var(--text-muted)">(2026-11-29)</small></h2>
+    <ul>
+      <li>Fixes another iCloud sync issue: while one device was re-uploading its data, reopening the app on a second device could write a book it had only partly received back to iCloud. Please update every device to this version.</li>
+      <li>Fixes your own books refusing new entries with a no-permission message after restoring a backup or syncing between devices.</li>
+      <li>Fixes attachment records being cleared, leaving Attachments empty, after turning off iCloud sync with the option to delete the iCloud copy. The files themselves were not deleted.</li>
+      <li>When recording is temporarily unavailable, the message now gives the actual reason, such as sync being paused or data being re-read.</li>
+    </ul>
+
+    <h2 id="en-v2-2-0">v2.2.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-28)</small></h2>
+    <ul>
+      <li>Fixes a serious iCloud sync issue with multiple devices: entries, accounts or assets you had just added on one device could be removed by another device that was sitting in the background. Please update every device to this version.</li>
+      <li>Loan repayments: the repayment form now fills in this period&#x27;s fee, so the total matches the amount due.</li>
+      <li>Attachments: after restoring a backup, files that are still there are no longer reported as missing, and removing records now tells you the result.</li>
+      <li>Data Maintenance now shows when old database copies were cleaned up automatically.</li>
+    </ul>
+
+    <h2 id="en-v2-1-0">v2.1.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-26)</small></h2>
+    <ul>
+      <li>Holding conversions: record a fund switch, share exchange or crypto swap as one conversion, valued at market or at cost, with both sides recorded and edited together. Keel template import and spreadsheet export now include asset records.</li>
+      <li>Income splits can now include IOUs: collected on someone&#x27;s behalf, repaid, owed to you, or deducted against what you owe. Done the work but not paid yet? Choose &quot;Owed by Someone…&quot; as the account. Recurring income can carry these too.</li>
+      <li>Refunds can go to an account in another currency; cash installments can post on the same day each month; loans get a new first-period interest option; subscribers can switch to Lifetime Premium.</li>
+      <li>Please update every device to this version: older versions may not show or edit these new records correctly.</li>
+    </ul>
+
+    <h2 id="en-v2-0-0">v2.0.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-23)</small></h2>
+    <ul>
+      <li>A new iCloud sync engine ships with this version and will be turned on in stages. Until then, sync works exactly as before, and there is nothing you need to do.</li>
+      <li>Fixed: with a very large ledger, sharing a book for the first time, re-sharing it, or inviting someone again could leave participants with some months missing.</li>
+    </ul>
+
+    <h2 id="en-v1-19-0">v1.19.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-22)</small></h2>
+    <ul>
+      <li>Redesigned loan account cards: an account with a single loan fits on one card, and one with several shows the account above its loans. The big number is labeled Outstanding Principal, interest not yet due gets its own line, and the next payment is split into principal and interest.</li>
+      <li>Fixed: with a very large ledger, changes to shared books, the first upload when sharing a book, and all-books backups could be incomplete.</li>
+    </ul>
+
+    <h2 id="en-v1-18-0">v1.18.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-21)</small></h2>
+    <ul>
+      <li>Buy now, pay later orders can now have their Note, Project, and Tags changed after they are created, from a new Details card on the order (in the inspector on Mac). Changing the project or tags updates the order&#x27;s entries too.</li>
+      <li>Fixed: opening an entry from Search and tapping Note could freeze the app. Other sheets that open with the keyboard up, such as creating a book or counterparty and editing a tag, are steadier too.</li>
+    </ul>
+
+    <h2 id="en-v1-17-0">v1.17.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-20)</small></h2>
+    <ul>
+      <li>More due reminders: Settings › Notifications adds Payment Due Dates (credit card statements and each loan or buy now, pay later installment), Settlements Due, and Stored Value &amp; Prepaid Expiry. Reminders stop once something is paid or used up, and you can pick a Reminder Time.</li>
+      <li>New Currency Display in Settings › General: Symbol or Code. With Symbol, the euro, pound, ruble, won and rupee show €, £, ₽, ₩ and ₹ instead of a mix of symbols and codes.</li>
+      <li>When a credit card files purchases by posting date, each statement month&#x27;s ending balance now matches All Statements. The account picker converts foreign-currency accounts at today&#x27;s rate, the same figure as the Balance Sheet.</li>
+      <li>The Balance Sheet trend range is remembered after a restart. Changing the language or color palette keeps you on the same page. On Mac, the sidebar highlights right away and pages switch faster.</li>
+    </ul>
+
+    <h2 id="en-v1-16-0">v1.16.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-19)</small></h2>
+    <ul>
+      <li>The Net Worth &amp; Cash chart is redesigned to read left to right — where it came from, this period, where it went — in the same style as Money Flow. Every band on both charts now shows its sign, and tapping one breaks it down by account.</li>
+      <li>Reconcile the Income Statement and Cash Flow by account: the accounts always add up to the headline figure, and tapping an account shows how it moved this period.</li>
+      <li>The number keypad now closes when you tap or scroll anywhere outside it, and the button you tapped still works. The amount field you&#x27;re editing no longer hides behind the buttons at the bottom.</li>
+      <li>The Monthly Budget card stays on Overview after you set an income budget, which now lives under More on the Budgets page. Opening a settings page from the Assistant no longer shows a blank screen.</li>
+    </ul>
+
+    <h2 id="en-v1-15-0">v1.15.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-17)</small></h2>
+    <ul>
+      <li>The Income Statement and Cash Flow charts now share one style: tap a bar to split it into money in, money out and net. Cash Flow adds a new Money Flow chart, and chart axes across the app now sit on the right.</li>
+      <li>Debt Coverage and Due within 30 days now include overdue amounts and billed buy now, pay later statements. When liabilities exceed assets, the equity ratio shows as negative.</li>
+      <li>Credit card installments can choose a Posting Day (statement date or the same day each month) and per-period rounding, so the schedule matches your card issuer.</li>
+      <li>Update a holding&#x27;s price by entering its market value. Transfer In Kind and Quantity Adjustment are redesigned. Shortcuts now carry the Keel name and show the app icon in your library.</li>
+    </ul>
+
+    <h2 id="en-v1-14-0">v1.14.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-14)</small></h2>
+    <ul>
+      <li>Income and spending now stand side by side: Overview opens with This Month, showing income, spending and net together. Category analysis, projects and tags all show net.</li>
+      <li>New income budgets: Budgets are split into income and spending, so you can see this month&#x27;s planned net. Please update Keel on all your devices so income budgets appear everywhere.</li>
+      <li>Widgets, Apple Watch, Siri and the assistant now lead with net.</li>
+      <li>The date range picker lets you jump straight to a month or year and go back to today. Installment, loan and buy now, pay later dates can include a time, and some imported records no longer land one day off.</li>
+    </ul>
+
+    <h2 id="en-v1-13-0">v1.13.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-13)</small></h2>
+    <ul>
+      <li>When splitting an expense, choose Repay or Offset to pay someone back or offset what they owe you; settlement balances update automatically. Please update Keel on all your devices.</li>
+      <li>The date range picker now lets you choose whole months and years. Category analysis lists transactions for a main category and all its subcategories.</li>
+      <li>Create tag groups right from the tag picker, and tag groups no longer go missing after edits on multiple devices. The purchase screen adds Redeem Code.</li>
+      <li>Fixed text displaying incorrectly when the system and app languages differ, plus improvements to budgets, holding trades and recurring entries.</li>
+    </ul>
+
+    <h2 id="en-v1-12-1">v1.12.1 <small style="font-weight:400;color:var(--text-muted)">(2026-11-10)</small></h2>
+    <ul>
+      <li>Adjust the date and time of repayments and early repayments.</li>
+      <li>Handle cross-currency settlements in separate transfer and agreement steps, with clearer reasons for differences.</li>
+      <li>Improved membership setup, purchase restoration and Mac entitlement updates, plus localized wording and transaction details.</li>
+    </ul>
+
+    <h2 id="en-v1-12-0">v1.12.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-07)</small></h2>
+    <ul>
+      <li>Export transactions to a spreadsheet and import them using the Keel template.</li>
+      <li>Your monthly start day now applies across reports, transactions and the overview. Switch the net worth chart to total assets or liabilities.</li>
+      <li>Save automatic backups to a folder you choose, edit loan and buy now, pay later repayment dates, and get fixes for category deletion and multi-currency displays.</li>
+      <li>Fixed incorrect health warnings and status displays for loans repaid in full early.</li>
+    </ul>
+
+    <h2 id="en-v1-11-0">v1.11.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-05)</small></h2>
+    <ul>
+      <li>Added a plan overview for scheduled income, expenses, repayments and interest not yet due.</li>
+      <li>Added cross-currency settlement payments and improved net worth outlook and asset breakdowns.</li>
+      <li>Added 11 languages and fixed expense editing after refunds, statement re-imports and iCloud recovery.</li>
+    </ul>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <span>Keel · 司元</span>
+  <span class="footer-spacer"></span>
+  <a href="../"><span data-lang="zh">主页</span><span data-lang="en">Home</span></a>
+  <a href="../guides/"><span data-lang="zh">指南</span><span data-lang="en">Guides</span></a>
+  <a href="../migrate/"><span data-lang="zh">迁移</span><span data-lang="en">Migrate</span></a>
+  <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+  <a href="../mcp/">MCP</a>
+  <a href="../changelog/"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
+  <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, btn = document.getElementById('langToggle');
+  if (!btn) return;
+  function current() { return d.classList.contains('lang-en') ? 'en' : 'zh'; }
+  function paint() {
+    var zh = current() === 'zh';
+    btn.textContent = zh ? 'EN' : '中文';
+    btn.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+  }
+  paint();
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var next = current() === 'zh' ? 'en' : 'zh';
+    d.className = 'lang-' + next;
+    d.lang = next === 'zh' ? 'zh-Hans' : 'en';
+    try { localStorage.setItem('site-lang', next); } catch (e) {}
+    paint();
+    var url = new URL(location.href);
+    if (url.searchParams.has('lang')) url.searchParams.set('lang', next);
+    try { history.replaceState(null, '', url.href); } catch (e) {}
+  });
+})();
+</script>
+
+</body>
+</html>

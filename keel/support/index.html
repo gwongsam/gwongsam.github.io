@@ -4,9 +4,47 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>支持 Support · Keel 司元</title>
-<meta name="description" content="Keel（司元）记账应用的支持页：联系方式、备份与迁移、iCloud 同步排查、订阅与恢复购买、常见问题。Support for the Keel bookkeeping app.">
+<meta name="description" content="Keel（司元）四端支持页（Mac / iPhone / iPad / Watch）：备份恢复、18 款软件迁移与免费导出 Excel/CSV、iCloud 同步排查、订阅转永久买断、快捷指令与 Mac 本机 MCP 接入、常见问题。Support and FAQ for Keel across Mac, iPhone, iPad, and Apple Watch.">
+<meta property="og:title" content="支持 Support · Keel 司元">
+<meta property="og:description" content="Support and FAQ for Keel (司元) on Mac, iPhone, iPad, and Apple Watch: backups, 18-source migration, free Excel/CSV export, iCloud sync, subscriptions &amp; lifetime unlock, Shortcuts, and macOS MCP.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gwongsam.github.io/keel/support/">
+<link rel="canonical" href="https://gwongsam.github.io/keel/support/">
 <link rel="icon" href="../logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/legal.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where is my Keel ledger stored, and can the developer access it?",
+      "acceptedAnswer": { "@type": "Answer", "text": "By default your data lives only on your device. If you enable iCloud Sync, it syncs through the iCloud private database of your own Apple Account. The developer runs no servers and cannot access, read, or recover your ledger." }
+    },
+    {
+      "@type": "Question",
+      "name": "Which apps and formats can I import into Keel, and can I export to Excel or CSV for free?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Keel supports free guided import from 18 apps and payment platforms (YNAB direct API, Monarch, Copilot, Banktivity QIF, Bluecoins, GnuCash, Qianji, Wacai, Sprouts, Feidee, Yimu, iCost, Cookie, Mumu, Kappi, Pixiu, Alipay, WeChat Pay) plus Keel's universal Excel/CSV template. Exporting to Excel (.xlsx) or CSV and creating encrypted .bfbackup files are permanently free." }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I switch from a Keel Premium subscription to the one-time lifetime purchase?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Open Settings › Premium and choose Switch to Lifetime. Because the lifetime unlock is a non-consumable purchase separate from Apple's auto-renewing subscription group, remember to open Manage Subscription afterward and turn off auto-renewal so Apple does not renew your old subscription." }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I recover entries I deleted by mistake?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Open Settings › Recently Deleted to view and restore entries or grouped transactions deleted within the last 30 days, without overwriting your ledger with a backup." }
+    },
+    {
+      "@type": "Question",
+      "name": "What OS versions does Keel require, and does it auto-fetch stock prices or connect to bank accounts?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Keel requires macOS 26+, iOS 26+, iPadOS 26+, or watchOS 26+ (one Universal Purchase). Keel does not connect to banks or ask for bank credentials, and does not include an automatic stock quote feed; online exchange rates update automatically with Premium, and holdings can be updated by unit price or total market value." }
+    }
+  ]
+}
+</script>
 <script>
 /* 在首帧前定语言，避免各语言闪一下。无 JS 时 <html> 不带 class，所有语言都显示——
    法律文档必须在脚本挂掉时依然完整可读。
@@ -52,6 +90,7 @@
     </select>
   </label>
   <nav class="doc-nav">
+    <a href="../guides/"><span data-lang="zh">指南</span><span data-lang="en">Guides</span><span data-lang="de">Anleitungen</span><span data-lang="es">Guías</span><span data-lang="fr">Guides</span><span data-lang="pt">Guias</span><span data-lang="it">Guide</span></a>
     <a href="./" aria-current="page"><span data-lang="zh">支持</span><span data-lang="en">Support</span><span data-lang="de">Support</span><span data-lang="es">Soporte</span><span data-lang="fr">Assistance</span><span data-lang="pt">Suporte</span><span data-lang="it">Supporto</span></a>
     <a href="../terms/"><span data-lang="zh">条款</span><span data-lang="en">Terms</span><span data-lang="de">Bedingungen</span><span data-lang="es">Términos</span><span data-lang="fr">Conditions</span><span data-lang="pt">Termos</span><span data-lang="it">Termini</span></a>
     <a href="../privacy/"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span><span data-lang="de">Datenschutz</span><span data-lang="es">Privacidad</span><span data-lang="fr">Confidentialité</span><span data-lang="pt">Privacidade</span><span data-lang="it">Privacy</span></a>
@@ -62,7 +101,7 @@
 <main>
   <article data-lang="zh" lang="zh-Hans">
     <h1 class="doc-title">支持</h1>
-    <p class="doc-meta"><span>Keel（中文名「司元」）iOS 应用</span><span>最后更新：2026 年 10 月 5 日</span></p>
+    <p class="doc-meta"><span>Keel（中文名「司元」）Mac / iPhone / iPad / Apple Watch 应用</span><span>最后更新：2026 年 12 月 19 日</span></p>
 
     <div class="callout">
       <p class="callout-title">联系开发者</p>
@@ -73,7 +112,7 @@
     <div class="note">
       <p><strong>报告问题时，请一并告诉我这三样</strong>，能省掉一轮来回：</p>
       <ol>
-        <li>应用版本与 iOS 版本；</li>
+        <li>应用版本与系统版本（iOS / iPadOS / macOS / watchOS）；</li>
         <li>你做了什么、期望看到什么、实际看到什么；</li>
         <li>诊断报告——应用内打开<strong>「设置 › 诊断信息 › 发送到开发者邮箱」</strong>可以直接把它作为附件发出，发送前你可以自行查看内容。</li>
       </ol>
@@ -91,11 +130,17 @@
         <li><a href="#zh-s7">7. 怎么取消或管理订阅？</a></li>
         <li><a href="#zh-s8">8. 换了设备，会员不见了</a></li>
         <li><a href="#zh-s9">9. 想退款</a></li>
-        <li><a href="#zh-s10">10. 怎么从钱迹迁移过来？</a></li>
+        <li><a href="#zh-s10">10. 怎么从其他记账软件或支付平台迁移过来？</a></li>
         <li><a href="#zh-s11">11. 应用占用空间太大</a></li>
         <li><a href="#zh-s12">12. 想彻底删除我的数据</a></li>
         <li><a href="#zh-s13">13. 报表数字对不上</a></li>
         <li><a href="#zh-s14">14. 共享账本里有问题内容，怎么举报？</a></li>
+        <li><a href="#zh-s15">15. 怎么把数据免费导出成 Excel 或 CSV？</a></li>
+        <li><a href="#zh-s16">16. 删错的账怎么找回来？</a></li>
+        <li><a href="#zh-s17">17. 订阅中怎么改为永久买断？</a></li>
+        <li><a href="#zh-s18">18. 快捷指令、Apple Pay 碰卡和豆包自动记账怎么配？</a></li>
+        <li><a href="#zh-s19">19. Mac 本机 AI 应用接入（MCP）怎么用？</a></li>
+        <li><a href="#zh-s20">20. 系统版本要求是什么？支持自动拉取股价或直连银行卡吗？</a></li>
       </ol>
     </nav>
 
@@ -148,9 +193,9 @@
     <p>所有购买都由 Apple 处理，<strong>退款也只能由 Apple 办理，开发者无权直接退款</strong>。请访问 <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> 用你的 Apple 账户登录后申请。</p>
     <p>如果是因为功能没达到预期想退款，也欢迎顺手告诉我哪里不对——这对改进很有用。</p>
 
-    <h2 id="zh-s10">10. 怎么从钱迹迁移过来？</h2>
-    <p>在钱迹里导出流水表格（xlsx 或 CSV），然后在本应用<strong>设置 › 导入与导出</strong>里选择导入。<strong>文件完全在你的设备上解析，不会上传到任何地方。</strong></p>
-    <p>导入是为了迁移外部流水明细；如果是本应用自己的数据搬家，请用第 2、3 条的备份包，那才是完整的。</p>
+    <h2 id="zh-s10">10. 怎么从其他记账软件或支付平台迁移过来？</h2>
+    <p>在<strong>设置 › 导入与导出 › 从其他应用导入</strong>中选择原来使用的软件或账单来源。目前免费支持 <strong>18 款来源</strong>（钱迹、挖财记账、薄荷记账、随手记、一木记账、iCost、Cookie 记账、木木记账、咔皮记账、貔貅记账、支付宝、微信支付，以及 YNAB 直连、Monarch、Copilot、Banktivity、Bluecoins、GnuCash）以及司元通用 Excel/CSV 模板。<strong>所有文件均在你的设备上本地解析，不会上传到开发者服务器</strong>；导入后支持跨来源去重，也可在导入批次里整批撤回重导。</p>
+    <p>各软件导出格式与避坑事项见<a href="../migrate/">18 款软件迁移与导出指南</a>。若是司元自己的多设备搬家，请使用第 2、3 条的 <code>.bfbackup</code> 完整备份包。</p>
 
     <h2 id="zh-s11">11. 应用占用空间太大</h2>
     <p>打开<strong>设置 › 存储占用</strong>，可以看到账本数据库、附件、缓存与同步状态、诊断日志各占多少。附件（收据图片与 PDF）通常是大头。诊断日志会自动轮转清理，也可以手动清除。</p>
@@ -176,13 +221,43 @@
     <p>打开那个共享账本的<strong>成员页 › 举报与投诉</strong>，会生成一封发给我的邮件；也可以直接写信到 <a href="mailto:keel@gwongsam.net?subject=%5BReport%5D">keel@gwongsam.net</a>，主题以 <code>[Report]</code> 开头。我会在 7 天内确认收到。</p>
     <p>共享账本的数据在各位成员自己的 iCloud 里，我看不到也删不了，所以同时你也可以自己处理：<strong>所有者</strong>可以删除分录、调整权限、移除成员或停止共享；<strong>成员</strong>可以随时退出。处理规则见<a href="../terms/#zh-s5">服务条款第 5 条</a>。</p>
 
+    <h2 id="zh-s15">15. 怎么把数据免费导出成 Excel 或 CSV？</h2>
+    <p>打开<strong>设置 › 导入与导出 › 导出表格</strong>，选择账本、时间区间与格式（Excel <code>.xlsx</code> 工作簿或 CSV 压缩包），导出后通过系统分享面板保存即可。<strong>表格导出永久免费且不限条数。</strong></p>
+    <p>注意表格用于外部分析或迁往其他软件，不能用来还原司元；完整换机备份请用第 2 条的 <code>.bfbackup</code>。</p>
+
+    <h2 id="zh-s16">16. 删错的账怎么找回来？</h2>
+    <p>打开<strong>设置 › 最近删除</strong>（Mac 在设置窗口「数据」一栏），30 天内手动删除的流水、批量删除组或关联订单都在里面，可核对后整组恢复，不需要用备份覆盖整本账。</p>
+
+    <h2 id="zh-s17">17. 订阅中怎么改为永久买断？</h2>
+    <p>在<strong>设置 › 会员</strong>页点<strong>「改为永久会员」</strong>完成一次性购买即可。由于永久会员是 App Store 的非消耗型内购、不在自动续订订阅组里，<strong>购买永久后请务必顺手点「管理订阅」关闭旧订阅的自动续订</strong>，避免 Apple 在下个周期继续扣费（应用在检测到订阅仍在自动续订时也会持续提醒你）。</p>
+
+    <h2 id="zh-s18">18. 快捷指令、Apple Pay 碰卡和豆包自动记账怎么配？</h2>
+    <p>在司元内打开<strong>设置 › 助手、Siri 与快捷指令</strong>，按需要从应用内添加官方快捷指令配方（所有触发方式都必须经你确认后才会落账）：</p>
+    <ul>
+      <li><strong>Apple Pay 碰卡 / 钱包通知</strong>：直接传递结构化金额与商户字段，无需 AI 模型，所有支持的 iPhone 均可免费使用；</li>
+      <li><strong>豆包识别（仅 iOS）</strong>：支持<a href="../guides/doubao-back-tap/">轻点背面用豆包记一笔</a>、<a href="../guides/doubao-message/">动账短信用豆包识别</a>、<a href="../guides/doubao-notification/">银行通知用豆包识别（iOS 27）</a>；</li>
+      <li><strong>本机模型识别</strong>：在支持并开启 Apple Intelligence 的设备上可用（中国大陆暂不支持）。</li>
+    </ul>
+    <p>全部 41 篇操作指南与快捷指令入口见<a href="../guides/">使用指南目录</a>。</p>
+
+    <h2 id="zh-s19">19. Mac 本机 AI 应用接入（MCP）怎么用？</h2>
+    <p>仅 <strong>macOS</strong> 版本提供、<strong>默认关闭</strong>。在 Mac 设置窗口的「助手与接入」中阅读访问说明后显式开启，即可按指引接入 Claude Desktop、Claude Code、Codex 或其他支持 stdio 的本地 MCP 客户端。开启后账本查询与起草草稿经本机回环通讯，对话内容会随客户端流向你选择的 AI 服务商；任何写账或批量更改提案都必须在司元内由你亲自确认后才会生效。iOS 与 iPadOS 不包含此通道。详见 <a href="../mcp/">Mac MCP 接入文档</a>。</p>
+
+    <h2 id="zh-s20">20. 系统版本要求是什么？支持自动拉取股价或直连银行卡吗？</h2>
+    <ul>
+      <li><strong>系统要求：</strong>需要 <strong>iOS 26 / iPadOS 26 / macOS 26 / watchOS 26 及以上版本</strong>；一次购买覆盖四端。</li>
+      <li><strong>银行直连：</strong>不支持也不索要银行卡账号密码，避免凭证泄露与订阅绑架。</li>
+      <li><strong>行情与汇率：</strong>会员支持<strong>在线汇率自动更新</strong>；应用本身<strong>暂不内置自动拉取股票/基金实时股价</strong>（可在持仓页按最新单价或直接填总市值更新，Mac 用户亦可通过 <a href="../mcp/">MCP 价格工具</a>由本机脚本提交校验后的外部价格）。</li>
+    </ul>
+    <p>更多能力边界与方案对比见<a href="../compare/">对比与适用说明</a>。</p>
+
     <hr>
     <p class="doc-meta">找不到答案？直接发邮件：<a href="mailto:keel@gwongsam.net">keel@gwongsam.net</a>。本页其他语言：<a href="?lang=en" lang="en">English</a> · <a href="?lang=de" lang="de">Deutsch</a> · <a href="?lang=es" lang="es">Español</a> · <a href="?lang=fr" lang="fr">Français</a> · <a href="?lang=pt" lang="pt-BR">Português</a> · <a href="?lang=it" lang="it">Italiano</a>。</p>
   </article>
 
   <article data-lang="en" lang="en">
     <h1 class="doc-title">Support</h1>
-    <p class="doc-meta"><span>Keel iOS app (Chinese name: 司元)</span><span>Last updated: October 5, 2026</span></p>
+    <p class="doc-meta"><span>Keel for Mac, iPhone, iPad &amp; Apple Watch (Chinese name: 司元)</span><span>Last updated: December 19, 2026</span></p>
 
     <div class="callout">
       <p class="callout-title">Contact the developer</p>
@@ -193,7 +268,7 @@
     <div class="note">
       <p><strong>When reporting a problem, please include these three things</strong> — it saves a round trip:</p>
       <ol>
-        <li>Your app version and iOS version;</li>
+        <li>Your app version and OS version (iOS / iPadOS / macOS / watchOS);</li>
         <li>What you did, what you expected, and what actually happened;</li>
         <li>A diagnostic report — in the app, <strong>Settings › Diagnostics › Email the Developer</strong> attaches it for you, and you can review the contents before sending.</li>
       </ol>
@@ -211,11 +286,17 @@
         <li><a href="#en-s7">7. How do I cancel or manage my subscription?</a></li>
         <li><a href="#en-s8">8. My membership vanished on a new device</a></li>
         <li><a href="#en-s9">9. I want a refund</a></li>
-        <li><a href="#en-s10">10. Importing from Qianji</a></li>
+        <li><a href="#en-s10">10. Importing from other finance apps (18 sources &amp; template)</a></li>
         <li><a href="#en-s11">11. The app is using too much storage</a></li>
         <li><a href="#en-s12">12. I want my data deleted</a></li>
         <li><a href="#en-s13">13. My reports don't add up</a></li>
         <li><a href="#en-s14">14. How do I report a problem in a shared book?</a></li>
+        <li><a href="#en-s15">15. How do I export my ledger to Excel or CSV for free?</a></li>
+        <li><a href="#en-s16">16. Can I recover deleted transactions?</a></li>
+        <li><a href="#en-s17">17. Switching from a subscription to Lifetime</a></li>
+        <li><a href="#en-s18">18. Shortcuts, Apple Pay &amp; Quick Capture</a></li>
+        <li><a href="#en-s19">19. macOS local AI integration (MCP)</a></li>
+        <li><a href="#en-s20">20. System requirements, bank connections &amp; stock quotes</a></li>
       </ol>
     </nav>
 
@@ -268,9 +349,9 @@
     <p>All purchases are processed by Apple, and <strong>only Apple can issue a refund — the developer cannot</strong>. Go to <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> and sign in with your Apple Account to request one.</p>
     <p>If you're refunding because something didn't work as expected, I'd genuinely appreciate hearing what went wrong.</p>
 
-    <h2 id="en-s10">10. Importing from Qianji</h2>
-    <p>Export your transactions from Qianji as a spreadsheet (xlsx or CSV), then import it under <strong>Settings › Import &amp; Export</strong>. <strong>The file is parsed entirely on your device and is not uploaded anywhere.</strong></p>
-    <p>That import is for migrating external transaction details. To move Keel's own data between devices, use the backup package in questions 2 and 3 — that one is complete.</p>
+    <h2 id="en-s10">10. Importing from other finance apps (18 sources &amp; template)</h2>
+    <p>Go to <strong>Settings › Import &amp; Export › Import from Another App</strong> and choose your previous app. Keel includes free guided import for <strong>18 apps and payment platforms</strong> — YNAB (direct API read), Monarch, Copilot, Banktivity (QIF), Bluecoins, GnuCash, plus 12 Chinese apps &amp; payment platforms (Qianji, Wacai, Sprouts, Feidee, Yimu, iCost, Cookie, Mumu, Kappi, Pixiu, Alipay, WeChat Pay) — as well as Keel's universal Excel/CSV template. <strong>Files are parsed entirely on your device and never uploaded to any server of ours</strong>, and import batches can be withdrawn cleanly if you want to reimport.</p>
+    <p>See the <a href="../migrate/">Migration &amp; Export Guide</a> for exact formats and caveats. To move Keel's own data between devices, use the complete <code>.bfbackup</code> package in questions 2 and 3.</p>
 
     <h2 id="en-s11">11. The app is using too much storage</h2>
     <p>Open <strong>Settings › Storage Usage</strong> to see how much the ledger database, attachments, caches and sync state, and diagnostic logs each take. Attachments (receipt images and PDFs) are usually the bulk of it. Diagnostic logs rotate automatically and can also be cleared by hand.</p>
@@ -296,13 +377,37 @@
     <p>Open that shared book's <strong>Members › Report a Problem</strong>, which composes an email to me; or write to <a href="mailto:keel@gwongsam.net?subject=%5BReport%5D">keel@gwongsam.net</a> directly with a subject line starting with <code>[Report]</code>. I will acknowledge it within 7 days.</p>
     <p>Shared-book data lives in the members' own iCloud accounts, so I can neither see nor delete it — which is why you can also act yourself: <strong>the owner</strong> can delete entries, change permissions, remove members, or stop sharing, and <strong>members</strong> can leave at any time. The rules are in <a href="../terms/#en-s5">Terms of Service, Section 5</a>.</p>
 
+    <h2 id="en-s15">15. How do I export my ledger to Excel or CSV for free?</h2>
+    <p>Open <strong>Settings › Import &amp; Export › Export Spreadsheet</strong>, pick the book, date range, and format (Excel <code>.xlsx</code> workbook or CSV archive), and save or share the output. <strong>Spreadsheet export is permanently free with no entry limit.</strong></p>
+    <p>Note that spreadsheets are for analysis or moving to other tools and cannot restore a Keel ledger; use a <code>.bfbackup</code> package (question 2) for full backup and restore.</p>
+
+    <h2 id="en-s16">16. Can I recover deleted transactions?</h2>
+    <p>Yes. Open <strong>Settings › Recently Deleted</strong> (under the <em>Data</em> pane on Mac) to inspect and restore individual entries or grouped deletions from the past 30 days without overwriting your whole ledger.</p>
+
+    <h2 id="en-s17">17. Switching from a subscription to Lifetime</h2>
+    <p>Open <strong>Settings › Premium</strong> and choose <strong>Switch to Lifetime</strong>. Because Lifetime is a non-consumable App Store purchase outside the auto-renewing subscription group, <strong>open Manage Subscription afterward and turn off auto-renewal</strong> so Apple does not renew your previous subscription. Keel displays a reminder whenever it detects both Lifetime and an active auto-renewing subscription.</p>
+
+    <h2 id="en-s18">18. Shortcuts, Apple Pay &amp; Quick Capture</h2>
+    <p>Open <strong>Settings › Assistant, Siri &amp; Shortcuts</strong> inside Keel to install official Shortcuts recipes (nothing is ever posted until you confirm it in Keel). Apple Pay tap and Wallet notification recipes pass structured transaction fields directly without requiring any AI model. Full in-app guides and Shortcuts docs are listed in the <a href="../guides/">User Guides Directory</a>.</p>
+
+    <h2 id="en-s19">19. macOS local AI integration (MCP)</h2>
+    <p>Available <strong>only on macOS</strong> and <strong>off by default</strong>. In Mac Settings › AI &amp; Integrations, review the privacy disclosure and authorize local clients such as Claude Desktop, Claude Code, Codex, or stdio-compatible MCP tools. Once enabled, ledger data sent in a conversation goes to the AI provider connected to that client; any entry draft or batch proposal still requires your explicit confirmation inside Keel. iOS and iPadOS do not include this channel. See <a href="../mcp/">macOS MCP Documentation</a>.</p>
+
+    <h2 id="en-s20">20. System requirements, bank connections &amp; stock quotes</h2>
+    <ul>
+      <li><strong>OS requirements:</strong> macOS 26+, iOS 26+, iPadOS 26+, or watchOS 26+ (one Universal Purchase covers all four).</li>
+      <li><strong>Bank connections:</strong> Keel does not connect to banks or ask for bank login credentials.</li>
+      <li><strong>Quotes &amp; FX rates:</strong> Online exchange rates update automatically with Premium. Keel does <strong>not</strong> include an automatic stock quote feed — update holdings manually by unit price or total market value, or submit externally fetched quotes for validation via <a href="../mcp/">macOS MCP price tools</a>.</li>
+    </ul>
+    <p>See <a href="../compare/">Comparison &amp; Fit</a> for full product boundaries.</p>
+
     <hr>
     <p class="doc-meta">Didn't find your answer? Just email <a href="mailto:keel@gwongsam.net">keel@gwongsam.net</a>. The <a href="?lang=zh">Chinese version</a> of this page.</p>
   </article>
 
   <article data-lang="de" lang="de">
     <h1 class="doc-title">Support</h1>
-    <p class="doc-meta"><span>iOS-App Keel (chinesischer Name: 司元)</span><span>Zuletzt aktualisiert: 5. Oktober 2026</span></p>
+    <p class="doc-meta"><span>Keel für Mac, iPhone, iPad &amp; Apple Watch (chinesischer Name: 司元)</span><span>Zuletzt aktualisiert: 19. Dezember 2026</span></p>
 
     <div class="callout">
       <p class="callout-title">Den Entwickler kontaktieren</p>
@@ -331,7 +436,7 @@
         <li><a href="#de-s7">7. Wie kündige oder verwalte ich mein Abonnement?</a></li>
         <li><a href="#de-s8">8. Meine Mitgliedschaft ist auf einem neuen Gerät verschwunden</a></li>
         <li><a href="#de-s9">9. Ich möchte eine Erstattung</a></li>
-        <li><a href="#de-s10">10. Import aus Qianji</a></li>
+        <li><a href="#de-s10">10. Import aus anderen Apps &amp; kostenloser Excel/CSV-Export</a></li>
         <li><a href="#de-s11">11. Die App belegt zu viel Speicher</a></li>
         <li><a href="#de-s12">12. Ich möchte meine Daten löschen</a></li>
         <li><a href="#de-s13">13. Meine Berichte gehen nicht auf</a></li>
@@ -388,9 +493,9 @@
     <p>Alle Käufe werden von Apple abgewickelt, und <strong>nur Apple kann eine Erstattung vornehmen – der Entwickler kann es nicht</strong>. Geh zu <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> und melde dich mit deinem Apple Account an, um eine zu beantragen.</p>
     <p>Wenn du eine Erstattung beantragst, weil etwas nicht wie erwartet funktioniert hat, würde ich mich ehrlich freuen zu erfahren, was schiefgelaufen ist.</p>
 
-    <h2 id="de-s10">10. Import aus Qianji</h2>
-    <p>Exportiere deine Buchungen aus Qianji als Tabelle (xlsx oder CSV) und importiere sie dann unter <strong>Einstellungen › Import &amp; Export</strong>. <strong>Die Datei wird vollständig auf deinem Gerät verarbeitet und nirgendwohin hochgeladen.</strong></p>
-    <p>Dieser Import dient dazu, Buchungsdetails aus anderen Apps zu übernehmen. Um Keels eigene Daten zwischen Geräten zu übertragen, verwende das Backup-Paket aus den Fragen 2 und 3 – es ist vollständig.</p>
+    <h2 id="de-s10">10. Import aus anderen Apps &amp; kostenloser Excel/CSV-Export</h2>
+    <p>Öffne <strong>Einstellungen › Import &amp; Export</strong>. Keel bietet kostenlosen geführten Import aus <strong>18 Apps &amp; Zahlungsplattformen</strong> (u. a. YNAB direkt, Monarch, Copilot, Banktivity QIF, Bluecoins, GnuCash sowie Qianji und universelle Vorlagen) sowie kostenlosen Export als Excel (.xlsx) oder CSV. <strong>Alle Dateien werden lokal auf deinem Gerät verarbeitet.</strong> Details findest du im <a href="../migrate/">Migrations-Guide</a>.</p>
+    <p>Um Keels eigene Daten zwischen Geräten zu übertragen, verwende das vollständige Backup-Paket aus den Fragen 2 und 3.</p>
 
     <h2 id="de-s11">11. Die App belegt zu viel Speicher</h2>
     <p>Öffne <strong>Einstellungen › Speichernutzung</strong>, um zu sehen, wie viel jeweils die Buchdatenbank, Anhänge, Caches und Synchronisierungsstatus sowie Diagnoseprotokolle belegen. Anhänge (Belegbilder und PDFs) machen meist den Großteil aus. Diagnoseprotokolle werden automatisch rotiert und lassen sich auch manuell löschen.</p>
@@ -422,7 +527,7 @@
 
   <article data-lang="es" lang="es">
     <h1 class="doc-title">Soporte</h1>
-    <p class="doc-meta"><span>App de iOS Keel (nombre en chino: 司元)</span><span>Última actualización: 5 de octubre de 2026</span></p>
+    <p class="doc-meta"><span>Keel para Mac, iPhone, iPad y Apple Watch (nombre en chino: 司元)</span><span>Última actualización: 19 de diciembre de 2026</span></p>
 
     <div class="callout">
       <p class="callout-title">Contacta con el desarrollador</p>
@@ -451,7 +556,7 @@
         <li><a href="#es-s7">7. ¿Cómo cancelo o gestiono mi suscripción?</a></li>
         <li><a href="#es-s8">8. Mi Premium desapareció en un dispositivo nuevo</a></li>
         <li><a href="#es-s9">9. Quiero un reembolso</a></li>
-        <li><a href="#es-s10">10. Importar desde Qianji</a></li>
+        <li><a href="#es-s10">10. Importar desde otras apps y exportar gratis a Excel/CSV</a></li>
         <li><a href="#es-s11">11. La app ocupa demasiado almacenamiento</a></li>
         <li><a href="#es-s12">12. Quiero eliminar mis datos</a></li>
         <li><a href="#es-s13">13. Mis informes no cuadran</a></li>
@@ -508,9 +613,9 @@
     <p>Todas las compras las tramita Apple, y <strong>solo Apple puede emitir un reembolso; el desarrollador no puede</strong>. Ve a <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> e inicia sesión con tu cuenta de Apple para solicitarlo.</p>
     <p>Si pides el reembolso porque algo no funcionó como esperabas, te agradecería de verdad que me contaras qué falló.</p>
 
-    <h2 id="es-s10">10. Importar desde Qianji</h2>
-    <p>Exporta tus movimientos desde Qianji como hoja de cálculo (xlsx o CSV) y luego impórtala en <strong>Ajustes › Importar y exportar</strong>. <strong>El archivo se analiza íntegramente en tu dispositivo y no se sube a ningún sitio.</strong></p>
-    <p>Esa importación sirve para migrar el detalle de movimientos externos. Para trasladar los datos propios de Keel entre dispositivos, usa el paquete de copia de seguridad de las preguntas 2 y 3: ese sí es completo.</p>
+    <h2 id="es-s10">10. Importar desde otras apps y exportar gratis a Excel/CSV</h2>
+    <p>Ve a <strong>Ajustes › Importar y exportar</strong>. Keel incluye importación gratuita desde <strong>18 apps y plataformas</strong> (YNAB directo, Monarch, Copilot, Banktivity QIF, Bluecoins, GnuCash, Qianji y más, además de una plantilla universal) y exportación gratuita a Excel (.xlsx) o CSV. <strong>Todos los archivos se procesan localmente en tu dispositivo.</strong> Consulta la <a href="../migrate/">guía de migración</a>.</p>
+    <p>Para trasladar los datos propios de Keel entre dispositivos, usa el paquete de copia de seguridad completo de las preguntas 2 y 3.</p>
 
     <h2 id="es-s11">11. La app ocupa demasiado almacenamiento</h2>
     <p>Abre <strong>Ajustes › Uso de almacenamiento</strong> para ver cuánto ocupan la base de datos del libro, los archivos adjuntos, las cachés y el estado de sincronización, y los registros de diagnóstico. Los archivos adjuntos (imágenes de recibos y PDF) suelen ser la mayor parte. Los registros de diagnóstico se rotan automáticamente y también puedes borrarlos manualmente.</p>
@@ -542,7 +647,7 @@
 
   <article data-lang="fr" lang="fr">
     <h1 class="doc-title">Assistance</h1>
-    <p class="doc-meta"><span>App iOS Keel (nom chinois : 司元)</span><span>Dernière mise à jour : 5 octobre 2026</span></p>
+    <p class="doc-meta"><span>Keel pour Mac, iPhone, iPad et Apple Watch (nom chinois : 司元)</span><span>Dernière mise à jour : 19 décembre 2026</span></p>
 
     <div class="callout">
       <p class="callout-title">Contacter le développeur</p>
@@ -571,7 +676,7 @@
         <li><a href="#fr-s7">7. Comment résilier ou gérer mon abonnement ?</a></li>
         <li><a href="#fr-s8">8. Mon abonnement Premium a disparu sur un nouvel appareil</a></li>
         <li><a href="#fr-s9">9. Je souhaite être remboursé</a></li>
-        <li><a href="#fr-s10">10. Importer depuis Qianji</a></li>
+        <li><a href="#fr-s10">10. Importer depuis d’autres apps et exporter gratuitement en Excel/CSV</a></li>
         <li><a href="#fr-s11">11. L’app occupe trop d’espace de stockage</a></li>
         <li><a href="#fr-s12">12. Je souhaite que mes données soient supprimées</a></li>
         <li><a href="#fr-s13">13. Mes rapports ne tombent pas juste</a></li>
@@ -628,9 +733,9 @@
     <p>Tous les achats sont traités par Apple, et <strong>seul Apple peut accorder un remboursement — le développeur ne le peut pas</strong>. Rendez-vous sur <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> et connectez-vous avec votre compte Apple pour en faire la demande.</p>
     <p>Si vous demandez un remboursement parce que quelque chose n’a pas fonctionné comme prévu, j’aimerais sincèrement savoir ce qui n’a pas marché.</p>
 
-    <h2 id="fr-s10">10. Importer depuis Qianji</h2>
-    <p>Exportez vos transactions depuis Qianji sous forme de tableur (xlsx ou CSV), puis importez-le dans <strong>Réglages › Importer et exporter</strong>. <strong>Le fichier est analysé entièrement sur votre appareil et n’est envoyé nulle part.</strong></p>
-    <p>Cette importation sert à migrer des transactions externes. Pour transférer les données de Keel elles-mêmes d’un appareil à l’autre, utilisez le paquet de sauvegarde des questions 2 et 3 — lui est complet.</p>
+    <h2 id="fr-s10">10. Importer depuis d’autres apps et exporter gratuitement en Excel/CSV</h2>
+    <p>Ouvrez <strong>Réglages › Importer et exporter</strong>. Keel inclut l’import gratuit depuis <strong>18 apps et plateformes</strong> (YNAB en direct, Monarch, Copilot, Banktivity QIF, Bluecoins, GnuCash, Qianji, etc., ainsi qu’un modèle universel) et l’export gratuit en Excel (.xlsx) ou CSV. <strong>Tous les fichiers sont analysés localement sur votre appareil.</strong> Voir le <a href="../migrate/">guide de migration</a>.</p>
+    <p>Pour transférer les données de Keel elles-mêmes d’un appareil à l’autre, utilisez le paquet de sauvegarde complet des questions 2 et 3.</p>
 
     <h2 id="fr-s11">11. L’app occupe trop d’espace de stockage</h2>
     <p>Ouvrez <strong>Réglages › Espace utilisé</strong> pour voir l’espace occupé respectivement par la base de données du livre, les pièces jointes, les caches et l’état de synchronisation, et les journaux de diagnostic. Les pièces jointes (images de reçus et PDF) en représentent généralement l’essentiel. Les journaux de diagnostic sont renouvelés automatiquement et peuvent aussi être effacés manuellement.</p>
@@ -662,7 +767,7 @@
 
   <article data-lang="pt" lang="pt-BR">
     <h1 class="doc-title">Suporte</h1>
-    <p class="doc-meta"><span>App Keel para iOS (nome chinês: 司元)</span><span>Última atualização: 5 de outubro de 2026</span></p>
+    <p class="doc-meta"><span>Keel para Mac, iPhone, iPad e Apple Watch (nome chinês: 司元)</span><span>Última atualização: 19 de dezembro de 2026</span></p>
 
     <div class="callout">
       <p class="callout-title">Fale com o desenvolvedor</p>
@@ -691,7 +796,7 @@
         <li><a href="#pt-s7">7. Como cancelo ou gerencio minha assinatura?</a></li>
         <li><a href="#pt-s8">8. Meu Premium sumiu em um novo dispositivo</a></li>
         <li><a href="#pt-s9">9. Quero um reembolso</a></li>
-        <li><a href="#pt-s10">10. Importar do Qianji</a></li>
+        <li><a href="#pt-s10">10. Importar de outros apps e exportar grátis para Excel/CSV</a></li>
         <li><a href="#pt-s11">11. O app está ocupando armazenamento demais</a></li>
         <li><a href="#pt-s12">12. Quero que meus dados sejam excluídos</a></li>
         <li><a href="#pt-s13">13. Meus relatórios não fecham</a></li>
@@ -748,9 +853,9 @@
     <p>Todas as compras são processadas pela Apple, e <strong>somente a Apple pode emitir um reembolso — o desenvolvedor não pode</strong>. Acesse <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> e entre com sua conta Apple para solicitá-lo.</p>
     <p>Se você está pedindo o reembolso porque algo não funcionou como esperado, eu agradeceria de verdade saber o que deu errado.</p>
 
-    <h2 id="pt-s10">10. Importar do Qianji</h2>
-    <p>Exporte seus lançamentos do Qianji como planilha (xlsx ou CSV) e importe-a em <strong>Ajustes › Importar e exportar</strong>. <strong>O arquivo é processado inteiramente no seu dispositivo e não é enviado para lugar nenhum.</strong></p>
-    <p>Essa importação serve para migrar lançamentos detalhados de fora. Para levar os dados do próprio Keel de um dispositivo para outro, use o pacote de backup das perguntas 2 e 3 — ele é completo.</p>
+    <h2 id="pt-s10">10. Importar de outros apps e exportar grátis para Excel/CSV</h2>
+    <p>Abra <strong>Ajustes › Importar e exportar</strong>. O Keel oferece importação gratuita de <strong>18 apps e plataformas</strong> (YNAB direto, Monarch, Copilot, Banktivity QIF, Bluecoins, GnuCash, Qianji e mais, além do modelo universal) e exportação gratuita em Excel (.xlsx) ou CSV. <strong>Todos os arquivos são processados localmente no seu dispositivo.</strong> Veja o <a href="../migrate/">guia de migração</a>.</p>
+    <p>Para levar os dados do próprio Keel de um dispositivo para outro, use o pacote de backup completo das perguntas 2 e 3.</p>
 
     <h2 id="pt-s11">11. O app está ocupando armazenamento demais</h2>
     <p>Abra <strong>Ajustes › Uso de armazenamento</strong> para ver quanto ocupam o banco de dados do livro, os anexos, os caches e o estado de sincronização, e os registros de diagnóstico. Os anexos (imagens de recibos e PDFs) costumam ser a maior parte. Os registros de diagnóstico são rotacionados automaticamente e também podem ser apagados manualmente.</p>
@@ -782,7 +887,7 @@
 
   <article data-lang="it" lang="it">
     <h1 class="doc-title">Supporto</h1>
-    <p class="doc-meta"><span>App Keel per iOS (nome cinese: 司元)</span><span>Ultimo aggiornamento: 5 ottobre 2026</span></p>
+    <p class="doc-meta"><span>Keel per Mac, iPhone, iPad e Apple Watch (nome cinese: 司元)</span><span>Ultimo aggiornamento: 19 dicembre 2026</span></p>
 
     <div class="callout">
       <p class="callout-title">Contatta lo sviluppatore</p>
@@ -811,7 +916,7 @@
         <li><a href="#it-s7">7. Come disdico o gestisco l'abbonamento?</a></li>
         <li><a href="#it-s8">8. Premium è sparito sul nuovo dispositivo</a></li>
         <li><a href="#it-s9">9. Voglio un rimborso</a></li>
-        <li><a href="#it-s10">10. Importare da Qianji</a></li>
+        <li><a href="#it-s10">10. Importare da altre app ed esportare gratis in Excel/CSV</a></li>
         <li><a href="#it-s11">11. L'app occupa troppo spazio</a></li>
         <li><a href="#it-s12">12. Voglio che i miei dati vengano eliminati</a></li>
         <li><a href="#it-s13">13. I miei report non tornano</a></li>
@@ -868,9 +973,9 @@
     <p>Tutti gli acquisti sono gestiti da Apple e <strong>solo Apple può emettere un rimborso: lo sviluppatore non può farlo</strong>. Vai su <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> e accedi con il tuo Account Apple per richiederlo.</p>
     <p>Se chiedi il rimborso perché qualcosa non ha funzionato come previsto, mi farebbe davvero piacere sapere cosa è andato storto.</p>
 
-    <h2 id="it-s10">10. Importare da Qianji</h2>
-    <p>Esporta le tue transazioni da Qianji come foglio di calcolo (xlsx o CSV), poi importalo da <strong>Impostazioni › Importa ed esporta</strong>. <strong>Il file viene elaborato interamente sul tuo dispositivo e non viene caricato da nessuna parte.</strong></p>
-    <p>Questa importazione serve a migrare i dettagli delle transazioni da fonti esterne. Per spostare i dati di Keel tra dispositivi, usa il pacchetto di backup descritto alle domande 2 e 3: quello è completo.</p>
+    <h2 id="it-s10">10. Importare da altre app ed esportare gratis in Excel/CSV</h2>
+    <p>Apri <strong>Impostazioni › Importa ed esporta</strong>. Keel supporta l’import gratuito da <strong>18 app e piattaforme</strong> (YNAB diretto, Monarch, Copilot, Banktivity QIF, Bluecoins, GnuCash, Qianji e altre, oltre al modello universale) e l’export gratuito in Excel (.xlsx) o CSV. <strong>Tutti i file vengono elaborati localmente sul dispositivo.</strong> Consulta la <a href="../migrate/">guida alla migrazione</a>.</p>
+    <p>Per spostare i dati di Keel tra dispositivi, usa il pacchetto di backup completo descritto alle domande 2 e 3.</p>
 
     <h2 id="it-s11">11. L'app occupa troppo spazio</h2>
     <p>Apri <strong>Impostazioni › Spazio occupato</strong> per vedere quanto occupano rispettivamente il database contabile, gli allegati, la cache e lo stato di sincronizzazione e i log di diagnostica. Di solito la parte più consistente sono gli allegati (immagini di ricevute e PDF). I log di diagnostica ruotano automaticamente e possono anche essere cancellati manualmente.</p>
@@ -904,6 +1009,8 @@
 <footer class="site-footer">
   <span>Keel · 司元</span>
   <span class="footer-spacer"></span>
+  <a href="../guides/"><span data-lang="zh">指南</span><span data-lang="en">Guides</span><span data-lang="de">Anleitungen</span><span data-lang="es">Guías</span><span data-lang="fr">Guides</span><span data-lang="pt">Guias</span><span data-lang="it">Guide</span></a>
+  <a href="../migrate/"><span data-lang="zh">迁移</span><span data-lang="en">Migrate</span><span data-lang="de">Migration</span><span data-lang="es">Migrar</span><span data-lang="fr">Migration</span><span data-lang="pt">Migrar</span><span data-lang="it">Migra</span></a>
   <a href="./"><span data-lang="zh">支持</span><span data-lang="en">Support</span><span data-lang="de">Support</span><span data-lang="es">Soporte</span><span data-lang="fr">Assistance</span><span data-lang="pt">Suporte</span><span data-lang="it">Supporto</span></a>
   <a href="../terms/"><span data-lang="zh">服务条款</span><span data-lang="en">Terms of Service</span><span data-lang="de">Nutzungsbedingungen</span><span data-lang="es">Términos del servicio</span><span data-lang="fr">Conditions d’utilisation</span><span data-lang="pt">Termos de Serviço</span><span data-lang="it">Termini di servizio</span></a>
   <a href="../privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span><span data-lang="de">Datenschutzerklärung</span><span data-lang="es">Política de privacidad</span><span data-lang="fr">Politique de confidentialité</span><span data-lang="pt">Política de Privacidade</span><span data-lang="it">Informativa sulla privacy</span></a>

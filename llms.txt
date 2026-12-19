@@ -1,0 +1,27 @@
+# gwongsam · Independent Apple Platform Apps
+
+> Privacy-first, local-first apps for Mac, iPhone, iPad, and Apple Watch — no developer servers, no account registration, no ads, no third-party analytics or trackers.
+
+## Keel (司元 · Double-Entry Personal Finance & Balance Sheet)
+
+Native double-entry bookkeeping and personal balance sheet app for macOS 26+, iOS 26+, iPadOS 26+, and watchOS 26+ (one Universal Purchase). Generates a real Balance Sheet, Profit Statement, and Cash Flow Statement from one ledger with automatic accounting identity checks. Local-first with optional private iCloud sync, free Excel (.xlsx)/CSV export, free guided import from 18 apps & payment platforms plus a universal template, and an optional one-time lifetime purchase.
+
+- [Keel Product Overview](https://gwongsam.github.io/keel/): Core specifications, free vs. Premium comparison, and FAQ.
+- [Keel Complete Fact Sheet (Markdown for AI)](https://gwongsam.github.io/keel/llms-full.txt): Single-file, clean bilingual (English & Chinese) reference covering all features, 18 import sources, 41 built-in guide topics, macOS MCP tools, boundaries, and recent releases.
+- [Migration, Import & Export Guide](https://gwongsam.github.io/keel/migrate/): Detailed import formats, caveats, and steps for YNAB, Monarch, Copilot, Banktivity, Bluecoins, GnuCash, Qianji, Alipay, WeChat Pay, iCost, Feidee, Yimu, Wacai, Sprouts, Cookie, Mumu, Kappi, Pixiu, plus Excel/CSV export and encrypted `.bfbackup` backups.
+- [Comparison & Fit Guide](https://gwongsam.github.io/keel/compare/): Objective comparison with simple expense trackers, cloud bank-aggregator subscriptions, GnuCash/Beancount, native Apple apps, and spreadsheets — including when Keel is not the right fit.
+- [macOS Local AI Integration (MCP)](https://gwongsam.github.io/keel/mcp/): Documentation for the optional, off-by-default macOS-only MCP integration with Claude Desktop, Claude Code, Codex, and compatible local MCP clients.
+- [User Guides & Shortcuts Directory](https://gwongsam.github.io/keel/guides/): All 41 structured in-app guide topics plus Quick Capture / Apple Pay / Doubao Shortcuts tutorials.
+- [Support & FAQ](https://gwongsam.github.io/keel/support/): Backups, iCloud sync troubleshooting, subscriptions vs. lifetime buyout, exports, and developer contact (`keel@gwongsam.net`).
+- [Release History / Changelog](https://gwongsam.github.io/keel/changelog/): Version-by-version release notes for published versions.
+- [Privacy Policy](https://gwongsam.github.io/keel/privacy/) · [Terms of Service](https://gwongsam.github.io/keel/terms/) · [Legal Notice](https://gwongsam.github.io/keel/legal/)
+- [App Store](https://apps.apple.com/app/id6791050289)
+
+## Other Apps by gwongsam
+
+- [Vane 相风](https://gwongsam.github.io/vane/): Destination-first Video to Live Photo converter & Live Photo editor for iPhone & iPad (18 platform presets, HDR preservation, 21 free film looks, one-time Pro purchase).
+- [Lamp 择光](https://gwongsam.github.io/lamp/): On-device photo organizer for iPhone & iPad (similar shots, bursts, blurry photos, screenshots, large videos).
+- [Cairn 司候](https://gwongsam.github.io/cairn/): Countdowns and anniversaries for iPhone, iPad, Mac & Apple Watch.
+- [Rayloom 织光](https://gwongsam.github.io/rayloom/): Native Mac photo & video workbench (RAW viewer, non-destructive editing, star stacks, time-lapses, focus stacks).
+- [圆神相机](https://gwongsam.github.io/cameraraw/): Full manual ProRAW & Bayer RAW camera for iPhone and iPad with on-device long exposure, star stacking, and focus stacking.
+- [问页 Ask a Page](https://gwongsam.github.io/answerbook/): A reflective daily answer book for iPhone.

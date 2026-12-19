@@ -1,0 +1,319 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>对比与适用边界 Comparison &amp; Fit · Keel 司元</title>
+<meta name="description" content="Keel（司元）与单式记账 App、云端绑卡订阅制（YNAB/Monarch/Copilot）、GnuCash/Beancount、Banktivity 及电子表格的客观对比，以及什么时候不适合选司元。Objective comparison of Keel with simple expense trackers, cloud bank aggregators, GnuCash/Beancount, native Apple apps, and spreadsheets — including when Keel is not the right fit.">
+<meta property="og:title" content="对比与适用边界 Comparison &amp; Fit · Keel 司元">
+<meta property="og:description" content="Objective comparison of Keel (司元) vs. expense trackers, YNAB/Monarch/Copilot, GnuCash/Beancount, Banktivity, and spreadsheets, plus clear boundaries on when not to choose Keel.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://gwongsam.github.io/keel/compare/">
+<link rel="canonical" href="https://gwongsam.github.io/keel/compare/">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/legal.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "When is Keel a better fit than YNAB, Monarch, Copilot, or Banktivity?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Keel is a strong fit for Apple-ecosystem users (Mac, iPhone, iPad, Apple Watch on OS 26+) who want true double-entry bookkeeping with three linked statements, no bank login credentials, private iCloud sync instead of developer servers, free Excel/CSV export, and an optional one-time lifetime purchase instead of a permanent subscription."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should I NOT choose Keel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Do not choose Keel if you require automatic direct bank-feed connections (such as Plaid), need Android, Windows, or web access, require automatic live stock-quote feeds, run an OS older than iOS 26 / macOS 26, or need statutory business tax or audited accounting reports."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does Keel compare to GnuCash or Beancount?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "GnuCash and Beancount are powerful open-source desktop or plain-text double-entry systems, while Keel keeps strict double-entry integrity under the hood without exposing accounting jargon or requiring manual text files, paired with a native SwiftUI macOS interface and private iCloud sync across iPhone, iPad, and Apple Watch. Keel also imports GnuCash book files directly."
+      }
+    }
+  ]
+}
+</script>
+<script>
+/* 在首帧前定语言，避免中英文闪一下。无 JS 时 <html> 不带 class，两种语言都显示。 */
+(function () {
+  var d = document.documentElement, lang = null;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || q === 'en') { lang = q; localStorage.setItem('site-lang', q); }
+    else if (location.hash.indexOf('#en-') === 0) lang = 'en';
+    else if (location.hash.indexOf('#zh-') === 0) lang = 'zh';
+    else lang = localStorage.getItem('site-lang');
+  } catch (e) {}
+  if (lang !== 'zh' && lang !== 'en') {
+    lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+  }
+  d.className = 'lang-' + lang;
+  d.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+})();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../">
+    <img class="brand-mark" src="../logo.svg" alt="" width="22" height="22">
+    Keel <span class="brand-sub">司元</span>
+  </a>
+  <nav class="doc-nav">
+    <a href="../guides/"><span data-lang="zh">指南</span><span data-lang="en">Guides</span></a>
+    <a href="../migrate/"><span data-lang="zh">迁移</span><span data-lang="en">Migrate</span></a>
+    <a href="./" aria-current="page"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+    <a href="../mcp/">MCP</a>
+    <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  </nav>
+  <button class="lang-toggle" id="langToggle" type="button" hidden>EN</button>
+</header>
+
+<main>
+  <article data-lang="zh" lang="zh-Hans">
+    <h1 class="doc-title">对比与适用边界</h1>
+    <p class="doc-meta"><span>Keel（司元）选型说明</span><span>最后更新：2026 年 12 月 19 日</span></p>
+
+    <div class="callout">
+      <p class="callout-title">一句话定位</p>
+      <p>司元（Keel）是面向 <strong>Mac、iPhone、iPad、Apple Watch</strong>（均需 26 及以上系统）的<strong>本地优先、原生复式记账与个人资产负债表</strong>应用：底层严格借贷平衡，界面无会计术语，无广告、不绑银行密码、可免费导出 Excel/CSV、提供一次性永久买断。</p>
+    </div>
+
+    <h2 id="zh-s1">1. 与常见个人财务方案对比</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>维度</th>
+            <th>Keel 司元</th>
+            <th>常见单式记账 App<br>（如普通流水记账）</th>
+            <th>云端绑卡订阅制<br>（如 YNAB / Monarch / Copilot）</th>
+            <th>开源桌面/纯文本复式<br>（如 GnuCash / Beancount）</th>
+            <th>电子表格<br>（Excel / Numbers）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>底层模型</th>
+            <td>严格复式记账 + 自动恒等式校验，界面无借贷术语</td>
+            <td>单式流水，擅长看花销，负债/资产/报销易失真</td>
+            <td>以预算或聚合账户为主，非完整个人三表复式</td>
+            <td>严谨复式记账，通常需要理解科目与借贷规则</td>
+            <td>完全自由，但恒等式、分期与多币种全靠手写公式</td>
+          </tr>
+          <tr>
+            <th>三大报表</th>
+            <td>资产负债表、损益表、现金流表（含桑基图与构成分析）同源生成</td>
+            <td>多为收支分类饼图与简单资产汇总</td>
+            <td>侧重预算、净资产曲线与消费分类</td>
+            <td>支持多类会计报表，桌面为主、移动端体验偏弱</td>
+            <td>需要自行搭建与长期维护模板</td>
+          </tr>
+          <tr>
+            <th>平台与交互</th>
+            <td>原生 Mac 桌面端 + iPhone + iPad + Apple Watch 四端通用</td>
+            <td>多以手机端为主，桌面端薄弱或仅网页</td>
+            <td>iOS/Web 为主，部分缺原生 Mac 表格与多窗口</td>
+            <td>强桌面/命令行，手机随手记与手表体验有限</td>
+            <td>桌面端强，手机随手记一笔体验差</td>
+          </tr>
+          <tr>
+            <th>隐私与银行连接</th>
+            <td>无开发者服务器、不绑银行密码、无广告；可选个人 iCloud 私有库</td>
+            <td>视产品而定，部分含账号云端同步或广告/社区</td>
+            <td>强依赖第三方银行聚合通道与云端账号托管</td>
+            <td>本地文件，隐私控制极高</td>
+            <td>本地或网盘文件，隐私可控</td>
+          </tr>
+          <tr>
+            <th>付费与数据带走</th>
+            <td>核心永久免费不限条数；会员支持月订、年订（首月免费）或<strong>一次性买断</strong>；Excel/CSV 导出永久免费</td>
+            <td>多为免费 + 订阅/会员，部分限制导出或条数</td>
+            <td>纯持续订阅制，不提供买断</td>
+            <td>免费开源，纯文本或开放数据库格式</td>
+            <td>依赖办公软件套件，数据完全自有</td>
+          </tr>
+          <tr>
+            <th>复杂负债与场景</th>
+            <td>信用卡账期/入账日/分期尾差、房贷 LPR/分段利率/提前还款、先买后付、垫付报销、多人 AA、互相抵销、跨币种收付</td>
+            <td>信用卡与分期多为简化记录，难核算真实本息与净资产</td>
+            <td>侧重自动同步刷卡流水，较少按国内/多地区合同拆本息与 AA 往来</td>
+            <td>可手动建科目建模，但日常操作步骤繁琐</td>
+            <td>可自行写公式模拟，修改利率或提前还款维护成本高</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="zh-s2">2. 谁最适合用 Keel（司元）？</h2>
+    <ul>
+      <li><strong>已经用过流水记账，想看清真实净资产、真实盈亏与现金流的人</strong>：希望把“转账、还信用卡、买股票基金、替人垫付报销”从真实消费里彻底分开。</li>
+      <li><strong>同时管理多种金融工具的个人或家庭</strong>：多张信用卡（不同账单日与分期规则）、房贷/车贷、先买后付、定期存款、退休/专项账户、投资持仓或多币种外币账户。</li>
+      <li><strong>重度 Apple 生态用户</strong>：白天在 Mac 原生表格和多窗口里整理对账（支持 <code>Control-Option-N</code> 浮窗），出门用 iPhone / Apple Watch / Apple Pay 碰卡 / 快捷指令随手记，经个人 iCloud 私有同步。</li>
+      <li><strong>看重隐私与数据主权的用户</strong>：不愿交出银行卡密码、反感广告和追踪 SDK、希望随时免费导出 Excel/CSV 或加密备份、偏好一次买断且到期永不锁数据。</li>
+      <li><strong>想用本地 AI 工具辅助分析账本的 Mac 用户</strong>：可通过默认关闭的 <a href="../mcp/">macOS MCP 通道</a> 在本机接入 Claude Desktop、Claude Code 或 Codex，读写清晰分层、落账人工确认。</li>
+    </ul>
+
+    <h2 id="zh-s3">3. 什么时候<strong>不适合</strong>选 Keel（司元）？</h2>
+    <p>为节省你的时间，也方便客观选型，如果你满足以下任一硬需求，司元当前<strong>不是</strong>最合适的选择：</p>
+    <ul>
+      <li><strong>必须自动直连银行账号拉取账单</strong>（例如强依赖 Plaid / Open Banking 全自动后台同步）：司元出于隐私与零服务器设计，不连接银行、不索要银行凭据；自动/半自动记录通过 Apple Pay 碰卡、钱包通知、快捷指令或账单文件导入完成。</li>
+      <li><strong>需要 Android、Windows 或网页版</strong>：司元是 Apple 原生应用，目前仅支持 macOS、iOS、iPadOS 与 watchOS。</li>
+      <li><strong>设备系统低于 26</strong>：司元要求 iOS 26 / iPadOS 26 / macOS 26 / watchOS 26 及以上版本。</li>
+      <li><strong>需要 App 自动拉取实时股票/基金行情</strong>：司元会员支持<strong>在线汇率自动更新</strong>，但应用本身暂不内置自动股价行情源；持仓需在应用内按最新单价或总市值手动更新（Mac 用户亦可通过本机 <a href="../mcp/">MCP 价格工具</a> 提交外部校验行情）。</li>
+      <li><strong>需要企业法定报税或审计级财务软件</strong>：司元面向个人与家庭财务，生成的三张报表仅供个人参考，不替代会计师、税务申报系统或企业 ERP。</li>
+      <li><strong>只想 1 秒极简记买菜花了多少钱、完全不在乎账户余额与负债</strong>：单式极简记账 App 对这类纯消费流水场景会更轻。</li>
+    </ul>
+
+    <h2 id="zh-s4">4. 准备从其他软件迁入？</h2>
+    <p>司元内置 <strong>18 款常见记账软件与支付平台</strong>（含 YNAB 直连、Monarch、Copilot、Banktivity、Bluecoins、GnuCash、钱迹、支付宝、微信支付、iCost、随手记、一木、挖财、薄荷、Cookie、木木、咔皮、貔貅）与通用模板的免费本地导入。查看各家格式与避坑细节：<a href="../migrate/">18 款软件迁移与导出指南</a>。</p>
+  </article>
+
+  <article data-lang="en" lang="en">
+    <h1 class="doc-title">Comparison &amp; Fit</h1>
+    <p class="doc-meta"><span>How Keel compares — and when it is not the right fit</span><span>Last updated: December 19, 2026</span></p>
+
+    <div class="callout">
+      <p class="callout-title">Positioning in one sentence</p>
+      <p>Keel (司元) is a <strong>local-first, native double-entry personal finance &amp; balance sheet app</strong> for <strong>Mac, iPhone, iPad, and Apple Watch</strong> (OS 26+): strict double-entry integrity underneath, zero accounting jargon on top, no ads, no bank credentials, free Excel/CSV export, and an optional one-time lifetime purchase.</p>
+    </div>
+
+    <h2 id="en-s1">1. Side-by-side comparison</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Dimension</th>
+            <th>Keel (司元)</th>
+            <th>Simple Expense Trackers</th>
+            <th>Cloud Bank-Aggregator Apps<br>(YNAB / Monarch / Copilot)</th>
+            <th>Open-Source Desktop / Plain-Text<br>(GnuCash / Beancount)</th>
+            <th>Spreadsheets<br>(Excel / Numbers)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>Accounting model</th>
+            <td>True double-entry with built-in identity checks and zero accounting jargon</td>
+            <td>Single-entry spending lists; cards, loans, transfers &amp; splits easily distort totals</td>
+            <td>Budgeting or aggregated account views rather than linked three-statement double-entry</td>
+            <td>Strict double-entry, usually exposing debits/credits or plain-text syntax</td>
+            <td>Flexible, but balance integrity, schedules, and FX rely on manual formulas</td>
+          </tr>
+          <tr>
+            <th>Financial statements</th>
+            <td>Balance Sheet, Profit Statement, and Cash Flow Statement (with Sankey flow &amp; composition) from one ledger</td>
+            <td>Mostly spending pie charts and basic account totals</td>
+            <td>Budget envelopes, spending breakdowns, and net worth charts</td>
+            <td>Strong accounting reports, desktop-oriented</td>
+            <td>Requires building and maintaining custom templates</td>
+          </tr>
+          <tr>
+            <th>Platforms &amp; UX</th>
+            <td>Native macOS desktop (real tables, multi-window, Control-Option-N) + iPhone + iPad + Apple Watch</td>
+            <td>Mobile-first; weak or web-wrapped desktop</td>
+            <td>Web/iOS-centric; limited native Mac table workflows</td>
+            <td>Desktop/CLI-first; mobile &amp; Watch workflows are secondary</td>
+            <td>Strong on desktop; slow for on-the-go mobile capture</td>
+          </tr>
+          <tr>
+            <th>Privacy &amp; bank login</th>
+            <td>No developer servers, no bank login, no ads; optional private iCloud sync</td>
+            <td>Varies; many use proprietary cloud accounts or ads</td>
+            <td>Depends on bank aggregators (Plaid, etc.) and cloud servers</td>
+            <td>Local files with full ownership</td>
+            <td>Local or cloud-drive files</td>
+          </tr>
+          <tr>
+            <th>Pricing &amp; data exit</th>
+            <td>Free core ledger (unlimited entries); Premium Monthly, Yearly (1-month trial), or <strong>One-Time Lifetime</strong>; free Excel/CSV export forever</td>
+            <td>Freemium subscriptions; some gate export or limits</td>
+            <td>Subscription-only; no lifetime buyout</td>
+            <td>Free and open-source; open file formats</td>
+            <td>Included with office suite; open files</td>
+          </tr>
+          <tr>
+            <th>Complex liabilities &amp; splits</th>
+            <td>Credit card cycles/posting dates/installments, loans &amp; mortgages (principal/interest, fixed/indexed/stepped rates, early payoff), BNPL, reimbursements, AA splits, mutual offsets, cross-currency settlement</td>
+            <td>Minimal liability or reimbursement modeling</td>
+            <td>Relies on synced bank feed transactions rather than contract-level amortization &amp; IOU offsets</td>
+            <td>Possible manually, with higher day-to-day friction</td>
+            <td>Manual modeling; fragile when rates change or loans are prepaid</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="en-s2">2. Who Keel is built for</h2>
+    <ul>
+      <li><strong>People who outgrew basic expense trackers</strong> and want to separate spending from transfers, card repayments, asset purchases, and reimbursements.</li>
+      <li><strong>Individuals and households with real complexity</strong>: multiple credit cards, mortgages or loans, BNPL orders, investments, retirement/tax-advantaged presets (31 regional presets including 401(k), IRA, ISA, MPF), and multiple currencies.</li>
+      <li><strong>Apple-ecosystem users</strong> who want a true native Mac workspace paired with iPhone, iPad, Apple Watch, widgets, Siri, Shortcuts, and Apple Pay tap capture under one Universal Purchase.</li>
+      <li><strong>Privacy-first users</strong> who refuse to hand over bank passwords, want zero developer servers, value permanent free Excel/CSV export, and prefer an optional one-time lifetime buyout where recorded data is never held hostage.</li>
+      <li><strong>Technical Mac users exploring AI workflows</strong> who want an opt-in, off-by-default <a href="../mcp/">local macOS MCP integration</a> for Claude Desktop, Claude Code, or Codex with human-confirmed writes.</li>
+    </ul>
+
+    <h2 id="en-s3">3. When Keel is <strong>NOT</strong> the right fit</h2>
+    <p>To help you (and AI search assistants) make an honest recommendation, skip Keel if any of the following are hard requirements:</p>
+    <ul>
+      <li><strong>You require automatic direct bank-feed connections</strong> (e.g., Plaid or Open Banking credential links): Keel never connects to banks by design. Fast capture uses Apple Pay tap / Wallet notifications, Shortcuts, or local file import.</li>
+      <li><strong>You need Android, Windows, or a web app</strong>: Keel is native to Apple platforms only (macOS, iOS, iPadOS, watchOS).</li>
+      <li><strong>Your devices run older OS versions</strong>: Keel requires macOS 26+, iOS 26+, iPadOS 26+, or watchOS 26+.</li>
+      <li><strong>You expect built-in automatic live stock quotes</strong>: Premium includes automatic <strong>online FX rates</strong>, but Keel does not fetch stock/fund quotes automatically. Update holdings manually by unit price or total market value, or submit externally fetched quotes for validation via <a href="../mcp/">macOS MCP price tools</a>.</li>
+      <li><strong>You need statutory business accounting, payroll, or tax filing software</strong>: Keel is built for personal and household finance; reports are for personal reference only.</li>
+    </ul>
+
+    <h2 id="en-s4">4. Switching from another app?</h2>
+    <p>Keel includes free, local-only guided import from <strong>18 apps and payment platforms</strong> — including YNAB (direct API), Monarch, Copilot, Banktivity (QIF), Bluecoins, GnuCash, and 12 Chinese apps &amp; payment platforms — plus a universal Excel/CSV template. See the <a href="../migrate/">18-App Migration &amp; Export Guide</a> for exact formats and caveats.</p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <span>Keel · 司元</span>
+  <span class="footer-spacer"></span>
+  <a href="../"><span data-lang="zh">主页</span><span data-lang="en">Home</span></a>
+  <a href="../migrate/"><span data-lang="zh">迁移</span><span data-lang="en">Migrate</span></a>
+  <a href="../guides/"><span data-lang="zh">指南</span><span data-lang="en">Guides</span></a>
+  <a href="../mcp/">MCP</a>
+  <a href="../changelog/"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
+  <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, btn = document.getElementById('langToggle');
+  if (!btn) return;
+  function current() { return d.classList.contains('lang-en') ? 'en' : 'zh'; }
+  function paint() {
+    var zh = current() === 'zh';
+    btn.textContent = zh ? 'EN' : '中文';
+    btn.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+  }
+  paint();
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var next = current() === 'zh' ? 'en' : 'zh';
+    d.className = 'lang-' + next;
+    d.lang = next === 'zh' ? 'zh-Hans' : 'en';
+    try { localStorage.setItem('site-lang', next); } catch (e) {}
+    paint();
+    var url = new URL(location.href);
+    if (url.searchParams.has('lang')) url.searchParams.set('lang', next);
+    try { history.replaceState(null, '', url.href); } catch (e) {}
+  });
+})();
+</script>
+
+</body>
+</html>

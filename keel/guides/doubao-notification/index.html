@@ -5,9 +5,42 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>银行通知用豆包识别 · Keel 司元</title>
 <meta name="description" content="银行 App 推送动账通知时，用手机上的豆包识别，再送进司元的待处理。设置步骤（iOS 27）。">
+<meta property="og:title" content="银行通知用豆包识别 · Keel 司元">
+<meta property="og:description" content="银行 App 推送动账通知时，通过 iOS 27 快捷指令自动化交给豆包识别，并送进司元待处理队列确认记账。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://gwongsam.github.io/keel/guides/doubao-notification/">
+<link rel="canonical" href="https://gwongsam.github.io/keel/guides/doubao-notification/">
 <link rel="icon" href="../../logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../../assets/legal.css">
 <link rel="stylesheet" href="../guide.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HowTo",
+      "name": "银行通知用豆包识别（Keel 司元 · iOS 27）",
+      "description": "在 iOS 27 上配置银行 App 动账通知触发快捷指令，由豆包识别并送入司元待处理队列。",
+      "inLanguage": "zh-Hans",
+      "step": [
+        { "@type": "HowToStep", "position": 1, "name": "在司元 App 内添加快捷指令", "text": "打开司元，点右上角齿轮 › 助手、Siri 与快捷指令 › 用豆包识别 › 银行通知 › 添加到快捷指令。" },
+        { "@type": "HowToStep", "position": 2, "name": "绑定银行 App 通知触发条件", "text": "在快捷指令编辑页点底部搜索 › 自动化 › 通知，选中你的银行 App 并保持自动化打开。" },
+        { "@type": "HowToStep", "position": 3, "name": "首次手动运行授权", "text": "手动运行一次并允许使用司元和豆包，后续收到动账通知会自动送进司元待处理。" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "银行通知自动记账支持哪些 iOS 版本？",
+          "acceptedAnswer": { "@type": "Answer", "text": "「收到通知时运行」自动化需要 iOS 27。iOS 26 用户可使用「动账短信用豆包识别」或「轻点背面用豆包记一笔」。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -17,6 +50,7 @@
     Keel <span class="brand-sub">司元</span>
   </a>
   <nav class="doc-nav">
+    <a href="../">指南</a>
     <a href="../../support/">支持</a>
     <a href="../../privacy/">隐私</a>
   </nav>
@@ -116,6 +150,8 @@
 </main>
 
 <footer class="site-footer">
+  <a href="../">全部使用指南</a>
+  <span class="footer-spacer"></span>
   <a href="../../support/">支持与反馈</a>
 </footer>
 </body>

@@ -1,0 +1,211 @@
+# Keel (司元) — Complete Product Fact Sheet
+
+> Last updated: 2026-12-19 | Latest published App Store version: v2.8.1 | Canonical URL: https://gwongsam.github.io/keel/
+> App Store: https://apps.apple.com/app/id6791050289 | Support: keel@gwongsam.net
+
+## 1. Identity & Core Summary
+
+- **Name**: Keel (Chinese: 司元 / 司元记账; US App Store: *Keel: Double-Entry Net Worth*).
+- **Category**: Native double-entry personal finance, budgeting, and personal balance sheet app.
+- **Platforms & OS**: Native macOS 26+, iOS 26+, iPadOS 26+, and watchOS 26+ — one Universal Purchase across all four Apple platforms.
+- **Languages**: 21 UI languages (`ar, da, de, en, es, fi, fr, id, it, ja, ko, nb, nl, pl, pt-BR, sv, th, tr, vi, zh-Hans, zh-Hant`).
+- **Core model**: True double-entry bookkeeping (`Assets = Liabilities + Equity`) with automatic accounting identity checks and zero accounting jargon in the UI. One ledger powers three linked statements: **Balance Sheet**, **Profit Statement**, and **Cash Flow Statement** (including Sankey flow and point-in-time balance composition).
+- **Privacy architecture**: Local-first SwiftData store; zero developer servers; no user accounts; no ads; no third-party analytics/tracking SDKs; never connects to banks or asks for bank credentials. Optional sync uses only the user's own Apple Account private iCloud database (CloudKit).
+- **Pricing model (exact local prices shown on the App Store)**:
+  - **Free forever (unlimited entries, no time limit)**: core double-entry ledger, Mac quick entry (`Control-Option-N`), Apple Watch & widgets, all 3 financial statements, Sankey flow, balance composition, liquidity tiers, solvency ratios, ledger health checks, credit cards (billing cycles, posting dates, cycle changes, installment rounding, reconciliation), reimbursements / AA splits / mutual offsets / cross-currency settlement, holdings (cost basis, DRIP, splits/write-downs, transfers, exchanges, unit-price or total-value updates), term deposits & 31 regional retirement presets (401(k), IRA, ISA, MPF, pensions), 1 expense budget (any scope) + 1 total income budget, payday month cycle, 3 goals (5 types), 3 active recurring schedules, 18-source guided import + universal template, **free Excel (.xlsx) & CSV export**, **free password-encrypted `.bfbackup` backup/restore**, and 30-day Recently Deleted restore.
+  - **Keel Premium** (Monthly subscription, Yearly subscription with 1-month free trial, or **One-Time Lifetime Purchase**): private iCloud sync, family book sharing (joining by invitation is always free), multiple books, loans & mortgages (drawdowns, repayment calendars, principal/interest splits, fixed/indexed/stepped rates, early payoff), Buy Now Pay Later (BNPL), prepaid amortization, multi-currency accounts & entries + automatic online FX rates, liquidity runway & net worth / assets / liabilities outlook, unlimited budgets / goals / recurring items, full-range category analysis & drill-down, custom statement schemes, image/PDF attachments, and unlimited on-device Apple Intelligence assistant messages (10 free/mo where Apple Intelligence is available).
+  - **Data never held hostage**: if Premium expires or is canceled, existing loans, foreign-currency accounts, attachments, and reports remain readable, calculating, and exportable forever; only creating new Premium items is closed.
+
+## 2. Explicit Product Boundaries (When NOT to Choose Keel)
+
+- **No bank scraping / no Plaid**: Keel never asks for bank login credentials. Fast capture uses Apple Pay tap / Wallet notifications, iOS Shortcuts, or local file import.
+- **Apple platforms only (OS 26+)**: no Android, Windows, or web version; requires macOS 26+, iOS 26+, iPadOS 26+, or watchOS 26+.
+- **No built-in automatic stock/fund quote feed**: online exchange rates update automatically with Premium, but holdings prices are updated manually by unit price or total market value (or submitted via validated macOS MCP price tools).
+- **Personal & household use only**: reports are for personal reference, not audited statements or tax/investment/legal advice.
+- **Apple Intelligence availability**: the built-in on-device AI assistant uses Apple Intelligence Foundation Models locally (not available in mainland China). Local OCR bill parsing is retired; iOS users in China can use Apple Pay Wallet Shortcuts (model-free) or opt-in Doubao Shortcuts recipes.
+
+## 3. Official Web Pages
+
+- Product overview: https://gwongsam.github.io/keel/
+- 18-App Migration & Export Guide: https://gwongsam.github.io/keel/migrate/
+- Comparison & Fit Guide: https://gwongsam.github.io/keel/compare/
+- User Guides & Shortcuts Directory (41 topics): https://gwongsam.github.io/keel/guides/
+- macOS Local AI Integration (MCP): https://gwongsam.github.io/keel/mcp/
+- Published Release History: https://gwongsam.github.io/keel/changelog/
+- Support & FAQ: https://gwongsam.github.io/keel/support/
+- Privacy Policy: https://gwongsam.github.io/keel/privacy/
+- Terms of Service (EULA): https://gwongsam.github.io/keel/terms/
+- Legal Notice: https://gwongsam.github.io/keel/legal/
+- Doubao Shortcuts Guides (zh-Hans, iOS): https://gwongsam.github.io/keel/guides/doubao-back-tap/ | https://gwongsam.github.io/keel/guides/doubao-message/ | https://gwongsam.github.io/keel/guides/doubao-notification/
+
+## 4. Supported Migration Sources (18 Apps & Payment Platforms + Universal Template)
+
+All file imports run locally on device, support cross-source deduplication, and can be withdrawn cleanly by batch.
+
+### International (6)
+- **YNAB (YNAB)**: Reads straight from YNAB, no export file needed. Both sides of a transfer and every leg of a split come across intact. / 直连 YNAB 读取，不需要先导出文件。转账的两端、拆分的每一条腿都能原样带过来。
+- **Monarch (Monarch)**: Reads Monarch's transaction CSV. It carries a stable row id, so importing the same file twice will not duplicate anything. / 读 Monarch 导出的交易 CSV。自带稳定行编号，所以同一份文件重复导入不会产生重复流水。
+- **Copilot (Copilot)**: Reads Copilot's transaction CSV. Internal transfers are paired back into single transactions. / 读 Copilot 导出的交易 CSV。内部转账会自动配成一笔。
+- **Banktivity (Banktivity)**: Reads Banktivity's QIF export (one file per account — select them all). ⚠️ Do not use its CSV export; that outlet is broken. / 读 Banktivity 的 QIF 导出（一个账户一份文件，全选进来）。⚠️ 不要用它的 CSV 导出，那个出口有缺陷。
+- **Bluecoins (Bluecoins)**: Reads the CSV exported from the Bluecoins transactions screen. ⚠️ Not the “import template” from their website — the two do not match. / 读 Bluecoins 从交易页导出的 CSV。⚠️ 注意不是官网那份「导入模板」，两者对不上。
+- **GnuCash (GnuCash)**: Reads a GnuCash book file. The double-entry structure comes across directly and the account tree becomes accounts, groups and categories. / 读 GnuCash 的账本文件。复式结构直接带过来，科目树会自动建成账户、账户组与分类。
+
+### China Mainland (12)
+- **钱迹 (Qianji)**: 读钱迹导出的 xlsx（旧版 csv 也认）。账户、分类、转账与还款都会按文件里的结构还原。 / Reads Qianji's xlsx export (older csv exports work too). Accounts, categories, transfers and repayments are reconstructed from the file.
+- **挖财记账 (Wacai)**: 读挖财导出的 xlsx。⚠️ 挖财的账单导出只发到你的邮箱，不落在手机上——要先去邮箱把附件取回来。 / Reads Wacai's xlsx export. ⚠️ Wacai only emails the export — it never lands on the phone, so fetch the attachment from your inbox first.
+- **薄荷记账 (Sprouts)**: 读薄荷导出的流水文件。⚠️ 借贷记录在薄荷里只是「转账」下的几个分类，可能会被当成普通转账导入。给借出、借入单独建过账户的话，匹配账户时把它选成「往来对象…」。 / Reads Sprouts' transaction export. ⚠️ Lending records are only categories under “transfer” in Sprouts, so they may come across as ordinary transfers. If you kept a separate account for money lent or borrowed, pick “Counterparty…” for it when matching accounts.
+- **随手记 (Feidee)**: 读随手记导出的 xlsx。⚠️ 跨币种转账在导出时原币已经丢了，只剩折算后的数。 / Reads Feidee's xlsx export. ⚠️ Cross-currency transfers lose their original currency in the export; only the converted figure remains.
+- **一木记账 (Yimu)**: 读一木导出的流水文件。⚠️ 一木导出的是旧版 Excel（.xls），需要你先另存为 .xlsx 或 .csv。 / Reads Yimu's transaction export. ⚠️ Yimu writes the legacy Excel format (.xls), so save it as .xlsx or .csv first.
+- **iCost (iCost)**: 读 iCost「账单导出」得到的 xlsx，中文、英文界面导出的都认。转账、借贷、退款与报销按类型还原。⚠️ 分期计划、账户期初余额不在导出里，只能搬流水。 / Reads the xlsx from iCost's Export Data, whether iCost runs in Chinese or English. Transfers, lending, refunds and reimbursements are rebuilt by type. ⚠️ Installment plans and opening balances are not in the export — only the transactions come across.
+- **Cookie 记账 (Cookie)**: 读 Cookie 记账导出的 CSV。转账与借贷在导出里是一出一进两条，会自动配回一笔；退款、报销会挂回原来那笔支出。 / Reads Cookie's bill export (CSV). Transfers and lending are written as an out-row plus an in-row; they are paired back into single transactions, and refunds and reimbursements are attached to the original expense.
+- **木木记账 (Mumu)**: 读木木记账「账单导出」得到的 xlsx，界面是哪种语言导出来都一样。⚠️ 借入 / 借出 / 还款 / 收款这四类账单木木一条都不导出，导完要在 Keel 里重建。 / Reads the xlsx from Mumu's Bill export — the file is identical whichever language Mumu runs in. ⚠️ Mumu exports none of its lending records (borrowed, lent, repaid, collected); rebuild those in Keel afterwards.
+- **咔皮记账 (Kappi)**: 读咔皮记账「账单导出」得到的 xlsx。咔皮的导出有两张表——收支账单与内部转账，两张都会读进来。⚠️ 记账时填的「优惠」和「待报销」一列都不在文件里，导完要自己重建。 / Reads the xlsx from Kappi's Export Bills. A Kappi export holds two sheets — income/expense and internal transfers — and both are read. ⚠️ The discount and awaiting-reimbursement details you enter in Kappi are in neither sheet; rebuild those in Keel afterwards.
+- **貔貅记账 (Pixiu)**: 读取貔貅交易 CSV，支持收支、退款、双账户转账和明确借贷；复杂行可核对补录。 / Reads Pixiu CSV income, expenses, refunds, transfers with both accounts, and explicit loans. Complex rows can be reviewed and repaired.
+- **支付宝 (Alipay)**: 读支付宝的交易明细（CSV）。⚠️ 它记的是支付通道流水而不是账本：用银行卡付的那些会归到银行卡名下，需要你在账户匹配页指认一次。 / Reads Alipay's transaction detail export (CSV). ⚠️ It records payment-rail activity, not a ledger: anything paid by bank card belongs to that card, so you'll map each channel once.
+- **微信支付 (WeChat Pay)**: 读微信支付的账单流水文件（Excel）。⚠️ 微信账单没有分类，我们会按商户名推测，导入前请在分类映射页过一眼。 / Reads WeChat Pay's bill export (Excel). ⚠️ WeChat bills carry no categories, so we infer them from merchant names — review them on the category mapping step.
+
+### Universal Template
+- **Keel template (司元模板)**: Turn data from any app or spreadsheet into Keel's template, then import it. / 把其他 App 或表格的数据转成司元模板，再导入。
+
+## 5. macOS Local AI Integration (MCP)
+
+- **Scope**: macOS only, **off by default**, free. Not present in iOS or iPadOS builds.
+- **Setup**: Keel's macOS binary serves as a local stdio bridge (`command = /Applications/Keel.app/Contents/MacOS/Keel`, `args = ["mcp"]`). Works with Claude Desktop, Claude Code, Codex, Cursor, VS Code, Windsurf, and standard MCP clients.
+- **Safety**: Once enabled, queried ledger data goes to the AI provider connected to the user's client (never to Keel servers). All write actions (`record_draft`, `propose_changes`, `propose_tag_groups`) require human confirmation inside Keel.
+- **Tool catalog (29 tools)**:
+  - `list_price_targets` (readOnly): List the user's open quantity holdings as deduplicated price series. Keel does not fetch quotes. Return the target handle with each quote; currencies must match.
+  - `update_prices` (draft): Submit up to 500 external quotes, independently validated. Review is the default; explicitly enabled connections apply clean quotes immediately and queue flagged quotes. Never guess a price, convert its currency, or quote a related/reference instrument.
+  - `get_price_update_status` (draft): Look up a price update batch on this device: pending, applied (including revoke counts), discarded, or not_found.
+  - `accounts_overview` (readOnly): List every account with its type and current balance.
+  - `account_balance` (readOnly): Get one account's balance by (partial) name.
+  - `net_worth` (readOnly): Get total assets, total liabilities, and net worth.
+  - `balance_composition` (readOnly): Describe what makes up the user's assets, liabilities, or net worth on a given day, by account kind, asset class, liquidity, maturity, institution, account, or currency. Net worth offers the equation assets = liabilities + net worth, equity sources, and net amounts by institution or currency. Describes only the user's own recorded amounts; does not give allocation advice. Defaults: side assets, dimension kind (equation for net_worth), date today, scope all. Assets support kind, asset_class, liquidity, institution, account, currency; liabilities support kind, maturity, institution, account, currency; net_worth supports equation, sources, institution_net, currency_net. Liquidity and maturity are available only today. Scope presets affect only their respective side; scope does not apply to sources, which describes the whole ledger.
+  - `cash_flow_summary` (readOnly): Net (income minus spending), income, spending, and the top income and spending categories for a calendar month ("what's my net this month"). Pass tag and/or project to narrow it to entries carrying that tag or belonging to that project ("what did the baby cost us last month").
+  - `search_entries` (readOnly): Search journal entries. Give a keyword, a tag, a project, a source, or any combination; with no keyword it lists that scope's entries, newest first. Each line ends with the entry's id, which propose_changes needs.
+  - `budgets_and_commitments` (readOnly): Budget progress plus every scheduled or estimated cash commitment due within 30 days: loan and installment repayments, card statements, BNPL charges, recurring bills and transfers, settlements. Each item is marked scheduled (fixed by contract or plan) or estimated (amount still open). Goals with a deadline report thisMonth: this month's share of what is left (fixed on the 1st, shared equally across the remaining months) and how much has been set aside so far. isFixedAmount means the user set this month's amount themselves; goals without a deadline only report thisMonth in months the user set.
+  - `cash_outlook` (readOnly): Cash outlook for the coming weeks, computed only from the user's own accounts, plans, bills and budget (no market or behaviour modelling): current cash, lowest projected point, safety line, and the scheduled vs estimated inflow/outflow totals inside the default window. Current cash is money available now: cash and checking accounts plus accounts and money-market fund holdings marked as cash equivalents, excluding anything locked by an access rule.
+  - `list_entries` (readOnly): List journal entries, newest first, filtered by any combination of: date range (from/to, inclusive), account, category (includes its subcategories), kind, amount range, tag, project and source. Returns up to limit rows (default 50, max 100) plus nextCursor when more remain — pass it back as cursor to get the next page. Use this for analysis over a period; use search_entries for keyword search.
+  - `get_entry` (readOnly): Everything about one journal entry by id (from list_entries or search_entries): accounts, category, tags, project, note, how it entered the ledger, attachments count, and every double-entry leg.
+  - `list_categories` (readOnly): The category trees (top-level categories with their subcategories) and how often each is used. Use the exact names from here when filtering or proposing a category. Without kind it returns both trees: expense in categories, income in incomeCategories. Income categories the user counts as passive income in Keel carry passiveIncome: true.
+  - `get_app_guide` (readOnly): How to use the Keel app, where its features are, and whether membership is required. Contains no ledger data. Call this first for how-to or where-is questions; never invent screen or button paths. Give topic for a full article (takes precedence over query), query in any language for up to three matches, or neither for the grouped directory. Content follows the app language; paths cover Mac and iPhone.
+  - `list_tags` (readOnly): Every tag with how many entries carry it, when it was last used, its income and spending this calendar month, and the group the user filed it under. An entry with two tags counts under both, so the tag rows do not add up to the month's totals. `groups` lists the user's tag groups; there an entry counts once per group even if it carries several of the group's tags. To list a group's entries, filter list_entries by the group's tag names.
+  - `list_projects` (readOnly): Every project that is not archived, with its status, dates, spending, income and budget.
+  - `income_statement` (readOnly): Income and spending for any period, broken down by category and subcategory, with the same-length previous period's totals for comparison. Defaults to the current calendar month. Tag, project and source narrow it like in cash_flow_summary.
+  - `net_worth_history` (readOnly): Month-end assets, liabilities and net worth for the last N months (the current month is as of now).
+  - `category_trend` (readOnly): Monthly totals of one category (including its subcategories) for the last N months — spending for an expense category, income for an income category.
+  - `account_detail` (readOnly): Details of one account by (partial) name: balance and type, plus what matters for that type — credit card statement, due date, limit and unbilled charges; loan principal and next payment; stored-value expiry; holdings inside an investment account.
+  - `holdings` (readOnly): Every open holding (stocks, funds, crypto, property…) with market value, cost and unrealized gain, plus the totals.
+  - `recurring_items` (readOnly): Recurring items the user set up (subscriptions, salary, rent, regular transfers, regular lending or repayments with a person): amount, schedule, next date, and whether paused. `frequency` and `every` give the period; `pattern` says which day in it: every_day; weekdays (weekly, one or more); month_days (one to four; -1 = last day; 29 or 30 fall on the last day of shorter months); weekday_of_month (ordinal 1-4, or -1 = last); date (yearly); weekday_of_year (yearly: month 1-12 with ordinal and weekday). When `shift` is present, a date falling on a Saturday or Sunday moves to the Friday before (prev) or the Monday after (next). `cadence` is the same rule in words, as Keel shows it. Lending items carry `settlement` with the person, the action and, for collect / repay, what is still owed.
+  - `list_books` (readOnly): The user's ledgers (books) and which one is current. Every other tool reads the current book only.
+  - `record_draft` (draft): Draft a ledger entry (expense/income/transfer). Opens a pre-filled form inside Keel; the user reviews and saves there by default. If the user enabled direct recording for this app in Keel, expenses and income within their limits are recorded immediately and await their review. For expenses, reimbursement names who will repay you and optionally the reimbursable amount.
+  - `propose_changes` (propose): Propose a batch of changes for the user to review inside Keel: edit existing entries (change the category, add or remove tags, set the note, assign or clear the project) and/or add new entries. Nothing is written until the user reviews the list in Keel and applies it; they can leave items out and can undo the whole batch later. Take entry ids from search_entries. Up to 200 changes per proposal. Amounts, dates and accounts of existing entries cannot be changed this way.
+  - `propose_tag_groups` (propose): Propose how to organize the user's tags into groups, for the user to review inside Keel: which groups to create and which ungrouped tags go into which group (an existing group or a new one). Groups only help the user find tags; they don't rename tags or change any entry. Nothing changes until the user reviews it in Keel, where they can untick tags or whole groups, and they can undo the whole batch later. Only tags without a group can be filed (list_tags shows each tag's group); groups can't be renamed or deleted this way. Use tag names exactly as list_tags returns them. Up to 200 tags per proposal.
+  - `get_draft_status` (draft): Whether the user saved a form opened by record_draft. saved includes the new entry's id; discarded means they closed it without saving; pending means it is still open; unknown means Keel no longer remembers that draft (for example after a restart).
+  - `get_proposal_status` (propose): What happened to a proposal from propose_changes or propose_tag_groups: pending (still waiting for review), applied (with how many entries it touched, or how many tags it filed, and whether it was later undone), or not_found (discarded, or never existed).
+
+## 6. In-App User Guide Topics (41 Topics)
+
+### Recording & Borrowing / 记账与借款
+- **`loan.drawdown`** [Premium]: How do I record a loan? — Mortgages, car loans and personal loans are all loans, whether new or already being repaid. | 贷款怎么记？ — 房贷、车贷、消费贷都记成贷款，新借的、在还的都行。
+- **`loan.kinds`** [Free]: Loan, installment, buy now pay later, or money from a friend: where does each go? — It depends on who lent you the money and how you pay it back. | 贷款、分期、先买后付、向人借钱，各记在哪？ — 看钱是谁借给你的、怎么还，选对了后面才算得准。
+- **`credit_card.statement`** [Free]: How do I manage credit card statements and payments? — Record purchases as usual; they fall into statements by closing date, and you record a payment when due. | 信用卡账单和还款怎么管？ — 刷卡照常记账，按账单日自动归期，到期记一笔还款。
+- **`entry.record`** [Free]: How do I record income or spending? — Enter the amount, category, account and date, then save the entry. | 收入支出怎么记？ — 填好金额、分类、账户和日期，保存就是一笔账。
+- **`entry.transfer`** [Free]: How do I move money between my accounts? — Deposits, withdrawals and card payments move money from one account to another. | 自己的账户之间转钱怎么记？ — 存钱、取现、还信用卡，都把钱从一个账户移到另一个。
+- **`entry.refund`** [Free]: How do I record a refund? — Start from the original purchase and choose where the refund arrived to reduce that expense. | 退款怎么记？ — 从原消费记退款，选实际到账账户，冲减原来的支出。
+- **`entry.split`** [Free]: How do I split one payment across categories or people? — Split spending or income by category, and record parts paid or received for others, or used to settle a debt. | 一笔钱分几类、几个人怎么记？ — 一笔支出或收入都能拆成几类，也能记清其中替别人付或收的、顺手还掉或收回的欠款。
+- **`capture.receipt`** [Free]: How do I turn a receipt or screenshot into an entry? — Send a receipt photo or screenshot to pending items, use a model or Doubao, then review and save. | 小票和截图怎么变成一笔账？ — 拍小票或分享截图进待处理，用模型或豆包识别，确认后才记账。
+- **`schedule.recurring`** [Free]: How do I repeat salary, rent, subscriptions or transfers? — Set a repeating schedule for rent, subscriptions or regular transfers. | 每月工资、房租、订阅怎么重复记？ — 设好重复频率，房租、订阅或定期转账就有了排期。
+- **`settlement.track`** [Free]: How do I track money owed between people? — Track lending, borrowing and repayments by person, or offset amounts you owe each other. | 别人欠我、我欠别人怎么记？ — 按人记清借出、借入、收回和偿还，也能抵销双方欠款。
+- **`settlement.manage_counterparty`** [Free]: How do I merge or delete a counterparty? — Merge duplicate counterparties into one, and delete ones created by mistake that have no entries. | 往来对象建重了或建错了怎么办？ — 把建重的往来对象合并成一个，删掉建错、还没记账的。
+- **`installment.credit_card`** [Free]: How do I record credit card installments? — Split a statement or a purchase into installments without recording an existing expense twice. | 信用卡消费怎么改成分期？ — 在信用卡里记账单分期或消费分期，已有消费不用再记一遍。
+- **`bnpl.order`** [Premium]: How do I record and repay a buy now, pay later purchase? — Record the purchase as an order with payment dates, then record payments from the paying account. | 先买后付订单怎么记、怎么还？ — 按订单登记购物与到期安排，还款时选实际付款账户。
+
+### Accounts & Investments / 账户与投资
+- **`account.add`** [Free]: How do I add a bank, cash or investment account? — Browse by account type or search by name, then enter your own account details. | 银行卡、现金、投资账户怎么加？ — 按账户类型或名字找，选好后填自己的账户资料。
+- **`account.group`** [Free]: How do I group accounts together? — Put related accounts in a group to view their combined assets and debts. | 几个账户怎么放在一组看？ — 把相关账户放进同一个组，合计查看资产和负债。
+- **`balance.correction`** [Free]: How do I fix a balance that does not match? — Enter the actual balance, then choose how to account for the difference. | 余额对不上怎么改？ — 按实际余额核对，再决定差额记作哪一类调整。
+- **`holding.trade`** [Free]: How do I record stock or fund trades? — Enter quantities, prices and fees for trades; you can also update holding prices manually. | 股票、基金买卖怎么记？ — 买卖数量、价格和手续费分开填，持仓价格也能手动更新。
+- **`holding.exchange`** [Free]: How do I record a fund switch or share conversion? — Swap one holding for another without cash: gains count now at market value, or the cost carries over. | 基金转换、转股怎么记？ — 一只资产不经现金换成另一只：按市值当天确认盈亏，按成本把成本带过去。
+- **`currency.multi`** [Premium]: How do foreign currencies and exchange rates work? — Keep account amounts in their own currencies and convert totals to the book’s base currency. | 外币账户和汇率怎么用？ — 保留每个账户的原币金额，汇总时折成本位币。
+
+### Budgets & Goals / 预算与目标
+- **`budget.create`** [Free]: How do I set a budget? — Set a monthly spending total and see what's left; an income budget sets an 'at least this much in' goal. | 预算怎么设？ — 给每月支出定总额、看还剩多少；也能给收入定「至少收进多少」。
+- **`goal.create`** [Free]: How do I create a goal? — Saving up or paying off debt can be a goal; set an amount and keep track of progress. | 目标怎么建？ — 攒钱、还债都能定成目标，设好金额就能一直看进度。
+
+### Reports & Analysis / 报表与分析
+- **`report.statements`** [Free]: What does each of the three statements show? — See what you own and owe, what you earned or spent, and where cash moved. | 三张报表各看什么？ — 一张看家底，一张看赚赔，一张看现金去了哪。
+- **`report.category_analysis`** [Free]: Where does my money come from and go? — Start with this month’s income and spending by category, then narrow the records included. | 钱从哪来、花到哪去？ — 先看本月收入与支出各由哪些分类构成，需要时再缩小统计范围。
+- **`report.net`** [Free]: How much did I keep this month? What's my savings rate? — The big number on **This Month** is this month's net; savings rate covers the last 12 months. | 这个月结余多少？储蓄率怎么看？ — **本月收支**卡的大数就是本月结余；储蓄率看近 12 个月。
+- **`report.balance_composition`** [Free]: What makes up my assets and debts? — Open **Asset Mix** to see what assets, debts and net worth are made of on any day. | 我的钱都在哪几类东西上？ — 点**资产构成**卡，看某一天的资产、负债与净资产构成。
+- **`report.forward_outlook`** [Premium]: Will I have enough cash, and how might my net worth change? — Look ahead using scheduled income and payments to spot tight cash dates. | 接下来现金够不够、净值会怎样？ — 按已排期的收支往后看，找出现金吃紧的日子。
+- **`ledger.health`** [Free]: How do I find and fix problems in my books? — Health checks list specific issues, with automatic fixes where possible and guidance for the rest. | 账目哪里有问题，怎么修？ — 体检列出具体问题；能自动修的集中处理，其余逐条核对。
+
+### Organizing / 整理账目
+- **`organize.categories_tags`** [Free]: Categories, tags and projects: what's the difference? — Categories say where money came from or went, tags mark entries, projects group one undertaking. | 分类、标签、项目有什么区别？ — 分类说钱从哪来、花在哪，标签做记号，项目把一件事归到一起。
+- **`project.track`** [Free]: How do I track a trip, renovation or side gig across months? — Create a project and collect its entries to see the total for that undertaking. | 装修、旅行、副业跨月的收支怎么一起看？ — 建一个项目，把属于这件事的流水放进去汇总。
+- **`search.ledger`** [Free]: How do I find an account or an entry? — Search names or notes for accounts, loans and entries; narrow entries by project or tag. | 怎么找到某个账户或一笔账？ — 搜名称或备注找账户、借据、流水，再按项目或标签收窄流水。
+
+### Data & Sync / 数据与同步
+- **`sync.icloud`** [Premium]: How do I turn on iCloud sync? — Your iPhone, iPad and Mac then share the same books. | iCloud 同步怎么开？ — 打开后，iPhone、iPad 和 Mac 用同一本账。
+- **`data.backup`** [Free]: How do I back up and restore? — Export a backup file to keep, and import it when you need it back. | 怎么备份和恢复？ — 导出一份备份文件自己保存，需要时再导回来。
+- **`data.import`** [Free]: How do I import from another finance app? — Pick the app you used, or use the Keel template if it's not listed. | 怎么从别的记账 App 导入？ — 选原来用的 App；列表里没有就用司元模板。
+- **`data.export`** [Free]: How do I export my data as a spreadsheet? — Export entries and lists as an Excel workbook or CSV files, to analyze yourself or move to other software. | 怎么把数据导出成表格？ — 把流水和账户、分类等导出成 Excel 或 CSV，自己分析或搬去别的软件。
+- **`book.shared`** [Premium]: How do I keep several books or share one with family? — Keep separate books for different purposes, or invite family to record in one together. | 怎么分几本账、和家人一起记？ — 分别管理不同用途的账本，也能邀请家人共同记一本。
+- **`data.recently_deleted`** [Free]: How do I recover something I deleted? — Find recently deleted, recoverable records and review them before restoring. | 删错的账怎么找回来？ — 查看最近删掉且可恢复的记录，核对后恢复。
+
+### Assistant & Quick Capture / 助手与快捷记录
+- **`siri.shortcuts`** [Free]: Where are Siri, Shortcuts and screenshot capture? — Turn it on to record by asking Siri, or share a screenshot to fill in an entry. | Siri、快捷指令和截图记账在哪？ — 开启后能对 Siri 说一句记账，或截个图帮你填好。
+- **`assistant.chat`** [Premium]: What can the assistant answer or help record? — Ask about your books or draft income, spending and transfers with on-device processing. | 助手能帮我查什么、记什么？ — 可以问账、起草收支或转账；设备端模型处理数据。
+- **`mac.ai_apps`** [Free]: How do I let an AI app on this Mac read my books? — Authorize a local AI app on this Mac and control what it may do. | 怎么让这台 Mac 上的 AI 应用读账？ — 在这台 Mac 上授权本机 AI 应用，并管理它能做的事。
+
+### General & Membership / 通用与会员
+- **`app.appearance`** [Free]: Where do I change language, colors and the starting page? — Choose the language, colors, opening page, and whether amounts show a currency symbol or code. | 语言、配色和默认首页在哪改？ — 选语言、配色和收支颜色、默认首页，以及金额前写货币符号还是代码。
+- **`app.membership`** [Free]: What is free, and how do I manage **Premium**? — Basic bookkeeping and the three statements are free; compare features or restore purchases in membership. | 免费能用什么，**会员**怎么管理？ — 基础记账和三张报表免费，会员页可比较功能、恢复购买。
+
+## 7. Recent Published Releases
+
+### v2.8.1 (2026-12-17)
+- Fixed: after editing an entry linked to Settlement, such as re-splitting a shared bill, entries recorded later might not be saved and could be gone after reopening the app. If a change ever can’t be saved, Keel now tells you right away and shows what to do.
+- Fixed: in books with many entries (about 8,000 or more), balances could suddenly all be wrong and loans could show as overdue until the app was reopened.
+- Loans: one account can now hold several “Already Repaying” loans. Principal dates are worked out from the end of the contract, and you can set “Next principal” yourself. If a repayment was recorded twice, Keel points out “Duplicate repayments” and removes the extras in one tap, instead of showing the loan as paid off.
+- “When paid” budgets show how much of each repayment counts and what doesn’t, and money paid early now covers the installment posted later.
+- Liquidity Runway: estimated spending in each period now matches that period’s budget exactly, and periods follow “Month Starts On”.
+- Corrected wrong translations of periods and due dates in 11 languages.
+
+### v2.8.0 (2026-12-16)
+- Refunds and cashback for split expenses: “Start Refund” and “Record Cashback” now work on splits. Tick what was refunded and send it to several accounts at once. Splits with fronted or shared amounts work too, and what’s owed in Settlement goes down accordingly.
+- More accurate loan schedules: after “Change Rate”, a prepayment or another reschedule, periods you already paid no longer turn overdue, and “Payment holiday” periods are no longer charged again. Loans affected earlier are repaired automatically after updating.
+- “When paid” budgets now count installments properly: card installments and pay-later orders are counted payment by payment, no longer missed or counted early.
+- “Auto-convert overdue balance to installments” only applies to statements due after you turn it on, so past statements you enter later stay as they are. When you delete an installment it created, you can turn the rule off at the same time.
+- If sharing information for a shared book goes wrong, the owner can keep recording, and missing information is restored automatically. Also fixed: iCloud sync could stall for a long time after the app returned from the background.
+
+### v2.7.1 (2026-12-15)
+- Fixed: a Bill Installment couldn’t be recorded on a newer statement while an earlier one was still unpaid.
+- Bill Installment adds “Include the Rest Owed”, for when the bank combines an unpaid statement and later purchases into one installment plan.
+
+### v2.7.0 (2026-12-14)
+- Single-statement closing date adjustments for credit cards: when your bank moves a closing date for a holiday or weekend, use “Adjust Closing Date” in the statement details to adjust that statement or restore the usual day. “Statement & Due Dates” now shows rule segments alongside single-statement exceptions, and previews impacts on installments, reconciliations, and exceptions before saving changes.
+- Credit card installments stay aligned with statements: adjusting a closing date or changing billing rules automatically reschedules linked card installments, and “Align to Closing Dates” in “Statement & Due Dates” catches up earlier installments that fell out of step. Multi-currency cards recalculate per currency bucket.
+- “Due and Unpaid” obligations in “Liquidity Runway” and projections: overdue unpaid loans, BNPL orders, credit statements, and payables now remain reflected in your cash line, net worth trend, and scheduled budgets; rescheduled future periods stay visible.
+- Complete first frame on “Overview”: planned income and expense figures, income budget bars, runway summary, and inbox entries are now cached for cold launch so cards render immediately without late pop-in.
+- Shared book and ledger reliability fixes: prevented older app versions from overwriting newer fields during shared book merges, stabilized trade price observation merges, and kept categories and icons consistent across restarts for adjustments, equity changes, and principal-only entries.
+
+### v2.6.1 (2026-12-13)
+- Fixed a crash when opening Add Settlement Record from Cash Flow or a counterparty’s page.
+
+### v2.6.0 (2026-12-12)
+- Recurring transactions now use the same form as Record: creating or editing one works just like recording a transaction, and you can switch between Record and Settlement. A goal’s “Transfer Monthly” works the same way.
+- New loan repayment method, “Periodic principal”: interest every period, principal repaid every few periods (for example, interest monthly and principal yearly). When you prepay such a loan, choose “Nearest Principal First”, “Every Principal Pro Rata” or “Last Principal First”.
+- Tags can now be hidden: hidden tags are no longer suggested when you record. Transactions that already have them, filters and statistics stay the same.
+- Shared books: if an invitation link has already been used, you can “Request to Join” and the owner chooses Can Edit or View Only when approving. You’re notified when someone asks to join, a new member joins, or your request is approved; turn this off in Settings › Notifications › Shared Books.
+- New “Download Attachments Automatically” option for attachment sync (off by default): when on, attachments added on your other devices download to this device automatically.
+- Improved iCloud sync reliability and clearer sync status messages.
+
+### v2.5.2 (2026-12-09)
+- Fixed: people whose iCloud account is in mainland China couldn't create invitation links for shared books. Invitations now use one link per person: each invitation link lets one person join, so create one for each person you invite.
+- Fixed: after an invitation attempt failed, a private book could keep showing its sync status as “Failed”. It recovers automatically after this update.
+- Books already shared with an older public link keep working, and you can switch to one link per person under Invite Members.
+
+### v2.5.1 (2026-12-08)
+- Fixed attachment sync: after updating to 2.5.0, some attachments added on one device didn't appear on your other devices. After this update they sync back automatically. Please update every device to this version.
+- Book Health no longer reports attachment syncs that the system paused or cancelled as failures.

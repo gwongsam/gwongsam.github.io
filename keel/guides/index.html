@@ -1,0 +1,1021 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>使用指南与快捷指令 User Guides &amp; Shortcuts · Keel 司元</title>
+<meta name="description" content="Keel（司元）全部 41 篇官方操作指南：复式记账、三张报表、信用卡账期与入账日、房贷贷款、先买后付、垫付报销 AA、持仓买卖与转换、多币种、预算目标、Apple Pay 碰卡与豆包快捷指令教程。All 41 structured in-app Keel guides plus Apple Pay &amp; Shortcuts recipes.">
+<meta property="og:title" content="User Guides &amp; Shortcuts (41 Topics) · Keel 司元">
+<meta property="og:description" content="Complete in-app guide directory for Keel: loans, credit cards, splits, refunds, holdings, 3 financial statements, budgets, iCloud sync, and Shortcuts.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://gwongsam.github.io/keel/guides/">
+<link rel="canonical" href="https://gwongsam.github.io/keel/guides/">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/legal.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does each of the three statements show?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "See what you own and owe, what you earned or spent, and where cash moved. 1. Read Balance Sheet for assets, debts and net worth. 2. Read Profit Statement for income, expenses and gains or losses over a period. 3. Read Cash Flow for where cash came from and went. Borrowing adds cash and debt, not profit. Buying an asset uses cash without making all of it an expense."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I manage credit card statements and payments?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Record purchases as usual; they fall into statements by closing date, and you record a payment when due. 1. Record purchases with this card as usual; when a statement is due, tap Repay in Credit Cards. 2. Dates changed? Use the card's Statement & Due Dates; installments that didn't follow show up there. 3. Bank closed one statement on another day? Open it and use Adjust Closing Date. 4. Different statement than at your bank? Touch and hold it (right-click on Mac) and choose Change Posting Date…. Paying the card moves money from your bank account; it isn't new spending."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I record a loan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mortgages, car loans and personal loans are all loans, whether new or already being repaid. 1. Choose New Loan or Already Repaying. 2. New loan: enter the principal, annual rate, term, and the account the money went to. 3. Already repaying: just enter what you owe now, payments left, and the next due date. 4. No loan account yet? Create one in the form, set First-period interest as your contract says, then save. A loan you're already repaying doesn't record the payout again; it starts from what you owe today."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I split one payment across categories or people?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Split spending or income by category, and record parts paid or received for others, or used to settle a debt. 1. Select Split… in the entry form’s account area. 2. Choose a category or person for each part and enter its amount. 3. Check the parts against the amount that actually moved in or out, then save. Your own share is spending or income. Money paid or received for someone else, or used to settle a debt, is an IOU, not spending or income."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I record a refund?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start from the original purchase and choose where the refund arrived to reduce that expense. 1. Open the original purchase in Journal. 2. Select Start Refund. 3. Enter the refund amount, date and receiving account, then save. 4. Edit the original purchase amount, keeping it at least equal to total refunds. Refund records stay. The receiving account can use another currency; just enter the amount received. A refund to a bank account does not pay off the card. For a split purchase, choose which items were refunded and how much went back to each account; its amount can’t be edited after a refund."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I record stock or fund trades?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enter quantities, prices and fees for trades; you can also update holding prices manually. 1. Open the holding in its investment account. 2. Choose buy or sell, then enter quantity, price, fees and the cash account. 3. To update its value, enter a newer unit price, or the total market value to derive the price. 4. When recording a dividend, turn on Reinvest Dividends to add it to the holding as shares and cost. Trading and manual price updates are free. Purchase fees can enter cost or be expensed separately; do not count them twice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I import from another finance app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pick the app you used, or use the Keel template if it's not listed. 1. Tap Import Data and pick your old app or source. 2. Choose the file and check the category and account mappings. 3. Confirm any uncertain currencies, then import. 4. Withdraw a batch in Batches to reimport it; older imports are excluded. Import brings in records from elsewhere; to restore your own backup, use Import Keel Backup."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I export my data as a spreadsheet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Export entries and lists as an Excel workbook or CSV files, to analyze yourself or move to other software. 1. Tap Export as Spreadsheet. 2. Choose the book, dates and format. 3. Tap Export, then save or send the file. A spreadsheet can't restore Keel. To move devices or keep a full copy, use Export Keel Backup."
+      }
+    }
+  ]
+}
+</script>
+<script>
+/* 在首帧前定语言，避免中英文闪一下。无 JS 时 <html> 不带 class，两种语言都显示。 */
+(function () {
+  var d = document.documentElement, lang = null;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || q === 'en') { lang = q; localStorage.setItem('site-lang', q); }
+    else if (location.hash.indexOf('#en-') === 0) lang = 'en';
+    else if (location.hash.indexOf('#zh-') === 0) lang = 'zh';
+    else lang = localStorage.getItem('site-lang');
+  } catch (e) {}
+  if (lang !== 'zh' && lang !== 'en') {
+    lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+  }
+  d.className = 'lang-' + lang;
+  d.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+})();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../">
+    <img class="brand-mark" src="../logo.svg" alt="" width="22" height="22">
+    Keel <span class="brand-sub">司元</span>
+  </a>
+  <nav class="doc-nav">
+    <a href="./" aria-current="page"><span data-lang="zh">指南</span><span data-lang="en">Guides</span></a>
+    <a href="../migrate/"><span data-lang="zh">迁移</span><span data-lang="en">Migrate</span></a>
+    <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+    <a href="../mcp/">MCP</a>
+    <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  </nav>
+  <button class="lang-toggle" id="langToggle" type="button" hidden>EN</button>
+</header>
+
+<main>
+  <article data-lang="zh" lang="zh-Hans">
+    <h1 class="doc-title">使用指南与快捷指令</h1>
+    <p class="doc-meta"><span>同步自 Keel（司元）应用内 41 篇官方操作指南与快捷记录配方</span><span>最后更新：2026-12-19</span></p>
+
+    <div class="callout">
+      <p class="callout-title">快捷自动记账（全部免费、均须确认后落账）</p>
+      <p>在司元内打开<strong>设置 › 助手、Siri 与快捷指令</strong>可直接安装官方快捷指令配方，无需额外下载文件：</p>
+      <ul>
+        <li><strong>Apple Pay 碰卡 / 钱包通知</strong>：钱包直接传递结构化金额与商户字段，不依赖 AI 模型，无 Apple Intelligence 的机型也可免费使用。</li>
+        <li><strong>豆包识别图文教程（仅 iOS）</strong>：<a href="doubao-back-tap/">轻点背面用豆包记一笔</a> · <a href="doubao-message/">动账短信用豆包识别</a> · <a href="doubao-notification/">银行通知用豆包识别（iOS 27）</a>。</li>
+        <li><strong>本机模型识别</strong>：在支持并开启 Apple Intelligence 的设备上可用（中国大陆暂不支持）。</li>
+      </ul>
+    </div>
+
+<nav class="toc" aria-label="应用内使用指南目录（41 篇）">
+  <h2>应用内使用指南目录（41 篇）</h2>
+  <ol>
+    <li><a href="#zh-g-bookkeeping">记账与借款（13）</a></li>
+    <li><a href="#zh-g-accounts">账户与投资（6）</a></li>
+    <li><a href="#zh-g-budgets_goals">预算与目标（2）</a></li>
+    <li><a href="#zh-g-reports">报表与分析（6）</a></li>
+    <li><a href="#zh-g-organizing">整理账目（3）</a></li>
+    <li><a href="#zh-g-data_sync">数据与同步（6）</a></li>
+    <li><a href="#zh-g-assistant">助手与快捷记录（3）</a></li>
+    <li><a href="#zh-g-app">通用与会员（2）</a></li>
+  </ol>
+</nav>
+
+<h2 id="zh-g-bookkeeping">记账与借款</h2>
+<h3 id="zh-loan-drawdown">贷款怎么记？ <small>（会员）</small></h3>
+<p>房贷、车贷、消费贷都记成贷款，新借的、在还的都行。</p>
+<p class="doc-meta"><span>iOS: 资产负债表 › 更多操作 › 添加贷款 · Mac: 资产负债表 › 更多操作 › 添加贷款</span></p>
+<ol>
+  <li>选<strong>新借的一笔</strong>或<strong>已经在还的</strong>。</li>
+  <li>新借的：填本金、年利率、期数和钱到了哪个账户。</li>
+  <li>在还的：只填现在还欠多少、还剩几期、下次还款日。</li>
+  <li>没有贷款账户就在表单里新建；<strong>首期利息</strong>按合同选，看底部试算对得上再保存。</li>
+</ol>
+<p class="aside">在还的贷款不会再记一笔到账，从今天还欠的数开始算。</p>
+<h3 id="zh-loan-kinds">贷款、分期、先买后付、向人借钱，各记在哪？</h3>
+<p>看钱是谁借给你的、怎么还，选对了后面才算得准。</p>
+<p class="doc-meta"><span>iOS: 资产负债表 · Mac: 资产负债表</span></p>
+<ol>
+  <li>银行或机构放款、按期还本付息：记成贷款。</li>
+  <li>刷信用卡后分期：在那张信用卡里办分期。</li>
+  <li>购物时先用后付：记成先买后付账户，有月账单的按账单还，没有的按订单还。</li>
+  <li>向亲友借钱或借给别人：记在<strong>往来</strong>里。</li>
+</ol>
+<p class="aside">新建贷款和先买后付要<strong>会员</strong>；信用卡分期和<strong>往来</strong>免费。</p>
+<h3 id="zh-credit_card-statement">信用卡账单和还款怎么管？</h3>
+<p>刷卡照常记账，按账单日自动归期，到期记一笔还款。</p>
+<p class="doc-meta"><span>iOS: 资产负债表 › 信用卡 · Mac: 信用卡</span></p>
+<ol>
+  <li>刷卡照常记一笔、付款账户选这张卡；到期在<strong>信用卡</strong>里点<strong>还款</strong>。</li>
+  <li>出账日改了，到卡的<strong>账单日与还款日</strong>里改；分期没跟上的，那页会提示对齐。</li>
+  <li>银行某一期出账的日子不一样，打开那期账单点<strong>调整出账日</strong>。</li>
+  <li>账单里和银行不在同一期的那笔，长按（Mac 右键）选<strong>改入账日…</strong>。</li>
+</ol>
+<p class="aside">还信用卡是把钱从储蓄卡转过去，不是又花了一笔。</p>
+<h3 id="zh-entry-record">收入支出怎么记？</h3>
+<p>填好金额、分类、账户和日期，保存就是一笔账。</p>
+<p class="doc-meta"><span>iOS: 总览 › 添加流水 · Mac: 总览 › 添加流水</span></p>
+<ol>
+  <li>选<strong>收入</strong>或<strong>支出</strong>。</li>
+  <li>填金额，再选分类、账户和日期。</li>
+  <li>核对后点<strong>保存</strong>。</li>
+  <li>同样的账再记一次：打开原来那笔，点「⋯ › <strong>再记一笔</strong>」。</li>
+</ol>
+
+<h3 id="zh-entry-transfer">自己的账户之间转钱怎么记？</h3>
+<p>存钱、取现、还信用卡，都把钱从一个账户移到另一个。</p>
+<p class="doc-meta"><span>iOS: 总览 › 添加流水 · Mac: 总览 › 添加流水</span></p>
+<ol>
+  <li>在记账表中选择<strong>转账</strong>。</li>
+  <li>选转出和转入账户，填金额与日期。</li>
+  <li>核对实际扣款、到账金额后保存。</li>
+</ol>
+<p class="aside">本金在自己的账户之间移动不算支出；手续费另算支出。</p>
+<h3 id="zh-entry-refund">退款怎么记？</h3>
+<p>从原消费记退款，选实际到账账户，冲减原来的支出。</p>
+<p class="doc-meta"><span>iOS: 流水 · Mac: 流水</span></p>
+<ol>
+  <li>在<strong>流水</strong>里打开原消费。</li>
+  <li>点<strong>发起退款</strong>。</li>
+  <li>填退款金额、日期和到账账户，核对后保存。</li>
+  <li>修改原消费可更正金额，不能低于累计退款；退款记录保留。</li>
+</ol>
+<p class="aside">到账账户可以是别的币种，填上实际到账金额即可；退到银行卡，不会替你还掉原信用卡欠款。拆分过的消费可以勾选退了哪几项、分别退到哪几个账户；退过之后原消费的金额不能再改。</p>
+<h3 id="zh-entry-split">一笔钱分几类、几个人怎么记？</h3>
+<p>一笔支出或收入都能拆成几类，也能记清其中替别人付或收的、顺手还掉或收回的欠款。</p>
+<p class="doc-meta"><span>iOS: 总览 › 添加流水 · Mac: 总览 › 添加流水</span></p>
+<ol>
+  <li>在记账表的资金卡里点<strong>拆分…</strong>。</li>
+  <li>逐项选分类或往来对象，填各自金额。</li>
+  <li>核对各项与实际进出账户的金额，再保存。</li>
+</ol>
+<p class="aside">自己花的算支出、自己挣的算收入；替别人付或收的、顺手还掉或收回的欠款记往来，不算收支。</p>
+<h3 id="zh-capture-receipt">小票和截图怎么变成一笔账？</h3>
+<p>拍小票或分享截图进待处理，用模型或豆包识别，确认后才记账。</p>
+<p class="doc-meta"><span>iOS: 总览 › 待记的截图与文字 · Mac: 待处理</span></p>
+<ol>
+  <li>拍小票或把账单截图分享进来；Mac 可选图片。</li>
+  <li>在<strong>待处理</strong>里打开收到的图片。</li>
+  <li>核对金额、日期、分类和账户，选好附不附原图，确认后保存。</li>
+</ol>
+<p class="aside">本地 OCR 账单识别已停用；送进待处理及豆包结果免费，模型识别跟随<strong>会员</strong>与月度试用。</p>
+<h3 id="zh-schedule-recurring">每月工资、房租、订阅怎么重复记？</h3>
+<p>设好重复频率，房租、订阅或定期转账就有了排期。</p>
+<p class="doc-meta"><span>iOS: 资产负债表 › 更多操作 › 添加周期交易 · Mac: 资产负债表 › 更多操作 › 添加周期交易</span></p>
+<ol>
+  <li>选收支或转账，填金额和账户；往来就切到<strong>往来</strong>。</li>
+  <li>往来还需选对象和每期动作，如收回或偿还。</li>
+  <li>设首次与频率；「落在」可选多个几号、第几个星期几或工作日，遇周末可提前或顺延。</li>
+  <li>核对排期后保存；已有周期改规则时，从下一期起按新规则记，历史不动。</li>
+</ol>
+<p class="aside">免费可保留三条启用中的周期交易；更多条数要<strong>会员</strong>。</p>
+<h3 id="zh-settlement-track">别人欠我、我欠别人怎么记？</h3>
+<p>按人记清借出、借入、收回和偿还，也能抵销双方欠款。</p>
+<p class="doc-meta"><span>iOS: 资产负债表 › 更多操作 › 添加往来对象 · Mac: 资产负债表 › 更多操作 › 添加往来对象</span></p>
+<ol>
+  <li>先添加往来对象，再打开这个人的详情。</li>
+  <li>记借出、借入、收回或偿还；收入还没到手，账户选「<strong>别人赊账…</strong>」。</li>
+  <li>双方互欠可在对象页抵销；记借款、别人代付或赊账时也可顺带抵销。</li>
+  <li>说好按月还的，在对象页点「按月收回」或「按月偿还」。</li>
+</ol>
+<p class="aside">收回或偿还本金不是收入支出；抵销只减少双方欠款，不代表钱进出账户。用别的币种还也照样记：欠款按原来的币种结清，账户那一端填实际收付的金额。和参考汇率有差额时自己选原因：汇率差、利息、手续费或对方让的。</p>
+<h3 id="zh-settlement-manage_counterparty">往来对象建重了或建错了怎么办？</h3>
+<p>把建重的往来对象合并成一个，删掉建错、还没记账的。</p>
+<p class="doc-meta"><span>iOS: 资产负债表 › 往来 · Mac: 往来</span></p>
+<ol>
+  <li>打开往来对象的详情，点右上角「⋯」。</li>
+  <li>建重了就选「合并到…」，挑出同一个人。</li>
+  <li>还没记过账的对象可以直接「删除」。</li>
+  <li>不再往来的人可以「归档」，从列表和选择器里收起。</li>
+</ol>
+<p class="aside">合并会把单据归到另一个人名下，原名留作别名，不能撤销；有往来记录的对象只能合并、不能删除。</p>
+<h3 id="zh-installment-credit_card">信用卡消费怎么改成分期？</h3>
+<p>在信用卡里记账单分期或消费分期，已有消费不用再记一遍。</p>
+<p class="doc-meta"><span>iOS: 资产负债表 › 信用卡 · Mac: 信用卡</span></p>
+<ol>
+  <li>打开已有信用卡，选择账单分期或消费分期。</li>
+  <li>填本金、期数和费用；首期落在哪张账单由办理日决定。</li>
+  <li>已有那笔消费时从原流水补充分期，避免重复记支出。</li>
+  <li>利息对不上先看<strong>计息截至</strong>；仍不对就点<strong>编辑期表…</strong>照抄每期本金和利息。</li>
+</ol>
+<p class="aside">账单分期处理账单欠款，消费分期对应一笔消费；每期到期后并入信用卡账单。</p>
+<h3 id="zh-bnpl-order">先买后付订单怎么记、怎么还？ <small>（会员）</small></h3>
+<p>按订单登记购物与到期安排，还款时选实际付款账户。</p>
+<p class="doc-meta"><span>iOS: 资产负债表 · Mac: 资产负债表</span></p>
+<ol>
+  <li>先添加相应的先买后付账户，<strong>后付方式</strong>照它实际怎么还来选。</li>
+  <li>在账户里添加订单，填金额和付款安排。</li>
+  <li>到期后打开对应订单，记录实际还款。</li>
+</ol>
+<p class="aside">新建先买后付要<strong>会员</strong>；买东西时已记消费，还本金不再算支出。</p>
+
+<h2 id="zh-g-accounts">账户与投资</h2>
+<h3 id="zh-account-add">银行卡、现金、投资账户怎么加？</h3>
+<p>按账户类型或名字找，选好后填自己的账户资料。</p>
+<p class="doc-meta"><span>iOS: 资产负债表 › 更多操作 › 添加账户 · Mac: 资产负债表 › 更多操作 › 添加账户</span></p>
+<ol>
+  <li>按类型挑选，或搜索机构、产品的名字。</li>
+  <li>选择合适的记录方式。</li>
+  <li>填账户资料和已有余额，核对后保存。</li>
+</ol>
+<p class="aside">添加入口免费；贷款、先买后付和非本位币账户沿用各自的<strong>会员</strong>限制。</p>
+<h3 id="zh-account-group">几个账户怎么放在一组看？</h3>
+<p>把相关账户放进同一个组，合计查看资产和负债。</p>
+<p class="doc-meta"><span>iOS: 资产负债表 › 更多操作 › 管理账户组 · Mac: 资产负债表 › 更多操作 › 管理账户组</span></p>
+<ol>
+  <li>新建一个账户组。</li>
+  <li>把相关账户加入这组。</li>
+  <li>组详情显示合计；有多笔待还时，也显示本月应还和下一个还款日。</li>
+  <li>在资产负债表账户区右上角选<strong>按机构</strong>，一组一张卡。</li>
+</ol>
+<p class="aside">分组不移动资金；分组免费，自选非本位币作为组的统计币种要<strong>会员</strong>。</p>
+<h3 id="zh-balance-correction">余额对不上怎么改？</h3>
+<p>按实际余额核对，再决定差额记作哪一类调整。</p>
+<p class="doc-meta"><span>iOS: 资产负债表 · Mac: 资产负债表</span></p>
+<ol>
+  <li>打开需要核对的账户。</li>
+  <li>点<strong>校准余额</strong>，填实际余额与日期。</li>
+  <li>选择差额归属，核对后确认。</li>
+</ol>
+<p class="aside">某天的对账差额记作当天调整；开账前已有的钱才并进期初余额。</p>
+<h3 id="zh-holding-trade">股票、基金买卖怎么记？</h3>
+<p>买卖数量、价格和手续费分开填，持仓价格也能手动更新。</p>
+<p class="doc-meta"><span>iOS: 资产负债表 · Mac: 资产负债表</span></p>
+<ol>
+  <li>打开投资账户里的对应持仓。</li>
+  <li>选择买入或卖出，填数量、价格、费用和资金账户。</li>
+  <li>需要更新估值时，手动录入最新单价，或直接填总市值、由它折算单价。</li>
+  <li>记分红时打开「红利再投资」，分红直接变成持仓的份额和成本。</li>
+</ol>
+<p class="aside">买卖与手动改价免费；买入手续费可计入成本或单列支出，别重复计算。</p>
+<h3 id="zh-holding-exchange">基金转换、转股怎么记？</h3>
+<p>一只资产不经现金换成另一只：按市值当天确认盈亏，按成本把成本带过去。</p>
+<p class="doc-meta"><span>iOS: 资产负债表 · Mac: 资产负债表</span></p>
+<ol>
+  <li>打开要转出的那只持仓，点「⋯ › 转换」。</li>
+  <li>选「按市值」或「按成本」，再选转入的资产，没有就当场新建。</li>
+  <li>照确认单填转出金额、转换费和转入数量，保存后流水里是两行。</li>
+</ol>
+<p class="aside">按市值当作卖出再买入、当天确认盈亏；按成本不确认盈亏。转换免费。</p>
+<h3 id="zh-currency-multi">外币账户和汇率怎么用？ <small>（会员）</small></h3>
+<p>保留每个账户的原币金额，汇总时折成本位币。</p>
+<p class="doc-meta"><span>iOS: 总览 › 设置 › 币种与汇率 · Mac: 币种</span></p>
+<ol>
+  <li>添加账户时选择实际使用的币种。</li>
+  <li>在币种设置里核对汇率。</li>
+  <li>查看报表中的本位币合计。</li>
+  <li>多币种账户的明细上方可切换币种，逐笔看原币。</li>
+</ol>
+<p class="aside">新建非本位币账户要<strong>会员</strong>；已记的外币数据到期后仍能读取和折算。</p>
+
+<h2 id="zh-g-budgets_goals">预算与目标</h2>
+<h3 id="zh-budget-create">预算怎么设？</h3>
+<p>给每月支出定总额、看还剩多少；也能给收入定「至少收进多少」。</p>
+<p class="doc-meta"><span>iOS: 总览 › 设置本月总预算 › 填一个数字 · Mac: 总览 › 设置本月总预算 › 填一个数字</span></p>
+<ol>
+  <li>输入每月总额度，再核对统计范围。</li>
+  <li>已经有预算了，点总览上的预算卡调整。</li>
+</ol>
+
+<h3 id="zh-goal-create">目标怎么建？</h3>
+<p>攒钱、还债都能定成目标，设好金额就能一直看进度。</p>
+<p class="doc-meta"><span>iOS: 总览 › 设一个目标 › 新建目标 · Mac: 总览 › 设一个目标 › 新建目标</span></p>
+<ol>
+  <li>选目标类型，填目标金额。</li>
+  <li>已经有目标了，点总览上的目标卡查看和调整。</li>
+</ol>
+
+
+<h2 id="zh-g-reports">报表与分析</h2>
+<h3 id="zh-report-statements">三张报表各看什么？</h3>
+<p>一张看家底，一张看赚赔，一张看现金去了哪。</p>
+<p class="doc-meta"><span>iOS: 资产负债表 · Mac: 资产负债表</span></p>
+<ol>
+  <li>看<strong>资产负债表</strong>：有多少资产、欠多少、净值多少。</li>
+  <li>看<strong>损益表</strong>：这段时间的收入、支出和损益。</li>
+  <li>看<strong>现金流表</strong>：这段时间现金从哪来、往哪去。</li>
+</ol>
+<p class="aside">借到钱会增加现金和欠款，不是赚了钱；买资产花了现金，也不等于全算支出。</p>
+<h3 id="zh-report-category_analysis">钱从哪来、花到哪去？</h3>
+<p>先看本月收入与支出各由哪些分类构成，需要时再缩小统计范围。</p>
+<p class="doc-meta"><span>iOS: 总览 › 分类分析 · Mac: 收支 › 分类</span></p>
+<ol>
+  <li>先看本月结余，以及收入、支出各分类的金额和占比。</li>
+  <li>按项目或标签缩小流水范围。</li>
+  <li>需要时换区间、下钻或自选分类。</li>
+</ol>
+<p class="aside">本月概览免费，换区间、两级下钻、自选分类要<strong>会员</strong>。</p>
+<h3 id="zh-report-net">这个月结余多少？储蓄率怎么看？</h3>
+<p><strong>本月收支</strong>卡的大数就是本月结余；储蓄率看近 12 个月。</p>
+<p class="doc-meta"><span>iOS: 总览 › 本月收支 · Mac: 总览 › 本月收支</span></p>
+<ol>
+  <li>在<strong>总览</strong>看<strong>本月收支</strong>卡：结余是收入减支出，两边各列前三类。</li>
+  <li>点卡头进<strong>分类分析</strong>，<strong>结余</strong>档列出两边全部分类。</li>
+  <li>储蓄率在<strong>现金流表</strong>的<strong>储蓄率</strong>：近 12 个月每挣 100 元存下多少。</li>
+</ol>
+<p class="aside">结余只算收入和支出：还信用卡、转账、买卖资产都不算。设了收入预算，结余旁会多一个「按计划」。全部免费。</p>
+<h3 id="zh-report-balance_composition">我的钱都在哪几类东西上？</h3>
+<p>点<strong>资产构成</strong>卡，看某一天的资产、负债与净资产构成。</p>
+<p class="doc-meta"><span>iOS: 资产负债表 › 构成分析 · Mac: 构成 › 构成</span></p>
+<ol>
+  <li>在<strong>资产负债表</strong>点<strong>资产构成</strong>卡，进入<strong>构成分析</strong>。</li>
+  <li>在<strong>资产</strong>/<strong>负债</strong>卡头换类型、资产类别、期限、机构或账户；或切到<strong>净资产</strong>。</li>
+  <li>用范围胶囊收窄，或点一行只看这一类；时点卡下可与另一天对比。</li>
+</ol>
+<p class="aside"><strong>构成分析</strong>看某一天的存量（默认今天，时点卡可选过去某天），<strong>分类分析</strong>看一段时间的收支。全部免费。净资产还能按来源看：开账时就有的、攒下的、涨出来的。</p>
+<h3 id="zh-report-forward_outlook">接下来现金够不够、净值会怎样？ <small>（会员）</small></h3>
+<p>按已排期的收支往后看，找出现金吃紧的日子。</p>
+<p class="doc-meta"><span>iOS: 总览 › 流动性跑道 · Mac: 总览 › 流动性跑道</span></p>
+<ol>
+  <li>打开<strong>流动性跑道</strong>，查看未来现金曲线。</li>
+  <li>核对低点附近已排期的收支。</li>
+  <li>在<strong>净资产走势</strong>查看未来净值变化。</li>
+</ol>
+<p class="aside">未来走势是按排期与所选假设推算，不是已经发生的余额，也不保证未来结果。跑道上的现金是随时能动的钱：现金、活期，以及标为现金等价物的账户和货币基金持仓。</p>
+<h3 id="zh-ledger-health">账目哪里有问题，怎么修？</h3>
+<p>体检列出具体问题；能自动修的集中处理，其余逐条核对。</p>
+<p class="doc-meta"><span>iOS: 总览 › 设置 › 账目体检 · Mac: 数据 › 账目体检</span></p>
+<ol>
+  <li>查看体检列出的问题。</li>
+  <li>先处理可自动修复的项目。</li>
+  <li>其余问题打开对应记录，按提示核对。</li>
+</ol>
+<p class="aside">自动修复只处理能确定的情况；余额与实际不符时，还要核对账户和原始记录。</p>
+
+<h2 id="zh-g-organizing">整理账目</h2>
+<h3 id="zh-organize-categories_tags">分类、标签、项目有什么区别？</h3>
+<p>分类说钱从哪来、花在哪，标签做记号，项目把一件事归到一起。</p>
+<p class="doc-meta"><span>iOS: 总览 › 设置 · Mac: 报表</span></p>
+<ol>
+  <li><strong>收支分类</strong>：每笔收支归到一类，报表按它统计。</li>
+  <li><strong>标签</strong>：随手做记号，一笔可以打好几个。</li>
+  <li><strong>项目</strong>：装修、旅行、副业这类一件事，收支一起看。</li>
+</ol>
+<p class="aside">三个都在设置里；Mac 上在设置窗口的<strong>报表</strong>一栏。</p>
+<h3 id="zh-project-track">装修、旅行、副业跨月的收支怎么一起看？</h3>
+<p>建一个项目，把属于这件事的流水放进去汇总。</p>
+<p class="doc-meta"><span>iOS: 总览 › 设置 › 项目 · Mac: 报表 › 项目</span></p>
+<ol>
+  <li>新建项目，填名称与需要的日期、预算。</li>
+  <li>记账时把相关流水归到这个项目。</li>
+  <li>打开项目详情看收支、结余和进度；替别人垫付、别人代付还欠多少也在这里。</li>
+</ol>
+<p class="aside">项目把一件事归在一起；标签是可叠加的记号，一笔流水能有多个标签。</p>
+<h3 id="zh-search-ledger">怎么找到某个账户或一笔账？</h3>
+<p>搜名称或备注找账户、借据、流水，再按项目或标签收窄流水。</p>
+<p class="doc-meta"><span>iOS: 总览 › 搜索 · Mac: 总览 › 搜索</span></p>
+<ol>
+  <li>输入账户名、借据名或流水备注中的词。</li>
+  <li>需要时按项目或标签缩小流水范围。</li>
+  <li>打开匹配结果查看详情。</li>
+</ol>
+<p class="aside">范围只收窄流水结果，不会把账户和借据一起筛掉。</p>
+
+<h2 id="zh-g-data_sync">数据与同步</h2>
+<h3 id="zh-sync-icloud">iCloud 同步怎么开？ <small>（会员）</small></h3>
+<p>打开后，iPhone、iPad 和 Mac 用同一本账。</p>
+<p class="doc-meta"><span>iOS: 总览 › 设置 › 隐私与同步 · Mac: 账户 › 隐私与同步</span></p>
+<ol>
+  <li>打开<strong>iCloud 同步</strong>。</li>
+  <li>iCloud 里已经有账本：选<strong>使用 iCloud 数据</strong>。</li>
+  <li>只有这台设备有数据时，才选<strong>上传本机数据</strong>。</li>
+</ol>
+<p class="aside">开同步要<strong>会员</strong>；Mac 的设置在单独的设置窗口里。</p>
+<h3 id="zh-data-backup">怎么备份和恢复？</h3>
+<p>导出一份备份文件自己保存，需要时再导回来。</p>
+<p class="doc-meta"><span>iOS: 总览 › 设置 › 导入与导出 · Mac: 数据 › 导入与导出</span></p>
+<ol>
+  <li>点<strong>导出司元备份</strong>，存到文件或网盘。</li>
+  <li>恢复时点<strong>导入司元备份</strong>，选那份文件。</li>
+  <li>恢复会替换现在的全部账本，确认无误再继续。</li>
+</ol>
+<p class="aside">要从别的记账 App 搬数据，用<strong>导入数据</strong>，不是恢复备份。</p>
+<h3 id="zh-data-import">怎么从别的记账 App 导入？</h3>
+<p>选原来用的 App；列表里没有就用司元模板。</p>
+<p class="doc-meta"><span>iOS: 总览 › 设置 › 导入与导出 › 导入数据 · Mac: 数据 › 导入与导出 › 导入数据</span></p>
+<ol>
+  <li>点<strong>导入数据</strong>，选原来的 App 或账单来源。</li>
+  <li>选文件，核对分类和账户的对应关系。</li>
+  <li>确认不明确的币种后，再导入。</li>
+  <li>在<strong>批次记录</strong>撤回后可重导，旧版导入除外。</li>
+</ol>
+<p class="aside">导入是把别处的流水搬进来；恢复自己的备份用<strong>导入司元备份</strong>。</p>
+<h3 id="zh-data-export">怎么把数据导出成表格？</h3>
+<p>把流水和账户、分类等导出成 Excel 或 CSV，自己分析或搬去别的软件。</p>
+<p class="doc-meta"><span>iOS: 总览 › 设置 › 导入与导出 › 导出为表格 · Mac: 数据 › 导入与导出 › 导出为表格</span></p>
+<ol>
+  <li>点<strong>导出为表格</strong>。</li>
+  <li>选账本、时间和格式。</li>
+  <li>点<strong>导出</strong>，存下或发送文件。</li>
+</ol>
+<p class="aside">表格恢复不了司元。换设备或留完整副本，用<strong>导出司元备份</strong>。</p>
+<h3 id="zh-book-shared">怎么分几本账、和家人一起记？ <small>（会员）</small></h3>
+<p>分别管理不同用途的账本，也能邀请家人共同记一本。</p>
+<p class="doc-meta"><span>iOS: 账本管理 · Mac: 管理账本…</span></p>
+<ol>
+  <li>在<strong>总览</strong>点账本名；Mac 从侧栏底部开管理菜单。</li>
+  <li>新建或选择要共用的账本。</li>
+  <li>邀请成员，并选择允许对方做什么。</li>
+  <li>链接已被别人用过时可申请加入，所有者在成员页批准或拒绝。</li>
+</ol>
+<p class="aside">免费可用一本自己的账；多本或发起共享要<strong>会员</strong>，受邀加入免费。</p>
+<h3 id="zh-data-recently_deleted">删错的账怎么找回来？</h3>
+<p>查看最近删掉且可恢复的记录，核对后恢复。</p>
+<p class="doc-meta"><span>iOS: 总览 › 设置 › 最近删除 · Mac: 数据 › 最近删除</span></p>
+<ol>
+  <li>打开<strong>最近删除</strong>。</li>
+  <li>选择删错的记录或整组内容。</li>
+  <li>核对将恢复的内容，再确认恢复。</li>
+</ol>
+<p class="aside">关联记录可能需要整组恢复；这里恢复删除项，不会用备份覆盖整本账。</p>
+
+<h2 id="zh-g-assistant">助手与快捷记录</h2>
+<h3 id="zh-siri-shortcuts">Siri、快捷指令和截图记账在哪？</h3>
+<p>开启后能对 Siri 说一句记账，或截个图帮你填好。</p>
+<p class="doc-meta"><span>iOS: 总览 › 设置 › 助手、Siri 与快捷指令 · Mac: AI 与快捷指令</span></p>
+<ol>
+  <li>打开<strong>助手、Siri 与快捷指令</strong>。</li>
+  <li>截图、轻点背面、银行通知这类入口在<strong>快捷记录</strong>里。</li>
+  <li>选一种触发方式，照着图示一页页设置。</li>
+  <li>升级司元就行，快捷指令不用重装；要重新添加时，运行时会通知你。</li>
+</ol>
+<p class="aside">不管从哪个入口记，都要你在表单里确认后才保存。<strong>本机识别</strong>仅在有可用回答引擎时显示；<strong>豆包识别</strong>仅在 iOS 上提供。<strong>Apple Pay 付款</strong>不用识别，没有 Apple Intelligence 也能用。</p>
+<h3 id="zh-assistant-chat">助手能帮我查什么、记什么？ <small>（会员）</small></h3>
+<p>可以问账、起草收支或转账；设备端模型处理数据。</p>
+<p class="doc-meta"><span>iOS: 总览 › 助手 · Mac: 总览 › 助手</span></p>
+<ol>
+  <li>输入要查的问题或记账内容，也可直接粘贴动账短信供核对。</li>
+  <li>查看回答引用的账目或生成的草稿。</li>
+  <li>记账前核对表单，确认后保存。</li>
+</ol>
+<p class="aside">模型问答要<strong>会员</strong>，免费有月度试用；查使用指南免费。设备端助手的数据不出设备，能否对话取决于设备支持。 没有可用回答引擎时，助手入口隐藏。</p>
+<h3 id="zh-mac-ai_apps">怎么让这台 Mac 上的 AI 应用读账？ <small>（仅 macOS）</small></h3>
+<p>在这台 Mac 上授权本机 AI 应用，并管理它能做的事。</p>
+<p class="doc-meta"><span>Mac: AI 与快捷指令</span></p>
+<ol>
+  <li>打开设置窗口的<strong>AI 与快捷指令</strong>。</li>
+  <li>阅读访问说明后，添加并授权本机 AI 应用。</li>
+  <li>在对应接入里查看权限、访问记录或撤销授权。</li>
+</ol>
+<p class="aside">接入本身免费；账本内容会交给所连应用处理，它是否联网取决于该应用。</p>
+
+<h2 id="zh-g-app">通用与会员</h2>
+<h3 id="zh-app-appearance">语言、配色和默认首页在哪改？</h3>
+<p>选语言、配色和收支颜色、默认首页，以及金额前写货币符号还是代码。</p>
+<p class="doc-meta"><span>iOS: 总览 › 设置 › 通用 · Mac: 通用</span></p>
+<ol>
+  <li>在<strong>语言</strong>中选择 21 种语言之一。</li>
+  <li>在<strong>配色方案</strong>调整配色和收支颜色。</li>
+  <li>在<strong>默认页</strong>选择打开时显示哪页。</li>
+  <li>在<strong>币种显示</strong>选择金额前写货币符号还是货币代码。</li>
+</ol>
+
+<h3 id="zh-app-membership">免费能用什么，<strong>会员</strong>怎么管理？</h3>
+<p>基础记账和三张报表免费，会员页可比较功能、恢复购买。</p>
+<p class="doc-meta"><span>iOS: 总览 › 设置 · Mac: 账户</span></p>
+<ol>
+  <li>打开设置里的<strong>会员</strong>入口，查看功能对照。</li>
+  <li>买过却没显示时，点<strong>恢复购买</strong>。</li>
+  <li>订阅的续费或取消，进<strong>管理订阅</strong>。</li>
+  <li>订阅中想改永久，点<strong>改为永久会员</strong>；买完进<strong>管理订阅</strong>关自动续订。</li>
+</ol>
+<p class="aside">同步、发起共享、未来走势等要<strong>会员</strong>；到期不锁住已记数据，仍可读取、导出和备份。</p>
+  </article>
+
+  <article data-lang="en" lang="en">
+    <h1 class="doc-title">User Guides &amp; Shortcuts</h1>
+    <p class="doc-meta"><span>Synced from all 41 structured in-app Keel guides and Quick Capture recipes</span><span>Last updated: 2026-12-19</span></p>
+
+    <div class="callout">
+      <p class="callout-title">Quick Capture &amp; Apple Pay Shortcuts (free, always confirmed before posting)</p>
+      <p>Open <strong>Settings › Assistant, Siri &amp; Shortcuts</strong> inside Keel to install official Shortcuts recipes directly from the app:</p>
+      <ul>
+        <li><strong>Apple Pay tap &amp; Wallet notifications</strong>: passes structured amount and merchant fields directly — requires no AI model and works even without Apple Intelligence.</li>
+        <li><strong>On-device model capture</strong>: receipt screenshots, messages, mail, and Back Tap using Apple Intelligence on supported devices (not available in mainland China).</li>
+        <li><strong>Doubao Shortcuts guides (iOS, Chinese)</strong>: <a href="doubao-back-tap/">Back Tap with Doubao</a> · <a href="doubao-message/">Bank SMS with Doubao</a> · <a href="doubao-notification/">Bank App Notifications (iOS 27)</a>.</li>
+      </ul>
+    </div>
+
+<nav class="toc" aria-label="In-App User Guide Directory (41 Topics)">
+  <h2>In-App User Guide Directory (41 Topics)</h2>
+  <ol>
+    <li><a href="#en-g-bookkeeping">Recording &amp; Borrowing (13)</a></li>
+    <li><a href="#en-g-accounts">Accounts &amp; Investments (6)</a></li>
+    <li><a href="#en-g-budgets_goals">Budgets &amp; Goals (2)</a></li>
+    <li><a href="#en-g-reports">Reports &amp; Analysis (6)</a></li>
+    <li><a href="#en-g-organizing">Organizing (3)</a></li>
+    <li><a href="#en-g-data_sync">Data &amp; Sync (6)</a></li>
+    <li><a href="#en-g-assistant">Assistant &amp; Quick Capture (3)</a></li>
+    <li><a href="#en-g-app">General &amp; Membership (2)</a></li>
+  </ol>
+</nav>
+
+<h2 id="en-g-bookkeeping">Recording &amp; Borrowing</h2>
+<h3 id="en-loan-drawdown">How do I record a loan? <small>(Premium)</small></h3>
+<p>Mortgages, car loans and personal loans are all loans, whether new or already being repaid.</p>
+<p class="doc-meta"><span>iOS: Balance Sheet › More Actions › Add Loan · Mac: Balance Sheet › More Actions › Add Loan</span></p>
+<ol>
+  <li>Choose <strong>New Loan</strong> or <strong>Already Repaying</strong>.</li>
+  <li>New loan: enter the principal, annual rate, term, and the account the money went to.</li>
+  <li>Already repaying: just enter what you owe now, payments left, and the next due date.</li>
+  <li>No loan account yet? Create one in the form, set <strong>First-period interest</strong> as your contract says, then save.</li>
+</ol>
+<p class="aside">A loan you&#x27;re already repaying doesn&#x27;t record the payout again; it starts from what you owe today.</p>
+<h3 id="en-loan-kinds">Loan, installment, buy now pay later, or money from a friend: where does each go?</h3>
+<p>It depends on who lent you the money and how you pay it back.</p>
+<p class="doc-meta"><span>iOS: Balance Sheet · Mac: Balance Sheet</span></p>
+<ol>
+  <li>A bank or lender paid you and you repay on a schedule: record a loan.</li>
+  <li>You split a credit card purchase into installments: do it on that card.</li>
+  <li>Bought something to pay later: use a buy now, pay later account, repaid by monthly statement or per order.</li>
+  <li>You borrowed from or lent to someone you know: use <strong>Settlement</strong>.</li>
+</ol>
+<p class="aside">New loans and buy now pay later need <strong>Premium</strong>; card installments and <strong>Settlement</strong> are free.</p>
+<h3 id="en-credit_card-statement">How do I manage credit card statements and payments?</h3>
+<p>Record purchases as usual; they fall into statements by closing date, and you record a payment when due.</p>
+<p class="doc-meta"><span>iOS: Balance Sheet › Credit Cards · Mac: Credit Cards</span></p>
+<ol>
+  <li>Record purchases with this card as usual; when a statement is due, tap <strong>Repay</strong> in <strong>Credit Cards</strong>.</li>
+  <li>Dates changed? Use the card&#x27;s <strong>Statement &amp; Due Dates</strong>; installments that didn&#x27;t follow show up there.</li>
+  <li>Bank closed one statement on another day? Open it and use <strong>Adjust Closing Date</strong>.</li>
+  <li>Different statement than at your bank? Touch and hold it (right-click on Mac) and choose <strong>Change Posting Date…</strong>.</li>
+</ol>
+<p class="aside">Paying the card moves money from your bank account; it isn&#x27;t new spending.</p>
+<h3 id="en-entry-record">How do I record income or spending?</h3>
+<p>Enter the amount, category, account and date, then save the entry.</p>
+<p class="doc-meta"><span>iOS: Overview › Add Transaction · Mac: Overview › Add Transaction</span></p>
+<ol>
+  <li>Choose <strong>Income</strong> or <strong>Expense</strong>.</li>
+  <li>Enter the amount, then choose the category, account and date.</li>
+  <li>Check the details and select <strong>Save</strong>.</li>
+  <li>Same thing again? Open the earlier entry and choose ⋯ › <strong>Record Again</strong>.</li>
+</ol>
+
+<h3 id="en-entry-transfer">How do I move money between my accounts?</h3>
+<p>Deposits, withdrawals and card payments move money from one account to another.</p>
+<p class="doc-meta"><span>iOS: Overview › Add Transaction · Mac: Overview › Add Transaction</span></p>
+<ol>
+  <li>Choose <strong>Transfer</strong> in the entry form.</li>
+  <li>Choose the sending and receiving accounts, amount and date.</li>
+  <li>Check the amounts paid and received, then save.</li>
+</ol>
+<p class="aside">Moving principal between your own accounts is not spending; a fee is a separate expense.</p>
+<h3 id="en-entry-refund">How do I record a refund?</h3>
+<p>Start from the original purchase and choose where the refund arrived to reduce that expense.</p>
+<p class="doc-meta"><span>iOS: Journal · Mac: Journal</span></p>
+<ol>
+  <li>Open the original purchase in <strong>Journal</strong>.</li>
+  <li>Select <strong>Start Refund</strong>.</li>
+  <li>Enter the refund amount, date and receiving account, then save.</li>
+  <li>Edit the original purchase amount, keeping it at least equal to total refunds. Refund records stay.</li>
+</ol>
+<p class="aside">The receiving account can use another currency; just enter the amount received. A refund to a bank account does not pay off the card. For a split purchase, choose which items were refunded and how much went back to each account; its amount can’t be edited after a refund.</p>
+<h3 id="en-entry-split">How do I split one payment across categories or people?</h3>
+<p>Split spending or income by category, and record parts paid or received for others, or used to settle a debt.</p>
+<p class="doc-meta"><span>iOS: Overview › Add Transaction · Mac: Overview › Add Transaction</span></p>
+<ol>
+  <li>Select <strong>Split…</strong> in the entry form’s account area.</li>
+  <li>Choose a category or person for each part and enter its amount.</li>
+  <li>Check the parts against the amount that actually moved in or out, then save.</li>
+</ol>
+<p class="aside">Your own share is spending or income. Money paid or received for someone else, or used to settle a debt, is an IOU, not spending or income.</p>
+<h3 id="en-capture-receipt">How do I turn a receipt or screenshot into an entry?</h3>
+<p>Send a receipt photo or screenshot to pending items, use a model or Doubao, then review and save.</p>
+<p class="doc-meta"><span>iOS: Overview › Waiting to record · Mac: To Do</span></p>
+<ol>
+  <li>Photograph a receipt or share a bill screenshot; on Mac, choose an image.</li>
+  <li>Open the received image in <strong>To Do</strong>.</li>
+  <li>Check the amount, date, category and account, choose whether to attach the image, then save.</li>
+</ol>
+<p class="aside">Local OCR bill recognition is disabled. Pending items and Doubao results are free; model recognition follows <strong>Premium</strong> and the monthly trial.</p>
+<h3 id="en-schedule-recurring">How do I repeat salary, rent, subscriptions or transfers?</h3>
+<p>Set a repeating schedule for rent, subscriptions or regular transfers.</p>
+<p class="doc-meta"><span>iOS: Balance Sheet › More Actions › Add Recurring Transaction · Mac: Balance Sheet › More Actions › Add Recurring Transaction</span></p>
+<ol>
+  <li>Choose income, spending or transfer and enter the amount and accounts; for debts, switch to <strong>Settlement</strong>.</li>
+  <li>For debts, also choose the person and the action for each period.</li>
+  <li>Set the first date and repeat; pick several days a month, 2nd Wednesday or weekdays, and move off weekends.</li>
+  <li>Check the schedule and save. A changed rule applies from the next date; past entries stay as they are.</li>
+</ol>
+<p class="aside">Up to three active schedules are free; more need <strong>Premium</strong>.</p>
+<h3 id="en-settlement-track">How do I track money owed between people?</h3>
+<p>Track lending, borrowing and repayments by person, or offset amounts you owe each other.</p>
+<p class="doc-meta"><span>iOS: Balance Sheet › More Actions › Add Counterparty · Mac: Balance Sheet › More Actions › Add Counterparty</span></p>
+<ol>
+  <li>Add the person, then open their details.</li>
+  <li>Record loans, collections and repayments. Income not received yet? Choose “<strong>Owed by Someone…</strong>” as the account.</li>
+  <li>Offset mutual debts on the person’s page, or while recording a loan, a payment made for you or income owed.</li>
+  <li>For monthly repayments, tap Collect monthly or Repay monthly on the person’s page.</li>
+</ol>
+<p class="aside">Principal repayments are not income or spending. Offsetting reduces both debts without moving cash. Settling in another currency works too: the debt clears in its own currency, and the account side records what actually moved. If the amount differs from the reference rate, choose why: rate difference, interest, a fee, or an amount they let go.</p>
+<h3 id="en-settlement-manage_counterparty">How do I merge or delete a counterparty?</h3>
+<p>Merge duplicate counterparties into one, and delete ones created by mistake that have no entries.</p>
+<p class="doc-meta"><span>iOS: Balance Sheet › Settlement · Mac: Settlements</span></p>
+<ol>
+  <li>Open the counterparty&#x27;s details and tap the ⋯ button.</li>
+  <li>For a duplicate, choose Merge Into and pick the same person.</li>
+  <li>A counterparty with no entries yet can simply be deleted.</li>
+  <li>Archive people you no longer deal with to hide them from lists and pickers.</li>
+</ol>
+<p class="aside">Merging moves the items to the other counterparty and keeps the old name as an alias; it can&#x27;t be undone. A counterparty with history can be merged but not deleted.</p>
+<h3 id="en-installment-credit_card">How do I record credit card installments?</h3>
+<p>Split a statement or a purchase into installments without recording an existing expense twice.</p>
+<p class="doc-meta"><span>iOS: Balance Sheet › Credit Cards · Mac: Credit Cards</span></p>
+<ol>
+  <li>Open the card and choose a statement or purchase installment.</li>
+  <li>Enter the principal, number of payments and fees; the handling date sets the statement for the first payment.</li>
+  <li>For an existing purchase, add installments from its original entry.</li>
+  <li>If interest differs, check <strong>Accrue Interest To</strong>; otherwise copy each payment with <strong>Edit schedule…</strong></li>
+</ol>
+<p class="aside">Statement installments cover a card bill; purchase installments cover one purchase. Each due payment joins a card statement.</p>
+<h3 id="en-bnpl-order">How do I record and repay a buy now, pay later purchase? <small>(Premium)</small></h3>
+<p>Record the purchase as an order with payment dates, then record payments from the paying account.</p>
+<p class="doc-meta"><span>iOS: Balance Sheet · Mac: Balance Sheet</span></p>
+<ol>
+  <li>Add the matching buy now, pay later account first, and set <strong>Billing</strong> to how it&#x27;s actually repaid.</li>
+  <li>Add an order in that account with its amount and payment schedule.</li>
+  <li>Open the order when due and record the actual payment.</li>
+</ol>
+<p class="aside">New buy now, pay later records need <strong>Premium</strong>; repaying principal does not count the purchase twice.</p>
+
+<h2 id="en-g-accounts">Accounts &amp; Investments</h2>
+<h3 id="en-account-add">How do I add a bank, cash or investment account?</h3>
+<p>Browse by account type or search by name, then enter your own account details.</p>
+<p class="doc-meta"><span>iOS: Balance Sheet › More Actions › Add Account · Mac: Balance Sheet › More Actions › Add Account</span></p>
+<ol>
+  <li>Browse by type or search for an institution or product name.</li>
+  <li>Choose the appropriate way to record it.</li>
+  <li>Enter the account details and existing balance, check and save.</li>
+</ol>
+<p class="aside">The directory is free; loans, buy now pay later and non-base-currency accounts retain their <strong>Premium</strong> limits.</p>
+<h3 id="en-account-group">How do I group accounts together?</h3>
+<p>Put related accounts in a group to view their combined assets and debts.</p>
+<p class="doc-meta"><span>iOS: Balance Sheet › More Actions › Manage Account Groups · Mac: Balance Sheet › More Actions › Manage Account Groups</span></p>
+<ol>
+  <li>Create an account group.</li>
+  <li>Add the related accounts to it.</li>
+  <li>Group details show totals; with multiple debts, they also show this month’s due amount and next due date.</li>
+  <li>On the balance sheet, choose <strong>By Institution</strong> at the top right of Accounts to see one card per group.</li>
+</ol>
+<p class="aside">Grouping moves no money. Groups are free; choosing a non-base reporting currency needs <strong>Premium</strong>.</p>
+<h3 id="en-balance-correction">How do I fix a balance that does not match?</h3>
+<p>Enter the actual balance, then choose how to account for the difference.</p>
+<p class="doc-meta"><span>iOS: Balance Sheet · Mac: Balance Sheet</span></p>
+<ol>
+  <li>Open the account you want to reconcile.</li>
+  <li>Select <strong>Calibrate Balance</strong> and enter the actual balance and date.</li>
+  <li>Choose where the difference belongs, check and confirm.</li>
+</ol>
+<p class="aside">A dated discrepancy becomes an adjustment on that date; money held before bookkeeping belongs in the opening balance.</p>
+<h3 id="en-holding-trade">How do I record stock or fund trades?</h3>
+<p>Enter quantities, prices and fees for trades; you can also update holding prices manually.</p>
+<p class="doc-meta"><span>iOS: Balance Sheet · Mac: Balance Sheet</span></p>
+<ol>
+  <li>Open the holding in its investment account.</li>
+  <li>Choose buy or sell, then enter quantity, price, fees and the cash account.</li>
+  <li>To update its value, enter a newer unit price, or the total market value to derive the price.</li>
+  <li>When recording a dividend, turn on Reinvest Dividends to add it to the holding as shares and cost.</li>
+</ol>
+<p class="aside">Trading and manual price updates are free. Purchase fees can enter cost or be expensed separately; do not count them twice.</p>
+<h3 id="en-holding-exchange">How do I record a fund switch or share conversion?</h3>
+<p>Swap one holding for another without cash: gains count now at market value, or the cost carries over.</p>
+<p class="doc-meta"><span>iOS: Balance Sheet · Mac: Balance Sheet</span></p>
+<ol>
+  <li>Open the holding you&#x27;re converting from and choose ⋯ › Convert.</li>
+  <li>Pick At Market Value or At Cost, then the holding to convert into, or create one.</li>
+  <li>Enter the amount, fee and quantity from your confirmation; it appears as two entries.</li>
+</ol>
+<p class="aside">At market value it counts as a sale and a purchase with the gain recognized that day; at cost no gain is recognized. Free.</p>
+<h3 id="en-currency-multi">How do foreign currencies and exchange rates work? <small>(Premium)</small></h3>
+<p>Keep account amounts in their own currencies and convert totals to the book’s base currency.</p>
+<p class="doc-meta"><span>iOS: Overview › Settings › Currency &amp; Rates · Mac: Currency</span></p>
+<ol>
+  <li>Choose the actual currency when adding the account.</li>
+  <li>Check exchange rates in currency settings.</li>
+  <li>Read the base-currency totals in reports.</li>
+  <li>In a multi-currency account, switch the currency above its activity to see each entry in its own currency.</li>
+</ol>
+<p class="aside">New non-base-currency accounts need <strong>Premium</strong>; existing foreign-currency data stays readable and convertible after expiry.</p>
+
+<h2 id="en-g-budgets_goals">Budgets &amp; Goals</h2>
+<h3 id="en-budget-create">How do I set a budget?</h3>
+<p>Set a monthly spending total and see what&#x27;s left; an income budget sets an &#x27;at least this much in&#x27; goal.</p>
+<p class="doc-meta"><span>iOS: Overview › Set Monthly Total Budget › Enter a Number · Mac: Overview › Set Monthly Total Budget › Enter a Number</span></p>
+<ol>
+  <li>Enter the monthly total, then check what it counts.</li>
+  <li>Already have a budget? Tap the budget card on Overview to adjust it.</li>
+</ol>
+
+<h3 id="en-goal-create">How do I create a goal?</h3>
+<p>Saving up or paying off debt can be a goal; set an amount and keep track of progress.</p>
+<p class="doc-meta"><span>iOS: Overview › Set a goal › New goal · Mac: Overview › Set a goal › New Goal</span></p>
+<ol>
+  <li>Pick a goal type and enter the target amount.</li>
+  <li>Already have a goal? Tap the goal card on Overview to view or adjust it.</li>
+</ol>
+
+
+<h2 id="en-g-reports">Reports &amp; Analysis</h2>
+<h3 id="en-report-statements">What does each of the three statements show?</h3>
+<p>See what you own and owe, what you earned or spent, and where cash moved.</p>
+<p class="doc-meta"><span>iOS: Balance Sheet · Mac: Balance Sheet</span></p>
+<ol>
+  <li>Read <strong>Balance Sheet</strong> for assets, debts and net worth.</li>
+  <li>Read <strong>Profit Statement</strong> for income, expenses and gains or losses over a period.</li>
+  <li>Read <strong>Cash Flow</strong> for where cash came from and went.</li>
+</ol>
+<p class="aside">Borrowing adds cash and debt, not profit. Buying an asset uses cash without making all of it an expense.</p>
+<h3 id="en-report-category_analysis">Where does my money come from and go?</h3>
+<p>Start with this month’s income and spending by category, then narrow the records included.</p>
+<p class="doc-meta"><span>iOS: Overview › Category analysis · Mac: Income &amp; Expenses › Categories</span></p>
+<ol>
+  <li>Review this month’s net, then the amounts and shares by category on each side.</li>
+  <li>Narrow the included entries by project or tag.</li>
+  <li>Change the period, drill down or select categories when needed.</li>
+</ol>
+<p class="aside">This month’s overview is free; changing periods, two-level drill-down and custom categories need <strong>Premium</strong>.</p>
+<h3 id="en-report-net">How much did I keep this month? What&#x27;s my savings rate?</h3>
+<p>The big number on <strong>This Month</strong> is this month&#x27;s net; savings rate covers the last 12 months.</p>
+<p class="doc-meta"><span>iOS: Overview › This Month · Mac: Overview › This Month</span></p>
+<ol>
+  <li>On <strong>Overview</strong>, <strong>This Month</strong> shows net = income − spending, plus the top 3 categories each side.</li>
+  <li>Tap its header for <strong>Category analysis</strong>; the <strong>Net</strong> view lists every category on both sides.</li>
+  <li>Find <strong>Savings rate</strong> on <strong>Cash Flow</strong>: how much of every 100 earned you kept over 12 months.</li>
+</ol>
+<p class="aside">Net counts only income and spending: card repayments, transfers and asset trades don&#x27;t count. With an income budget, a planned figure shows beside it. All free.</p>
+<h3 id="en-report-balance_composition">What makes up my assets and debts?</h3>
+<p>Open <strong>Asset Mix</strong> to see what assets, debts and net worth are made of on any day.</p>
+<p class="doc-meta"><span>iOS: Balance Sheet › Composition · Mac: Composition › Composition</span></p>
+<ol>
+  <li>On <strong>Balance Sheet</strong>, tap <strong>Asset Mix</strong> to open <strong>Composition</strong>.</li>
+  <li>Group <strong>Assets</strong>/<strong>Liabilities</strong> by type, class, maturity, institution or account, or view <strong>Net Worth</strong>.</li>
+  <li>Narrow with the scope pill or a row; compare with another day from the date card.</li>
+</ol>
+<p class="aside"><strong>Composition</strong> shows balances on one day (today by default; pick a past day on the date card); <strong>Category analysis</strong> shows income and spending over a period. All free. Net worth can also be split by source: opening balances, savings and market gains.</p>
+<h3 id="en-report-forward_outlook">Will I have enough cash, and how might my net worth change? <small>(Premium)</small></h3>
+<p>Look ahead using scheduled income and payments to spot tight cash dates.</p>
+<p class="doc-meta"><span>iOS: Overview › Liquidity Runway · Mac: Overview › Liquidity Runway</span></p>
+<ol>
+  <li>Open <strong>Liquidity Runway</strong> to view future cash.</li>
+  <li>Check the scheduled income and payments near low points.</li>
+  <li>View future net worth in <strong>Net Worth Outlook</strong>.</li>
+</ol>
+<p class="aside">The outlook projects schedules and selected assumptions. It is not a recorded balance or a guarantee. Cash on the runway means money available now: cash, checking, and accounts or money-market fund holdings marked as cash equivalents.</p>
+<h3 id="en-ledger-health">How do I find and fix problems in my books?</h3>
+<p>Health checks list specific issues, with automatic fixes where possible and guidance for the rest.</p>
+<p class="doc-meta"><span>iOS: Overview › Settings › Book Health · Mac: Data › Book Health</span></p>
+<ol>
+  <li>Review the issues listed by the health check.</li>
+  <li>Apply the available automatic fixes.</li>
+  <li>Open the remaining affected records and follow the guidance.</li>
+</ol>
+<p class="aside">Automatic fixes cover known cases only. A balance mismatch still needs checking against actual records.</p>
+
+<h2 id="en-g-organizing">Organizing</h2>
+<h3 id="en-organize-categories_tags">Categories, tags and projects: what&#x27;s the difference?</h3>
+<p>Categories say where money came from or went, tags mark entries, projects group one undertaking.</p>
+<p class="doc-meta"><span>iOS: Overview › Settings · Mac: Reports</span></p>
+<ol>
+  <li><strong>Categories</strong>: every entry gets one, and reports total by it.</li>
+  <li><strong>Tags</strong>: quick markers; an entry can have several.</li>
+  <li><strong>Projects</strong>: a renovation, a trip or a side gig, its income and spending in one place.</li>
+</ol>
+<p class="aside">All three are in Settings; on a Mac, under <strong>Reports</strong>.</p>
+<h3 id="en-project-track">How do I track a trip, renovation or side gig across months?</h3>
+<p>Create a project and collect its entries to see the total for that undertaking.</p>
+<p class="doc-meta"><span>iOS: Overview › Settings › Projects · Mac: Reports › Projects</span></p>
+<ol>
+  <li>Create a project with a name and any dates or budget you need.</li>
+  <li>Assign related entries to the project when recording them.</li>
+  <li>Open the project details for income, spending, net and progress, plus what others owe you or you owe them.</li>
+</ol>
+<p class="aside">A project groups one undertaking; tags are overlapping markers, and one entry can have several.</p>
+<h3 id="en-search-ledger">How do I find an account or an entry?</h3>
+<p>Search names or notes for accounts, loans and entries; narrow entries by project or tag.</p>
+<p class="doc-meta"><span>iOS: Overview › Search · Mac: Overview › Search</span></p>
+<ol>
+  <li>Enter words from an account name, loan name or entry note.</li>
+  <li>Narrow entry results by project or tag if needed.</li>
+  <li>Open a match to see its details.</li>
+</ol>
+<p class="aside">The scope narrows entries only; it does not filter account or loan results.</p>
+
+<h2 id="en-g-data_sync">Data &amp; Sync</h2>
+<h3 id="en-sync-icloud">How do I turn on iCloud sync? <small>(Premium)</small></h3>
+<p>Your iPhone, iPad and Mac then share the same books.</p>
+<p class="doc-meta"><span>iOS: Overview › Settings › Privacy &amp; Sync · Mac: Account › Privacy &amp; Sync</span></p>
+<ol>
+  <li>Turn on <strong>iCloud Sync</strong>.</li>
+  <li>Books already in iCloud: choose <strong>Use iCloud Data</strong>.</li>
+  <li>Choose <strong>Upload Local Data</strong> only if the data is on this device alone.</li>
+</ol>
+<p class="aside">Sync needs <strong>Premium</strong>. On a Mac, settings open in their own window.</p>
+<h3 id="en-data-backup">How do I back up and restore?</h3>
+<p>Export a backup file to keep, and import it when you need it back.</p>
+<p class="doc-meta"><span>iOS: Overview › Settings › Import &amp; Export · Mac: Data › Import &amp; Export</span></p>
+<ol>
+  <li>Tap <strong>Export Keel Backup</strong> and save it to Files or cloud storage.</li>
+  <li>To restore, tap <strong>Import Keel Backup</strong> and pick that file.</li>
+  <li>Restoring replaces all your current books, so make sure before you continue.</li>
+</ol>
+<p class="aside">Moving data from another app? Use <strong>Import Data</strong>, not restore.</p>
+<h3 id="en-data-import">How do I import from another finance app?</h3>
+<p>Pick the app you used, or use the Keel template if it&#x27;s not listed.</p>
+<p class="doc-meta"><span>iOS: Overview › Settings › Import &amp; Export › Import Data · Mac: Data › Import &amp; Export › Import Data</span></p>
+<ol>
+  <li>Tap <strong>Import Data</strong> and pick your old app or source.</li>
+  <li>Choose the file and check the category and account mappings.</li>
+  <li>Confirm any uncertain currencies, then import.</li>
+  <li>Withdraw a batch in <strong>Batches</strong> to reimport it; older imports are excluded.</li>
+</ol>
+<p class="aside">Import brings in records from elsewhere; to restore your own backup, use <strong>Import Keel Backup</strong>.</p>
+<h3 id="en-data-export">How do I export my data as a spreadsheet?</h3>
+<p>Export entries and lists as an Excel workbook or CSV files, to analyze yourself or move to other software.</p>
+<p class="doc-meta"><span>iOS: Overview › Settings › Import &amp; Export › Export as Spreadsheet · Mac: Data › Import &amp; Export › Export as Spreadsheet</span></p>
+<ol>
+  <li>Tap <strong>Export as Spreadsheet</strong>.</li>
+  <li>Choose the book, dates and format.</li>
+  <li>Tap <strong>Export</strong>, then save or send the file.</li>
+</ol>
+<p class="aside">A spreadsheet can&#x27;t restore Keel. To move devices or keep a full copy, use <strong>Export Keel Backup</strong>.</p>
+<h3 id="en-book-shared">How do I keep several books or share one with family? <small>(Premium)</small></h3>
+<p>Keep separate books for different purposes, or invite family to record in one together.</p>
+<p class="doc-meta"><span>iOS: Books · Mac: Manage Books…</span></p>
+<ol>
+  <li>Open books from the name on <strong>Overview</strong>; on Mac, use the sidebar footer menu.</li>
+  <li>Create or choose the book to share.</li>
+  <li>Invite members and choose what they may do.</li>
+  <li>If the link was already used, request to join; the owner approves or declines under members.</li>
+</ol>
+<p class="aside">One personal book is free. More books or starting sharing need <strong>Premium</strong>; joining an invitation is free.</p>
+<h3 id="en-data-recently_deleted">How do I recover something I deleted?</h3>
+<p>Find recently deleted, recoverable records and review them before restoring.</p>
+<p class="doc-meta"><span>iOS: Overview › Settings › Recently Deleted · Mac: Data › Recently Deleted</span></p>
+<ol>
+  <li>Open <strong>Recently Deleted</strong>.</li>
+  <li>Select the deleted record or group.</li>
+  <li>Review what will return, then confirm restoration.</li>
+</ol>
+<p class="aside">Linked records may need restoring together. This restores deleted items rather than replacing books with a backup.</p>
+
+<h2 id="en-g-assistant">Assistant &amp; Quick Capture</h2>
+<h3 id="en-siri-shortcuts">Where are Siri, Shortcuts and screenshot capture?</h3>
+<p>Turn it on to record by asking Siri, or share a screenshot to fill in an entry.</p>
+<p class="doc-meta"><span>iOS: Overview › Settings › Assistant, Siri &amp; Shortcuts · Mac: AI &amp; Shortcuts</span></p>
+<ol>
+  <li>Turn on <strong>Assistant, Siri &amp; Shortcuts</strong>.</li>
+  <li>Screenshot, Back Tap and bank-alert entry points are under <strong>Quick Capture</strong>.</li>
+  <li>Pick a trigger and follow the illustrated pages.</li>
+  <li>Updating Keel is enough. If a recipe needs adding again, Shortcuts tells you when it runs.</li>
+</ol>
+<p class="aside">Whatever the entry point, nothing is saved until you confirm it in the form. <strong>Read on Device</strong> appears only with an available answer engine; <strong>Read by Doubao</strong> is offered only on iOS. <strong>Apple Pay</strong> needs no reading, so it works without Apple Intelligence.</p>
+<h3 id="en-assistant-chat">What can the assistant answer or help record? <small>(Premium)</small></h3>
+<p>Ask about your books or draft income, spending and transfers with on-device processing.</p>
+<p class="doc-meta"><span>iOS: Overview › Assistant · Mac: Overview › Assistant</span></p>
+<ol>
+  <li>Ask a question or describe an entry. You can also paste a transaction notification for review.</li>
+  <li>Review the referenced records or the draft it prepares.</li>
+  <li>Check the entry form and confirm before saving.</li>
+</ol>
+<p class="aside">Model answers need <strong>Premium</strong>, with a monthly free trial; guide searches are free. On-device assistant data stays on your device, and chat depends on device support. The assistant entry is hidden when no answer engine is available.</p>
+<h3 id="en-mac-ai_apps">How do I let an AI app on this Mac read my books? <small>(macOS only)</small></h3>
+<p>Authorize a local AI app on this Mac and control what it may do.</p>
+<p class="doc-meta"><span>Mac: AI &amp; Shortcuts</span></p>
+<ol>
+  <li>Open <strong>AI &amp; Shortcuts</strong> in the settings window.</li>
+  <li>Read the access notice, then add and authorize the local AI app.</li>
+  <li>Review its permissions, access log or revoke its access.</li>
+</ol>
+<p class="aside">Connecting is free. Book data is passed to the connected app; whether it uses the internet depends on that app.</p>
+
+<h2 id="en-g-app">General &amp; Membership</h2>
+<h3 id="en-app-appearance">Where do I change language, colors and the starting page?</h3>
+<p>Choose the language, colors, opening page, and whether amounts show a currency symbol or code.</p>
+<p class="doc-meta"><span>iOS: Overview › Settings › General · Mac: General</span></p>
+<ol>
+  <li>Choose one of 21 languages in <strong>Language</strong>.</li>
+  <li>Adjust the palette and income/expense colors in <strong>Color Scheme</strong>.</li>
+  <li>Choose the opening page in <strong>Default Page</strong>.</li>
+  <li>Choose whether amounts show a currency symbol or a currency code in <strong>Currency Display</strong>.</li>
+</ol>
+
+<h3 id="en-app-membership">What is free, and how do I manage <strong>Premium</strong>?</h3>
+<p>Basic bookkeeping and the three statements are free; compare features or restore purchases in membership.</p>
+<p class="doc-meta"><span>iOS: Overview › Settings · Mac: Account</span></p>
+<ol>
+  <li>Open <strong>Premium</strong> in settings to compare features.</li>
+  <li>If a purchase is missing, select <strong>Restore</strong>.</li>
+  <li>For renewal or cancellation, open <strong>Manage Subscription</strong>.</li>
+  <li>Select <strong>Switch to Lifetime</strong>, then turn off auto-renew in <strong>Manage Subscription</strong>.</li>
+</ol>
+<p class="aside">Sync, starting sharing and outlooks need <strong>Premium</strong>. Expiry never locks recorded data: reading, export and backup remain available.</p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <span>Keel · 司元</span>
+  <span class="footer-spacer"></span>
+  <a href="../"><span data-lang="zh">主页</span><span data-lang="en">Home</span></a>
+  <a href="../guides/"><span data-lang="zh">指南</span><span data-lang="en">Guides</span></a>
+  <a href="../migrate/"><span data-lang="zh">迁移</span><span data-lang="en">Migrate</span></a>
+  <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+  <a href="../mcp/">MCP</a>
+  <a href="../changelog/"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
+  <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, btn = document.getElementById('langToggle');
+  if (!btn) return;
+  function current() { return d.classList.contains('lang-en') ? 'en' : 'zh'; }
+  function paint() {
+    var zh = current() === 'zh';
+    btn.textContent = zh ? 'EN' : '中文';
+    btn.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+  }
+  paint();
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var next = current() === 'zh' ? 'en' : 'zh';
+    d.className = 'lang-' + next;
+    d.lang = next === 'zh' ? 'zh-Hans' : 'en';
+    try { localStorage.setItem('site-lang', next); } catch (e) {}
+    paint();
+    var url = new URL(location.href);
+    if (url.searchParams.has('lang')) url.searchParams.set('lang', next);
+    try { history.replaceState(null, '', url.href); } catch (e) {}
+  });
+})();
+</script>
+
+</body>
+</html>
