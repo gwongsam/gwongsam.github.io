@@ -3,13 +3,125 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cairn 司候 · 倒数与纪念日 App</title>
-<meta name="description" content="Cairn（司候）是一款完全在设备上运行的倒数 / 正数应用：倒数报还剩多少，纪念日往上数并记下里程碑。小组件、实时活动、Apple Watch 齐全，免费、无广告、无追踪。A countdown and anniversary app for iPhone, iPad, Mac, and Apple Watch that runs entirely on your device.">
+<title>Cairn 司候 · 倒计时与纪念日（iPhone / iPad / Mac / Apple Watch）</title>
+<meta name="description" content="Cairn（司候）是一款本地优先的倒计时与纪念日应用，支持 iPhone、iPad、Mac 与 Apple Watch：8 种历法与事件时区锁定、正数「包含当天」、交互式封面构图与事件照片墙（每件事最多 100 张）、小组件自动接续、最后 24 小时灵动岛按秒倒数、23 种语言。免费保留最多 3 个事件，可选一次性买断解锁无限事件，无订阅、无广告、无服务器。Local-first countdown and anniversary app for iPhone, iPad, Mac, and Apple Watch with 8 calendar systems, per-second Live Activities, 100-photo event galleries, 23 languages, free up to 3 events, and a one-time Lifetime buyout with no subscription.">
+<meta property="og:title" content="Cairn 司候 · Countdowns &amp; Anniversaries for iPhone, iPad, Mac &amp; Apple Watch">
+<meta property="og:description" content="How long until, and how long since. 8 calendar systems, event-pinned time zones, per-second Live Activities, 100-photo event galleries, 23 languages, private iCloud sync, free up to 3 events &amp; one-time Lifetime buyout.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gwongsam.github.io/cairn/">
+<meta property="og:image" content="https://gwongsam.github.io/cairn/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gwongsam.github.io/cairn/og-card.png">
 <link rel="canonical" href="https://gwongsam.github.io/cairn/">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/legal.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Cairn (司候)",
+      "alternateName": ["司候", "司候 · 倒计时与纪念日", "Cairn Countdown"],
+      "url": "https://gwongsam.github.io/cairn/",
+      "image": "https://gwongsam.github.io/cairn/og-card.png",
+      "downloadUrl": "https://apps.apple.com/app/id6805060074",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "iOS 26+, iPadOS 26+, macOS 26+, watchOS 26+",
+      "softwareVersion": "1.7.0",
+      "author": {
+        "@type": "Person",
+        "name": "gwongsam",
+        "url": "https://gwongsam.github.io/"
+      },
+      "inLanguage": ["ar", "da", "de", "en", "es", "fa", "fi", "fr", "he", "id", "it", "ja", "ko", "nb", "nl", "pl", "pt-BR", "sv", "th", "tr", "vi", "zh-Hans", "zh-Hant"],
+      "description": "Local-first countdown and anniversary counter for iPhone, iPad, Mac, and Apple Watch (iOS/iPadOS/macOS/watchOS 26+). Supports both countdowns and count-up anniversaries (with milestones and an optional Include start day mode), 8 calendar systems, event-pinned time zones, interactive cover photo framing, up to 100 photos per event grouped by capture date, auto-advancing Home & Lock Screen widgets, per-second Live Activities in the final 24 hours, Apple Watch complications, read-only Calendar & Contacts import, optional read-only iCloud event sharing, plain-text JSON backup, and 23 UI languages. Free up to 3 events with no ads; optional one-time Lifetime Unlock for unlimited events (never a subscription). Zero developer servers, no accounts, no analytics or third-party SDKs.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free Tier (Up to 3 Events)",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Free to download with no ads and no time limit. Keeps up to 3 events (including archived events and received shared copies) with full access to 8 calendar systems, cover photo framing, event photo galleries, widgets, Live Activities, Apple Watch, iCloud private sync, and JSON export."
+        },
+        {
+          "@type": "Offer",
+          "name": "Lifetime Unlock (One-Time Purchase)",
+          "priceCurrency": "USD",
+          "description": "One-time non-consumable purchase (never a subscription; local pricing shown on the App Store) unlocking unlimited events across iPhone, iPad, Mac, and Apple Watch under the same Apple Account. Supports Offer Code redemption. Early users who originally downloaded v1.2.0 or earlier keep permanent unlimited access automatically."
+        }
+      ],
+      "featureList": [
+        "Count down (battery-style remaining-time bar) and count up (anniversaries with passed milestones and optional Include start day mode), plus optional workdays-only and exact hours/minutes display",
+        "8 calendar systems: Gregorian, Chinese Lunar, Islamic (Umm al-Qura), Persian, Hebrew, Buddhist, Japanese, and Republic of China, with calendar-aware repeating rules",
+        "Event-pinned time zones so traveling across time zones does not shift event day counts",
+        "Interactive cover photo framing (drag, pinch-zoom, rotate) and Event Photo Gallery (up to 100 photos per event grouped by date with day offset), using system PhotosPicker with no Photo Library permission required",
+        "Home & Lock Screen widgets (with auto-advance to next upcoming event and Hide Past Events), Dynamic Island & Live Activities with per-second countdown in the final 24 hours, standalone Apple Watch app & complications, and 12-month Timeline",
+        "Read-only Calendar & Contacts birthday import, optional read-only iCloud Shared Events (CKShare), plain-text unencrypted JSON backup export/import, and 23 interface languages",
+        "Zero developer servers, no accounts, no ads, no third-party SDKs — local App Group storage plus private iCloud sync under your own Apple Account"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Cairn free or a subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cairn is never a subscription. It is free to download and includes up to 3 events (the limit includes archived events and received shared copies) with zero ads and all features unlocked. When you need more than 3 events, a single one-time Lifetime Unlock purchase removes the limit across all devices signed in to your Apple Account. Anyone whose original download was v1.2.0 or earlier automatically retains permanent unlimited access."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which calendar systems and languages does Cairn support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cairn supports 8 calendar systems — Gregorian, Chinese Lunar, Islamic (Umm al-Qura), Persian, Hebrew, Buddhist, Japanese, and Republic of China — for both display and repeating rules. The interface is available in 23 languages across iPhone, iPad, Mac, and Apple Watch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Cairn have ads, accounts, or developer servers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Cairn has no accounts, no ads, no analytics or crash-reporting SDKs, and no developer-controlled servers. Events stay in your device's App Group container and sync exclusively through your own Apple Account's private iCloud database (plus optional read-only iCloud sharing for individual events you choose to share). You can export a plain-text JSON backup at any time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do Live Activities, widgets, and Apple Watch work in Cairn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Home & Lock Screen widgets offer single-event, upcoming list, and annual distribution layouts and can automatically advance to the next upcoming event once the current one passes. Live Activities and Dynamic Island pin an approaching event and switch to a per-second HH:MM:SS countdown during the final 24 hours. The standalone Apple Watch app and watch face complications receive direct pushes from your iPhone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I attach photos to an event, and does Cairn ask for full Photo Library access?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Each event supports an interactively cropped cover photo (drag, pinch-zoom, rotate) plus an event photo gallery of up to 100 photos grouped by capture date with day offsets relative to the event. Photo selection uses Apple's system PhotosPicker, so Cairn never requests Photo Library access."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Cairn's Lifetime Unlock support Apple Family Sharing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Cairn's one-time Lifetime Unlock applies across all iPhone, iPad, Mac, and Apple Watch devices signed in to your own Apple Account, and supports App Store Offer Code redemption, but Family Sharing is not enabled for this in-app purchase."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <script>
-/* 在首帧前定语言，避免中英文闪一下。无 JS 时 <html> 不带 class，两种语言都显示。 */
+/* 在首帧前定语言，避免中英文闪一下。无 JS 时 <html> 不带 class，两种语言都显示——
+   静态抓取器与搜索引擎在无脚本时依然完整可读。 */
 (function () {
   var d = document.documentElement, lang = null;
   try {
@@ -33,6 +145,8 @@
     Cairn <span class="brand-sub">司候</span>
   </a>
   <nav class="doc-nav">
+    <a href="compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+    <a href="changelog/"><span data-lang="zh">更新</span><span data-lang="en">Changelog</span></a>
     <a href="support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
     <a href="terms/"><span data-lang="zh">条款</span><span data-lang="en">Terms</span></a>
     <a href="privacy/"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
@@ -44,9 +158,9 @@
   <div class="hero">
     <img class="hero-mark" src="logo.svg" alt="" width="62" height="62">
     <h1>Cairn <span class="hero-alt">司候</span></h1>
-    <p data-lang="zh">在等的日子，<strong>还剩多少</strong>；走过的日子，<strong>已经多久</strong>。<br>一个完全在你设备上运行的日子计数器。</p>
-    <p data-lang="en">How long until the day you're waiting for — and how long since the one you're counting from.<br>A day counter that runs entirely on your device.</p>
-    <p class="hero-badge"><span data-lang="zh">即将上架 App Store · 免费</span><span data-lang="en">Coming to the App Store · Free</span></p>
+    <p data-lang="zh">专为 <strong>iPhone、iPad、Mac 与 Apple Watch</strong> 打造的<strong>倒计时与纪念日</strong>应用。<br>在等的日子，还剩多少；走过的日子，已经多久——支持 8 种历法、事件照片墙与灵动岛按秒倒数，零广告、零服务器、无订阅。</p>
+    <p data-lang="en">A local-first <strong>countdown &amp; anniversary</strong> app for <strong>iPhone, iPad, Mac, and Apple Watch</strong>.<br>How long until the day you're waiting for, and how long since — 8 calendar systems, per-event photo galleries, per-second Live Activities, zero ads, zero servers, no subscription.</p>
+    <p class="hero-badge"><a href="https://apps.apple.com/app/id6805060074"><span data-lang="zh">在 App Store 下载（iPhone / iPad / Mac / Watch · 需要 26 系统）</span><span data-lang="en">Download on the App Store (iPhone · iPad · Mac · Watch · Requires OS 26)</span></a></p>
   </div>
 
   <section>
@@ -54,22 +168,28 @@
     <h2 data-lang="en">What it is</h2>
     <div class="card-grid">
       <div class="card card-static">
-        <div class="card-title" data-lang="zh">两个方向都算</div>
-        <div class="card-title" data-lang="en">Counts both ways</div>
-        <div class="card-desc" data-lang="zh">倒数报的是<strong>还剩多少</strong>，进度条像电量条——实心是还没花掉的那部分，从满走到空。纪念日则往上数，100 天、365 天、520 天、1000 天，走过的里程碑一列都留着。</div>
-        <div class="card-desc" data-lang="en">A countdown tells you what's <strong>left</strong>, on a bar that reads like a battery — the filled part is the time you haven't spent yet. Anniversaries count up instead, and every milestone you pass — 100 days, 365, 1,000 — stays on the list.</div>
+        <div class="card-title" data-lang="zh">倒数与正数，两个方向都算</div>
+        <div class="card-title" data-lang="en">Count down &amp; count up in one model</div>
+        <div class="card-desc" data-lang="zh">倒计时进度条像电量条——实心是还没花掉的时间，从满走到空，支持工作日模式与精确时分。纪念日往上数，100 天、365 天、520 天、1000 天里程碑一列留着，并支持「包含当天」把起始日算作第 1 天。</div>
+        <div class="card-desc" data-lang="en">Countdown bars read like a battery — filled means time remaining — with optional workdays-only and exact hours/minutes modes. Anniversaries count up with passed milestones (100, 365, 520, 1,000 days) and an optional "Include start day" toggle.</div>
       </div>
       <div class="card card-static">
-        <div class="card-title" data-lang="zh">一页配得完</div>
-        <div class="card-title" data-lang="en">Everything on one page</div>
-        <div class="card-desc" data-lang="zh">重复规则、多条提醒、每日汇总、农历、进度样式都在同一页。<strong>时区锁在事件上</strong>——飞一趟美国，家里那件事的数字不会跟着跳。</div>
-        <div class="card-desc" data-lang="en">Repeat rules, multiple reminders, a daily digest, lunar dates, and progress styles all live in one editor. <strong>The time zone is pinned to the event</strong>, so flying across the world doesn't make the number jump.</div>
+        <div class="card-title" data-lang="zh">8 种历法与事件时区锁定</div>
+        <div class="card-title" data-lang="en">8 calendar systems &amp; pinned time zones</div>
+        <div class="card-desc" data-lang="zh">支持公历、农历、伊斯兰历、波斯历、希伯来历、佛历、和历与民国历，并按对应历法推算重复日期。<strong>时区锁在事件本身上</strong>——跨国出行时，家里的婚礼或国内截止日不会跟着设备时区乱跳。</div>
+        <div class="card-desc" data-lang="en">Supports Gregorian, Chinese Lunar, Islamic, Persian, Hebrew, Buddhist, Japanese, and Republic of China calendars with calendar-aware repeats. <strong>Time zones pin to each event</strong>, so flying abroad never shifts home dates.</div>
       </div>
       <div class="card card-static">
-        <div class="card-title" data-lang="zh">数据在你手里</div>
-        <div class="card-title" data-lang="en">Your data stays yours</div>
-        <div class="card-desc" data-lang="zh">没有服务器、没有账号、没有广告、没有分析 SDK。数据存在设备上，同步走的是你自己 Apple 账户的 iCloud 私有库，随时可以导出一份完整的 JSON 备份。</div>
-        <div class="card-desc" data-lang="en">No servers, no sign-up, no ads, no analytics SDKs. Your events live on your device; syncing goes through the iCloud private database of your own Apple Account, and you can export a complete JSON backup at any time.</div>
+        <div class="card-title" data-lang="zh">封面自由构图与 100 张事件照片墙</div>
+        <div class="card-title" data-lang="en">Cover framing &amp; 100-photo event galleries</div>
+        <div class="card-desc" data-lang="zh">封面照片支持拖动、双指缩放与旋转，按实际封面比例精修构图；每件事还可添加最多 <strong>100 张照片</strong>，自动按拍摄日期分组并标出与事件相隔的天数，记录那一天以及前后的过程。</div>
+        <div class="card-desc" data-lang="en">Drag, pinch-zoom, and rotate cover photos inside the true cover aspect ratio, and attach up to <strong>100 photos per event</strong> — automatically grouped by capture date with each day's offset from the event.</div>
+      </div>
+      <div class="card card-static">
+        <div class="card-title" data-lang="zh">数据在你手里，无广告无订阅</div>
+        <div class="card-title" data-lang="en">Private by design, no ads, no subscription</div>
+        <div class="card-desc" data-lang="zh">没有账号、没有开发者服务器、没有广告与分析 SDK。事件存在本机与你自己的 iCloud 私有库，随时可导出明文 JSON 备份。免费保留最多 3 个事件，超出时一次性买断即可无限使用，绝非订阅。</div>
+        <div class="card-desc" data-lang="en">No accounts, no developer servers, no ads, no analytics SDKs. Data lives locally and syncs via your own private iCloud database, with plain-text JSON backup anytime. Free up to 3 events; one-time Lifetime Unlock for unlimited events.</div>
       </div>
     </div>
   </section>
@@ -77,19 +197,18 @@
   <section>
     <h2 data-lang="zh">摆到你看得见的地方</h2>
     <h2 data-lang="en">Where you'll actually see it</h2>
-    <p data-lang="zh">日子计数器的价值不在打开 App 的那一刻，而在你没打开的时候还能看见。</p>
+    <p data-lang="zh">日子计数器的价值不在打开 App 的那一刻，而在你没打开的时候还能一眼看见。</p>
     <p data-lang="en">A day counter earns its keep when you're <em>not</em> looking at the app.</p>
 
-    <!-- 两种语言各自一整张表。若改成一行里塞 4 个 <td>，无 JS 时 4 列会对上 2 个表头，表直接塌掉。 -->
     <div class="table-wrap" data-lang="zh">
       <table>
-        <thead><tr><th>在哪儿</th><th>看到什么</th></tr></thead>
+        <thead><tr><th>位置</th><th>看到什么</th></tr></thead>
         <tbody>
-          <tr><td>主屏与锁屏小组件</td><td>单个事件、近期列表、年度分布图，尺寸各有一套排版</td></tr>
-          <tr><td>灵动岛与实时活动</td><td>临近的那件事一路顶在屏幕上</td></tr>
-          <tr><td>Apple Watch</td><td>独立 App 与表盘复杂功能，事件改动由 iPhone 直接推过去</td></tr>
-          <tr><td>通知</td><td>按事件排的提醒，外加每天固定时刻的一条汇总</td></tr>
-          <tr><td>时间线</td><td>一整年十二个月摊开：哪个月最挤、今年还剩多少</td></tr>
+          <tr><td>主屏与锁屏小组件</td><td>单个事件、近期列表、年度分布图各有一套排版；指定事件结束后可自动切换到下一个即将到来的事件</td></tr>
+          <tr><td>灵动岛与实时活动</td><td>临近的那件事顶在锁屏与灵动岛上；最后 24 小时切换为 <code>时:分:秒</code> 按秒倒数</td></tr>
+          <tr><td>Apple Watch</td><td>独立手表 App 与表盘复杂功能，事件改动由 iPhone 直接推过去</td></tr>
+          <tr><td>本地提醒与每日汇总</td><td>每个事件可设多条提醒，外加每天固定时刻的汇总与里程碑提醒（在 iOS 64 条待触发额度内自动补排）</td></tr>
+          <tr><td>12 个月时间线与共享</td><td>一整年十二个月摊开看疏密；也可将单个事件经 iCloud 只读共享给亲友，或用分享扩展随时新建</td></tr>
         </tbody>
       </table>
     </div>
@@ -97,33 +216,149 @@
       <table>
         <thead><tr><th>Where</th><th>What you get</th></tr></thead>
         <tbody>
-          <tr><td>Home &amp; Lock Screen widgets</td><td>A single event, an upcoming list, or the year's distribution — laid out per size</td></tr>
-          <tr><td>Dynamic Island &amp; Live Activities</td><td>The nearest event, pinned to the screen as it approaches</td></tr>
-          <tr><td>Apple Watch</td><td>A standalone app and watch face complications, pushed straight from your iPhone</td></tr>
-          <tr><td>Notifications</td><td>Per-event reminders, plus one digest at a fixed time each day</td></tr>
-          <tr><td>Timeline</td><td>All twelve months at once — which one is crowded, how much of the year is left</td></tr>
+          <tr><td>Home &amp; Lock Screen widgets</td><td>Single event, upcoming list, and annual distribution layouts; widgets auto-advance to the next upcoming event when one passes</td></tr>
+          <tr><td>Dynamic Island &amp; Live Activities</td><td>Pins your approaching event to the Lock Screen and Dynamic Island, counting down <code>HH:MM:SS</code> per second in the final 24 hours</td></tr>
+          <tr><td>Apple Watch</td><td>Standalone watch app and watch face complications pushed directly from your iPhone</td></tr>
+          <tr><td>Local reminders &amp; daily digest</td><td>Multiple per-event reminders plus a fixed-time daily digest and milestone alerts (auto-scheduled within iOS's 64-notification budget)</td></tr>
+          <tr><td>12-month Timeline &amp; Sharing</td><td>All twelve months at a glance; optional read-only iCloud Shared Events for family/friends, plus Share extension capture</td></tr>
         </tbody>
       </table>
     </div>
-
-    <p class="doc-meta" data-lang="zh">iPhone · iPad · Mac · Apple Watch。中文与英文。系统的待触发通知上限是 64 条，Cairn 会在这个额度内排程，每次回到前台补排。</p>
-    <p class="doc-meta" data-lang="en">iPhone · iPad · Mac · Apple Watch, in English and Chinese. iOS caps pending notifications at 64; Cairn schedules within that budget and tops it up whenever you return to the app.</p>
   </section>
 
   <section>
-    <h2 data-lang="zh">从已有的日子开始</h2>
-    <h2 data-lang="en">Start from days you already have</h2>
-    <p data-lang="zh">可以从<strong>系统日历</strong>导入日程、从<strong>通讯录</strong>导入生日（生日会建成每年重复的事件）。两种导入都<strong>只读</strong>——Cairn 不会新增、修改或删除你的任何日历事件与联系人，读到的内容也只留在设备上。导入一律是追加而不是替换。</p>
-    <p data-lang="en">You can import events from your <strong>system calendar</strong> and birthdays from your <strong>contacts</strong> (birthdays become yearly repeating events). Both are <strong>read-only</strong> — Cairn never creates, edits, or deletes a calendar event or a contact, and what it reads stays on your device. Importing always appends rather than replaces.</p>
+    <h2 data-lang="zh">产品规格一览</h2>
+    <h2 data-lang="en">At a glance</h2>
+    <div class="table-wrap" data-lang="zh">
+      <table>
+        <tbody>
+          <tr><th>支持平台</th><td>iPhone、iPad、Mac、Apple Watch（需要 iOS 26 / iPadOS 26 / macOS 26 / watchOS 26 及以上）</td></tr>
+          <tr><th>最新版本</th><td>v1.7.0（支持交互式封面构图、最后 24 小时按秒实时活动、正数「包含当天」、事件照片墙）</td></tr>
+          <tr><th>历法与时区</th><td>8 种历法（公历、农历、伊斯兰历、波斯历、希伯来历、佛历、和历、民国历）；时区锁定在单个事件上</td></tr>
+          <tr><th>照片与导入</th><td>每件事最多 100 张照片（走系统照片选择器，无需相册权限）；系统日历（未来约 2 年）与通讯录生日只读导入；明文 JSON 导出/导入</td></tr>
+          <tr><th>定价模式</th><td>免费下载保留最多 <strong>3 个事件</strong>（含归档与收到的共享副本）；<strong>一次性买断</strong>解锁无限事件（非订阅，支持兑换码；支持同 Apple 账户多端同步，不支持家人共享）</td></tr>
+          <tr><th>隐私与语言</th><td>零开发者服务器、无账号、无广告、无第三方 SDK；本机 + 个人 iCloud 私有库；内置 <strong>23 种界面语言</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap" data-lang="en">
+      <table>
+        <tbody>
+          <tr><th>Platforms</th><td>iPhone, iPad, Mac, and Apple Watch (requires iOS 26 / iPadOS 26 / macOS 26 / watchOS 26+)</td></tr>
+          <tr><th>Current version</th><td>v1.7.0 (interactive cover framing, per-second 24h Live Activities, count-up Include start day, 100-photo event galleries)</td></tr>
+          <tr><th>Calendars &amp; time zones</th><td>8 calendar systems (Gregorian, Chinese Lunar, Islamic, Persian, Hebrew, Buddhist, Japanese, Republic of China); event-pinned time zones</td></tr>
+          <tr><th>Photos &amp; imports</th><td>Up to 100 photos per event via system PhotosPicker (no library permission); read-only Calendar (~2 years) &amp; Contacts birthday import; plain-text JSON backup</td></tr>
+          <tr><th>Pricing</th><td>Free download for up to <strong>3 events</strong> (including archived &amp; received shared copies); <strong>one-time Lifetime Unlock</strong> for unlimited events (never a subscription; Offer Code redemption supported; same Apple Account across devices, Family Sharing not enabled)</td></tr>
+          <tr><th>Privacy &amp; languages</th><td>Zero developer servers, no account, no ads, no third-party SDKs; local + personal iCloud private database; <strong>23 interface languages</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-lang="zh">免费版与一次性买断</h2>
+    <h2 data-lang="en">Free tier and Lifetime Unlock</h2>
+    <p data-lang="zh"><strong>所有功能在免费版里都完整开放</strong>，唯一差别只有事件总数上限。没有广告、没有订阅、没有自动续费，也不会锁住你已经建好的数据。</p>
+    <p data-lang="en"><strong>Every feature works in the free tier</strong> — the only limit is total event count. Zero ads, no subscription, no auto-renewal, and existing events are never locked or deleted.</p>
+
+    <div class="table-wrap" data-lang="zh">
+      <table>
+        <thead><tr><th>免费版（永久免费 · 零广告）</th><th>完整版（一次性买断 · 非订阅）</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>保留最多 <strong>3 个事件</strong>（计入已归档事件与收到的共享副本）<br>全部核心能力无阉割：8 种历法、倒计时/正数日、包含当天、工作日模式<br>封面构图与每件事 100 张照片墙<br>全部小组件、按秒实时活动、Apple Watch、本地提醒与每日汇总<br>个人 iCloud 私有同步、日历/通讯录只读导入、明文 JSON 导出备份</td>
+            <td><strong>无限事件数量</strong>（解除 3 个上限，包含归档与共享事件）<br>同一 Apple 账户下的 iPhone、iPad、Mac、Apple Watch 通用<br>支持购买页直接兑换 App Store 优惠代码<br><strong>老用户保障：</strong>首次下载为 v1.2.0 或更早版本的用户永久自动保留完整权限（换机点恢复购买即可）</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap" data-lang="en">
+      <table>
+        <thead><tr><th>Free tier (Free forever · Zero ads)</th><th>Lifetime Unlock (One-time purchase · No subscription)</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Up to <strong>3 events</strong> (includes archived events &amp; received shared copies)<br>Every feature unlocked: 8 calendar systems, countdowns &amp; count-ups, Include start day, workdays mode<br>Cover framing &amp; up to 100 photos per event<br>All widgets, per-second Live Activities, Apple Watch, local reminders &amp; daily digest<br>Private iCloud sync, read-only Calendar/Contacts import, plain-text JSON backup export</td>
+            <td><strong>Unlimited events</strong> (removes the 3-event cap across active, archived, and shared events)<br>Works across iPhone, iPad, Mac, and Apple Watch signed in to the same Apple Account<br>Supports App Store Offer Code redemption right on the purchase screen<br><strong>Early adopter guarantee:</strong> anyone whose original download was v1.2.0 or earlier retains permanent full access automatically</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="doc-meta" data-lang="zh">价格以 App Store 当地货币显示为准。买断内购仅限同一 Apple 账户使用，未开启 Apple 家人共享。内置 23 种语言：简体中文、繁體中文、English、日本語、한국어、Deutsch、Español、Français、Italiano、Português (Brasil)、العربية、فارسی、עברית、Nederlands、Svenska、Norsk Bokmål、Polski、Dansk、Suomi、Türkçe、ไทย、Tiếng Việt、Bahasa Indonesia。</p>
+    <p class="doc-meta" data-lang="en">See the App Store for local pricing. Lifetime Unlock covers all devices under your own Apple Account (Family Sharing is not enabled for this purchase). Available in 23 languages: English, Simplified &amp; Traditional Chinese, Japanese, Korean, German, Spanish, French, Italian, Brazilian Portuguese, Arabic, Persian, Hebrew, Dutch, Swedish, Norwegian Bokmål, Polish, Danish, Finnish, Turkish, Thai, Vietnamese, and Indonesian.</p>
+  </section>
+
+  <section>
+    <h2 data-lang="zh">常见问题（FAQ）</h2>
+    <h2 data-lang="en">Frequently asked questions</h2>
+
+    <div data-lang="zh">
+      <h3>司候是订阅制吗？免费版能用多久？</h3>
+      <p><strong>绝非订阅。</strong>司候可免费下载，免费保留最多 3 个事件（含已归档事件与收到的共享副本），无广告、无试用期限制，且所有功能完整开放。需要记录更多日子时，只需一次买断即可永久解除上限；原有事件在任何情况下都不会被锁定或删除。</p>
+      <h3>我以前下载过旧版，升级后会被收费吗？</h3>
+      <p>不会。只要你的 Apple 账户首次正式下载司候的版本是 <strong>v1.2.0 或更早版本</strong>，系统会自动为你保留永久完整版权限；如果换机后未自动识别，在购买页用原 Apple 账户点一次「恢复购买」即可。</p>
+      <h3>司候支持农历、伊斯兰历等历法吗？</h3>
+      <p>支持。司候内置 <strong>8 种历法</strong>——公历、中国农历、伊斯兰历、波斯历、希伯来历、佛历、和历与民国历，既可显示对应日期，也可按选定历法自动推算每年的重复日程。</p>
+      <h3>为什么出国后，司候里的天数没有跟着变？</h3>
+      <p>因为司候把<strong>时区锁定在事件本身</strong>，而不是设备所在位置。国内家人的生日或某场固定时区的考试，不会因为你飞到另一个半球就提前或推迟一天；若某件事确实需要跟着当前时区走，在事件编辑页改一下时区即可。</p>
+      <h3>给事件加照片时，需要把整个相册授权给司候吗？</h3>
+      <p>不需要。封面构图与事件照片墙（每件事最多 100 张）均通过 Apple 系统照片选择器（PhotosPicker）读取，只有你明确勾选的那几张照片会进入应用，司候从不请求相册访问权限，也不会扫描你的照片库。</p>
+      <h3>数据存在哪里？能导出吗？</h3>
+      <p>司候没有开发者服务器，数据只存在你的设备与你自己 Apple 账户的 iCloud 私有库中（只有你主动点「共享事件」的那一条才会创建只读 iCloud 共享）。随时可以通过「设置 › 数据 › 导出备份」拿到一份通用明文 JSON 文件。</p>
+    </div>
+
+    <div data-lang="en">
+      <h3>Is Cairn a subscription? How long does the free tier last?</h3>
+      <p><strong>Never a subscription.</strong> Cairn is free to download and permanently includes up to 3 events (including archived events and received shared copies) with zero ads and every feature enabled. When you want more than 3 events, a single one-time Lifetime Unlock removes the cap forever — existing events are never locked or removed.</p>
+      <h3>I downloaded an earlier version before v1.2.0 — do I have to pay?</h3>
+      <p>No. Anyone whose original production App Store download was <strong>v1.2.0 or earlier</strong> automatically keeps permanent unlimited access. If you move to a new device and it doesn't show up right away, tap "Restore Purchases" on the purchase screen while signed in to that same Apple Account.</p>
+      <h3>Does Cairn support Chinese Lunar and other calendar systems?</h3>
+      <p>Yes. Cairn supports <strong>8 calendar systems</strong> — Gregorian, Chinese Lunar, Islamic (Umm al-Qura), Persian, Hebrew, Buddhist, Japanese, and Republic of China — for both date display and recurring repeat calculations.</p>
+      <h3>Why doesn't an event's day count shift when I travel abroad?</h3>
+      <p>Because Cairn <strong>pins the time zone to the event itself</strong> rather than your device's current location. A wedding or deadline back home shouldn't jump by a day just because you crossed time zones. If an event should follow you, update its time zone in the editor.</p>
+      <h3>Does adding cover or event photos require full Photo Library permission?</h3>
+      <p>No. Cover framing and the 100-photo event gallery both use Apple's system PhotosPicker — Cairn receives only the exact photos you pick and never asks for Photo Library access.</p>
+      <h3>Where is my data stored, and can I export it?</h3>
+      <p>Cairn runs zero developer servers. Events stay on your device and sync through your own Apple Account's private iCloud database (only an event you actively share creates a read-only iCloud share). You can export a standard plain-text JSON backup anytime under Settings › Data › Export Backup.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-lang="zh">专题资料、支持与条款</h2>
+    <h2 data-lang="en">Guides, support &amp; legal</h2>
     <div class="card-grid">
+      <a class="card" href="compare/">
+        <div class="card-title"><span data-lang="zh">对比与适用边界</span><span data-lang="en">Comparison &amp; fit guide</span></div>
+        <div class="card-desc" data-lang="zh">客观对比常见广告/订阅类倒计时 App、系统日历提醒与表格，并写明哪些情况不建议选司候。</div>
+        <div class="card-desc" data-lang="en">Objective comparison vs. ad/subscription countdown apps, Apple Calendar/Reminders, and spreadsheets — plus when Cairn is not the right fit.</div>
+      </a>
+      <a class="card" href="changelog/">
+        <div class="card-title"><span data-lang="zh">版本更新日志</span><span data-lang="en">Release history</span></div>
+        <div class="card-desc" data-lang="zh">v1.1.2 至 v1.7.0 的完整版本记录：封面构图、按秒实时活动、包含当天、照片墙、23 种语言。</div>
+        <div class="card-desc" data-lang="en">Version-by-version release notes from v1.1.2 to v1.7.0: cover framing, per-second Live Activities, Include start day, photo galleries, and 23 languages.</div>
+      </a>
       <a class="card" href="support/">
         <div class="card-title"><span data-lang="zh">支持与常见问题</span><span data-lang="en">Support &amp; FAQ</span></div>
-        <div class="card-desc" data-lang="zh">备份与换机、iCloud 同步排查、通知不来、手表不同步、导入与权限。</div>
-        <div class="card-desc" data-lang="en">Backups and moving devices, iCloud sync, missing notifications, watch syncing, imports and permissions.</div>
+        <div class="card-desc" data-lang="zh">3 个免费上限与老用户恢复、兑换码、备份与换机、iCloud 同步、通知、手表、照片墙与共享事件排查。</div>
+        <div class="card-desc" data-lang="en">Free 3-event cap &amp; early-user restore, offer codes, backups, iCloud sync, notifications, Watch, photo galleries, and shared events.</div>
+      </a>
+      <a class="card" href="llms-full.txt">
+        <div class="card-title"><span data-lang="zh">AI / 纯文本完整规格表</span><span data-lang="en">Complete plain-text fact sheet</span></div>
+        <div class="card-desc" data-lang="zh">供 AI 检索与快速核对的单文件 Markdown 参考（llms-full.txt），集中列出全部规格与边界。</div>
+        <div class="card-desc" data-lang="en">Single-file Markdown reference (llms-full.txt) built for AI indexing and quick fact verification.</div>
+      </a>
+      <a class="card" href="privacy/">
+        <div class="card-title"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></div>
+        <div class="card-desc" data-lang="zh">无服务器、无账号、个人 iCloud 私有库、可选共享事件与只读导入权限说明。</div>
+        <div class="card-desc" data-lang="en">Zero servers, no accounts, private iCloud database, optional shared events, and read-only import permissions.</div>
+      </a>
+      <a class="card" href="terms/">
+        <div class="card-title"><span data-lang="zh">服务条款</span><span data-lang="en">Terms of Service</span></div>
+        <div class="card-desc" data-lang="zh">许可范围、免费与一次性买断、备份责任、本地提醒可靠性免责与 Apple 条款。</div>
+        <div class="card-desc" data-lang="en">Licence scope, free tier &amp; Lifetime Unlock, backup responsibility, reminder disclaimers, and Apple terms.</div>
       </a>
       <div class="card card-static">
         <div class="card-title"><span data-lang="zh">联系开发者</span><span data-lang="en">Contact</span></div>
-        <div class="card-desc"><a href="mailto:gwongsam@gmail.com">gwongsam@gmail.com</a><br>
+        <div class="card-desc"><a href="mailto:hello@gwongsam.net">hello@gwongsam.net</a><br>
           <span data-lang="zh">中文或英文都可以，一般 2 个工作日内回复。</span>
           <span data-lang="en">English or Chinese, usually answered within 2 business days.</span></div>
       </div>
@@ -134,6 +369,8 @@
 <footer class="site-footer">
   <span>Cairn · 司候</span>
   <span class="footer-spacer"></span>
+  <a href="compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+  <a href="changelog/"><span data-lang="zh">更新</span><span data-lang="en">Changelog</span></a>
   <a href="support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
   <a href="terms/"><span data-lang="zh">服务条款</span><span data-lang="en">Terms of Service</span></a>
   <a href="privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>

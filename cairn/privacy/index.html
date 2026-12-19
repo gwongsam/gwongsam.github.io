@@ -4,7 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>隐私政策 Privacy Policy · Cairn 司候</title>
-<meta name="description" content="Cairn（司候）倒数应用的隐私政策：没有服务器、没有账号、没有广告与分析 SDK，数据存在你的设备与你自己的 iCloud 私有库。Privacy Policy for the Cairn countdown app.">
+<meta name="description" content="Cairn（司候）倒计时与纪念日应用的隐私政策：没有开发者服务器、没有账号、没有广告与分析 SDK，数据存在你的设备与你自己的 iCloud 私有库，照片选择无需相册权限。Privacy Policy for Cairn.">
+<meta property="og:title" content="隐私政策 Privacy Policy · Cairn 司候">
+<meta property="og:description" content="Privacy Policy for Cairn (司候): zero developer servers, no accounts, no ads or analytics SDKs, local + private iCloud storage, and read-only imports.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gwongsam.github.io/cairn/privacy/">
+<meta property="og:image" content="https://gwongsam.github.io/cairn/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gwongsam.github.io/cairn/og-card.png">
 <link rel="canonical" href="https://gwongsam.github.io/cairn/privacy/">
 <link rel="icon" href="../logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/legal.css">
@@ -35,6 +44,8 @@
     Cairn <span class="brand-sub">司候</span>
   </a>
   <nav class="doc-nav">
+    <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+    <a href="../changelog/"><span data-lang="zh">更新</span><span data-lang="en">Changelog</span></a>
     <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
     <a href="../terms/"><span data-lang="zh">条款</span><span data-lang="en">Terms</span></a>
     <a href="./" aria-current="page"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
@@ -45,15 +56,15 @@
 <main>
   <article data-lang="zh" lang="zh-Hans">
     <h1 class="doc-title">隐私政策</h1>
-    <p class="doc-meta"><span>适用于 Cairn（中文名「司候」）应用</span><span>生效日期：2026 年 8 月 25 日</span><span>最后更新：2026 年 8 月 25 日</span></p>
+    <p class="doc-meta"><span>适用于 Cairn（中文名「司候」）应用</span><span>生效日期：2026 年 8 月 25 日</span><span>最后更新：2026 年 12 月 19 日</span></p>
 
     <div class="callout">
       <p class="callout-title">一句话摘要</p>
       <ul>
-        <li><strong>我们没有服务器。</strong>本应用不会把你的事件发送到开发者控制的任何服务器——因为不存在这样的服务器。</li>
-        <li><strong>数据在你自己手里。</strong>事件存在你的设备上；在你的设备已登录 Apple 账户且 iCloud 可用时，同一份数据保存在<strong>你自己 Apple 账户名下的 iCloud 私有数据库</strong>，用于你自己设备之间的同步。</li>
+        <li><strong>我们没有服务器。</strong>本应用不会把你的事件或照片发送到开发者控制的任何服务器——因为不存在这样的服务器。</li>
+        <li><strong>数据在你自己手里。</strong>事件存在你的设备上；在你的设备已登录 Apple 账户且 iCloud 可用时，同一份数据保存在<strong>你自己 Apple 账户名下的 iCloud 私有数据库</strong>，用于你自己设备之间的同步（仅当你主动点击共享单个事件时，才会通过 Apple iCloud 创建只读共享）。</li>
         <li><strong>没有账号、没有广告、没有分析 SDK、没有追踪器、没有任何第三方代码。</strong>我们不收集、不出售、不共享你的个人信息。</li>
-        <li><strong>日历与通讯录只读。</strong>只有你主动发起导入时才会读取，且从不新增、修改或删除其中任何内容。</li>
+        <li><strong>日历与通讯录只读；选图无需相册权限。</strong>导入只在你主动打开时读取且绝不改动原数据；封面与事件照片均通过系统照片选择器读取。</li>
       </ul>
     </div>
 
@@ -65,7 +76,7 @@
         <li><a href="#zh-s3">3. 数据存放在哪里</a></li>
         <li><a href="#zh-s4">4. 设备权限</a></li>
         <li><a href="#zh-s5">5. 诊断与崩溃数据</a></li>
-        <li><a href="#zh-s6">6. 没有购买、订阅或广告</a></li>
+        <li><a href="#zh-s6">6. 免费版、一次性买断与无广告</a></li>
         <li><a href="#zh-s7">7. 导入、导出与备份</a></li>
         <li><a href="#zh-s8">8. 第三方：我们不做的事</a></li>
         <li><a href="#zh-s9">9. 数据保留与删除</a></li>
@@ -80,7 +91,7 @@
 
     <h2 id="zh-s1">1. 谁在提供这款应用</h2>
     <p>Cairn（中文名「司候」，下称「本应用」）由个人开发者 gwongsam（下称「我们」）开发与发行，运行于 iPhone、iPad、Mac 与 Apple Watch。</p>
-    <p>本政策说明本应用如何处理你的信息。请注意一个贯穿全文的前提：<strong>本应用不设任何后端服务器</strong>，你的事件内容不会到达我们手中。因此本政策的绝大部分内容，实际是在说明数据如何在<strong>你自己的设备</strong>与<strong>你自己的 iCloud 账户</strong>之间流动。</p>
+    <p>本政策说明本应用如何处理你的信息。请注意一个贯穿全文的前提：<strong>本应用不设任何后端服务器</strong>，你的事件内容与照片不会到达我们手中。因此本政策的绝大部分内容，实际是在说明数据如何在<strong>你自己的设备</strong>与<strong>你自己的 iCloud 账户</strong>之间流动。</p>
 
     <h2 id="zh-s2">2. 应用处理哪些数据</h2>
     <p>以下数据由你在使用过程中产生，保存在你的设备上：</p>
@@ -89,28 +100,30 @@
     <table>
       <thead><tr><th>类别</th><th>具体内容</th></tr></thead>
       <tbody>
-        <tr><td>事件数据</td><td>你创建的每个倒数 / 正数事件：标题、日期与时刻、时区、方向（倒数或正数）、重复规则与农历开关、图标与颜色、分类、备注、置顶与归档状态、创建时间</td></tr>
+        <tr><td>事件数据</td><td>你创建的每个倒计时 / 纪念日事件：标题、日期与时刻、时区、方向（倒数或正数）、包含当天开关、历法与重复规则、图标与颜色、分类、备注、置顶与归档状态、创建时间</td></tr>
+        <tr><td>封面与事件照片</td><td>你主动挑选的封面图（含裁剪构图结果）以及添加到事件照片墙的照片（每件事最多 100 张，含拍摄日期元数据）</td></tr>
         <tr><td>提醒设置</td><td>每个事件的提前量、提醒时刻、是否启用、是否为时效性通知</td></tr>
-        <tr><td>设置与偏好</td><td>语言、默认单位与进度样式、是否显示农历、列表是否显示时分、每日汇总开关与时刻、里程碑提醒开关</td></tr>
-        <tr><td>导入候选项</td><td>你主动发起导入时，从系统日历或通讯录读到的待选条目（见第 4 条与第 7 条）</td></tr>
+        <tr><td>设置与偏好</td><td>语言、默认单位与进度样式、是否显示农历、是否隐藏已过期事件、每日汇总开关与时刻、里程碑提醒开关</td></tr>
+        <tr><td>导入候选项与购买状态</td><td>你主动发起导入时从系统日历或通讯录读到的待选条目（见第 4 条与第 7 条）；由 Apple StoreKit 在本机提供的已购/老用户解锁状态（见第 6 条）</td></tr>
       </tbody>
     </table>
     </div>
 
-    <p>本应用<strong>不索取、不收集、不处理</strong>以下信息：真实姓名、身份证件号码、手机号码、电子邮箱、支付信息、位置信息、健康数据、广告标识符（IDFA）、设备指纹。本应用<strong>没有账号体系</strong>，你无需注册、无需登录即可使用全部功能。</p>
+    <p>本应用<strong>不索取、不收集、不处理</strong>以下信息：真实姓名、身份证件号码、手机号码、电子邮箱、支付信息、位置信息、健康数据、广告标识符（IDFA）、设备指纹。本应用<strong>没有账号体系</strong>，你无需注册、无需登录即可使用。</p>
 
     <div class="note">
-      <p>需要说明的是：一个日子计数器里的事件名称本身可能是私人的（生日、纪念日、诊疗日期、法律期限等）。正因如此，本应用的设计原则是<strong>让这些数据尽可能不离开你的掌控范围</strong>——不上传我们的服务器，不交给第三方分析工具。</p>
+      <p>需要说明的是：一个日子计数器里的事件名称与照片本身可能是私人的（生日、纪念日、诊疗日期、法律期限等）。正因如此，本应用的设计原则是<strong>让这些数据尽可能不离开你的掌控范围</strong>——不上传我们的服务器，不交给第三方分析工具。</p>
     </div>
 
     <h2 id="zh-s3">3. 数据存放在哪里</h2>
-    <p>共有三处，全部在你自己的设备或你自己的账户之内：</p>
+    <p>全部在你自己的设备或你自己的 Apple 账户之内：</p>
     <ul>
-      <li><strong>你的设备。</strong>事件保存在一个 App Group 容器里，与本应用的小组件共用——这是小组件能显示你的事件、又不需要任何网络请求的原因。</li>
+      <li><strong>你的设备。</strong>事件保存在一个 App Group 容器里，与本应用的小组件及实时活动共用——这是小组件能显示你的事件、又不需要任何网络请求的原因。</li>
       <li><strong>你自己的 iCloud 私有数据库。</strong>当设备已登录 Apple 账户且 iCloud 对本应用可用时，同一份数据会保存到你 Apple 账户名下的 iCloud <strong>私有</strong>数据库，用于你自己设备之间的同步。这个数据库由 Apple 托管，<strong>我们无法访问其中的内容</strong>。当前状态可在<strong>设置 › 关于 › 存储</strong>查看；若 iCloud 不可用，本应用会退回到仅本机存储，功能不受影响。</li>
+      <li><strong>你主动发起的 iCloud 共享事件。</strong>仅当你明确对某一条事件点击「共享」并邀请他人时，本应用才会通过 Apple CloudKit（<code>CKShare</code>）为该事件创建一个<strong>只读</strong>共享区域，使受邀人可以查看该事件。未共享的事件不会离开你的私有数据库；你可以随时停止共享。本应用不使用 CloudKit 公共数据库。</li>
       <li><strong>你的 Apple Watch。</strong>如果你安装了手表版，事件会由 iPhone 通过系统的 Watch 连接通道<strong>直接推送到手表</strong>，<strong>不经过 iCloud</strong>。手表上的那份是只读镜像。</li>
     </ul>
-    <p>本应用不向任何由开发者控制的服务器发起网络请求；应用具备的网络能力仅供系统的 iCloud 同步使用。本应用也不使用 CloudKit 的公共数据库，你的事件不会对其他任何人可见。</p>
+    <p>本应用不向任何由开发者控制的服务器发起网络请求；应用具备的网络能力仅供 Apple 的系统服务（iCloud 同步/共享与 App Store 购买验证）使用。</p>
 
     <h2 id="zh-s4">4. 设备权限</h2>
     <p>本应用只在你使用到对应功能时才请求下列权限，全部可以拒绝，拒绝后应用的其余部分照常工作：</p>
@@ -120,21 +133,24 @@
       <thead><tr><th>权限</th><th>用途</th><th>说明</th></tr></thead>
       <tbody>
         <tr><td>通知</td><td>事件提醒、每日汇总、里程碑提醒</td><td>全部为<strong>本地通知</strong>，由你的设备自行调度；不存在推送服务器，通知内容不会离开设备</td></tr>
-        <tr><td>日历</td><td>把日程导入为倒数事件</td><td><strong>只读。</strong>仅在你打开导入界面时读取，且只看未来约两年内的日程；从不新增、修改或删除任何日历事件</td></tr>
+        <tr><td>日历</td><td>把日程导入为倒计时事件</td><td><strong>只读。</strong>仅在你打开导入界面时读取，且只看未来约两年内的日程；从不新增、修改或删除任何日历事件</td></tr>
         <tr><td>通讯录</td><td>把联系人生日导入为每年重复的事件</td><td><strong>只读。</strong>仅读取姓名与生日字段用于生成候选列表；从不新增、修改或删除任何联系人</td></tr>
       </tbody>
     </table>
     </div>
 
-    <p>两种导入读到的内容只在导入界面上呈现，<strong>只有你勾选并确认导入的条目才会被写入本应用</strong>；未被选中的候选项在你离开该界面后即被丢弃。本应用不请求位置、相机、麦克风、照片或健康权限。</p>
+    <p>两种导入读到的内容只在导入界面上呈现，<strong>只有你勾选并确认导入的条目才会被写入本应用</strong>；未被选中的候选项在你离开该界面后即被丢弃。选择封面照片和事件照片墙使用的是 Apple 系统照片选择器（<code>PhotosPicker</code>），<strong>无需请求相册访问权限</strong>，本应用无法看到你未选中的其他照片。本应用亦不请求位置、相机、麦克风或健康权限。</p>
 
     <h2 id="zh-s5">5. 诊断与崩溃数据</h2>
     <p>本应用<strong>不内置任何崩溃统计或性能分析 SDK</strong>，也不会自行回传运行日志。</p>
     <p>如果你在系统设置中开启了 Apple 的「共享 iPhone 分析 / 与 App 开发者共享」，Apple 可能会向开发者提供<strong>聚合且不含身份标识</strong>的崩溃堆栈与性能指标。这项数据由 Apple 收集与去标识化，其中不包含你的事件内容，你可以随时在系统设置里关闭它。</p>
 
-    <h2 id="zh-s6">6. 没有购买、订阅或广告</h2>
-    <p>本应用目前完全免费：没有内购、没有订阅、没有广告位、没有赞助内容，也没有任何功能被锁在付费墙后面。因此本应用不处理任何支付信息，也不接入任何广告或归因网络。</p>
-    <p>若未来引入付费功能，交易将全部由 App Store 处理，我们不会接触你的支付方式；届时我们会先更新本页面并在应用内提示。</p>
+    <h2 id="zh-s6">6. 免费版、一次性买断与无广告</h2>
+    <ul>
+      <li>本应用免费下载，免费保留最多 <strong>3 个事件</strong>（含归档与收到的共享副本），没有任何广告、赞助内容或订阅制自动续费。</li>
+      <li>需要记录超过 3 个事件时，可通过 App 内<strong>一次性买断</strong>（非消耗型内购）永久解锁无限事件；首次下载为 v1.2.0 或更早版本的老用户永久自动保留完整版权限。</li>
+      <li>购买、兑换优惠码、交易验证与老用户收据校验全部通过 Apple 的 App Store 与 StoreKit 在本机完成。<strong>我们看不到你的 Apple 账户、支付方式或账单信息</strong>，本应用亦不接入任何广告或归因网络。</li>
+    </ul>
 
     <h2 id="zh-s7">7. 导入、导出与备份</h2>
     <p><strong>导入。</strong>除上文的日历与通讯录外，你还可以导入此前从本应用导出的备份文件。文件由本应用<strong>在设备本地解析</strong>，不会被上传到任何地方。导入的语义是<strong>追加</strong>而非替换。</p>
@@ -153,13 +169,14 @@
       <li>我们<strong>不做</strong>任何自动化决策或用户画像；</li>
       <li>我们<strong>不会</strong>因商业目的向任何人披露你的数据——我们也没有可披露的数据。</li>
     </ul>
-    <p>唯一涉及的第三方是 <strong>Apple</strong>：当你使用 iCloud 同步、手表推送或系统通知时，相应数据由 Apple 的系统服务处理。请参阅 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple 隐私政策</a>。</p>
+    <p>唯一涉及的第三方是 <strong>Apple</strong>：当你使用 iCloud 同步、主动发起共享事件、手表推送、系统通知或 App Store 买断与兑换码时，相应数据由 Apple 的系统服务处理。请参阅 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple 隐私政策</a>。</p>
 
     <h2 id="zh-s9">9. 数据保留与删除</h2>
     <p>我们不持有你的数据，因此不存在由我们进行的「保留期」。数据的存续完全由你控制：</p>
     <ul>
-      <li><strong>单个事件</strong>：在应用内删除即可；开启 iCloud 同步时，删除会同步到你的其他设备。</li>
+      <li><strong>单个事件与照片</strong>：在应用内删除即可；开启 iCloud 同步时，删除会同步到你的其他设备。</li>
       <li><strong>归档</strong>：归档只是把事件收进<strong>设置 › 归档区</strong>，不删除数据。</li>
+      <li><strong>共享事件</strong>：在事件详情中随时可停止共享。</li>
       <li><strong>本机全部数据</strong>：删除应用即随之清除。</li>
       <li><strong>iCloud 中的那一份</strong>：属于你的 Apple 账户，可在<strong>系统设置 › 你的 Apple 账户 › iCloud</strong> 中管理本应用的存储与数据。</li>
       <li><strong>手表上的那一份</strong>：在手表上卸载本应用即清除。</li>
@@ -179,7 +196,7 @@
         <tr><td>可携带（数据转移）</td><td>导出备份文件，格式为通用的 JSON，任何文本编辑器都能读</td></tr>
         <tr><td>更正 / 补充</td><td>直接在应用内编辑对应事件</td></tr>
         <tr><td>删除</td><td>见上文第 9 条</td></tr>
-        <tr><td>撤回同意</td><td>在系统设置中收回日历、通讯录或通知权限；关闭本应用的 iCloud</td></tr>
+        <tr><td>撤回同意</td><td>在系统设置中收回日历、通讯录或通知权限；关闭本应用的 iCloud；停止已发起的共享事件</td></tr>
         <tr><td>拒绝自动化决策</td><td>本应用不做任何自动化决策或用户画像</td></tr>
       </tbody>
     </table>
@@ -188,7 +205,7 @@
     <p>如果你认为你的权利未能得到落实，或对本政策有任何疑问，可以通过第 15 条的方式联系我们。我们会在收到后 30 日内答复。你也有权向所在地的个人信息保护监管机构投诉。</p>
 
     <h2 id="zh-s11">11. 未成年人</h2>
-    <p>本应用不针对儿童设计，也不会有意收集儿童的个人信息。由于本应用不向我们回传任何个人信息，我们不掌握任何用户的年龄信息。若你未满 14 周岁，请在监护人的同意与指导下使用本应用；如监护人希望清除设备上的数据，可按第 9 条自行删除。</p>
+    <p>本应用不针对儿童设计，也不会有意收集儿童的个人信息。由于本应用不向我们回传任何个人信息，我们不掌握任何用户的年龄信息。若你未满 14 周岁，请在监护人的同意与指导下使用本应用；家长可通过 Apple 的「屏幕使用时间」与「购买前询问」管理 App 内购买；如监护人希望清除设备上的数据，可按第 9 条自行删除。</p>
 
     <h2 id="zh-s12">12. 数据安全</h2>
     <ul>
@@ -207,24 +224,24 @@
     <p>如果本应用的数据处理方式发生变化，我们会更新本页面并修改顶部的「最后更新」日期。涉及重大变更（例如引入任何形式的数据上传）时，我们会在应用内以显著方式提示，并在需要时重新征求你的同意。本页面的历史版本可在本站的公开代码仓库中查阅。</p>
 
     <h2 id="zh-s15">15. 联系我们</h2>
-    <p>关于本政策或你的数据的任何问题，请发送邮件至：<a href="mailto:gwongsam@gmail.com">gwongsam@gmail.com</a></p>
+    <p>关于本政策或你的数据的任何问题，请发送邮件至：<a href="mailto:hello@gwongsam.net">hello@gwongsam.net</a></p>
     <p>请在邮件中说明你使用的应用版本与设备系统版本，这有助于我们更快答复。</p>
 
     <hr>
-    <p class="doc-meta">本页的<a href="?lang=en">英文版</a>。相关文档：<a href="../terms/">服务条款</a> · <a href="../support/">支持</a>。</p>
+    <p class="doc-meta">本页的<a href="?lang=en">英文版</a>。相关文档：<a href="../terms/">服务条款</a> · <a href="../support/">支持</a> · <a href="../compare/">对比</a>。</p>
   </article>
 
   <article data-lang="en" lang="en">
     <h1 class="doc-title">Privacy Policy</h1>
-    <p class="doc-meta"><span>For the Cairn app</span><span>Effective: 25 August 2026</span><span>Last updated: 25 August 2026</span></p>
+    <p class="doc-meta"><span>For the Cairn app</span><span>Effective: 25 August 2026</span><span>Last updated: 19 December 2026</span></p>
 
     <div class="callout">
       <p class="callout-title">The short version</p>
       <ul>
-        <li><strong>We run no servers.</strong> This app never sends your events to any server controlled by the developer — no such server exists.</li>
-        <li><strong>Your data stays yours.</strong> Events live on your device; when your device is signed in to an Apple Account with iCloud available, the same data is stored in <strong>the iCloud private database of your own Apple Account</strong> so your own devices can sync.</li>
+        <li><strong>We run no servers.</strong> This app never sends your events or photos to any server controlled by the developer — no such server exists.</li>
+        <li><strong>Your data stays yours.</strong> Events live on your device; when your device is signed in to an Apple Account with iCloud available, the same data is stored in <strong>the iCloud private database of your own Apple Account</strong> so your own devices can sync (an individual event is shared read-only via Apple iCloud only when you actively choose to share it).</li>
         <li><strong>No accounts, no ads, no analytics SDKs, no trackers, no third-party code.</strong> We do not collect, sell, or share your personal information.</li>
-        <li><strong>Calendar and Contacts are read-only.</strong> They are read only when you start an import, and nothing in them is ever created, changed, or deleted.</li>
+        <li><strong>Calendar and Contacts are read-only; photo picking needs no library permission.</strong> Imports read only when you open them and never modify your records; cover and event photos use the system photo picker.</li>
       </ul>
     </div>
 
@@ -236,7 +253,7 @@
         <li><a href="#en-s3">3. Where the data lives</a></li>
         <li><a href="#en-s4">4. Device permissions</a></li>
         <li><a href="#en-s5">5. Diagnostics and crash data</a></li>
-        <li><a href="#en-s6">6. No purchases, subscriptions, or ads</a></li>
+        <li><a href="#en-s6">6. Free tier, one-time purchase, and no ads</a></li>
         <li><a href="#en-s7">7. Import, export, and backups</a></li>
         <li><a href="#en-s8">8. Third parties: what we don't do</a></li>
         <li><a href="#en-s9">9. Retention and deletion</a></li>
@@ -251,7 +268,7 @@
 
     <h2 id="en-s1">1. Who provides this app</h2>
     <p>Cairn ("the app") is developed and published by gwongsam ("we"), an independent developer, for iPhone, iPad, Mac, and Apple Watch.</p>
-    <p>This policy explains how the app handles your information. One premise runs through all of it: <strong>the app has no backend server</strong>, and your events never reach us. Most of what follows therefore describes how data moves between <strong>your own devices</strong> and <strong>your own iCloud account</strong>.</p>
+    <p>This policy explains how the app handles your information. One premise runs through all of it: <strong>the app has no backend server</strong>, and your events and photos never reach us. Most of what follows therefore describes how data moves between <strong>your own devices</strong> and <strong>your own iCloud account</strong>.</p>
 
     <h2 id="en-s2">2. What data the app handles</h2>
     <p>The following is created by you as you use the app and stored on your device:</p>
@@ -260,28 +277,30 @@
     <table>
       <thead><tr><th>Category</th><th>What it covers</th></tr></thead>
       <tbody>
-        <tr><td>Event data</td><td>Each countdown or count-up you create: title, date and time, time zone, direction, repeat rule and lunar flag, symbol and colour, category, note, pinned and archived state, creation date</td></tr>
+        <tr><td>Event data</td><td>Each countdown or count-up you create: title, date and time, time zone, direction, Include start day switch, calendar system and repeat rule, symbol and colour, category, note, pinned and archived state, creation date</td></tr>
+        <tr><td>Cover &amp; event photos</td><td>Cover image (including crop/framing) and event gallery photos you explicitly select (up to 100 per event, with capture date metadata)</td></tr>
         <tr><td>Reminder settings</td><td>Per-event lead time, time of day, whether it is enabled, and whether it is time-sensitive</td></tr>
-        <tr><td>Settings and preferences</td><td>Language, default unit and progress style, lunar date display, whether the list shows times, daily digest switch and time, milestone reminder switch</td></tr>
-        <tr><td>Import candidates</td><td>Entries read from your system calendar or contacts when you start an import (see sections 4 and 7)</td></tr>
+        <tr><td>Settings and preferences</td><td>Language, default unit and progress style, lunar date display, Hide Past Events, daily digest switch and time, milestone reminder switch</td></tr>
+        <tr><td>Import candidates &amp; purchase state</td><td>Entries read from your system calendar or contacts when you start an import (sections 4 &amp; 7); local unlock state reported by Apple StoreKit (section 6)</td></tr>
       </tbody>
     </table>
     </div>
 
-    <p>The app does <strong>not request, collect, or process</strong>: your legal name, government ID numbers, phone number, email address, payment information, location, health data, advertising identifiers (IDFA), or device fingerprints. The app has <strong>no account system</strong> — every feature works without registering or signing in.</p>
+    <p>The app does <strong>not request, collect, or process</strong>: your legal name, government ID numbers, phone number, email address, payment information, location, health data, advertising identifiers (IDFA), or device fingerprints. The app has <strong>no account system</strong> — there is nothing to register or sign in to.</p>
 
     <div class="note">
-      <p>Worth stating plainly: the names of events in a day counter can themselves be private — birthdays, anniversaries, medical dates, legal deadlines. That is exactly why the app is designed so that <strong>this data stays within your control</strong>: never uploaded to our servers, never handed to a third-party analytics tool.</p>
+      <p>Worth stating plainly: the names and photos in a day counter can themselves be private — birthdays, anniversaries, medical dates, legal deadlines. That is exactly why the app is designed so that <strong>this data stays within your control</strong>: never uploaded to our servers, never handed to a third-party analytics tool.</p>
     </div>
 
     <h2 id="en-s3">3. Where the data lives</h2>
-    <p>In three places, all of them yours:</p>
+    <p>All within your own devices or your own Apple Account:</p>
     <ul>
-      <li><strong>Your device.</strong> Events are stored in an App Group container shared with the app's widgets — which is how widgets can show your events without making any network request.</li>
+      <li><strong>Your device.</strong> Events are stored in an App Group container shared with the app's widgets and Live Activities — which is how widgets show your events without making any network request.</li>
       <li><strong>Your own iCloud private database.</strong> When the device is signed in to an Apple Account and iCloud is available to the app, the same data is stored in the <strong>private</strong> CloudKit database of your Apple Account so your own devices stay in sync. That database is hosted by Apple and <strong>we cannot access its contents</strong>. You can see the current state under <strong>Settings › About › Storage</strong>; if iCloud is unavailable, the app falls back to local-only storage and keeps working.</li>
+      <li><strong>User-initiated iCloud Shared Events.</strong> Only when you actively tap Share on an individual event and invite others does the app create a <strong>read-only</strong> Apple CloudKit share (<code>CKShare</code>) for that event. Unshared events never leave your private database, and you can stop sharing anytime. The app does not use CloudKit's public database.</li>
       <li><strong>Your Apple Watch.</strong> If you install the watch app, events are pushed to it <strong>directly from your iPhone</strong> over the system's watch connectivity channel — <strong>iCloud is not involved</strong>. The copy on the watch is a read-only mirror.</li>
     </ul>
-    <p>The app makes no network requests to any developer-controlled server; its networking capability exists solely for the system's iCloud sync. The app does not use CloudKit's public database, so your events are never visible to anyone else.</p>
+    <p>The app makes no network requests to any developer-controlled server; its networking capability exists solely for Apple's system services (iCloud sync/sharing and App Store purchase verification).</p>
 
     <h2 id="en-s4">4. Device permissions</h2>
     <p>The app asks for the permissions below only when you use the corresponding feature. You can decline any of them and the rest of the app carries on working:</p>
@@ -297,15 +316,18 @@
     </table>
     </div>
 
-    <p>What either importer reads is shown only on the import screen: <strong>only the entries you tick and confirm are written into the app</strong>, and the rest are discarded when you leave that screen. The app does not request location, camera, microphone, photo, or health access.</p>
+    <p>What either importer reads is shown only on the import screen: <strong>only the entries you tick and confirm are written into the app</strong>, and the rest are discarded when you leave that screen. Picking cover images and event gallery photos uses Apple's system <code>PhotosPicker</code>, which requires <strong>no Photo Library permission</strong> and never exposes unselected photos. The app does not request location, camera, microphone, or health access.</p>
 
     <h2 id="en-s5">5. Diagnostics and crash data</h2>
     <p>The app contains <strong>no crash-reporting or performance-analytics SDK</strong> and never sends logs anywhere on its own.</p>
     <p>If you have enabled Apple's "Share iPhone Analytics" and "Share with App Developers" in your system settings, Apple may provide developers with <strong>aggregated, de-identified</strong> crash traces and performance metrics. That data is collected and de-identified by Apple, contains none of your event contents, and you can turn it off in system settings at any time.</p>
 
-    <h2 id="en-s6">6. No purchases, subscriptions, or ads</h2>
-    <p>The app is currently free: no in-app purchases, no subscriptions, no ad slots, no sponsored content, and no features behind a paywall. It therefore handles no payment information and integrates with no advertising or attribution network.</p>
-    <p>If paid features are ever introduced, all transactions will be handled by the App Store and we will never see your payment method; we would update this page and notify you in the app beforehand.</p>
+    <h2 id="en-s6">6. Free tier, one-time purchase, and no ads</h2>
+    <ul>
+      <li>The app is free to download and keeps up to <strong>3 events</strong> free (including archived events and received shared copies), with no ads, no sponsored content, and no recurring subscriptions.</li>
+      <li>An optional <strong>one-time Lifetime Unlock</strong> (non-consumable in-app purchase) removes the 3-event limit forever; early users whose original download was v1.2.0 or earlier automatically retain permanent full access.</li>
+      <li>Purchases, Offer Code redemption, and entitlement verification are handled locally through Apple's App Store and StoreKit. <strong>We never see your Apple Account, payment method, or billing details</strong>, and the app integrates with no advertising or attribution network.</li>
+    </ul>
 
     <h2 id="en-s7">7. Import, export, and backups</h2>
     <p><strong>Import.</strong> Besides Calendar and Contacts above, you can import a backup file previously exported from the app. The file is <strong>parsed locally on your device</strong> and is never uploaded anywhere. Importing <strong>appends</strong> rather than replaces.</p>
@@ -324,13 +346,14 @@
       <li>We perform <strong>no</strong> automated decision-making or profiling;</li>
       <li>We will <strong>not</strong> disclose your data to anyone for commercial purposes — we have no data to disclose.</li>
     </ul>
-    <p>The one third party involved is <strong>Apple</strong>: when you use iCloud sync, watch delivery, or system notifications, the relevant data is handled by Apple's system services. See the <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>.</p>
+    <p>The one third party involved is <strong>Apple</strong>: when you use iCloud sync, optional Shared Events, watch delivery, system notifications, or App Store purchases and offer codes, the relevant data is handled by Apple's system services. See the <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>.</p>
 
     <h2 id="en-s9">9. Retention and deletion</h2>
     <p>We hold none of your data, so there is no retention period on our side. How long anything lives is entirely up to you:</p>
     <ul>
-      <li><strong>A single event</strong>: delete it in the app; with iCloud sync on, the deletion reaches your other devices.</li>
+      <li><strong>A single event &amp; its photos</strong>: delete it in the app; with iCloud sync on, the deletion reaches your other devices.</li>
       <li><strong>Archiving</strong>: this only moves an event into <strong>Settings › Archive</strong> — it deletes nothing.</li>
+      <li><strong>Shared Events</strong>: stop sharing at any time from the event's detail view.</li>
       <li><strong>Everything on this device</strong>: delete the app and the local data goes with it.</li>
       <li><strong>The copy in iCloud</strong>: it belongs to your Apple Account; manage the app's storage and data under <strong>System Settings › your Apple Account › iCloud</strong>.</li>
       <li><strong>The copy on your watch</strong>: uninstall the app from the watch.</li>
@@ -350,7 +373,7 @@
         <tr><td>Portability</td><td>Export a backup — it is ordinary JSON, readable in any text editor</td></tr>
         <tr><td>Correction</td><td>Edit the event directly in the app</td></tr>
         <tr><td>Deletion</td><td>See section 9 above</td></tr>
-        <tr><td>Withdraw consent</td><td>Revoke Calendar, Contacts, or Notification permission in system settings; turn off iCloud for the app</td></tr>
+        <tr><td>Withdraw consent</td><td>Revoke Calendar, Contacts, or Notification permission in system settings; turn off iCloud for the app; stop any Shared Events</td></tr>
         <tr><td>Object to automated decisions</td><td>The app performs no automated decision-making or profiling</td></tr>
       </tbody>
     </table>
@@ -359,7 +382,7 @@
     <p>If you believe your rights have not been honoured, or you have any question about this policy, contact us as described in section 15. We will respond within 30 days. You also have the right to complain to your local data protection authority.</p>
 
     <h2 id="en-s11">11. Children</h2>
-    <p>The app is not directed at children and does not knowingly collect personal information from them. Because nothing is ever transmitted to us, we hold no information about any user's age. If you are under the applicable age of digital consent in your country, please use the app with your guardian's consent and guidance; a guardian who wants the data removed can delete it as described in section 9.</p>
+    <p>The app is not directed at children and does not knowingly collect personal information from them. Because nothing is ever transmitted to us, we hold no information about any user's age. If you are under the applicable age of digital consent in your country, please use the app with your guardian's consent and guidance; parents can manage in-app purchases via Apple's Screen Time and Ask to Buy, and a guardian who wants local data removed can delete it as described in section 9.</p>
 
     <h2 id="en-s12">12. Security</h2>
     <ul>
@@ -378,17 +401,19 @@
     <p>If the way the app handles data changes, we will update this page and the "Last updated" date at the top. For material changes — introducing any form of data upload, for instance — we will make it prominent in the app and, where required, ask for your consent again. Previous versions of this page can be inspected in this site's public repository.</p>
 
     <h2 id="en-s15">15. Contact</h2>
-    <p>For any question about this policy or your data, email: <a href="mailto:gwongsam@gmail.com">gwongsam@gmail.com</a></p>
+    <p>For any question about this policy or your data, email: <a href="mailto:hello@gwongsam.net">hello@gwongsam.net</a></p>
     <p>Please mention the app version and your OS version — it helps us answer faster.</p>
 
     <hr>
-    <p class="doc-meta">The <a href="?lang=zh">Chinese version</a> of this page. Related: <a href="../terms/">Terms of Service</a> · <a href="../support/">Support</a>.</p>
+    <p class="doc-meta">The <a href="?lang=zh">Chinese version</a> of this page. Related: <a href="../terms/">Terms of Service</a> · <a href="../support/">Support</a> · <a href="../compare/">Comparison</a>.</p>
   </article>
 </main>
 
 <footer class="site-footer">
   <span>Cairn · 司候</span>
   <span class="footer-spacer"></span>
+  <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+  <a href="../changelog/"><span data-lang="zh">更新</span><span data-lang="en">Changelog</span></a>
   <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
   <a href="../terms/"><span data-lang="zh">服务条款</span><span data-lang="en">Terms of Service</span></a>
   <a href="./"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
@@ -408,7 +433,7 @@
   btn.hidden = false;
   btn.addEventListener('click', function () {
     var next = current() === 'zh' ? 'en' : 'zh';
-    var at = location.hash.match(/^#(?:zh|en)-(s\d+)$/);   /* 停在同一条，别把人甩回页首 */
+    var at = location.hash.match(/^#(?:zh|en)-(s\d+)$/);
     d.className = 'lang-' + next;
     d.lang = next === 'zh' ? 'zh-Hans' : 'en';
     try { localStorage.setItem('site-lang', next); } catch (e) {}

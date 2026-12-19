@@ -1,0 +1,103 @@
+# Vane (相风) — Complete Product & Technical Fact Sheet
+
+> Canonical URL: https://gwongsam.github.io/vane/
+> App Store: https://apps.apple.com/app/id6816583248
+> Developer: gwongsam (百司 fleetcraft)
+> Latest Version: v1.4.4 (2026-12-14)
+> Last Updated: 2026-12-19
+> Contact: hello@gwongsam.net (in-app) · gwongsam@gmail.com (web)
+
+## 1. Identity & Positioning
+
+- **Name**: Vane (Chinese: 相风; App Store EN: `Vane: Video to Live Photo`; App Store ZH: `相风·视频转实况`).
+- **Etymology**: 「相风」 is an ancient Chinese term for a weather vane — the Han dynasty bronze crow that "moves when the wind comes"; 「相」 is also the first character of "photograph."
+- **What it is**: A destination-first **Video to Live Photo converter and Live Photo editor** for **iPhone and iPad**. Before editing, you pick where you plan to post so duration, aspect ratio, color space, and file format follow verified platform rules — keeping Live Photos moving where supported, or switching transparently to video, GIF, or Android Motion Photo where Live Photos are flattened.
+- **Platforms & Requirements**: iPhone and iPad — requires **iOS 26+ / iPadOS 26+** (supports iPad Split View and Stage Manager).
+- **Interface Languages (21)**: Arabic (`ar`), Danish (`da`), German (`de`), English (`en`), Spanish (`es`), Finnish (`fi`), French (`fr`), Indonesian (`id`), Italian (`it`), Japanese (`ja`), Korean (`ko`), Norwegian Bokmål (`nb`), Dutch (`nl`), Polish (`pl`), Brazilian Portuguese (`pt-BR`), Swedish (`sv`), Thai (`th`), Turkish (`tr`), Vietnamese (`vi`), Simplified Chinese (`zh-Hans`), Traditional Chinese (`zh-Hant`).
+- **Privacy & Business Model**: Single-item video-to-Live-Photo conversion, Live Photo re-editing, all 18 destination rules, 5 Tones + 21 film stocks, and Check diagnostics are **permanently free with no watermark, no ads, and no usage limits**. Optional **Vane Pro** (`com.gwongsam.Vane.pro`) is a **one-time non-consumable purchase (never a subscription)** with **Apple Family Sharing enabled**. 100% on-device offline processing — zero developer servers, no accounts, no analytics, no third-party SDKs.
+
+## 2. Core Capabilities
+
+### Destination-First Workflow (18 Built-In Presets)
+- **18 Destination Presets**: Photos (default, ranked first in all regions), Photos (Video), WhatsApp, Telegram, Instagram Reels, Instagram Stories, TikTok, YouTube Shorts, Snapchat, Pinterest, X, Android (Motion Photo), WeChat Moments, WeChat Chat, Xiaohongshu (rednote), Weibo, Douyin, plus experimental Lock Screen version (Settings › Experiments, off by default).
+- **Transparent Rules**: Every platform rule cites its source and last verification date inside `Settings › Platform rules`.
+- **Automatic Format Fallback**: Where a destination flattens Live Photos into static images, Vane outputs the format that platform actually plays — video (HEVC / optional H.264), GIF (once, loop, bounce, reverse), or Android Motion Photo (Pro) — and explains why on save, with zero silent trimming or speed-ups.
+- **Multi-Destination Save**: Export a single edit to several destinations in one pass.
+
+### Image Quality, Smart Auto Cover & HDR
+- **Smart Auto Cover (v1.4.3)**: Extracts the cover image at full source resolution and defaults to selecting the **steadiest, sharpest frame near the start or middle** to avoid handheld motion blur (also powers Batch "Auto Pick").
+- **Pause / Resume Preview (v1.4.4)**: Top-right toggle on the editor preview to pause or resume motion anytime when inspecting cover sharpness, grain, or framing.
+- **HDR Preservation (v1.2.0–v1.4.0)**: Saving Live Photos, Looks, supported frames, and Collages to Apple Photos preserves HDR highlights, with the editor preview following the output's dynamic range. Social sharing keeps original color (including HDR) by default; users who want SDR conversion can toggle "Standard color for social" in Settings.
+- **Original Metadata Preservation**: Carries over the source video's capture date, location, and camera EXIF so results sort to the original filming date in Apple Photos (capture date & place can be disabled in Settings; missing fields are never invented).
+- **High-Frame-Rate Support**: Edit high-frame-rate videos at normal speed or in slow motion, plus 0.5× / 2× speed controls and original audio toggle.
+
+### Render & Color Engine + Animated Frames
+- **Render Page (v1.4.0)**:
+  - **5 Tones** (Free)
+  - **21 Film Stocks** with halation and frame-by-frame grain (Free — derived from Andrea Volpato's `spektrafilm` film and print-film data, lookup tables derived by gwongsam/Stillwell and shared under CC BY-SA 4.0)
+  - **8 Vintage & Instant Cameras** (Pro)
+- **Color Palettes**: Two-axis skin-tone-safe color palette; Standard and Stark B&W palettes are **free**; 6 additional Pro color palettes plus Negative and Ice Blue looks are in **Vane Pro**.
+- **Animated Frames (Still Move as Real Live Photos)**:
+  - Adjustable transparent rounded frames & white border (Free)
+  - Real source-EXIF camera & lens info bar, film strip border, and **diamond-embossed instant-film / Polaroid prints** that catch the light (Pro)
+
+### Check & Fix Diagnostics
+- **Check (Free)**: Drop in any existing Live Photo that arrived as a still after posting; Vane diagnoses in plain language why it won't move.
+- **One-Tap Non-Destructive Fix (Pro)**: Saves a repaired copy without modifying the original Live Photo, preserving original covers when repairing Live Photos exported from other apps (v1.4.2).
+
+### Multi-Item Creation (Vane Pro)
+- **Batch Processing**: Apply a shared destination/recipe to an entire set of clips while still allowing per-clip tweaks, with optional output album selection and background progress with cancel support.
+- **Live Collage**: Multi-panel Live Photos where every tile moves (with HDR preservation on Photos save).
+- **Sequence**: Stitch multiple clips with smooth fade transitions.
+- **9-Grid**: Split motion into a synchronized 9-grid layout.
+- **Custom Soundtrack**: Add music from local audio files (Files app) or extract sound from another video.
+- **Android Motion Photo**: Export a single JPEG with embedded video so Android devices play motion when sent as a file.
+
+### System Integration
+- **Share Extension**: Send a video directly from Photos or other apps into Vane.
+- **Photos Editing Extension**: Non-destructively edit an existing Live Photo right inside Apple Photos (revertible anytime; requires no Photo Library permission).
+- **Shortcuts**: Built-in "Make a Live Photo" action using a destination's default rules for automated workflows.
+
+## 3. Pricing & Purchase Policy
+
+- **Free Forever (No Watermark, No Ads, Unlimited Single-Item)**: Convert videos to Live Photos, re-edit existing Live Photos, all 18 destination presets, multi-destination save, video/GIF export, trim, smart Auto cover, pause/resume preview, free crop, counterclockwise rotation, HDR preservation on Photos save, 5 Tones + 21 film stocks, Standard & Stark B&W palettes, white border & transparent rounded frames, text, speed (0.5×/2×), sound toggle, Check diagnostics, Share extension, Photos editing extension, and Shortcuts.
+- **Vane Pro (`com.gwongsam.Vane.pro`)**: **One-time non-consumable purchase — never a subscription, never renews.** **Apple Family Sharing is enabled** (`familyShareable: true`). Supports **App Store Offer Code redemption** next to Restore Purchase (v1.4.0). Unlocks Batch, Live Collage, Sequence, 9-Grid, 8 Cameras & 6 Pro palettes + Negative/Ice Blue looks, animated EXIF/film/instant frames, custom music, Android Motion Photo export, and one-tap non-destructive repair. Local pricing is shown inside the app.
+
+## 4. Privacy & Permissions Architecture
+
+- **100% On-Device**: Zero developer servers, no accounts, no ads, no analytics or crash-reporting SDKs, no custom networking code.
+- **Minimal On-Demand Photo Permissions**:
+  - Picking videos/Live Photos: **No permission** (uses system photo picker).
+  - Saving results: **Add Photos Only** (write-only; cannot read library).
+  - Editing originals via Photos Editing Extension: **No permission** (Photos hands over the single item and saves it itself).
+  - Optional library access (Limited Access supported): Requested **only on demand** if recovering a source video that the system picker could not transfer or choosing an output album for batch saving.
+- **Network Traffic (Apple System Services Only)**: StoreKit / App Store purchases, plus optional on-demand Apple upscaling model download only if the user explicitly taps it inside Settings › Experiments.
+- **Local Projects (Drafts)**: Stored inside Vane's app sandbox as recipe + original copy; temporary files clean up on every launch; deleting the app removes all drafts and settings while leaving saved Photos intact.
+
+## 5. Explicit Boundaries (When NOT to Choose Vane)
+
+- **iPhone & iPad on iOS 26+ only**: No Android app, no macOS/Windows desktop app, no web converter, and does not run on iOS 25 or earlier.
+- **Cannot control destination app re-compression or user switches**: Vane prepares compliant files according to verified platform rules, but cannot override server-side compression changes or toggle switches inside third-party apps (e.g. WeChat/WhatsApp/Instagram upload toggles).
+- **Android Motion Photo must be sent as a file**: Sending a Motion Photo JPEG as a regular chat photo usually causes messaging apps to strip the embedded video; send via AirDrop, Files, or "send as file" in Telegram, or use the WhatsApp/Telegram destination preset instead.
+- **Experimental Lock Screen Live Photo has no guarantee**: iOS uses undocumented checks for animated Lock Screen wallpapers; the Lock Screen option in Settings › Experiments is off by default and comes with no promise across devices or iOS versions.
+- **No cloud sync or online account library**: Draft projects stay locally in the device sandbox; saved results sync only if you enable Apple's own iCloud Photos.
+
+## 6. Release History (v1.1.0 – v1.4.4)
+
+- **v1.4.4 (2026-12-14)**: Added pause/resume playback button in the top-right corner of the editor preview; updated editor top bar to a native floating toolbar and refined bottom toolbar spacing.
+- **v1.4.3 (2026-12-01)**: Default cover changed to smart Auto selection picking the steadiest frame near the start or middle for sharper handheld covers; renamed Cover "Middle" to "Auto" and updated Batch "Auto Pick" to match.
+- **v1.4.2 (2026-11-24)**: Live Photos exported from other apps keep their original cover when opened or repaired; re-edited Live Photos no longer replay the end of the original clip in Photos.
+- **v1.4.1 (2026-11-23)**: Fixed a crash with certain videos exported from third-party apps; added "Rate on the App Store" in Settings.
+- **v1.4.0 (2026-11-11)**: Added Render page inside Adjust with 5 Tones + 21 spektrafilm-derived film stocks with halation & frame-by-frame grain (free) and 8 vintage/instant Cameras (Pro); added new palette styles including free Stark B&W; added diamond-embossed instant print cards; kept original color (including HDR) by default for social sharing (with optional "Standard color for social" toggle); added Redeem Code next to Restore Purchase; added 10 interface languages (now **21 languages** total).
+- **v1.3.0 (2026-10-28)**: HDR Live Photos saved to Photos preserve highlights with Looks, supported frames, and Collages, with editor preview matching output dynamic range; progressive timeline thumbnails with frame reuse and fix for clips with short leading gaps; one-tap clear selection in library; Photos ranked first as default destination in every region.
+- **v1.2.0 (2026-10-27)**: Preserved HDR, source resolution, and frame rate within supported limits for compatible edits saved to Photos; improved Live Photo and collage color accuracy (fixing bright/washed-out exports).
+- **v1.1.0 (2026-10-23)**: Redesigned editor with steady preview across tool switches and collapsible panel; combined shared recipe + per-clip adjustments in Batch; multi-select project deletion and missing-source cleanup; adjustable transparent rounded frames, counterclockwise rotation, normal/slow-motion choice for high-frame-rate clips; cancellable save progress indicator.
+
+## 7. Related Documentation
+
+- Product Home: https://gwongsam.github.io/vane/
+- Comparison & Fit Guide: https://gwongsam.github.io/vane/compare/
+- Release History / Changelog: https://gwongsam.github.io/vane/changelog/
+- Support & FAQ: https://gwongsam.github.io/vane/support/
+- Privacy Policy: https://gwongsam.github.io/vane/privacy/
+- Terms of Use (Apple Standard EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/

@@ -15,18 +15,21 @@
 ├── index.html                作品集落地页，列出各 App
 ├── assets/
 │   └── legal.css             全站唯一样式表（含深色模式与打印样式），所有 App 共用
-├── cairn/                    Cairn 司候 · 倒数与纪念日
-│   ├── index.html            产品介绍（= Marketing URL）
-│   ├── support/index.html    支持与常见问题（= Support URL）
-│   ├── terms/index.html      服务条款 / Terms of Service
-│   ├── privacy/index.html    隐私政策 / Privacy Policy
-│   └── logo.svg              品牌图标，同时用作 favicon / 页头 / hero
+├── cairn/                    Cairn 司候 · 倒计时与纪念日
+│   ├── index.html · compare/ · changelog/ · support/ · terms/ · privacy/
+│   └── llms-full.txt · og-card.png · logo.svg
 ├── keel/                     Keel 司元 · 复式记账
 │   └── （同上，另含 migrate/、compare/、mcp/、guides/、changelog/、llms-full.txt、og-card.png）
-└── cameraraw/                Stillwell 叠光 · iPhone / iPad RAW 相机与原生 Mac 工作台
-    ├── index.html · workflows/ · mac/ · compare/ · changelog/ · support/ · privacy/
-    ├── llms-full.txt · og-card.png · logo.svg
-    └── （没有 terms/：App 里「用户协议」链的是 Apple 标准 EULA，ASC 许可协议也选标准 EULA）
+├── cameraraw/                Stillwell 叠光 · iPhone / iPad RAW 相机与原生 Mac 工作台
+│   ├── index.html · workflows/ · mac/ · compare/ · changelog/ · support/ · privacy/
+│   ├── llms-full.txt · og-card.png · logo.svg
+│   └── （没有 terms/：App 里「用户协议」链的是 Apple 标准 EULA，ASC 许可协议也选标准 EULA）
+├── vane/                     Vane 相风 · 视频转实况照片与多平台发布编辑
+│   ├── index.html · compare/ · changelog/ · support/ · privacy/
+│   └── llms-full.txt · og-card.png · logo.svg
+└── lamp/                     Lamp 择光 · 本地隐私相册整理
+    ├── index.html · compare/ · changelog/ · support/ · terms/ · privacy/
+    └── llms-full.txt · og-card.png · logo.svg
 ```
 
 **共用的只有 `assets/legal.css`，品牌资源一 App 一份。**样式该统一，品牌不该。
@@ -110,10 +113,13 @@ python3 ../Keel/scripts/export-web-docs.py --site . --check
 | App | 页面 | URL |
 |---|---|---|
 | — | 作品集落地页 | `https://gwongsam.github.io/` |
-| Cairn | 首页（产品介绍） | `https://gwongsam.github.io/cairn/` |
-| Cairn | 支持与常见问题 | `https://gwongsam.github.io/cairn/support/` |
-| Cairn | 服务条款 | `https://gwongsam.github.io/cairn/terms/` |
-| Cairn | 隐私政策 | `https://gwongsam.github.io/cairn/privacy/` |
+| Cairn 司候 | 首页（产品介绍） | `https://gwongsam.github.io/cairn/` |
+| Cairn 司候 | 对比与适用边界 | `https://gwongsam.github.io/cairn/compare/` |
+| Cairn 司候 | 版本更新日志 | `https://gwongsam.github.io/cairn/changelog/` |
+| Cairn 司候 | AI / 纯文本完整规格表 | `https://gwongsam.github.io/cairn/llms-full.txt` |
+| Cairn 司候 | 支持与常见问题 | `https://gwongsam.github.io/cairn/support/` |
+| Cairn 司候 | 服务条款 | `https://gwongsam.github.io/cairn/terms/` |
+| Cairn 司候 | 隐私政策 | `https://gwongsam.github.io/cairn/privacy/` |
 | Keel | 首页（产品介绍） | `https://gwongsam.github.io/keel/` |
 | Keel | 支持与常见问题 | `https://gwongsam.github.io/keel/support/` |
 | Keel | 18 款软件迁移与导出指南 | `https://gwongsam.github.io/keel/migrate/` |
@@ -143,6 +149,12 @@ python3 ../Keel/scripts/export-web-docs.py --site . --check
 | Lamp 择光 | 支持与常见问题 | `https://gwongsam.github.io/lamp/support/` |
 | Lamp 择光 | 服务条款 | `https://gwongsam.github.io/lamp/terms/` |
 | Lamp 择光 | 隐私政策 | `https://gwongsam.github.io/lamp/privacy/` |
+| Vane 相风 | 首页（产品介绍） | `https://gwongsam.github.io/vane/` |
+| Vane 相风 | 对比与适用边界 | `https://gwongsam.github.io/vane/compare/` |
+| Vane 相风 | 版本更新日志 | `https://gwongsam.github.io/vane/changelog/` |
+| Vane 相风 | AI / 纯文本完整规格表 | `https://gwongsam.github.io/vane/llms-full.txt` |
+| Vane 相风 | 支持与常见问题 | `https://gwongsam.github.io/vane/support/` |
+| Vane 相风 | 隐私政策 | `https://gwongsam.github.io/vane/privacy/` |
 
 ## App Store Connect 四个字段怎么填
 

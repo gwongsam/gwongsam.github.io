@@ -1,0 +1,232 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>对比与适用边界 Compare · Cairn 司候</title>
+<meta name="description" content="Cairn（司候）与常见广告/订阅倒计时应用、Apple 系统日历与提醒事项、表格工具的客观对比，并写明哪些场景不适合使用司候。Objective comparison of Cairn vs. ad/subscription countdown apps, Apple Calendar/Reminders, and spreadsheets, including when Cairn is not the right fit.">
+<meta property="og:title" content="对比与适用边界 Compare · Cairn 司候">
+<meta property="og:description" content="How Cairn compares to subscription/ad countdown apps, Apple Calendar &amp; Reminders, and spreadsheets — plus explicit boundaries on when not to choose Cairn.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gwongsam.github.io/cairn/compare/">
+<meta property="og:image" content="https://gwongsam.github.io/cairn/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gwongsam.github.io/cairn/og-card.png">
+<link rel="canonical" href="https://gwongsam.github.io/cairn/compare/">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/legal.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How is Cairn different from typical ad-supported or subscription countdown apps?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many countdown apps rely on banner ads, recurring subscriptions, or developer-hosted accounts. Cairn has zero ads, zero accounts, and zero developer servers; keeps up to 3 events permanently free with all features enabled; offers a single one-time Lifetime Unlock (never a subscription); supports 8 calendar systems and event-pinned time zones; and includes per-second 24-hour Live Activities, 100-photo event galleries, and plain-text JSON backup."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why use Cairn instead of Apple Calendar or Reminders?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Apple Calendar and Reminders are built for schedules, meetings, and task lists. Cairn is built specifically to surface how many days remain or have elapsed — on Home & Lock Screen widgets, Dynamic Island per-second Live Activities, Apple Watch complications, a 12-month density Timeline, anniversary milestone lists (100/365/520/1,000 days), and per-event photo timelines — while importing Calendar events and Contacts birthdays read-only."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should I NOT choose Cairn?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Do not choose Cairn if you need Android, Windows, web, or older iOS/macOS versions (Cairn requires OS 26+), if you want two-way CalDAV meeting sync or collaborative multi-user editing (shared events are read-only for recipients), if you want to edit events directly on Apple Watch (the watch is a read-only mirror), or if you require Family Sharing for the Lifetime Unlock purchase."
+      }
+    }
+  ]
+}
+</script>
+<script>
+(function () {
+  var d = document.documentElement, lang = null;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || q === 'en') lang = q;
+    else if (location.hash.indexOf('#en-') === 0) lang = 'en';
+    else if (location.hash.indexOf('#zh-') === 0) lang = 'zh';
+    else lang = localStorage.getItem('site-lang');
+  } catch (e) {}
+  if (lang !== 'zh' && lang !== 'en') {
+    lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+  }
+  d.className = 'lang-' + lang;
+  d.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+})();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../">
+    <img class="brand-mark" src="../logo.svg" alt="" width="22" height="22">
+    Cairn <span class="brand-sub">司候</span>
+  </a>
+  <nav class="doc-nav">
+    <a href="./" aria-current="page"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+    <a href="../changelog/"><span data-lang="zh">更新</span><span data-lang="en">Changelog</span></a>
+    <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+    <a href="../terms/"><span data-lang="zh">条款</span><span data-lang="en">Terms</span></a>
+    <a href="../privacy/"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
+  </nav>
+  <button class="lang-toggle" id="langToggle" type="button" hidden>EN</button>
+</header>
+
+<main>
+  <article data-lang="zh" lang="zh-Hans">
+    <h1 class="doc-title">对比与适用边界</h1>
+    <p class="doc-meta"><span>Cairn 司候 · 客观选型参考</span><span>最后更新：2026 年 12 月 19 日</span></p>
+
+    <div class="callout">
+      <p class="callout-title">一句话定位</p>
+      <p>司候（Cairn）是为 Apple 全生态（iPhone / iPad / Mac / Apple Watch）打造的<strong>本地优先倒计时与纪念日工具</strong>：无广告、无账号、无服务器、无订阅，强调「不用打开 App 也能看见」——以及历法、时区、照片与数据导出等细节都经得起长期使用。</p>
+    </div>
+
+    <h2 id="zh-s1">1. 横向对比一览</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>维度</th><th>Cairn 司候</th><th>常见广告 / 订阅倒计时 App</th><th>Apple 日历 / 提醒事项</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>收费模式</td><td>免费保留 3 个事件；<strong>一次性买断</strong>解锁无限，绝非订阅</td><td>常见开屏广告、横幅广告或按月/按年订阅</td><td>系统自带免费</td></tr>
+          <tr><td>隐私与账号</td><td>零开发者服务器、无账号、无第三方 SDK；本机 + 个人 iCloud 私有库</td><td>常要求注册账号、接入广告与行为统计 SDK</td><td>跟随 Apple 账户与 iCloud</td></tr>
+          <tr><td>倒数与正数细节</td><td>电量式倒数条、纪念日里程碑（100/365/520/1000 天）、正数「包含当天」、工作日模式</td><td>多数仅提供简单天数加减</td><td>不提供纪念日里程碑或电量式倒计时视图</td></tr>
+          <tr><td>多历法与时区</td><td><strong>8 种历法</strong>（含农历、伊斯兰历、波斯历、希伯来历等）；<strong>时区锁定在事件上</strong></td><td>多只支持公历或单一农历；跨时区易跳天数</td><td>支持部分辅助历法，但不以「剩余天数卡片」为核心</td></tr>
+          <tr><td>小组件 / 实时活动 / 手表</td><td>主屏/锁屏小组件（自动接续下一事件）、<strong>最后 24 小时灵动岛按秒倒数</strong>、Watch 独立 App 与复杂功能</td><td>小组件或灵动岛常锁在订阅套餐内</td><td>以日程流为主，无事件倒计时实时活动</td></tr>
+          <tr><td>照片记录</td><td>交互式封面构图 + <strong>每件事最多 100 张照片墙</strong>（按拍摄日期分组与相差天数标注，无需相册权限）</td><td>通常仅能换一张背景图</td><td>不支持按事件日期归档的照片墙</td></tr>
+          <tr><td>数据可携带性</td><td>随时导出通用明文 <code>.json</code> 备份</td><td>常绑定云账号或难以完整导出</td><td>可经 CalDAV / ICS 导出日程</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="zh-s2">2. 司候最适合哪些人</h2>
+    <ul>
+      <li><strong>讨厌开屏广告、订阅扣费和强制注册账号的人：</strong>免费即可完整体验全部功能（最多 3 个事件），确实常用再一次买断，没有后续账单。</li>
+      <li><strong>需要农历、多历法或跨时区准确计时的人：</strong>家里长辈的农历生日、异地恋或跨国行程里的关键日期，锁定事件时区后不再因为出国而差一天。</li>
+      <li><strong>想把重要日子和过程照片一起留下来的人：</strong>用封面构图定格主画面，再用事件照片墙按日期与相隔天数串起备考、旅行、纪念日或装修的整个过程。</li>
+      <li><strong>依赖小组件、灵动岛与 Apple Watch 一眼看进度的人：</strong>锁屏最后 24 小时按秒倒数、小组件结束后自动切到下一件、12 个月时间线看全年疏密。</li>
+    </ul>
+
+    <h2 id="zh-s3">3. 哪些情况不建议选司候（明确边界）</h2>
+    <div class="note">
+      <p><strong>选工具先看边界，以下场景建议直接选其他产品：</strong></p>
+      <ul>
+        <li><strong>你需要 Android、Windows、网页版或旧版 iOS / macOS：</strong>司候仅支持 Apple 生态，且要求 iOS 26 / iPadOS 26 / macOS 26 / watchOS 26 及以上。</li>
+        <li><strong>你需要多人协同编辑日程或双向 CalDAV 会议同步：</strong>司候的日历导入是<strong>只读</strong>的，iCloud 共享事件对接收方也是<strong>只读</strong>的；团队排期请用日历或专业项目管理工具。</li>
+        <li><strong>你希望直接在 Apple Watch 上新建或编辑事件：</strong>司候手表端是 iPhone 推送过去的只读镜像，新建与编辑都在 iPhone、iPad 或 Mac 上完成。</li>
+        <li><strong>你需要把一次性买断共享给全家人不同 Apple 账户：</strong>司候的买断内购未开启 Apple 家人共享，仅覆盖你本人同一 Apple 账户下的所有设备。</li>
+        <li><strong>你把它当作高风险期限的唯一闹钟：</strong>本地通知受 iOS 64 条待触发上限、专注模式与低电量模式制约，医疗、法律、还款等关键截止日请务必配合系统日历与闹钟双重保障。</li>
+      </ul>
+    </div>
+
+    <hr>
+    <p class="doc-meta">返回 <a href="../">司候主页</a> · 查看 <a href="../changelog/">版本更新日志</a> · <a href="../support/">支持与常见问题</a> · <a href="../llms-full.txt">纯文本完整规格表</a> · <a href="?lang=en">English</a></p>
+  </article>
+
+  <article data-lang="en" lang="en">
+    <h1 class="doc-title">Comparison &amp; Fit Guide</h1>
+    <p class="doc-meta"><span>Cairn · Objective selection guide</span><span>Last updated: 19 December 2026</span></p>
+
+    <div class="callout">
+      <p class="callout-title">In one sentence</p>
+      <p>Cairn is a <strong>local-first countdown &amp; anniversary counter</strong> for iPhone, iPad, Mac, and Apple Watch — no ads, no accounts, no developer servers, no subscription — built to stay visible when the app is closed and stay accurate across calendars, time zones, and years of memories.</p>
+    </div>
+
+    <h2 id="en-s1">1. Side-by-side comparison</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Dimension</th><th>Cairn</th><th>Typical ad / subscription countdown apps</th><th>Apple Calendar / Reminders</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Pricing</td><td>Free up to 3 events; <strong>one-time Lifetime Unlock</strong>, never a subscription</td><td>Often banner/interstitial ads or monthly/annual subscriptions</td><td>Built-in, free</td></tr>
+          <tr><td>Privacy &amp; accounts</td><td>Zero developer servers, no accounts, no third-party SDKs; local + personal private iCloud</td><td>Often require cloud accounts, ad networks, and analytics SDKs</td><td>Tied to your Apple Account &amp; iCloud</td></tr>
+          <tr><td>Countdown &amp; count-up depth</td><td>Battery-style countdown bar, anniversary milestones (100/365/520/1,000 days), Include start day, workdays mode</td><td>Usually basic day addition/subtraction</td><td>No milestone tracking or battery-style remaining-time views</td></tr>
+          <tr><td>Calendars &amp; time zones</td><td><strong>8 calendar systems</strong> (Lunar, Islamic, Persian, Hebrew, Buddhist, Japanese, ROC, Gregorian); <strong>event-pinned time zones</strong></td><td>Mostly Gregorian-only; dates often jump when traveling</td><td>Secondary calendar overlays, not day-counter-first</td></tr>
+          <tr><td>Widgets, Live Activities &amp; Watch</td><td>Auto-advancing Home &amp; Lock Screen widgets, <strong>per-second Live Activities in final 24h</strong>, standalone Watch app &amp; complications</td><td>Widgets or Live Activities frequently locked behind recurring subscriptions</td><td>Schedule-oriented; no per-second countdown Live Activities</td></tr>
+          <tr><td>Event photos</td><td>Interactive cover framing + <strong>up to 100 photos per event</strong> grouped by capture date &amp; day offset (no library permission)</td><td>Usually single background image only</td><td>No per-event photo timeline</td></tr>
+          <tr><td>Data portability</td><td>Standard plain-text <code>.json</code> backup anytime</td><td>Frequently locked into proprietary cloud storage</td><td>CalDAV / ICS calendar export</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="en-s2">2. Who Cairn fits best</h2>
+    <ul>
+      <li><strong>People tired of ad-filled or subscription countdown apps:</strong> Every feature works in the 3-event free tier with zero ads; if you need unlimited events, pay once and never think about renewals.</li>
+      <li><strong>Anyone tracking non-Gregorian dates or cross-timezone milestones:</strong> Lunar birthdays, Islamic or Hebrew holidays, or family events back home stay accurate when you fly across time zones.</li>
+      <li><strong>People who want memories alongside the numbers:</strong> Frame your cover photo cleanly and collect up to 100 photos per event grouped by date and day offset — ideal for trips, exams, renovations, or anniversaries.</li>
+      <li><strong>Widget, Dynamic Island, and Apple Watch users:</strong> Per-second countdown in the final 24 hours, widgets that auto-advance after an event passes, and a 12-month density Timeline.</li>
+    </ul>
+
+    <h2 id="en-s3">3. When NOT to choose Cairn (explicit boundaries)</h2>
+    <div class="note">
+      <p><strong>Look elsewhere if you need any of the following:</strong></p>
+      <ul>
+        <li><strong>Android, Windows, web, or older OS versions:</strong> Cairn is Apple-native and requires iOS 26, iPadOS 26, macOS 26, or watchOS 26 or later.</li>
+        <li><strong>Two-way calendar sync or collaborative multi-user editing:</strong> Calendar import is <strong>read-only</strong>, and iCloud Shared Events are <strong>read-only</strong> for recipients. Use Calendar or a project tracker for shared team schedules.</li>
+        <li><strong>Editing events directly on Apple Watch:</strong> The watch app is a read-only mirror pushed from your iPhone; create and edit events on iPhone, iPad, or Mac.</li>
+        <li><strong>Apple Family Sharing for the Lifetime Unlock:</strong> One purchase covers all devices signed in to your own Apple Account, but Family Sharing is not enabled for this in-app purchase.</li>
+        <li><strong>Mission-critical sole reminder:</strong> Local notifications operate within iOS's 64-notification budget and system Focus/Low Power constraints. Never rely on any single reminder app alone for legal, medical, or financial deadlines.</li>
+      </ul>
+    </div>
+
+    <hr>
+    <p class="doc-meta">Back to <a href="../">Cairn Home</a> · <a href="../changelog/">Release history</a> · <a href="../support/">Support &amp; FAQ</a> · <a href="../llms-full.txt">Plain-text fact sheet</a> · <a href="?lang=zh">中文</a></p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <span>Cairn · 司候</span>
+  <span class="footer-spacer"></span>
+  <a href="./"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+  <a href="../changelog/"><span data-lang="zh">更新</span><span data-lang="en">Changelog</span></a>
+  <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  <a href="../terms/"><span data-lang="zh">服务条款</span><span data-lang="en">Terms of Service</span></a>
+  <a href="../privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, btn = document.getElementById('langToggle');
+  if (!btn) return;
+  function current() { return d.classList.contains('lang-en') ? 'en' : 'zh'; }
+  function paint() {
+    var zh = current() === 'zh';
+    btn.textContent = zh ? 'EN' : '中文';
+    btn.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+  }
+  paint();
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var next = current() === 'zh' ? 'en' : 'zh';
+    var at = location.hash.match(/^#(?:zh|en)-(s\d+)$/);
+    d.className = 'lang-' + next;
+    d.lang = next === 'zh' ? 'zh-Hans' : 'en';
+    try { localStorage.setItem('site-lang', next); } catch (e) {}
+    paint();
+    if (at) {
+      var target = document.getElementById(next + '-' + at[1]);
+      if (target) {
+        history.replaceState(null, '', '#' + next + '-' + at[1]);
+        target.scrollIntoView();
+      }
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

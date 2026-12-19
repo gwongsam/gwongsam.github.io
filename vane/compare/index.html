@@ -1,0 +1,231 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>对比与适用边界 Compare · Vane 相风</title>
+<meta name="description" content="相风（Vane）与 intoLive、TurnLive 等订阅/水印视频转实况 App、系统照片 App 及 GIF 工具的客观对比，并写明哪些场景不适合使用相风。Objective comparison of Vane vs. intoLive / TurnLive / subscription Live Photo converters, Apple Photos, and GIF makers, including explicit boundaries.">
+<meta property="og:title" content="对比与适用边界 Compare · Vane 相风">
+<meta property="og:description" content="How Vane compares to intoLive, TurnLive, subscription Live Photo apps, Apple Photos, and GIF tools — plus when Vane is not the right fit.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gwongsam.github.io/vane/compare/">
+<meta property="og:image" content="https://gwongsam.github.io/vane/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gwongsam.github.io/vane/og-card.png">
+<link rel="canonical" href="https://gwongsam.github.io/vane/compare/">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/legal.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does Vane compare to intoLive, TurnLive, and other Video to Live Photo converters?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many Video to Live Photo apps add watermarks, show ads, or charge recurring weekly/yearly subscriptions for basic conversion. Vane keeps single-item conversion, re-editing, all 18 verified destination presets, HDR preservation, smart Auto cover, 5 Tones + 21 film stocks, and Check diagnostics permanently free with zero watermarks or ads. Vane Pro is a one-time purchase (never a subscription) with Apple Family Sharing, and everything runs 100% offline with zero servers or third-party SDKs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why use Vane instead of Apple's built-in Photos app or a GIF maker?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Apple Photos can trim or change the key photo of an existing Live Photo, but it cannot convert a video into a Live Photo, diagnose why a posted Live Photo stopped moving, export Android Motion Photos, or adapt one edit to 18 social platforms' rules. Standard GIF makers drop HDR, sound, full-resolution stills, and real Live Photo playback."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should I NOT choose Vane?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Do not choose Vane if you need an Android, Mac, Windows, or web tool (Vane is iPhone and iPad on iOS 26+ only), if you want guaranteed animated iOS Lock Screen wallpapers (iOS uses undocumented checks; Vane's Lock Screen mode is strictly experimental), or if you expect a converter to override server-side compression or upload toggles inside third-party social apps."
+      }
+    }
+  ]
+}
+</script>
+<script>
+(function () {
+  var d = document.documentElement, lang = null;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || q === 'en') lang = q;
+    else if (location.hash.indexOf('#en-') === 0) lang = 'en';
+    else if (location.hash.indexOf('#zh-') === 0) lang = 'zh';
+    else lang = localStorage.getItem('site-lang');
+  } catch (e) {}
+  if (lang !== 'zh' && lang !== 'en') {
+    lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+  }
+  d.className = 'lang-' + lang;
+  d.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+})();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../">
+    <img class="brand-mark" src="../logo.svg" alt="" width="22" height="22">
+    Vane <span class="brand-sub">相风</span>
+  </a>
+  <nav class="doc-nav">
+    <a href="./" aria-current="page"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+    <a href="../changelog/"><span data-lang="zh">更新</span><span data-lang="en">Changelog</span></a>
+    <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+    <a href="../privacy/"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
+  </nav>
+  <button class="lang-toggle" id="langToggle" type="button" hidden>EN</button>
+</header>
+
+<main>
+  <article data-lang="zh" lang="zh-Hans">
+    <h1 class="doc-title">对比与适用边界</h1>
+    <p class="doc-meta"><span>Vane 相风 · 客观选型参考</span><span>最后更新：2026 年 12 月 19 日</span></p>
+
+    <div class="callout">
+      <p class="callout-title">一句话定位</p>
+      <p>相风（Vane）不是只把视频硬塞成实况的简单转换器，而是<strong>「目的地优先」的实况制作与发布工作台</strong>：先看你要发去哪里，按带来源与核对日期的 18 项平台规则输出，保住 HDR 与最稳清晰封面，并且把单张制作与 21 款胶片永久免费、零水印、无订阅地留给用户。</p>
+    </div>
+
+    <h2 id="zh-s1">1. 横向对比一览</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>维度</th><th>Vane 相风</th><th>常见视频转实况 App（如 intoLive / TurnLive 等）</th><th>Apple 系统「照片」 / GIF 工具</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>水印与广告</td><td><strong>永久无水印、无广告</strong>（单张制作不限次数）</td><td>免费版常带角标水印、插屏广告或导出分辨率限制</td><td>无水印，但功能不同</td></tr>
+          <tr><td>收费模式</td><td>核心单张功能永久免费；Vane Pro <strong>一次性买断</strong>（绝非订阅）且<strong>支持家人共享</strong></td><td>普遍采用按周 / 按月 / 按年自动续费订阅</td><td>系统自带免费 / GIF 工具多带广告或订阅</td></tr>
+          <tr><td>多平台发布规则</td><td><strong>18 项目的地规则</strong>（含微信、小红书、微博、抖音、WhatsApp、Instagram、TikTok 等），标明来源与核对日期，不偷偷剪短或加速</td><td>通常只做通用实况封装，发出去不动只能自己猜原因</td><td>系统照片不处理第三方平台规则；GIF 丢声音与画质</td></tr>
+          <tr><td>画质、封面与 HDR</td><td>原片分辨率<strong>智能最稳帧自动封面</strong>；存至照片保留 HDR 高光（含调色/相框/拼图）；保留拍摄时间、地点与 EXIF</td><td>容易丢 HDR、封面偏糊，或丢失拍摄日期导致相册乱序</td><td>系统照片无法把普通视频转为实况；GIF 仅 256 色且无声</td></tr>
+          <tr><td>风格成像与相框</td><td>5 款影调 + <strong>21 款免费胶片</strong>（含光晕与逐帧颗粒）、8 款 Pro 相机；会动的真机 EXIF 参数条与菱格拍立得相框</td><td>滤镜和相框多锁在订阅中，且套相框后常退化为普通静态图</td><td>无实况胶片成像与会动的 EXIF 相框</td></tr>
+          <tr><td>故障排查与安卓互通</td><td><strong>免费「体检」</strong>说明实况为何不动（Pro 一键无损修复）；Pro 导出<strong>安卓动态照片</strong>（内嵌视频 JPEG）</td><td>几乎不提供实况合规诊断或安卓动态照片输出</td><td>无诊断工具；苹果实况发安卓常变静态图</td></tr>
+          <tr><td>隐私与相册权限</td><td><strong>100% 本地离线</strong>、零服务器、零第三方 SDK；选片走系统选择器无需权限，保存默认仅要「仅添加照片」</td><td>常接入统计/广告 SDK 或请求完整相册访问权限</td><td>系统照片原生隐私；部分第三方 GIF 工具带追踪 SDK</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="zh-s2">2. 相风最适合哪些人</h2>
+    <ul>
+      <li><strong>常把相机或手机视频做成实况发小红书、微信朋友圈、微博、Instagram 或 WhatsApp 的人：</strong>动手前选好目的地，少走「做完发出去结果不动」的弯路。</li>
+      <li><strong>在意 HDR 高光、封面清晰度与相册日期顺序的人：</strong>智能挑最稳的一帧做全分辨率封面，不糊脸；保留原拍摄时间与地点，成品自动排回拍摄当天。</li>
+      <li><strong>喜欢胶片质感、拍立得相纸或真机 EXIF 参数条，且希望成品依然会动的人：</strong>21 款胶片永久免费，Pro 的 EXIF 参数条与菱格压纹拍立得存完仍然是真正的实况照片。</li>
+      <li><strong>厌恶周订阅、导出水印与全相册索权的人：</strong>单张使用永远免费干净；需要批量、实况拼图、配乐或安卓动态照片时，一次买断就能全家人共享。</li>
+    </ul>
+
+    <h2 id="zh-s3">3. 哪些情况不建议选相风（明确边界）</h2>
+    <div class="note">
+      <p><strong>以下场景相风无法直接满足，建议选择其他方案：</strong></p>
+      <ul>
+        <li><strong>你需要 Android、Mac、Windows 或网页端工具：</strong>相风仅支持 iPhone 与 iPad，且要求 iOS 26 / iPadOS 26 及以上系统。</li>
+        <li><strong>你希望绕过社交平台自身的压缩或上传开关：</strong>相风只能按已核对的平台规则做出合规文件，无法接管微信、小红书、Instagram 等第三方 App 内部的「实况/原图」发布开关或服务端二次压缩。</li>
+        <li><strong>你只想把普通视频做成百分百会动的 iOS 锁屏壁纸：</strong>锁屏壁纸是否允许播放实况由 iOS 的未公开条件决定；相风「实验室」里的锁屏版本默认关闭且不承诺成功率。</li>
+        <li><strong>你希望直接当普通聊天图片发给安卓朋友就能动：</strong>「安卓动态照片」是内嵌视频的 JPEG，发给安卓手机时必须<strong>按文件发送</strong>（如隔空投送、文件或 Telegram 文件）；当普通图片发送通常仍会被聊天软件压成静态图。</li>
+        <li><strong>你需要云端项目库跨设备接力剪辑：</strong>相风零服务器，草稿作品只存在当前设备的沙盒里；只有你存进「照片」的成品会随你的系统 iCloud 照片同步。</li>
+      </ul>
+    </div>
+
+    <hr>
+    <p class="doc-meta">返回 <a href="../">相风主页</a> · 查看 <a href="../changelog/">版本更新日志</a> · <a href="../support/">支持与常见问题</a> · <a href="../llms-full.txt">纯文本完整规格表</a> · <a href="?lang=en">English</a></p>
+  </article>
+
+  <article data-lang="en" lang="en">
+    <h1 class="doc-title">Comparison &amp; Fit Guide</h1>
+    <p class="doc-meta"><span>Vane · Objective selection guide</span><span>Last updated: 19 December 2026</span></p>
+
+    <div class="callout">
+      <p class="callout-title">In one sentence</p>
+      <p>Vane is a <strong>destination-first Video to Live Photo converter &amp; editor</strong> for iPhone and iPad: pick where you're posting before you start, keep HDR and the steadiest full-resolution cover, diagnose broken Live Photos for free, and never deal with watermarks, ads, or subscriptions.</p>
+    </div>
+
+    <h2 id="en-s1">1. Side-by-side comparison</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Dimension</th><th>Vane</th><th>Typical converters (intoLive, TurnLive, etc.)</th><th>Apple Photos / GIF makers</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Watermarks &amp; ads</td><td><strong>Zero watermarks, zero ads</strong> (unlimited single-item free)</td><td>Free tiers commonly stamp watermarks, show ads, or cap resolution</td><td>No watermark, different scope</td></tr>
+          <tr><td>Pricing</td><td>Free forever for single-item editing; Vane Pro is a <strong>one-time purchase</strong> (never a subscription) with <strong>Family Sharing</strong></td><td>Frequently weekly, monthly, or annual auto-renewing subscriptions</td><td>Built-in free / GIF apps often ad- or subscription-backed</td></tr>
+          <tr><td>Platform posting rules</td><td><strong>18 verified destination presets</strong> with cited sources &amp; check dates; transparent video/GIF/Motion Photo fallback, no silent trims</td><td>Generic Live Photo packaging; you guess why a post froze</td><td>Photos has no social presets; GIF drops audio &amp; dynamic range</td></tr>
+          <tr><td>Quality, cover &amp; HDR</td><td>Full-resolution <strong>smart steadiest-frame Auto cover</strong>; HDR preserved on Photos save (including Looks, frames &amp; Collages); original date, place &amp; EXIF kept</td><td>Often drops HDR, picks blurry covers, or loses original capture dates</td><td>Apple Photos cannot convert video into Live Photo; GIF is 256-color</td></tr>
+          <tr><td>Film looks &amp; frames</td><td>5 Tones + <strong>21 free film stocks</strong> (halation &amp; frame-by-frame grain), 8 Pro Cameras; animated real-EXIF &amp; instant-film frames that stay Live Photos</td><td>Filters/frames typically subscription-gated or flattened to static stills</td><td>No film-stock Live Photo rendering or animated EXIF frames</td></tr>
+          <tr><td>Diagnostics &amp; Android sharing</td><td><strong>Free Check</strong> explains why a Live Photo won't move (Pro one-tap fix); Pro exports <strong>Android Motion Photos</strong> (JPEG + embedded video)</td><td>Rarely offer diagnostics or Android Motion Photo export</td><td>No diagnostics; Apple Live Photos arrive as stills on Android</td></tr>
+          <tr><td>Privacy &amp; permissions</td><td><strong>100% offline on-device</strong>, zero servers, zero third-party SDKs; picker needs no permission, saving defaults to Add Photos Only</td><td>Often bundle analytics/ad SDKs or request full library access</td><td>Apple Photos is private; many third-party GIF apps track usage</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="en-s2">2. Who Vane fits best</h2>
+    <ul>
+      <li><strong>People posting Live Photos to WhatsApp, Instagram, TikTok, WeChat, Xiaohongshu, or Weibo:</strong> Pick the destination first so you stop guessing why a clip turned into a static picture after upload.</li>
+      <li><strong>Creators who care about HDR highlights, sharp covers, and intact photo dates:</strong> Smart Auto picks the steadiest frame at full source resolution, HDR stays intact on Photos export, and results land on the original filming day.</li>
+      <li><strong>Film-look and instant-frame fans who want motion preserved:</strong> 21 film stocks are permanently free, and Vane Pro's real-EXIF info bars and diamond-embossed instant prints still play as real Live Photos.</li>
+      <li><strong>Anyone avoiding weekly subscriptions, watermarks, and full-library snooping:</strong> Single-item editing is free forever; Vane Pro is a single one-time purchase shared across your Apple Family.</li>
+    </ul>
+
+    <h2 id="en-s3">3. When NOT to choose Vane (explicit boundaries)</h2>
+    <div class="note">
+      <p><strong>Look elsewhere if you need any of the following:</strong></p>
+      <ul>
+        <li><strong>Android, macOS, Windows, or web conversion:</strong> Vane runs exclusively on iPhone and iPad with iOS 26 / iPadOS 26 or later.</li>
+        <li><strong>Overriding third-party app compression or upload switches:</strong> Vane builds compliant files per verified rules, but cannot change upload switches or server-side re-compression inside WhatsApp, Instagram, WeChat, or other destination apps.</li>
+        <li><strong>Guaranteed animated iOS Lock Screen wallpapers:</strong> iOS applies undocumented checks to Lock Screen Live Photos; Vane's Lock Screen export in Settings › Experiments is off by default with no guarantee.</li>
+        <li><strong>Sending motion to Android as an ordinary compressed chat picture:</strong> Android Motion Photo JPEGs must be <strong>sent as a file</strong> (Files, AirDrop, or Telegram file transfer); regular image sends usually strip the embedded clip.</li>
+        <li><strong>Cloud-synced cross-device draft projects:</strong> Vane operates zero servers, so draft projects remain in your local device sandbox; saved outputs sync only via your own iCloud Photos.</li>
+      </ul>
+    </div>
+
+    <hr>
+    <p class="doc-meta">Back to <a href="../">Vane Home</a> · <a href="../changelog/">Release history</a> · <a href="../support/">Support &amp; FAQ</a> · <a href="../llms-full.txt">Plain-text fact sheet</a> · <a href="?lang=zh">中文</a></p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <span>Vane · 相风</span>
+  <span class="footer-spacer"></span>
+  <a href="./"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+  <a href="../changelog/"><span data-lang="zh">更新</span><span data-lang="en">Changelog</span></a>
+  <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener"><span data-lang="zh">用户协议</span><span data-lang="en">Terms of Use</span></a>
+  <a href="../privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, btn = document.getElementById('langToggle');
+  if (!btn) return;
+  function current() { return d.classList.contains('lang-en') ? 'en' : 'zh'; }
+  function paint() {
+    var zh = current() === 'zh';
+    btn.textContent = zh ? 'EN' : '中文';
+    btn.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+  }
+  paint();
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var next = current() === 'zh' ? 'en' : 'zh';
+    var at = location.hash.match(/^#(?:zh|en)-(s\d+)$/);
+    d.className = 'lang-' + next;
+    d.lang = next === 'zh' ? 'zh-Hans' : 'en';
+    try { localStorage.setItem('site-lang', next); } catch (e) {}
+    paint();
+    if (at) {
+      var target = document.getElementById(next + '-' + at[1]);
+      if (target) {
+        history.replaceState(null, '', '#' + next + '-' + at[1]);
+        target.scrollIntoView();
+      }
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

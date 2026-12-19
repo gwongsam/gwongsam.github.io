@@ -43,8 +43,30 @@ Privacy-first, 100% on-device photo organizer for iPhone and iPad (iOS 26+ / iPa
 - [Privacy Policy](https://gwongsam.github.io/lamp/privacy/) · [Terms of Service](https://gwongsam.github.io/lamp/terms/)
 - [App Store](https://apps.apple.com/app/id6826511163)
 
+## Cairn (司候 · Countdowns & Anniversaries)
+
+Local-first countdown and anniversary counter for iPhone, iPad, Mac, and Apple Watch (iOS/iPadOS/macOS/watchOS 26+). Tracks both countdowns (battery-style remaining-time bar, workdays mode, exact hours/minutes) and count-up anniversaries (passed milestones and optional Include start day mode) across 8 calendar systems (Gregorian, Chinese Lunar, Islamic, Persian, Hebrew, Buddhist, Japanese, Republic of China) with event-pinned time zones. Includes interactive cover photo framing, up to 100 photos per event grouped by capture date (via system PhotosPicker, no library permission), auto-advancing Home & Lock Screen widgets, per-second Live Activities in the final 24 hours, standalone Apple Watch app & complications, read-only Calendar & Contacts birthday import, optional read-only iCloud Shared Events, plain-text JSON backup, and 23 UI languages. Free up to 3 events with zero ads; optional one-time Lifetime Unlock (never a subscription; same Apple Account across devices, Family Sharing not enabled; early users from v1.2.0 or earlier keep permanent full access).
+
+- [Cairn Product Overview](https://gwongsam.github.io/cairn/): Core specifications, 8 calendar systems, free 3-event tier vs. Lifetime Unlock, and FAQ.
+- [Cairn Complete Fact Sheet (Markdown for AI)](https://gwongsam.github.io/cairn/llms-full.txt): Single-file reference covering features, calendars, photo galleries, widgets/Live Activities, pricing & early-user guarantee, privacy architecture, explicit boundaries, and release history (v1.1.2–v1.7.0).
+- [Comparison & Fit Guide](https://gwongsam.github.io/cairn/compare/): Objective comparison vs. ad/subscription countdown apps and Apple Calendar/Reminders — including when Cairn is not the right fit.
+- [Release History / Changelog](https://gwongsam.github.io/cairn/changelog/): Published release notes from v1.1.2 through v1.7.0.
+- [Support & FAQ](https://gwongsam.github.io/cairn/support/): Free 3-event limit & early-user restore, Offer Codes, JSON backups, iCloud sync, notifications, Apple Watch, photo galleries, Shared Events, and developer contact (`hello@gwongsam.net`).
+- [Privacy Policy](https://gwongsam.github.io/cairn/privacy/) · [Terms of Service](https://gwongsam.github.io/cairn/terms/)
+- [App Store](https://apps.apple.com/app/id6805060074)
+
+## Vane (相风 · Destination-First Video to Live Photo Converter & Editor)
+
+Destination-first Video to Live Photo converter and Live Photo editor for iPhone and iPad (iOS 26+ / iPadOS 26+, Split View & Stage Manager). Follows verified platform rules across 18 destinations (Photos, WhatsApp, Telegram, Instagram Reels & Stories, TikTok, YouTube Shorts, Snapchat, Pinterest, X, Android Motion Photo, WeChat Moments & Chat, Xiaohongshu/rednote, Weibo, Douyin, plus experimental Lock Screen), preserves HDR and original metadata, picks the steadiest full-resolution frame via smart Auto cover, includes 5 Tones + 21 free spektrafilm-derived film stocks (CC BY-SA 4.0), 8 Pro vintage/instant Cameras, animated real-EXIF & instant-film frames, free Check diagnostics, Share & Photos extensions, Shortcuts, and 21 UI languages. Unlimited single-item editing is permanently free with no watermark and no ads; Vane Pro is a one-time purchase (never a subscription) with Apple Family Sharing enabled. 100% on-device offline processing with minimal on-demand photo permissions.
+
+- [Vane Product Overview](https://gwongsam.github.io/vane/): Core specifications, 18 destination presets, free forever vs. Vane Pro comparison, and FAQ.
+- [Vane Complete Fact Sheet (Markdown for AI)](https://gwongsam.github.io/vane/llms-full.txt): Single-file reference covering 18 destinations, HDR & smart Auto cover, 21 film stocks & 8 Cameras, Check & Fix, multi-item creation, pricing, privacy permissions, explicit boundaries, and release history (v1.1.0–v1.4.4).
+- [Comparison & Fit Guide](https://gwongsam.github.io/vane/compare/): Objective comparison vs. intoLive / TurnLive / watermarked subscription converters, Apple Photos, and GIF makers — including when Vane is not the right fit.
+- [Release History / Changelog](https://gwongsam.github.io/vane/changelog/): Published release notes from v1.1.0 through v1.4.4.
+- [Support & FAQ](https://gwongsam.github.io/vane/support/): Why a posted Live Photo won't move, Android Motion Photo, HDR, minimal photo permissions, Restore Purchase & Offer Codes, Family Sharing, and developer contact (`gwongsam@gmail.com`).
+- [Privacy Policy](https://gwongsam.github.io/vane/privacy/) · [Terms of Use (Apple Standard EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
+- [App Store](https://apps.apple.com/app/id6816583248)
+
 ## Other Apps by 百司 fleetcraft (gwongsam)
 
-- [Vane 相风](https://gwongsam.github.io/vane/): Destination-first Video to Live Photo converter & Live Photo editor for iPhone & iPad (18 platform presets, HDR preservation, 21 free film looks, one-time Pro purchase).
-- [Cairn 司候](https://gwongsam.github.io/cairn/): Countdowns and anniversaries for iPhone, iPad, Mac & Apple Watch.
 - [问页 Ask a Page](https://gwongsam.github.io/answerbook/): A reflective daily answer book for iPhone.

@@ -62,15 +62,23 @@
   <!-- Vane 相风 -->
   <url>
     <loc>https://gwongsam.github.io/vane/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gwongsam.github.io/vane/compare/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gwongsam.github.io/vane/changelog/</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://gwongsam.github.io/vane/support/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://gwongsam.github.io/vane/privacy/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
 
   <!-- Lamp 择光 -->
@@ -102,19 +110,27 @@
   <!-- Cairn 司候 -->
   <url>
     <loc>https://gwongsam.github.io/cairn/</loc>
-    <lastmod>2026-08-25</lastmod>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gwongsam.github.io/cairn/compare/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gwongsam.github.io/cairn/changelog/</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://gwongsam.github.io/cairn/support/</loc>
-    <lastmod>2026-08-25</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://gwongsam.github.io/cairn/privacy/</loc>
-    <lastmod>2026-08-25</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://gwongsam.github.io/cairn/terms/</loc>
-    <lastmod>2026-08-25</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
 
   <!-- 叠光 Stillwell (iPhone / iPad / Mac) -->

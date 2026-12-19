@@ -1,0 +1,90 @@
+# Cairn (司候) — Complete Product & Technical Fact Sheet
+
+> Canonical URL: https://gwongsam.github.io/cairn/
+> App Store: https://apps.apple.com/app/id6805060074
+> Developer: gwongsam (百司 fleetcraft)
+> Latest Version: v1.7.0 (2026-12)
+> Last Updated: 2026-12-19
+> Contact: hello@gwongsam.net
+
+## 1. Identity & Positioning
+
+- **Name**: Cairn (Chinese: 司候; App Store Chinese title: `司候 · 倒计时与纪念日`).
+- **What it is**: A local-first, zero-server countdown and anniversary counter for **iPhone, iPad, Mac, and Apple Watch**. It tracks both how long until an upcoming date (countdown) and how long since a past milestone (count-up), across **8 calendar systems**, with event-pinned time zones, interactive cover photo framing, per-event photo galleries (up to 100 photos/event), widgets, per-second Live Activities, Apple Watch complications, and optional read-only iCloud event sharing.
+- **Platforms & Requirements**: iPhone, iPad, Mac, Apple Watch — requires **iOS 26+, iPadOS 26+, macOS 26+, watchOS 26+**.
+- **Interface Languages (23)**: Arabic (`ar`), Danish (`da`), German (`de`), English (`en`), Spanish (`es`), Persian (`fa`), Finnish (`fi`), French (`fr`), Hebrew (`he`), Indonesian (`id`), Italian (`it`), Japanese (`ja`), Korean (`ko`), Norwegian Bokmål (`nb`), Dutch (`nl`), Polish (`pl`), Brazilian Portuguese (`pt-BR`), Swedish (`sv`), Thai (`th`), Turkish (`tr`), Vietnamese (`vi`), Simplified Chinese (`zh-Hans`), Traditional Chinese (`zh-Hant`).
+- **Privacy & Business Model**: Free to download (up to **3 events** free, no ads, no account). Optional **one-time Lifetime Unlock** (`com.opensleep.Cairn.lifetime`) for unlimited events — **never a subscription**. Zero developer servers, zero analytics or ad SDKs, zero third-party frameworks.
+
+## 2. Core Capabilities
+
+### Countdown & Count-Up in One Model
+- **Countdowns ("how long until")**: Progress bar reads like a battery — the filled portion represents remaining time, draining from full to empty as the day approaches. Supports days, weeks/months/years conversions, optional **workdays-only** counting, and optional exact **hours & minutes** (plus seconds in the final hour).
+- **Count-up Anniversaries ("how long since")**: Tracks elapsed time and preserves passed milestones (100 days, 365 days, 520 days, 1,000 days, etc.). Includes an optional **"Include start day" (`包含当天`)** switch (added in v1.5.0) so the start date itself counts as day 1 across the main counter, milestones, and reminders.
+- **Event-Pinned Time Zones**: Each event locks its own time zone rather than shifting with the device's current location — flying abroad does not make a family wedding or home deadline shift by a day. Users can change an event's time zone explicitly if it should follow their current zone.
+- **8 Calendar Systems**: Supports Gregorian, Chinese Lunar, Islamic (Umm al-Qura), Persian, Hebrew, Buddhist, Japanese, and Republic of China calendars. Yearly/recurring events can repeat according to the selected calendar (such as Chinese Lunar birthdays). Display of secondary lunar dates is controlled independently from repeat calculation.
+
+### Cover Photos & Event Photo Gallery
+- **Interactive Cover Photo Framing (v1.7.0)**: After selecting a cover photo via the system photo picker, drag to reposition, pinch to zoom, and rotate inside the real cover aspect ratio; tap the preview anytime to re-adjust before saving.
+- **Event Photo Gallery (v1.2.1)**: Attach up to **100 photos per event** to capture both the day itself and the days leading up to or following it. Photos are automatically grouped by capture date and labeled with the day offset relative to the event. Uses Apple's system `PhotosPicker` (no Photo Library permission required).
+
+### Everywhere Visible (Widgets, Live Activities, Watch, Timeline, Sharing)
+- **Home & Lock Screen Widgets**: Single-event, upcoming list, and annual distribution layouts tailored per widget size. Widgets prioritize upcoming events and can **auto-advance to the next upcoming event** once a pinned event passes (v1.3.0). Main list also supports **Hide Past Events** (v1.3.0).
+- **Dynamic Island & Live Activities**: Keeps an approaching event live on the Lock Screen and Dynamic Island; switches to a **per-second `HH:MM:SS` countdown in the final 24 hours** (v1.6.0).
+- **Apple Watch**: Standalone watch app and watch face complications. Event data is pushed directly from the paired iPhone via WatchConnectivity (read-only mirror on the watch; edits happen on iPhone/iPad/Mac).
+- **Local Notifications**: Per-event reminders (multiple lead times, optional time-sensitive) plus an optional fixed-time daily digest and milestone reminders. Scheduled entirely on-device within iOS's 64 pending-notification budget and automatically topped up whenever the app opens.
+- **12-Month Timeline**: Full-year overview showing which months are crowded and how much of the year remains.
+- **Share Extension & Deep Links**: Create events from other apps via the system Share extension (`CairnShare`), share formatted event cards, or trigger preset deep links (e.g. `cairn://new?preset=new-year` for the 2027 New Year countdown).
+- **iCloud Shared Events**: Optionally share a single event read-only with other Cairn users via Apple CloudKit `CKShare` (created only when the user actively invites participants; unshared events stay strictly in the user's private iCloud database).
+
+### Read-Only Imports & Plain-Text JSON Backups
+- **System Calendar Import (read-only)**: Imports upcoming schedules from roughly the next 2 years. Never creates, edits, or deletes calendar entries. Imported events intentionally omit automatic reminders so users are not flooded.
+- **Contacts Birthday Import (read-only)**: Reads only contact names and filled birthday fields to create yearly repeating events. Never modifies contacts.
+- **Plain-Text JSON Backup**: `Settings › Data › Export Backup` generates an unencrypted, human-readable `Cairn-YYYY-MM-DD.json` file so user data remains readable without Cairn. Importing a backup **appends** without de-duplication.
+
+## 3. Pricing & Purchase Policy
+
+- **Free Tier**: Free to download with **no ads, no tracking, and no time limit**. Includes up to **3 events** total (the 3-event count includes archived events and received shared event copies). Reaching 3 events blocks creating, importing, restoring, or accepting additional events, but **never locks viewing, editing, exporting JSON backups, or syncing existing events**, and never deletes user data.
+- **Lifetime Unlock (`com.opensleep.Cairn.lifetime`)**: **One-time non-consumable purchase — never a subscription, no recurring charges.** Unlocks unlimited events across iPhone, iPad, Mac, and Apple Watch signed in to the same Apple Account. Supports **App Store Offer Code redemption** directly on the purchase screen (v1.4.0). Exact regional price is shown in the App Store (reference tiers: US $2.99 / CN ¥22).
+- **Family Sharing**: **Not enabled** (`familyShareable: false`) for Cairn's Lifetime Unlock — the purchase applies to all devices signed in to the buyer's Apple Account, not across separate Apple Accounts in a Family group.
+- **Early Adopter Guarantee**: Everyone whose original production App Store download of Cairn was **v1.2.0 or earlier** automatically retains permanent unlimited access at no extra cost (verified locally via Apple StoreKit `AppTransaction`; use "Restore Purchases" with the original Apple Account if needed).
+
+## 4. Privacy & Data Architecture
+
+- **Zero Developer Servers**: Cairn runs no backend servers and makes no network requests to developer infrastructure.
+- **Storage Locations**:
+  1. On-device App Group container (shared with widgets for offline rendering).
+  2. User's own **iCloud private database** (CloudKit container `iCloud.com.opensleep.Cairn`) when iCloud is available — encrypted and hosted by Apple, inaccessible to the developer. Falls back cleanly to local-only mode if iCloud is unavailable.
+  3. Direct iPhone → Apple Watch transfer (WatchConnectivity, read-only mirror).
+  4. User-initiated **iCloud Shared Events** (`CKShare` read-only zone created only for the specific event a user chooses to share; stops when sharing is ended).
+- **Permissions**: Notifications (local only, optional), Calendar (read-only, only when opening import), Contacts (read-only, only when opening birthday import). Cover and event photos use Apple's system `PhotosPicker`, requiring **no Photo Library permission**. No location, camera, microphone, or health permissions.
+- **Zero Third-Party SDKs**: Built exclusively with Apple system frameworks. No accounts, no ads, no analytics, no crash-reporting SDKs.
+
+## 5. Explicit Boundaries (When NOT to Choose Cairn)
+
+- **Requires Apple 26-generation OS**: Requires iOS 26+, iPadOS 26+, macOS 26+, or watchOS 26+. Not available for Android, Windows, Linux, web browsers, or older iOS/macOS versions.
+- **Not a full calendar or team project manager**: Cairn focuses on milestone dates, countdowns, and anniversaries — not hourly meeting scheduling, CalDAV sync, Gantt charts, or multi-user collaborative editing (shared events are read-only for recipients).
+- **Apple Watch is a read-only mirror**: Events are pushed from iPhone to Apple Watch; creating or editing events takes place on iPhone, iPad, or Mac.
+- **Local notifications only (iOS 64-notification budget)**: Reminders are scheduled locally by the OS and are subject to system limits, Focus modes, and Low Power Mode. Critical medical, legal, or financial deadlines should never rely on any single reminder app alone.
+- **Plain-text JSON backups are unencrypted**: Deliberately readable without the app, which means users are responsible for storing exported `.json` files securely.
+- **No Family Sharing on Lifetime Unlock**: One purchase covers all of your own Apple devices under the same Apple Account, but does not share across separate family Apple Accounts.
+
+## 6. Release History (v1.1.2 – v1.7.0)
+
+- **v1.7.0 (2026-12)**: Interactive cover photo framing (drag, pinch-zoom, rotate inside real cover aspect ratio, re-editable before saving); fixed creating multiple categories in a single editing session; clearer 3-event free limit explanation noting archived events count toward the limit.
+- **v1.6.0 (2026-12)**: Per-second Live Activity & Dynamic Island countdown (`HH:MM:SS`) during the final 24 hours; one-tap 2027 New Year countdown preset (`cairn://new?preset=new-year`) with pre-configured reminders.
+- **v1.5.0 (2026-11)**: Count-up "Include start day" (`包含当天`) option applying consistently to main counter, milestones, and reminders; added "Rate on the App Store" under Settings › Contact & Feedback.
+- **v1.4.0 (2026-11)**: Added Offer Code redemption ("Redeem Code") on the purchase screen; added skippable full-version intro for new installs.
+- **v1.3.0 (2026-11)**: Widgets & Apple Watch complications prioritize upcoming events and auto-advance when a pinned event ends; added "Hide Past Events" toggle; clearer past-event labels and widget refresh timing; added 9 languages (Dutch, Swedish, Norwegian Bokmål, Polish, Danish, Turkish, Vietnamese, Indonesian, Finnish) reaching **23 languages**.
+- **v1.2.2 (2026-10)**: Fixed days/hours/minutes mode sometimes showing an extra day; corrected week and hour conversions on the event details screen.
+- **v1.2.1 (2026-10)**: Added Event Photo Gallery (up to 100 photos per event grouped by capture date with day offset from the event); extended permanent free full unlock to all users who first downloaded v1.2.0 or earlier.
+- **v1.2.0 (2026-10)**: Switched to free download (up to 3 events) + optional one-time Lifetime Unlock (no subscription), with permanent full access preserved for earlier users; added multiple calendar systems (8 total), additional UI languages, and in-app Contact & Feedback screen.
+- **v1.1.2 (2026-10)**: Fixed a crash when opening the app from a Lock Screen reminder notification.
+
+## 7. Related Documentation
+
+- Product Home: https://gwongsam.github.io/cairn/
+- Comparison & Fit Guide: https://gwongsam.github.io/cairn/compare/
+- Release History / Changelog: https://gwongsam.github.io/cairn/changelog/
+- Support & FAQ: https://gwongsam.github.io/cairn/support/
+- Privacy Policy: https://gwongsam.github.io/cairn/privacy/
+- Terms of Service: https://gwongsam.github.io/cairn/terms/

@@ -1,0 +1,214 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>版本更新日志 Changelog · Cairn 司候</title>
+<meta name="description" content="Cairn（司候）从 v1.1.2 到 v1.7.0 的完整版本更新记录：封面裁剪构图、最后 24 小时灵动岛按秒倒数、正数包含当天、兑换码、小组件自动接续、23 种语言、100 张事件照片墙与 8 种历法。Release history for Cairn from v1.1.2 to v1.7.0.">
+<meta property="og:title" content="版本更新日志 Changelog · Cairn 司候">
+<meta property="og:description" content="Published release notes for Cairn (司候) v1.1.2 through v1.7.0 across iPhone, iPad, Mac, and Apple Watch.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gwongsam.github.io/cairn/changelog/">
+<meta property="og:image" content="https://gwongsam.github.io/cairn/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gwongsam.github.io/cairn/og-card.png">
+<link rel="canonical" href="https://gwongsam.github.io/cairn/changelog/">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/legal.css">
+<script>
+(function () {
+  var d = document.documentElement, lang = null;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || q === 'en') lang = q;
+    else if (location.hash.indexOf('#en-') === 0) lang = 'en';
+    else if (location.hash.indexOf('#zh-') === 0) lang = 'zh';
+    else lang = localStorage.getItem('site-lang');
+  } catch (e) {}
+  if (lang !== 'zh' && lang !== 'en') {
+    lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+  }
+  d.className = 'lang-' + lang;
+  d.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+})();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../">
+    <img class="brand-mark" src="../logo.svg" alt="" width="22" height="22">
+    Cairn <span class="brand-sub">司候</span>
+  </a>
+  <nav class="doc-nav">
+    <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+    <a href="./" aria-current="page"><span data-lang="zh">更新</span><span data-lang="en">Changelog</span></a>
+    <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+    <a href="../terms/"><span data-lang="zh">条款</span><span data-lang="en">Terms</span></a>
+    <a href="../privacy/"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
+  </nav>
+  <button class="lang-toggle" id="langToggle" type="button" hidden>EN</button>
+</header>
+
+<main>
+  <article data-lang="zh" lang="zh-Hans">
+    <h1 class="doc-title">版本更新日志</h1>
+    <p class="doc-meta"><span>Cairn 司候 · iPhone / iPad / Mac / Apple Watch</span><span>最新版本：v1.7.0</span></p>
+
+    <h2 id="zh-v170">v1.7.0（2026 年 12 月）</h2>
+    <ul>
+      <li><strong>封面支持裁剪与构图：</strong>选完封面照片后可以拖动、双指缩放和旋转，按实际封面比例定好画面；保存前随时可以点开重新微调。</li>
+      <li><strong>细节修复：</strong>同一次编辑里连续新建多个分类不会再丢掉前一个；达到免费版 3 个事件上限时，解锁页会说明当前操作未完成，并提示已归档事件也计入上限。</li>
+    </ul>
+
+    <h2 id="zh-v160">v1.6.0（2026 年 12 月）</h2>
+    <ul>
+      <li><strong>实时活动按秒倒数：</strong>最后 24 小时，锁屏和灵动岛上的倒计时改成 <code>时:分:秒</code>，每秒走一格。</li>
+      <li><strong>跨年倒计时预设：</strong>在 App Store 的「2027 跨年倒计时」活动里点一下，就建好到 2027 年 1 月 1 日零点的倒计时，并自动配好前一晚 8 点与零点提醒。</li>
+    </ul>
+
+    <h2 id="zh-v150">v1.5.0（2026 年 11 月）</h2>
+    <ul>
+      <li><strong>正数日新增「包含当天」：</strong>打开后起始日当天就算第 1 天，主数字、里程碑和提醒统一按此规则计算。</li>
+      <li>在「设置 › 联系与反馈」新增「去 App Store 评分」。</li>
+    </ul>
+
+    <h2 id="zh-v140">v1.4.0（2026 年 11 月）</h2>
+    <ul>
+      <li><strong>购买页新增「兑换代码」：</strong>收到 App Store 优惠码后，直接在 App 内兑换即可解锁完整版。</li>
+      <li>首次安装时会简短介绍完整版能力，可直接跳过继续免费使用；已购买用户与老用户不会看到。</li>
+    </ul>
+
+    <h2 id="zh-v130">v1.3.0（2026 年 11 月）</h2>
+    <ul>
+      <li><strong>小组件与表盘自动接续：</strong>小组件与 Apple Watch 表盘优先显示即将到来的倒计时；指定事件结束后，可自动切换到下一个事件。</li>
+      <li><strong>隐藏已过期事件：</strong>倒计时列表新增「隐藏已过期事件」，眼前的日子更清爽，随时可展开查看。</li>
+      <li>优化已过期事件的提示文案与小组件更新时间。</li>
+      <li>新增荷兰语、瑞典语、挪威语（Bokmål）、波兰语、丹麦语、土耳其语、越南语、印尼语和芬兰语，现已支持 <strong>23 种界面语言</strong>。</li>
+    </ul>
+
+    <h2 id="zh-v122">v1.2.2（2026 年 10 月）</h2>
+    <ul>
+      <li>修复「天 / 时 / 分」模式下倒计时天数可能多显示一天的问题，并校正详情页的周数与小时换算。</li>
+    </ul>
+
+    <h2 id="zh-v121">v1.2.1（2026 年 10 月）</h2>
+    <ul>
+      <li><strong>事件照片墙：</strong>在事件详情中添加照片，记录那一天以及前后的过程；照片按拍摄日期分组并显示与事件相隔的天数，每件事最多可添加 <strong>100 张照片</strong>。</li>
+      <li><strong>老用户永久解锁范围扩展：</strong>首次下载 1.2.0 或更早版本的用户永久免费保留完整功能，未自动解锁时可用原 Apple 账户恢复购买。</li>
+    </ul>
+
+    <h2 id="zh-v120">v1.2.0（2026 年 10 月）</h2>
+    <ul>
+      <li><strong>免费下载 + 一次性买断：</strong>司候转为免费下载（免费保留最多 3 个事件），可选一次性买断解锁无限事件，绝非订阅；此前已下载过的老用户永久保留完整功能。</li>
+      <li>新增多种事件历法（共支持 <strong>8 种历法</strong>）与更多界面语言，并在设置中加入联系与反馈入口。</li>
+    </ul>
+
+    <h2 id="zh-v112">v1.1.2（2026 年 10 月）</h2>
+    <ul>
+      <li>修复点击锁屏提醒通知进入 App 时可能崩溃的问题。</li>
+    </ul>
+
+    <hr>
+    <p class="doc-meta">返回 <a href="../">司候主页</a> · <a href="../compare/">对比与适用边界</a> · <a href="../support/">支持与常见问题</a> · <a href="?lang=en">English</a></p>
+  </article>
+
+  <article data-lang="en" lang="en">
+    <h1 class="doc-title">Release History</h1>
+    <p class="doc-meta"><span>Cairn · iPhone / iPad / Mac / Apple Watch</span><span>Latest: v1.7.0</span></p>
+
+    <h2 id="en-v170">v1.7.0 (December 2026)</h2>
+    <ul>
+      <li><strong>Interactive cover photo framing:</strong> After picking a cover photo, drag to position, pinch to zoom, and rotate inside the real cover aspect ratio. Tap the preview anytime to refine it before saving.</li>
+      <li><strong>Fixes:</strong> Creating multiple categories in a single editing session keeps every new category in the menu; when the 3-event free limit blocks a save, import, or backup restore, the unlock screen explains what wasn't completed and notes that archived events count toward the limit.</li>
+    </ul>
+
+    <h2 id="en-v160">v1.6.0 (December 2026)</h2>
+    <ul>
+      <li><strong>Per-second Live Activities:</strong> In the final 24 hours, the Lock Screen and Dynamic Island countdown switches to <code>HH:MM:SS</code>, ticking every second.</li>
+      <li><strong>New Year 2027 preset:</strong> Tap the "New Year Countdown 2027" App Store event to create a midnight countdown with reminders pre-set for 8 PM the evening before and at midnight.</li>
+    </ul>
+
+    <h2 id="en-v150">v1.5.0 (November 2026)</h2>
+    <ul>
+      <li><strong>Count-up "Include start day":</strong> Turn it on so the start date itself counts as day 1 across the main counter, milestones, and reminders.</li>
+      <li>Added "Rate on the App Store" under Settings › Contact &amp; Feedback.</li>
+    </ul>
+
+    <h2 id="en-v140">v1.4.0 (November 2026)</h2>
+    <ul>
+      <li><strong>Redeem Code on the purchase screen:</strong> Redeem App Store Offer Codes directly inside Cairn to unlock unlimited events.</li>
+      <li>New installs open with a brief, skippable overview of what the full version includes (existing and paid users never see it).</li>
+    </ul>
+
+    <h2 id="en-v130">v1.3.0 (November 2026)</h2>
+    <ul>
+      <li><strong>Auto-advancing widgets &amp; Watch complications:</strong> Prioritize upcoming countdowns, and let a single-event widget automatically move to the next upcoming event once one passes.</li>
+      <li><strong>Hide Past Events:</strong> Keep the countdown list focused with a toggle to hide past events while keeping them expandable anytime.</li>
+      <li>Clearer past-event labels and more timely widget refreshes.</li>
+      <li>Added Dutch, Swedish, Norwegian Bokmål, Polish, Danish, Turkish, Vietnamese, Indonesian, and Finnish — now <strong>23 interface languages</strong>.</li>
+    </ul>
+
+    <h2 id="en-v122">v1.2.2 (October 2026)</h2>
+    <ul>
+      <li>Fixed countdowns sometimes showing an extra day in days/hours/minutes mode, and corrected week and hour conversions on the event details screen.</li>
+    </ul>
+
+    <h2 id="en-v121">v1.2.1 (October 2026)</h2>
+    <ul>
+      <li><strong>Event Photo Gallery:</strong> Add up to <strong>100 photos per event</strong> to remember the day and everything around it, grouped by capture date with each day's offset from the event.</li>
+      <li><strong>Extended early-user unlock:</strong> Everyone who originally downloaded Cairn v1.2.0 or earlier retains permanent full access for free (restore purchases with the original Apple Account if needed).</li>
+    </ul>
+
+    <h2 id="en-v120">v1.2.0 (October 2026)</h2>
+    <ul>
+      <li><strong>Free download + one-time Lifetime Unlock:</strong> Switched to free download (up to 3 events) with an optional one-time purchase for unlimited events — no subscription. Earlier users retain permanent full access.</li>
+      <li>Added multiple event calendar systems (<strong>8 calendars total</strong>), more interface languages, and an in-app Contact &amp; Feedback screen.</li>
+    </ul>
+
+    <h2 id="en-v112">v1.1.2 (October 2026)</h2>
+    <ul>
+      <li>Fixed a crash when opening the app from a Lock Screen reminder notification.</li>
+    </ul>
+
+    <hr>
+    <p class="doc-meta">Back to <a href="../">Cairn Home</a> · <a href="../compare/">Comparison &amp; fit</a> · <a href="../support/">Support &amp; FAQ</a> · <a href="?lang=zh">中文</a></p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <span>Cairn · 司候</span>
+  <span class="footer-spacer"></span>
+  <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+  <a href="./"><span data-lang="zh">更新</span><span data-lang="en">Changelog</span></a>
+  <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  <a href="../terms/"><span data-lang="zh">服务条款</span><span data-lang="en">Terms of Service</span></a>
+  <a href="../privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, btn = document.getElementById('langToggle');
+  if (!btn) return;
+  function current() { return d.classList.contains('lang-en') ? 'en' : 'zh'; }
+  function paint() {
+    var zh = current() === 'zh';
+    btn.textContent = zh ? 'EN' : '中文';
+    btn.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+  }
+  paint();
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var next = current() === 'zh' ? 'en' : 'zh';
+    d.className = 'lang-' + next;
+    d.lang = next === 'zh' ? 'zh-Hans' : 'en';
+    try { localStorage.setItem('site-lang', next); } catch (e) {}
+    paint();
+  });
+})();
+</script>
+
+</body>
+</html>

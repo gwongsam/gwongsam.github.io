@@ -1,0 +1,209 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>版本更新日志 Changelog · Vane 相风</title>
+<meta name="description" content="相风（Vane）从 v1.1.0 到 v1.4.4 的完整版本更新记录：暂停/继续预览、智能最稳帧自动封面、21 款免费胶片与 8 款复古相机、菱格拍立得相纸、HDR 保留、兑换码与 21 种界面语言。Release history for Vane from v1.1.0 to v1.4.4.">
+<meta property="og:title" content="版本更新日志 Changelog · Vane 相风">
+<meta property="og:description" content="Published release notes for Vane (相风) v1.1.0 through v1.4.4 on iPhone and iPad.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gwongsam.github.io/vane/changelog/">
+<meta property="og:image" content="https://gwongsam.github.io/vane/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gwongsam.github.io/vane/og-card.png">
+<link rel="canonical" href="https://gwongsam.github.io/vane/changelog/">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/legal.css">
+<script>
+(function () {
+  var d = document.documentElement, lang = null;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || q === 'en') lang = q;
+    else if (location.hash.indexOf('#en-') === 0) lang = 'en';
+    else if (location.hash.indexOf('#zh-') === 0) lang = 'zh';
+    else lang = localStorage.getItem('site-lang');
+  } catch (e) {}
+  if (lang !== 'zh' && lang !== 'en') {
+    lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+  }
+  d.className = 'lang-' + lang;
+  d.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+})();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../">
+    <img class="brand-mark" src="../logo.svg" alt="" width="22" height="22">
+    Vane <span class="brand-sub">相风</span>
+  </a>
+  <nav class="doc-nav">
+    <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+    <a href="./" aria-current="page"><span data-lang="zh">更新</span><span data-lang="en">Changelog</span></a>
+    <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+    <a href="../privacy/"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
+  </nav>
+  <button class="lang-toggle" id="langToggle" type="button" hidden>EN</button>
+</header>
+
+<main>
+  <article data-lang="zh" lang="zh-Hans">
+    <h1 class="doc-title">版本更新日志</h1>
+    <p class="doc-meta"><span>Vane 相风 · iPhone 与 iPad</span><span>最新版本：v1.4.4</span></p>
+
+    <h2 id="zh-v144">v1.4.4（2026 年 12 月 14 日）</h2>
+    <ul>
+      <li>编辑页画面右上角新增<strong>「停止播放 / 继续播放」</strong>按钮，方便随时暂停查看细节。</li>
+      <li>编辑页顶栏换用原生悬浮工具栏样式，并优化了底部工具条的边距。</li>
+    </ul>
+
+    <h2 id="zh-v143">v1.4.3（2026 年 12 月 1 日）</h2>
+    <ul>
+      <li><strong>智能最稳帧自动封面：</strong>默认封面改为在开头或正中挑最稳的一帧，手持拍的视频封面更清晰。</li>
+      <li>「封面」里的「居中」改为「自动」；批量的「自动挑」同步升级为同一策略。</li>
+    </ul>
+
+    <h2 id="zh-v142">v1.4.2（2026 年 11 月 24 日）</h2>
+    <ul>
+      <li>部分由其他 App 导出的实况照片，在相风中打开或修复后会保留原来的封面。</li>
+      <li>由已有实况照片重新编辑保存的新实况，在系统相册播放时不再重复原片的结尾。</li>
+    </ul>
+
+    <h2 id="zh-v141">v1.4.1（2026 年 11 月 23 日）</h2>
+    <ul>
+      <li>修复部分由其他 App 导出的视频可能导致闪退的问题。</li>
+      <li>设置中新增「去 App Store 评分」。</li>
+    </ul>
+
+    <h2 id="zh-v140">v1.4.0（2026 年 11 月 11 日）</h2>
+    <ul>
+      <li><strong>「调色」新增「成像」页：</strong>5 种影调、21 种带光晕与逐帧颗粒的胶片（免费），以及 8 种复古与拍立得相机风格（Pro）。</li>
+      <li>调色盘新增多种风格，其中「黑白对比」免费；拍立得相纸加入随光线反光的菱格压纹。</li>
+      <li><strong>社交平台默认保留原片色彩（含 HDR）：</strong>如需转换为标准色彩，可在设置中打开「发到社交平台时转成通用色彩」。</li>
+      <li>「恢复购买」旁新增<strong>「兑换代码」</strong>；新增丹麦语、荷兰语、芬兰语、印尼语、挪威语、波兰语、瑞典语、泰语、土耳其语与越南语界面，共支持 <strong>21 种语言</strong>。</li>
+    </ul>
+
+    <h2 id="zh-v130">v1.3.0（2026 年 10 月 28 日）</h2>
+    <ul>
+      <li><strong>全链路 HDR 高光保留：</strong>HDR 实况保存到「照片」时，调色、添加支持的相框或制作拼图后仍可保留高光，编辑器预览也会跟随成片的动态范围。</li>
+      <li>时间轴缩略图边加载边显示，拖动选段时复用已有画面；修复开头有短暂空白的素材可能导致预览卡住的问题。</li>
+      <li>图库支持一键取消全部选择；「照片」在所有地区都排在首位并作为默认保存目的地。</li>
+    </ul>
+
+    <h2 id="zh-v120">v1.2.0（2026 年 10 月 27 日）</h2>
+    <ul>
+      <li>保存到相册的实况，在仅选段、旋转、裁切等兼容编辑下，可在支持范围内保留 HDR、原片分辨率与帧率。</li>
+      <li>改善实况与拼图的导出色彩，修复保存结果可能偏亮、发灰的问题。</li>
+    </ul>
+
+    <h2 id="zh-v110">v1.1.0（2026 年 10 月 23 日）</h2>
+    <ul>
+      <li><strong>重新设计编辑器：</strong>切换工具时预览画面保持稳定，编辑面板可收起。</li>
+      <li><strong>批量编辑增强：</strong>支持统一做法，也能单独调整每段素材；作品页支持多选删除与失效作品清理。</li>
+      <li>新增可调透明圆角相框与逆时针旋转；高帧率视频可选择正常速度或慢动作编辑；保存时显示进度、界面保持响应并支持取消。</li>
+    </ul>
+
+    <hr>
+    <p class="doc-meta">返回 <a href="../">相风主页</a> · <a href="../compare/">对比与适用边界</a> · <a href="../support/">支持与常见问题</a> · <a href="?lang=en">English</a></p>
+  </article>
+
+  <article data-lang="en" lang="en">
+    <h1 class="doc-title">Release History</h1>
+    <p class="doc-meta"><span>Vane · iPhone and iPad</span><span>Latest: v1.4.4</span></p>
+
+    <h2 id="en-v144">v1.4.4 (14 December 2026)</h2>
+    <ul>
+      <li>Added a <strong>pause/resume playback button</strong> in the top-right corner of the editor preview so you can inspect details anytime.</li>
+      <li>Updated the editor top bar to a native floating toolbar and refined bottom toolbar spacing.</li>
+    </ul>
+
+    <h2 id="en-v143">v1.4.3 (1 December 2026)</h2>
+    <ul>
+      <li><strong>Smart Auto cover:</strong> The default cover now picks the steadiest frame near the start or middle for sharper handheld covers.</li>
+      <li>Renamed "Middle" in Cover to "Auto" and updated Batch "Auto Pick" to use the same selection strategy.</li>
+    </ul>
+
+    <h2 id="en-v142">v1.4.2 (24 November 2026)</h2>
+    <ul>
+      <li>Live Photos exported from third-party apps now preserve their original cover when opened or repaired.</li>
+      <li>A Live Photo saved from an existing one no longer replays the end of the original clip in Apple Photos.</li>
+    </ul>
+
+    <h2 id="en-v141">v1.4.1 (23 November 2026)</h2>
+    <ul>
+      <li>Fixed a crash that could happen with certain videos exported from other apps.</li>
+      <li>Added "Rate on the App Store" in Settings.</li>
+    </ul>
+
+    <h2 id="en-v140">v1.4.0 (11 November 2026)</h2>
+    <ul>
+      <li><strong>New Render page in Adjust:</strong> 5 Tones and 21 film stocks with halation and frame-by-frame grain (free), plus 8 vintage and instant Cameras (Pro).</li>
+      <li>Added new palette styles including a free Stark B&amp;W; instant print cards now feature a diamond-embossed quilted texture that catches the light.</li>
+      <li><strong>Original color (including HDR) kept by default for social sharing:</strong> Turn on "Standard color for social" in Settings if you prefer conversion.</li>
+      <li>Added <strong>Redeem Code</strong> next to Restore Purchase, and added 10 interface languages (Danish, Dutch, Finnish, Indonesian, Norwegian, Polish, Swedish, Thai, Turkish, and Vietnamese) — now <strong>21 languages</strong> total.</li>
+    </ul>
+
+    <h2 id="en-v130">v1.3.0 (28 October 2026)</h2>
+    <ul>
+      <li><strong>HDR across Looks, frames &amp; Collages:</strong> HDR Live Photos saved to Photos keep their highlights when applying looks, supported frames, or collages, and the editor preview follows output dynamic range.</li>
+      <li>Progressive timeline thumbnails with frame reuse while trimming; fixed previews freezing on clips with a short gap at the start.</li>
+      <li>One-tap Clear Selection in library; Photos now ranks first as the default save destination in every region.</li>
+    </ul>
+
+    <h2 id="en-v120">v1.2.0 (27 October 2026)</h2>
+    <ul>
+      <li>Live Photos saved to Photos preserve HDR, source resolution, and frame rate within supported limits for compatible edits (trimming, rotation, cropping).</li>
+      <li>Improved color accuracy when exporting Live Photos and collages, fixing exports that could appear too bright or washed out.</li>
+    </ul>
+
+    <h2 id="en-v110">v1.1.0 (23 October 2026)</h2>
+    <ul>
+      <li><strong>Redesigned editor:</strong> Preview stays steady when switching tools, with a collapsible editing panel.</li>
+      <li><strong>Smarter Batch editing:</strong> Combines a shared recipe with per-clip adjustments; added multi-select project deletion and missing-source cleanup.</li>
+      <li>Added adjustable transparent rounded frames, counterclockwise rotation, normal/slow-motion choice for high-frame-rate videos, and responsive save progress with cancel support.</li>
+    </ul>
+
+    <hr>
+    <p class="doc-meta">Back to <a href="../">Vane Home</a> · <a href="../compare/">Comparison &amp; fit</a> · <a href="../support/">Support &amp; FAQ</a> · <a href="?lang=zh">中文</a></p>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <span>Vane · 相风</span>
+  <span class="footer-spacer"></span>
+  <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+  <a href="./"><span data-lang="zh">更新</span><span data-lang="en">Changelog</span></a>
+  <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener"><span data-lang="zh">用户协议</span><span data-lang="en">Terms of Use</span></a>
+  <a href="../privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, btn = document.getElementById('langToggle');
+  if (!btn) return;
+  function current() { return d.classList.contains('lang-en') ? 'en' : 'zh'; }
+  function paint() {
+    var zh = current() === 'zh';
+    btn.textContent = zh ? 'EN' : '中文';
+    btn.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+  }
+  paint();
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var next = current() === 'zh' ? 'en' : 'zh';
+    d.className = 'lang-' + next;
+    d.lang = next === 'zh' ? 'zh-Hans' : 'en';
+    try { localStorage.setItem('site-lang', next); } catch (e) {}
+    paint();
+  });
+})();
+</script>
+
+</body>
+</html>
