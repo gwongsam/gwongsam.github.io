@@ -5,7 +5,7 @@
 > Developer: gwongsam (百司 fleetcraft)
 > Latest Version: v1.4.4 (2026-12-14)
 > Last Updated: 2026-12-19
-> Contact: hello@gwongsam.net (in-app) · gwongsam@gmail.com (web)
+> Contact: hello@gwongsam.net
 
 ## 1. Identity & Positioning
 

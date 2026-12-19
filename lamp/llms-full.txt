@@ -1,7 +1,7 @@
 # Lamp (择光) — Complete Product Fact Sheet
 
 > Last updated: 2026-12-19 | Latest version: v1.5.0 | Canonical URL: https://gwongsam.github.io/lamp/
-> App Store: https://apps.apple.com/app/id6826511163 | Support: gwongsam@gmail.com
+> App Store: https://apps.apple.com/app/id6826511163 | Support: hello@gwongsam.net
 
 ## 1. Identity & Core Summary
 

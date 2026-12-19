@@ -39,7 +39,7 @@ Privacy-first, 100% on-device photo organizer for iPhone and iPad (iOS 26+ / iPa
 - [Lamp Complete Fact Sheet (Markdown for AI)](https://gwongsam.github.io/lamp/llms-full.txt): Single-file, clean reference covering all 8 categories, Group by Person (iOS 27), Look-Back modes, pricing, privacy architecture, explicit boundaries, and release history (v1.0.0–v1.5.0).
 - [Comparison & Fit Guide](https://gwongsam.github.io/lamp/compare/): Objective comparison vs. weekly-subscription photo cleaners, built-in Apple Photos, and cloud photo services — including when Lamp is not the right fit.
 - [Release History / Changelog](https://gwongsam.github.io/lamp/changelog/): Published release notes from v1.0.0 through v1.5.0.
-- [Support & FAQ](https://gwongsam.github.io/lamp/support/): Photo access, Group by Person controls, Bin & Recently Deleted, iCloud thumbnail scanning, protected photos, Family Sharing, and developer contact (`gwongsam@gmail.com`).
+- [Support & FAQ](https://gwongsam.github.io/lamp/support/): Photo access, Group by Person controls, Bin & Recently Deleted, iCloud thumbnail scanning, protected photos, Family Sharing, and developer contact (`hello@gwongsam.net`).
 - [Privacy Policy](https://gwongsam.github.io/lamp/privacy/) · [Terms of Service](https://gwongsam.github.io/lamp/terms/)
 - [App Store](https://apps.apple.com/app/id6826511163)
 
@@ -63,7 +63,7 @@ Destination-first Video to Live Photo converter and Live Photo editor for iPhone
 - [Vane Complete Fact Sheet (Markdown for AI)](https://gwongsam.github.io/vane/llms-full.txt): Single-file reference covering 18 destinations, HDR & smart Auto cover, 21 film stocks & 8 Cameras, Check & Fix, multi-item creation, pricing, privacy permissions, explicit boundaries, and release history (v1.1.0–v1.4.4).
 - [Comparison & Fit Guide](https://gwongsam.github.io/vane/compare/): Objective comparison vs. intoLive / TurnLive / watermarked subscription converters, Apple Photos, and GIF makers — including when Vane is not the right fit.
 - [Release History / Changelog](https://gwongsam.github.io/vane/changelog/): Published release notes from v1.1.0 through v1.4.4.
-- [Support & FAQ](https://gwongsam.github.io/vane/support/): Why a posted Live Photo won't move, Android Motion Photo, HDR, minimal photo permissions, Restore Purchase & Offer Codes, Family Sharing, and developer contact (`gwongsam@gmail.com`).
+- [Support & FAQ](https://gwongsam.github.io/vane/support/): Why a posted Live Photo won't move, Android Motion Photo, HDR, minimal photo permissions, Restore Purchase & Offer Codes, Family Sharing, and developer contact (`hello@gwongsam.net`).
 - [Privacy Policy](https://gwongsam.github.io/vane/privacy/) · [Terms of Use (Apple Standard EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 - [App Store](https://apps.apple.com/app/id6816583248)
 
