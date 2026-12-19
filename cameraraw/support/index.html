@@ -3,18 +3,59 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>叠光支持 · Stillwell Support</title>
-<meta name="description" content="叠光在 iPhone、iPad 与 Mac 上的支持与常见问题。Stillwell support for iPhone, iPad and Mac.">
+<title>支持 Support · 叠光 Stillwell</title>
+<meta name="description" content="叠光（Stillwell）iPhone、iPad 与 Mac 三端支持与常见问题：免费与 Pro 边界、11 种玩法免费次数、恢复购买、边车配方、包围 HDR、星空保留流星、景深全景、LUT、神牛外闪与联系开发者。Support and FAQ for Stillwell on iPhone, iPad, and Mac.">
+<meta property="og:title" content="支持 Support · 叠光 Stillwell">
+<meta property="og:description" content="Support and FAQ for Stillwell (叠光) across iPhone, iPad, and Mac: pricing, 11 Pro workflows, .crrecipe sidecars, HDR bracketing, astro Keep Meteors, LUTs, Godox flash, and contact.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gwongsam.github.io/cameraraw/support/">
+<meta property="og:image" content="https://gwongsam.github.io/cameraraw/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gwongsam.github.io/cameraraw/og-card.png">
 <link rel="canonical" href="https://gwongsam.github.io/cameraraw/support/">
 <link rel="icon" href="../logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/legal.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do the 3 free runs per Pro workflow work, and do they carry across devices?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Each of the 11 Pro workflows has its own independent 3-run counter that never expires. Runs are deducted only after a result actually saves (cancellations and failures never count). Counters are stored in the device keychain (surviving ordinary reinstalls on that device), while Stillwell Pro purchases follow your Apple Account across iPhone, iPad, and Mac." }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I restore Stillwell Pro across iPhone, iPad, and Mac, or cancel the annual subscription?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sign in with the Apple Account that made the purchase, then tap Restore Purchase in More › Stillwell Pro on iPhone/iPad or Stillwell › Stillwell Pro… on Mac. Manage or cancel the annual subscription in Settings › Apple Account › Subscriptions. 7-day and 30-day passes do not auto-renew (buying another before expiry extends it), and Lifetime is a one-time buyout." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does editing modify my original RAW photos, and how do .crrecipe sidecars work?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Editing writes a hidden .crrecipe sidecar beside the original file while leaving the original untouched. Thumbnails, previews, and exports apply the recipe automatically, and you can copy/paste recipes across photos or move originals with their sidecars between iPhone, iPad, and Mac." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why won't my Godox A2 flash trigger with Stillwell anymore?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Newer Godox A2 firmware restricts flash triggering exclusively to the official Godox Camera app. Stillwell detects this firmware on connect and explains it clearly. Earlier A2 firmware and other supported triggers (X2T, XPro II, X3Pro) continue to work." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do some capture formats appear greyed out?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Stillwell strictly refuses to silently substitute capture formats. If a lens, resolution, or mode does not genuinely support ProRAW or Bayer RAW on your hardware, that option is greyed out with a reason rather than quietly saving another format." }
+    }
+  ]
+}
+</script>
 <script>
-/* 在首帧前定语言，避免中英文闪一下。无 JS 时 <html> 不带 class，两种语言都显示。 */
 (function () {
   var d = document.documentElement, lang = null;
   try {
     var q = new URLSearchParams(location.search).get('lang');
-    if (q === 'zh' || q === 'en') lang = q;
+    if (q === 'zh' || q === 'en') { lang = q; localStorage.setItem('site-lang', q); }
     else if (location.hash.indexOf('#en-') === 0) lang = 'en';
     else if (location.hash.indexOf('#zh-') === 0) lang = 'zh';
     else lang = localStorage.getItem('site-lang');
@@ -33,8 +74,13 @@
   <a class="brand" href="../">
     <img class="brand-mark" src="../logo.svg" alt="" width="22" height="22">
     <span data-lang="zh">叠光</span><span data-lang="en">Stillwell</span>
+    <span class="brand-sub"><span data-lang="zh">Stillwell</span><span data-lang="en">叠光</span></span>
   </a>
   <nav class="doc-nav">
+    <a href="../workflows/"><span data-lang="zh">玩法与调色</span><span data-lang="en">Workflows</span></a>
+    <a href="../mac/"><span data-lang="zh">Mac 版</span><span data-lang="en">Mac</span></a>
+    <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+    <a href="../changelog/"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
     <a href="./" aria-current="page"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
     <a href="../privacy/"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
   </nav>
@@ -44,12 +90,12 @@
 <main>
   <article data-lang="zh" lang="zh-Hans">
     <h1 class="doc-title">支持</h1>
-    <p class="doc-meta"><span>叠光 · iPhone、iPad 与 Mac</span><span>最后更新：2026 年 11 月 4 日</span></p>
+    <p class="doc-meta"><span>叠光 Stillwell · iPhone、iPad 与 Mac</span><span>最后更新：2026 年 12 月 19 日</span></p>
 
     <div class="callout">
       <p class="callout-title">联系开发者</p>
-      <p style="font-size:1.05rem"><strong><a href="mailto:gwongsam@gmail.com">gwongsam@gmail.com</a></strong></p>
-      <p>这是一款独立开发的应用，由一个人维护。我会尽量在 <strong>2 个工作日内</strong>回复，遇到需要复现的问题可能更久一些。中文或英文都可以。</p>
+      <p style="font-size:1.05rem"><strong><a href="mailto:hello@gwongsam.net">hello@gwongsam.net</a></strong></p>
+      <p>这是一款独立开发的应用，由一个人维护。我会尽量在 <strong>2 个工作日内</strong>回复，遇到需要复现的问题可能更久一些。中文或英文都可以。在 iPhone / iPad 端也可通过「更多 › 联系与反馈」直接附带诊断日志发信。</p>
     </div>
 
     <div class="note">
@@ -57,352 +103,319 @@
       <ol>
         <li>叠光版本号和系统版本（iOS、iPadOS 或 macOS）；</li>
         <li>设备型号（iPhone、iPad 或 Mac）；</li>
-        <li>当时使用的功能、文件格式，以及拍摄时使用的镜头（如适用）——RAW 与合成类问题尤其需要；</li>
+        <li>当时使用的功能、文件格式（若是外相机 RAW 请注明机身型号），以及拍摄时使用的镜头；</li>
         <li>你做了什么、期望看到什么、实际看到什么；合成类问题请说明拍了多少帧、用的哪种玩法。</li>
       </ol>
     </div>
 
     <h2 id="zh-mac">Mac 入门</h2>
     <ul>
-      <li>Mac 版需要 macOS 26 或更高版本。在「文件」菜单选「添加文件夹…」（⇧⌘O），或用「打开文件…」（⌘O）临时打开个别素材。</li>
-      <li>选中照片后可在检查器里编辑。文件夹中可写入的编辑配方保存在原片旁边；导出时可以指定位置和格式。</li>
-      <li>选中一组照片后，可在检查器里选堆栈、延时或景深。景深合成需要一组同类 DNG 扫焦素材。</li>
-      <li>在应用菜单打开「叠光 Pro…」。如果已经购买，请使用购买时的 Apple 账户，并在 Pro 页面选择「恢复购买」。</li>
-      <li>可从侧栏移除素材来源，或在访达中管理外部文件与配方。移除来源和卸载应用不会删除外部原片。</li>
+      <li>Mac 版需要 <strong>macOS 26 或更高版本</strong>。在「文件」菜单选「添加文件夹…」（<code>⇧⌘O</code>）加入常驻目录，或用「打开文件…」（<code>⌘O</code>）/ 访达「打开方式」临时打开个别素材。</li>
+      <li>支持读取常见相机 RAW（<code>DNG / NEF / CR2 / CR3 / ARW / RAF / RW2 / ORF</code>）、常见图像（<code>HEIC / JPEG / PNG / TIFF</code>）及视频（<code>MOV / MP4 / M4V / MKV</code>）；可把相机内嵌预览与叠光显影并排对比。</li>
+      <li>在可写入的文件夹里，编辑配方自动存为原片旁边的隐藏 <code>.crrecipe</code> 文件，与 iPhone / iPad 完全互通；导出走统一后台面板，按 <code>⌥⇧⌘E</code> 一键重复上次导出。</li>
+      <li>多选一组照片后，检查器顶部提供<strong>堆栈、包围、延时、景深、导出</strong>五大工作流（详细格式与快捷键见<a href="../mac/">原生 Mac 工作台指南</a>）。</li>
+      <li>在菜单栏「叠光 › 叠光 Pro…」恢复购买，使用与 iPhone / iPad 相同的 Apple 账户即可共用权益。从侧栏移除文件夹或卸载应用不会删除外部原片。</li>
     </ul>
 
     <nav class="toc" aria-label="目录">
-      <h2>iPhone 与 iPad 常见问题</h2>
+      <h2>常见问题</h2>
       <ol>
         <li><a href="#zh-s1">1. 要花钱吗？免费能做什么？</a></li>
-        <li><a href="#zh-s2">2. 免费次数怎么算？重装或换手机之后呢？</a></li>
-        <li><a href="#zh-s3">3. 我是收费之前就在用的老用户</a></li>
-        <li><a href="#zh-s4">4. 怎么恢复购买？怎么取消订阅？</a></li>
-        <li><a href="#zh-s5">5. 拍下的照片存在哪？怎么进系统相册？</a></li>
-        <li><a href="#zh-s6">6. 编辑会改动原片吗？配方存在哪？</a></li>
-        <li><a href="#zh-s7">7. 格式盘里有几档是灰的</a></li>
-        <li><a href="#zh-s8">8. 长曝、星空、星轨怎么选？</a></li>
-        <li><a href="#zh-s9">9. 景深合成要怎么拍？</a></li>
-        <li><a href="#zh-s10">10. 为什么合成跑到一半停了？</a></li>
-        <li><a href="#zh-s11">11. 导入 LUT 有什么要求？</a></li>
-        <li><a href="#zh-s12">12. 拍出来的照片带位置吗？</a></li>
-        <li><a href="#zh-s13">13. 版权与署名会写到哪里？</a></li>
+        <li><a href="#zh-s2">2. 免费次数怎么算？重装或换设备之后呢？</a></li>
+        <li><a href="#zh-s3">3. 怎么恢复购买？怎么取消订阅？支持家人共享吗？</a></li>
+        <li><a href="#zh-s4">4. 拍下的照片存在哪？怎么进系统相册？</a></li>
+        <li><a href="#zh-s5">5. 编辑会改动原片吗？配方怎么跨图拷贝或带到 Mac？</a></li>
+        <li><a href="#zh-s6">6. 格式盘里有几档是灰的，三档压缩怎么选？</a></li>
+        <li><a href="#zh-s7">7. 五种长曝、星空「保留流星」、包围 HDR 怎么选？</a></li>
+        <li><a href="#zh-s8">8. 景深合成与全景要怎么拍？切到后台会断吗？</a></li>
+        <li><a href="#zh-s9">9. 为什么合成跑到一半停了或剔掉了几帧？</a></li>
+        <li><a href="#zh-s10">10. 导入 LUT 与 Apple Log 还原有什么要求？</a></li>
+        <li><a href="#zh-s11">11. 空间分区曝光的「估算深度」为什么要下载模型？</a></li>
+        <li><a href="#zh-s12">12. 神牛（Godox）外闪支持哪些型号？为什么 A2 升级固件后不能触发？</a></li>
+        <li><a href="#zh-s13">13. 照片里的 GPS 位置与版权署名怎么管理？</a></li>
         <li><a href="#zh-s14">14. 怎么彻底清空数据？</a></li>
       </ol>
     </nav>
 
     <h2 id="zh-s1">1. 要花钱吗？免费能做什么？</h2>
-    <p><strong>拍摄、浏览、编辑、导出与分享一直免费。</strong>只有「算出来」的那几样需要叠光 Pro。</p>
+    <p><strong>拍摄、看图、光影与 LUT 调色、普通导出、纯裁切与普通延时永久免费，无水印、无广告。</strong>只有 11 种多帧计算摄影玩法与 3 类 Pro 创作图层落盘成片需要叠光 Pro。</p>
     <div class="table-wrap">
     <table>
-      <thead><tr><th>一直免费</th><th>Pro（各送 3 次 / 落进成片）</th></tr></thead>
+      <thead><tr><th>一直免费</th><th>叠光 Pro（11 种玩法各送 3 次 / 图层落盘成片）</th></tr></thead>
       <tbody>
-        <tr><td>ProRAW、Bayer RAW、HEIF 拍摄，全手动曝光</td><td>长曝：标准、星空、星轨</td></tr>
-        <tr><td>视频录制，Apple Log 与单段剪辑</td><td>景深合成</td></tr>
-        <tr><td>普通延时</td><td>延时的降噪堆栈与除杂堆栈</td></tr>
-        <tr><td>光影、LUT 两层编辑，配方与预设</td><td>图库堆栈：平均、最大值、星空</td></tr>
-        <tr><td>导出、分享、版权与署名</td><td>镜前滤镜与调色盘（落进成片；取景一直能看）</td></tr>
+        <tr><td>ProRAW / Bayer RAW / HEIF 全手动拍摄、三档压缩与自由画幅</td><td>拍摄端长曝 5 档：标准、清场、光轨、星空、星轨</td></tr>
+        <tr><td>包围曝光原片拍摄、双摄、神牛蓝牙外闪、取景示波器</td><td>拍摄端景深合成、ProRAW 全景、延时堆栈</td></tr>
+        <tr><td>Apple Log / Open Gate 录像、锁定曝光与单段剪辑、普通延时</td><td>媒体页与 Mac 堆栈（平均 / 最大值 / 星空含保留流星）</td></tr>
+        <tr><td>光影（白平衡/光比/曲线/分区曝光）、LUT、纯裁切、配方拷贝与预设</td><td>包围 HDR 合成与曝光融合（含第三方相机包围与包围延时）</td></tr>
+        <tr><td>Mac 文件夹看图、对比、光影/LUT 导出、版权与署名</td><td>延时视频堆栈；镜前光学、调色盘与扶正几何落盘成片（预览调参免费）</td></tr>
       </tbody>
     </table>
     </div>
-    <p>七种 Pro 玩法<strong>每种送 3 次完整成片，不过期</strong>——星空要等晴夜、要出门，按天数算的试用多半碰不上一个能拍星星的晚上，所以这里按次数算。镜前滤镜与调色盘没有次数：未解锁时取景里照样实时显示，只是按下快门后不落进成片。</p>
-    <p>购买选项包括 <strong>7 天通行证</strong>、<strong>30 天通行证</strong>（一次性，不自动续费，连着买会顺延）、<strong>年度订阅</strong>（自动续期）、<strong>永久</strong>（一次买断，不续费）。价格以 App Store 显示为准。购买入口在「更多」里的「叠光 Pro」，免费次数用完时也会弹出。</p>
+    <p>11 种 Pro 玩法<strong>每种送 3 次完整成片、永不过期</strong>；镜前光学、调色盘、扶正与几何未解锁时照样在取景和编辑器里实时预览、保存配方，只是导出或写入成片时需要 Pro。</p>
+    <p>购买选项包括 <strong>7 天通行证</strong>、<strong>30 天通行证</strong>（均为一次性、不自动续费，到期前再买自动顺延）、<strong>年度订阅</strong>（自动续期）与<strong>永久买断</strong>（一次付费、永不续费）。价格以 App Store 显示为准，同一 Apple 账户在 iPhone、iPad 与 Mac 间通用。</p>
 
-    <h2 id="zh-s2">2. 免费次数怎么算？重装或换手机之后呢？</h2>
+    <h2 id="zh-s2">2. 免费次数怎么算？重装或换设备之后呢？</h2>
     <ul>
-      <li>七种玩法<strong>各自一份次数</strong>，互不相干——星空用完了，景深还有 3 次。</li>
-      <li>次数只在<strong>成片真正落地之后</strong>才记。中途取消、合成失败、只是打开面板看看，都不算。</li>
-      <li>拍摄页的星空和媒体页的星空堆栈是两个入口、<strong>两份次数</strong>：它们在两个地方被选中，合成一份的话，你在媒体页试了三次，回到拍摄页会莫名其妙地发现星空已经用完。</li>
-      <li>次数记在本机钥匙串里，<strong>一般卸载重装不会清零</strong>；它跟着设备走，不跟着 Apple 账户走。换一台新设备，次数会重新从 3 开始。</li>
-      <li>购买则相反：<strong>跟着 Apple 账户走</strong>，换设备登录同一账户点「恢复购买」即可（见第 4 条）。</li>
+      <li>11 种玩法<strong>各自独立计次</strong>——星空用完了，景深、全景、包围 HDR 照样各有 3 次。</li>
+      <li>次数只在<strong>成片真正落地之后</strong>才扣。中途取消、合成失败、只是打开面板查看都不扣次。</li>
+      <li>拍摄页的星空与媒体页的星空堆栈分属两个入口、<strong>两份独立次数</strong>；Mac 端 4 个玩法（堆栈、包围、延时堆栈、景深）的免费次数也独立计在该台 Mac 上。</li>
+      <li>免费次数记在本机钥匙串里，<strong>普通卸载重装不会清零</strong>，也不随 Apple 账户同步；换新设备会从 3 次重新算。</li>
+      <li>已购买的叠光 Pro 则相反：<strong>跟着 Apple 账户走</strong>，换设备或在 Mac 上登录同一账户点「恢复购买」即可。</li>
     </ul>
 
-    <h2 id="zh-s3">3. 我是收费之前就在用的老用户</h2>
-    <p><strong>收费版上线之前下载过叠光的 Apple 账户，全部 Pro 功能终身免费，包括以后新增的。</strong>不用做任何操作：升级后打开应用，它会从 Apple 的交易记录里读出你这个账户的首次下载日期，自动解锁。</p>
-    <p>如果你确信自己是老用户却没解锁，请先确认 App Store 登录的是<strong>当初下载叠光的那个 Apple 账户</strong>，再在「更多 › 叠光 Pro」里点一次「恢复购买」。还是不行请联系我，告诉我大致的首次下载时间。</p>
-
-    <h2 id="zh-s4">4. 怎么恢复购买？怎么取消订阅？</h2>
+    <h2 id="zh-s3">3. 怎么恢复购买？怎么取消订阅？支持家人共享吗？</h2>
     <ul>
-      <li><strong>恢复购买</strong>：「更多 › 叠光 Pro」，页面底部有「恢复购买」。前提是 App Store 登录的是当初购买的那个 Apple 账户。</li>
-      <li><strong>管理或取消年度订阅</strong>：「设置 › Apple 账户 › 订阅」，或在 App Store 里点头像进入订阅。取消后到期前仍可继续使用。</li>
-      <li><strong>7 天和 30 天通行证不会自动续费</strong>，无需取消，到期即止；到期前再买一张会从原到期日顺延，不浪费。</li>
-      <li><strong>永久</strong>是一次性买断，不涉及续费。</li>
-      <li>显示「等待批准」：这次购买需要家长批准（Apple 的「购买前询问」），批准后会自动解锁。</li>
+      <li><strong>恢复购买</strong>：iPhone / iPad 在「更多 › 叠光 Pro」，Mac 在菜单栏「叠光 › 叠光 Pro…」，点底部的「恢复购买」。请确认 App Store 登录的是当初购买的 Apple 账户。</li>
+      <li><strong>管理或取消年度订阅</strong>：「设置 › Apple 账户 › 订阅」，或在 App Store 点击头像进入订阅。取消后在当前周期结束前仍可使用。</li>
+      <li><strong>7 天与 30 天通行证不自动续费</strong>，无需取消；到期前再买一张会从原到期日顺延。<strong>永久</strong>为一次性买断，永不续费。</li>
+      <li><strong>家人共享</strong>：叠光 Pro 绑定同一 Apple 账户在你的 iPhone、iPad 与 Mac 间通用，目前<strong>不支持</strong> Apple 家人共享。</li>
       <li>退款由 Apple 按其规则处理，入口在 <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>。</li>
     </ul>
 
-    <h2 id="zh-s5">5. 拍下的照片存在哪？怎么进系统相册？</h2>
+    <h2 id="zh-s4">4. 拍下的照片存在哪？怎么进系统相册？</h2>
     <ul>
-      <li>默认存在<strong>应用自己的目录</strong>里，在媒体页就能看到。这样 RAW 与配方能完整地放在一起，也不会把系统相册塞满。</li>
-      <li>想直接进系统「照片」App，在保存位置里选相册即可。存进去的照片和视频会一并归入名为<strong>「叠光」</strong>的相册。</li>
-      <li>也可以选一个自定义目录（「文件」里的任意位置）。如果那个位置暂时找不到（比如外置盘没插、iCloud 还没下载好），应用只会提醒一下，不会报错，也不会清掉你的选择。</li>
-      <li>已经在应用目录里的照片，随时可以选中之后存进相册或导出到别处。</li>
+      <li>默认存在<strong>应用自己的目录</strong>里（媒体页可见），RAW 原片与 <code>.crrecipe</code> 配方可以成对存放，不会把系统相册塞满。</li>
+      <li>想直接存进系统「照片」App，在保存位置选「系统相册」即可，成片会自动归入名为<strong>「叠光」</strong>的相册。</li>
+      <li>也可以指定「文件」里的自定义文件夹（如外置盘或 iCloud 云盘目录）；如果该位置暂时不可用，应用只会提示而不会丢弃你的设置。</li>
     </ul>
 
-    <h2 id="zh-s6">6. 编辑会改动原片吗？配方存在哪？</h2>
-    <p><strong>不会。</strong>编辑落盘的是「配方」，不是像素——一份记录着你调了什么的小文件，存在原片旁边（与原片同名、以点开头的隐藏文件，扩展名 <code>.crrecipe</code>）。原文件一个字节不动，随时能还原原始外观。</p>
+    <h2 id="zh-s5">5. 编辑会改动原片吗？配方怎么跨图拷贝或带到 Mac？</h2>
+    <p><strong>不会。</strong>编辑落盘的是原片旁边的隐藏边车文件 <code>.crrecipe</code>（如 <code>.IMG_0001.heic.crrecipe</code>），原文件一个字节不动。只有导出时明确勾选「覆盖原文件」才会改写原片。</p>
     <ul>
-      <li>缩略图、回看与导出都会自动套用当前配方，所以看到的就是成片的样子。</li>
-      <li><strong>按住画面</strong>可以随时看一眼没加工的原图。</li>
-      <li>导出时可以选择烧录到一份副本、覆盖原文件，或存进系统相册。只有明确选「覆盖原文件」才会改写原片。</li>
-      <li><strong>分享永远只发底片</strong>——把照片发给别人时不会夹带配方文件。</li>
-      <li>删除原片时，它的配方会一并删掉，不会留下孤儿文件。</li>
+      <li><strong>拷贝与粘贴配方（v3.6.0+）</strong>：在 iPhone / iPad 的图库、查看器或编辑器里可直接一键拷贝某张照片的调色与滤镜配方，并粘贴到单张或多张照片。</li>
+      <li><strong>跨端带到 Mac</strong>：把原片和同目录的隐藏 <code>.crrecipe</code> 文件一起拷到 Mac，叠光 Mac 版会自动识别并按一致外观显影。</li>
+      <li><strong>按住画面</strong>（iOS）或点击对比按钮（Mac）可随时看未编辑原图；<strong>分享永远只发成片底片</strong>，不夹带配方文件；删除原片时同步清理其配方。</li>
     </ul>
 
-    <h2 id="zh-s7">7. 格式盘里有几档是灰的</h2>
-    <p>灰的那几档，是<strong>这台设备或当前这枚镜头拍不了</strong>的。叠光在这件事上很死板：不支持就明确禁用并给出理由，<strong>绝不偷偷换一种格式拍</strong>——你选了 Bayer RAW，出来的就必须是 Bayer RAW，不会悄悄变成 ProRAW。</p>
-    <p>常见原因：这枚镜头不出 RAW；当前分辨率下没有这个格式；当前模式（比如视频、某些合成玩法）本身就限制了可选格式。换一枚镜头、换一个分辨率或换个模式再看一次。</p>
-
-    <h2 id="zh-s8">8. 长曝、星空、星轨怎么选？</h2>
-    <div class="table-wrap">
-    <table>
-      <thead><tr><th>玩法</th><th>什么时候用</th></tr></thead>
-      <tbody>
-        <tr><td>标准</td><td>夜景、流水、车流——想要「把时间摊平」的那种长曝。RAW 帧堆栈，边拍边叠</td></tr>
-        <tr><td>星空</td><td>星野、银河、流星、彗星。按星点对齐后堆栈，暗部信噪比会明显改善；地景可以单独做 HDR</td></tr>
-        <tr><td>星轨</td><td>要星星拖成弧线。边拍边累积，可选地面除杂去掉走动的光源</td></tr>
-      </tbody>
-    </table>
-    </div>
+    <h2 id="zh-s6">6. 格式盘里有几档是灰的，三档压缩怎么选？</h2>
+    <p>灰显的档位表示<strong>当前设备、镜头或拍摄模式在硬件上拍不了该格式</strong>。叠光绝不静默替换格式——选 Bayer RAW 就必须出 Bayer RAW，不会悄悄换成 ProRAW 或 HEIF。</p>
     <ul>
-      <li>三种都<strong>边拍边合成</strong>，采集段和合成段都能随时停；停下来也能出片，不是「不拍够就白拍」。</li>
-      <li>星空与星轨需要<strong>架稳</strong>——三脚架或找个地方靠住。手持拍不出来。</li>
-      <li>拍这类题材时建议把取景防抖关掉（风光模式默认就是关的）。</li>
-      <li>EXIF 里的曝光时间写的是<strong>累计曝光</strong>，ISO 走的是记录口径，可能和界面上显示的控制值不一样——这是有意的，界面显示的是你设的值，EXIF 记的是这张片子实际等效于什么。</li>
+      <li><strong>ProRAW（DNG）三档压缩（v3.4.1+）</strong>：<strong>紧凑（JPEG-XL）</strong>体积最省且画质极佳、<strong>无损（JPEG-XL 无损）</strong>完全无损压缩、<strong>兼容（传统无损 JPEG）</strong>适合需要极旧第三方软件读取的场景。</li>
+      <li><strong>ProRAW / Bayer 直出 10-bit HEIF</strong>：提供紧凑、标准、无损三档，格式面板会实时给出预估文件大小。</li>
     </ul>
 
-    <h2 id="zh-s9">9. 景深合成要怎么拍？</h2>
+    <h2 id="zh-s7">7. 五种长曝、星空「保留流星」、包围 HDR 怎么选？</h2>
     <ul>
-      <li>选好之后应用会<strong>自动扫焦采集一串帧</strong>，从最近到最远，然后融合成一张前后都实的照片。你只需要端稳，别移动机位。</li>
-      <li>最适合微距、静物、近景花草这类「一次对焦顾不过来」的题材。</li>
-      <li>成片格式可选 <strong>HEIF、Bayer RAW、TIFF 或 PNG</strong>。想后期继续调就选 RAW 或 TIFF。</li>
-      <li>采集期间应用会临时切到手动档以锁住参数，采集结束后恢复。</li>
-      <li>被摄物在采集过程中动了（比如花被风吹），融合处会出现瑕疵——重拍一次即可。</li>
+      <li><strong>长曝 5 档</strong>：<strong>标准</strong>（夜景/流水/车流）、<strong>清场</strong>（间隔拍去掉景区路人）、<strong>光轨</strong>（车轨/烟花/光绘）、<strong>星空</strong>（星点对齐降噪 + 地景 HDR）、<strong>星轨</strong>（实时累积星轨，可选地面除杂）。全部边拍边合、随时可停；星空与星轨需要三脚架。</li>
+      <li><strong>图库 / Mac 星空「保留流星」（v3.7.0+）</strong>：自动找出只出现在单帧里的流星并贴回对齐后的星空。机位未动时，间隔较久的多张也可一起叠；同时选入前后相邻帧，更容易自动排除飞机和卫星。</li>
+      <li><strong>包围曝光与 HDR 合成（v3.4.0+）</strong>：拍照模式选 Bayer RAW 按一次快门拍一组包围，可选「只存原片 / 顺手合成 HDR DNG / 两样都要」。媒体页与 Mac 端也自动认得其他相机拍的包围：RAW / ProRAW 合成为线性 HDR DNG，JPEG / HEIC 做 Mertens 曝光融合；包围延时可逐格合成 HDR 视频且默认去闪烁。</li>
     </ul>
 
-    <h2 id="zh-s10">10. 为什么合成跑到一半停了？</h2>
+    <h2 id="zh-s8">8. 景深合成与全景要怎么拍？切到后台会断吗？</h2>
     <ul>
-      <li><strong>切到别的 App 或锁屏会中断。</strong>合成要几分钟，请保持叠光在前台。这一条在面板上也会提示。</li>
-      <li><strong>取消只丢弃这次合成，不会改动源照片。</strong>已经入库的成片不可撤销。</li>
-      <li>有几帧被剔掉是正常的：对不齐、曝光差太多、或者拍摄途中屏幕熄了导致那几帧不可用，应用会把它们排除掉并在状态条上说明实际用了多少帧。</li>
-      <li>设备发热严重时系统会降频，合成会变慢。天气热或连续拍了很久的话，歇一会儿再来。</li>
+      <li><strong>景深合成</strong>：端稳机位，应用自动从最近到最远扫焦采集并融合，支持输出 HEIF、Bayer RAW、TIFF 或 PNG；原始序列可保留并在媒体页或 Mac 端重新合成。</li>
+      <li><strong>ProRAW 全景</strong>：跟随取景引导平缓转动拍摄 ProRAW 分块，机内本地拼接；保留分块可在媒体页重拼。</li>
+      <li><strong>后台续跑</strong>：全景拼接与景深合成切到后台也会继续完成；长曝与星空采集仍需保持叠光在前台，切走或锁屏会中断采集。</li>
     </ul>
 
-    <h2 id="zh-s11">11. 导入 LUT 有什么要求？</h2>
+    <h2 id="zh-s9">9. 为什么合成跑到一半停了或剔掉了几帧？</h2>
     <ul>
-      <li>支持标准的 <code>.cube</code> 文件，<strong>边长 2 到 128</strong> 之间。超出这个范围的会被拒绝。</li>
-      <li>应用随包内置了五条：<strong>冰蓝、负片</strong>，以及三条 <strong>Apple Log 还原</strong>。内置的不能删除，其余与导入的同权。</li>
-      <li>视频编辑里还可以单独挑一条<strong>输入还原表</strong>：Log 素材先还原到标准影调，再往上叠调色，顺序才对。</li>
-      <li>LUT 层按 BT.1886（纯 2.4 伽马）的 Rec.709 口径解释，与行业通行的 709 表对齐。</li>
+      <li>长曝、星空等采集过程切到别的 App 或锁屏会中断；取消只丢弃本次合成，绝不改动原片。</li>
+      <li>部分帧因对不齐、晃动或曝光差太大被剔除属正常现象，状态条或 Mac 网格会明确标出实际参与的帧数与原因。</li>
+      <li>设备持续高负载发热时系统会降频导致变慢，略作冷却后再继续即可。</li>
     </ul>
 
-    <h2 id="zh-s12">12. 拍出来的照片带位置吗？</h2>
-    <p>取决于你给不给位置权限。给了，拍下的照片与视频会带上 GPS 拍摄地点；不给，就不带，<strong>其余功能一概不受影响</strong>。</p>
-    <p>要注意这些信息<strong>跟着文件一起走</strong>：把照片发给别人或传到网上之前，如果不想带出拍摄地点，请先检查元数据。目前没有「导出时去掉位置」的选项，不想带位置请在拍摄时就不授予该权限。</p>
-    <p>另外，在查看器里打开一张带位置的照片时，应用会通过 Apple 地图把坐标换成地名显示在标题上——这一步会把该照片的坐标发给 Apple，详见<a href="../privacy/#zh-s5">隐私政策第 5 条</a>。</p>
+    <h2 id="zh-s10">10. 导入 LUT 与 Apple Log 还原有什么要求？</h2>
+    <ul>
+      <li>支持导入标准 <code>.cube</code> 文件，<strong>边长 2 到 128</strong>；LUT 层按 BT.1886（纯 2.4 伽马）Rec.709 口径解释。</li>
+      <li>内置 <strong>8 条风格 LUT</strong>（负片 3、正片 3、经典 CC、经典 NC、负片、冰蓝、M9_STD、M9_VIVID）与 <strong>3 条 Apple Log 还原</strong>（Apple Log 计算还原、Apple Log 2 计算还原、冰蓝 Log 2），内置条目不可删除，其余管理方式与导入表一致。</li>
+      <li>视频编辑支持先选一条独立的<strong>输入还原表</strong>把 Log 还原到标准影调，再叠加风格调色。</li>
+    </ul>
 
-    <h2 id="zh-s13">13. 版权与署名会写到哪里？</h2>
-    <p>在「更多」里可以填作者、版权声明、联系方式与使用条款，打开写入开关（<strong>默认关闭</strong>）之后，这些信息会写进照片和视频的元数据——拍摄、堆栈、编辑导出与录像全都覆盖。</p>
-    <p>同样地，这些信息会跟着文件走。如果填了联系方式又要公开分享，请留意。</p>
+    <h2 id="zh-s11">11. 空间分区曝光的「估算深度」为什么要下载模型？</h2>
+    <p>对普通照片按人物、背景、前景、远景分别调曝光时，需要深度图。为不让安装包默认变大，叠光只在你<strong>首次主动点击「估算深度」</strong>且本机尚未缓存时，从 Hugging Face 下载经 SHA-256 校验的开源 Apache-2.0 <code>Depth Anything V2 Small</code> CoreML 模型。下载完成后全程本地推理，你的照片从不上传。</p>
+
+    <h2 id="zh-s12">12. 神牛（Godox）外闪支持哪些型号？为什么 A2 升级固件后不能触发？</h2>
+    <ul>
+      <li>支持蓝牙连接 <code>X2T</code>（5 组 A–E）、<code>XPro II</code>（5 / 16 组）、<code>X3Pro</code>（16 组 A–F、0–9）、早期固件 <code>A2</code>（支持 NFC 碰触记忆快速重连）及兼容协议引闪器，后置与前置镜头均可同步。</li>
+      <li><strong>A2 固件说明（v3.7.1）</strong>：神牛 A2 升级新版固件后仅允许官方 Godox Camera 触发闪光，叠光连接时会直接提示原因并停止循环重连；早期固件的 A2 仍可正常使用，请谨慎升级固件。</li>
+    </ul>
+
+    <h2 id="zh-s13">13. 照片里的 GPS 位置与版权署名怎么管理？</h2>
+    <ul>
+      <li><strong>位置</strong>：授予「使用期间定位」才会把拍摄时刻的 GPS 写入照片/视频；不给权限则不写，其他功能不受任何影响。在查看器打开带 GPS 的照片时会经由 Apple 地图反查可读地名（见<a href="../privacy/#zh-s5">隐私政策第 5 条</a>）。目前无「导出时去除 GPS」开关，不想带位置请在拍摄时关闭定位权限。</li>
+      <li><strong>版权与署名</strong>：在设置中填写作者、版权声明、联系方式与使用条款并开启写入开关（默认关闭）后，拍摄、堆栈、编辑导出与录像均会自动写入元数据。注意元数据会随文件传播。</li>
+    </ul>
 
     <h2 id="zh-s14">14. 怎么彻底清空数据？</h2>
     <ul>
-      <li><strong>单张照片与配方</strong>：在媒体页选中删除，配方会一并删掉。</li>
-      <li><strong>滤镜库、预设、输入还原表</strong>：在各自的面板里删除。</li>
-      <li><strong>设置、缓存与应用目录里的全部照片</strong>：删除应用即可。</li>
-      <li><strong>免费次数账本</strong>存在钥匙串里，普通卸载后可能保留（这是有意的，见第 2 条）。要清掉需要抹除设备。</li>
-      <li><strong>已经存进系统相册的照片</strong>由「照片」App 管理，删除本应用不会带走它们，请在「照片」里删除。</li>
-      <li><strong>购买记录</strong>属于你的 Apple 账户，由 Apple 管理。</li>
+      <li><strong>单张照片与配方</strong>：在媒体页选中删除（同步删边车配方）；Mac 版在访达中直接管理外部文件与配方。</li>
+      <li><strong>滤镜库、预设、还原表</strong>：在各自面板内删除。</li>
+      <li><strong>本机应用目录、设置与深度模型缓存</strong>：卸载应用即可（系统相册「叠光」里的照片需在「照片」App 中删除；Mac 外部原片不会被卸载删除）。</li>
+      <li><strong>免费次数账本</strong>存在本机钥匙串里，卸载可能保留（见第 2 条）；购买记录归属你的 Apple 账户。</li>
     </ul>
-    <p>我们不持有你的任何数据，所以没有需要向我们申请删除的东西。详见<a href="../privacy/">隐私政策</a>。</p>
 
     <hr>
-    <p class="doc-meta">本页的<a href="?lang=en">英文版</a>。相关文档：<a href="../privacy/">隐私政策</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">用户协议（Apple 标准 EULA）</a>。</p>
+    <p class="doc-meta">本页的<a href="?lang=en">英文版</a>。相关文档：<a href="../workflows/">玩法与调色</a> · <a href="../mac/">Mac 版</a> · <a href="../compare/">对比与边界</a> · <a href="../privacy/">隐私政策</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">用户协议（Apple 标准 EULA）</a>。</p>
   </article>
 
   <article data-lang="en" lang="en">
     <h1 class="doc-title">Support</h1>
-    <p class="doc-meta"><span>Stillwell · iPhone, iPad and Mac</span><span>Last updated: 4 November 2026</span></p>
+    <p class="doc-meta"><span>Stillwell · iPhone, iPad and Mac</span><span>Last updated: December 19, 2026</span></p>
 
     <div class="callout">
       <p class="callout-title">Contact the developer</p>
-      <p style="font-size:1.05rem"><strong><a href="mailto:gwongsam@gmail.com">gwongsam@gmail.com</a></strong></p>
-      <p>This is an independent app maintained by one person. I aim to reply <strong>within 2 business days</strong>; issues that need reproducing may take longer. English or Chinese is fine.</p>
+      <p style="font-size:1.05rem"><strong><a href="mailto:hello@gwongsam.net">hello@gwongsam.net</a></strong></p>
+      <p>Stillwell is an independent app maintained by one person. I aim to reply <strong>within 2 business days</strong>; issues that need reproducing may take longer. English or Chinese is fine. On iPhone and iPad, you can also email with a diagnostic log attached via More › Contact &amp; Feedback.</p>
     </div>
 
     <div class="note">
-      <p><strong>When reporting a problem, including these saves a round trip</strong>:</p>
+      <p><strong>Including these details when reporting an issue saves a round trip</strong>:</p>
       <ol>
-        <li>The Stillwell version and your iOS, iPadOS or macOS version;</li>
-        <li>Your device model (iPhone, iPad or Mac);</li>
-        <li>Which feature and file format you were using, and the lens if you were capturing — essential for RAW and stacking issues;</li>
-        <li>What you did, what you expected, and what actually happened; for stacking, how many frames and which workflow.</li>
+        <li>Your Stillwell version and iOS, iPadOS, or macOS version;</li>
+        <li>Your device model (iPhone, iPad, or Mac);</li>
+        <li>The feature, file format (and camera body if external RAW), and lens used;</li>
+        <li>What you did, what you expected, and what happened — for stacking, how many frames and which workflow.</li>
       </ol>
     </div>
 
     <h2 id="en-mac">Getting started on Mac</h2>
     <ul>
-      <li>Stillwell requires macOS 26 or later. Choose File &gt; Add Folder… (⇧⌘O), or Open Files… (⌘O) to open individual files temporarily.</li>
-      <li>Select a photo to edit it in the inspector. In writable folders, saved recipes sit next to the originals. The export panel lets you choose a destination and format.</li>
-      <li>Select a sequence and choose Stack, Time-Lapse or Focus in the inspector. Focus stacking needs a compatible set of focus-bracketed DNG files.</li>
-      <li>Open Stillwell Pro… from the app menu. If you already purchased Pro, use the same Apple Account and choose Restore Purchases in the Pro window.</li>
-      <li>Remove a source from the sidebar or manage external files and recipes in Finder. Removing a source or uninstalling Stillwell leaves external originals in place.</li>
+      <li>Requires <strong>macOS 26 or later</strong>. Choose File › Add Folder… (<code>⇧⌘O</code>) to pin a working folder, or Open Files… (<code>⌘O</code>) / Finder Open With to open individual files temporarily.</li>
+      <li>Reads camera RAWs (<code>DNG, NEF, CR2, CR3, ARW, RAF, RW2, ORF</code>), images (<code>HEIC, JPEG, PNG, TIFF</code>), and video (<code>MOV, MP4, M4V, MKV</code>), with side-by-side embedded camera preview comparison.</li>
+      <li>In writable folders, edits save beside originals as hidden <code>.crrecipe</code> sidecars shared seamlessly with iPhone and iPad. Export runs in one background queue; press <code>⌥⇧⌘E</code> to repeat the last export.</li>
+      <li>Select multiple frames to access <strong>Stack, Bracket, Time-Lapse, Focus, and Export</strong> at the top of the inspector (see the <a href="../mac/">Native Mac Workbench Guide</a>).</li>
+      <li>Open Stillwell › Stillwell Pro… and click Restore Purchase under the same Apple Account used on iPhone or iPad. Removing a sidebar folder or uninstalling never deletes external originals.</li>
     </ul>
 
     <nav class="toc" aria-label="Contents">
-      <h2>iPhone and iPad FAQ</h2>
+      <h2>Frequently asked questions</h2>
       <ol>
-        <li><a href="#en-s1">1. Does it cost anything? What's free?</a></li>
-        <li><a href="#en-s2">2. How do the free uses work across reinstalls and devices?</a></li>
-        <li><a href="#en-s3">3. I've been using it since before it had paid features</a></li>
-        <li><a href="#en-s4">4. Restoring purchases and cancelling a subscription</a></li>
-        <li><a href="#en-s5">5. Where are my photos saved?</a></li>
-        <li><a href="#en-s6">6. Does editing change the original? Where do recipes live?</a></li>
-        <li><a href="#en-s7">7. Some formats are greyed out</a></li>
-        <li><a href="#en-s8">8. Long exposure, star sky, or star trails?</a></li>
-        <li><a href="#en-s9">9. How do I shoot a focus stack?</a></li>
-        <li><a href="#en-s10">10. Why did combining stop partway?</a></li>
-        <li><a href="#en-s11">11. Importing LUTs</a></li>
-        <li><a href="#en-s12">12. Do my photos carry location?</a></li>
-        <li><a href="#en-s13">13. Where do copyright and credits go?</a></li>
+        <li><a href="#en-s1">1. What is free, and what does Stillwell Pro unlock?</a></li>
+        <li><a href="#en-s2">2. How do the 3 free runs work across reinstalls and devices?</a></li>
+        <li><a href="#en-s3">3. Restoring purchases, cancelling subscriptions, and Family Sharing</a></li>
+        <li><a href="#en-s4">4. Where are captured photos saved?</a></li>
+        <li><a href="#en-s5">5. Does editing alter originals? Copying recipes &amp; moving to Mac</a></li>
+        <li><a href="#en-s6">6. Greyed-out formats and the 3 compression levels</a></li>
+        <li><a href="#en-s7">7. Choosing long exposure modes, Keep Meteors, and HDR bracketing</a></li>
+        <li><a href="#en-s8">8. Focus stacking, ProRAW Panorama, and background continuation</a></li>
+        <li><a href="#en-s9">9. Why did stacking stop partway or drop frames?</a></li>
+        <li><a href="#en-s10">10. Importing LUTs and Apple Log restoration</a></li>
+        <li><a href="#en-s11">11. Why does Spatial Editing's Estimate Depth download a model?</a></li>
+        <li><a href="#en-s12">12. Godox Bluetooth flash compatibility &amp; A2 firmware note</a></li>
+        <li><a href="#en-s13">13. GPS location and copyright/credit metadata</a></li>
         <li><a href="#en-s14">14. How do I erase everything?</a></li>
       </ol>
     </nav>
 
-    <h2 id="en-s1">1. Does it cost anything? What's free?</h2>
-    <p><strong>Shooting, browsing, editing, exporting, and sharing are always free.</strong> Only the computed results need Pro.</p>
+    <h2 id="en-s1">1. What is free, and what does Stillwell Pro unlock?</h2>
+    <p><strong>Shooting, viewing, Tone &amp; LUT editing, plain cropping, standard export, and plain time-lapse are permanently free with no watermark or ads.</strong> Stillwell Pro unlocks unlimited runs across the 11 computational workflows and writes Pro creative layers into saved outputs.</p>
     <div class="table-wrap">
     <table>
-      <thead><tr><th>Always free</th><th>Pro (3 free each / reaching the file)</th></tr></thead>
+      <thead><tr><th>Always free</th><th>Stillwell Pro (3 free runs each / written to output)</th></tr></thead>
       <tbody>
-        <tr><td>ProRAW, Bayer RAW, and HEIF capture with full manual control</td><td>Long exposure: standard, star sky, star trails</td></tr>
-        <tr><td>Video recording, Apple Log, and single-range trimming</td><td>Focus stacking</td></tr>
-        <tr><td>Plain time-lapse</td><td>Noise-reduction and clean-up stacks in time-lapse</td></tr>
-        <tr><td>Tone and LUT editing, recipes and presets</td><td>Library stacks: average, maximum, star sky</td></tr>
-        <tr><td>Export, sharing, copyright and credits</td><td>Lens filters and the color palette (reaching the file; the viewfinder always shows them)</td></tr>
+        <tr><td>Full manual ProRAW, Bayer RAW &amp; HEIF capture, 3 compression levels, aspect masks</td><td>5 capture long exposures: Standard, Clear Scene, Light Trails, Astro, Star Trails</td></tr>
+        <tr><td>Raw exposure bracketing, dual camera, Godox Bluetooth flash, live scopes</td><td>Capture Focus Stacking, ProRAW Panorama, Time-Lapse Stack</td></tr>
+        <tr><td>Apple Log / Open Gate video, exposure lock, trim, plain time-lapse</td><td>Library &amp; Mac Stack (Average, Max, Astro with Keep Meteors)</td></tr>
+        <tr><td>Tone (WB, Dynamic Range, curves, Spatial), LUTs, plain crop, copy/paste recipes &amp; presets</td><td>HDR Bracket Merge &amp; Mertens Exposure Fusion (including third-party brackets &amp; bracketed time-lapse)</td></tr>
+        <tr><td>Mac folder browsing, compare, Tone/LUT export, copyright &amp; credits</td><td>Time-Lapse Video Stack; Optical filters, Palette &amp; Upright/Geometry in output (preview/editing is free)</td></tr>
       </tbody>
     </table>
     </div>
-    <p>Each of the seven Pro workflows includes <strong>3 free full-quality results that never expire</strong>. Astrophotography needs a clear night and a trip out of town, and a trial counted in days rarely covers one — so this is counted in uses instead. Lens filters and the palette have no count: unlocked or not, they render live in the viewfinder; they simply don't reach the saved file.</p>
-    <p>Purchase options include a <strong>7-day pass</strong>, a <strong>30-day pass</strong> (one-time, no auto-renewal; buying another before the first expires extends it), a <strong>yearly subscription</strong> (auto-renewing), and <strong>lifetime</strong> (one-time, no renewal). Prices are as shown on the App Store. The purchase screen is under More › Stillwell Pro, and also appears when free uses run out.</p>
+    <p>Each of the 11 Pro workflows includes <strong>3 free full-quality runs that never expire</strong>. Optical lens filters, Color Palette, and Upright/Geometry can be previewed and edited freely; Pro is required only when writing them into saved/exported outputs.</p>
+    <p>Purchase options: <strong>7-Day Pass</strong>, <strong>30-Day Pass</strong> (one-time, non-renewing; buying another before expiry extends it), <strong>Annual Subscription</strong> (auto-renewing), and <strong>Lifetime</strong> (one-time buyout). One Universal Purchase covers iPhone, iPad, and Mac under the same Apple Account.</p>
 
-    <h2 id="en-s2">2. How do the free uses work across reinstalls and devices?</h2>
+    <h2 id="en-s2">2. How do the 3 free runs work across reinstalls and devices?</h2>
     <ul>
-      <li>The seven workflows each have <strong>their own count</strong> — running out of star stacks leaves focus stacking with all 3.</li>
-      <li>A use is only recorded <strong>once a result is actually saved</strong>. Cancelling, a failed merge, or just opening the panel doesn't count.</li>
-      <li>Star stacking in the camera and star stacking in the library are two entry points with <strong>two separate counts</strong>: they are chosen in two different places, and sharing one count would mean three tries in the library mysteriously exhausts the camera too.</li>
-      <li>Counts live in the device keychain and <strong>usually survive an ordinary reinstall</strong>. They follow the device, not the Apple Account, so a new device starts again at 3.</li>
-      <li>Purchases are the opposite: they <strong>follow your Apple Account</strong>. On a new device, sign in and tap Restore Purchases (see section 4).</li>
+      <li>Each of the 11 workflows has its own independent 3-run count.</li>
+      <li>A run is deducted <strong>only once a result actually saves</strong> — cancellations, failures, or opening the panel never count.</li>
+      <li>Camera Astro and Library Astro have separate counters; Mac's 4 workflows (Stack, Bracket, Time-Lapse Stack, Focus) keep their own local counters on that Mac.</li>
+      <li>Counters live in the local keychain and survive ordinary reinstalls; they follow the device, whereas Pro purchases follow your Apple Account.</li>
     </ul>
 
-    <h2 id="en-s3">3. I've been using it since before it had paid features</h2>
-    <p><strong>Any Apple Account that downloaded the app before paid features launched gets every Pro feature free for life, including ones added later.</strong> There is nothing to do: open the app after updating and it reads your account's first-download date from Apple's transaction records and unlocks automatically.</p>
-    <p>If you're sure you qualify but nothing unlocked, first check that the App Store is signed in to <strong>the Apple Account you originally downloaded with</strong>, then tap Restore Purchases under More › Stillwell Pro. If it still doesn't, write to me with roughly when you first downloaded it.</p>
-
-    <h2 id="en-s4">4. Restoring purchases and cancelling a subscription</h2>
+    <h2 id="en-s3">3. Restoring purchases, cancelling subscriptions, and Family Sharing</h2>
     <ul>
-      <li><strong>Restore Purchases</strong> is at the bottom of More › Stillwell Pro. The App Store must be signed in to the account that made the purchase.</li>
-      <li><strong>Manage or cancel the yearly subscription</strong> in Settings › Apple Account › Subscriptions, or through your avatar in the App Store. After cancelling you keep access until the period ends.</li>
-      <li>The <strong>30-day pass does not auto-renew</strong>, so there is nothing to cancel. Buying another before it expires extends from the existing expiry rather than wasting the remainder.</li>
-      <li><strong>Lifetime</strong> is a one-time purchase with no renewal.</li>
-      <li>"Waiting for approval" means the purchase needs a parent's approval (Apple's Ask to Buy); it unlocks automatically once approved.</li>
+      <li><strong>Restore Purchase</strong>: More › Stillwell Pro on iPhone/iPad, or Stillwell › Stillwell Pro… on Mac, signed in to the Apple Account that bought Pro.</li>
+      <li><strong>Cancel Annual Subscription</strong>: Settings › Apple Account › Subscriptions (or App Store › profile avatar › Subscriptions).</li>
+      <li><strong>7-Day &amp; 30-Day Passes do not auto-renew</strong>; buying another before expiry extends from the existing end date. <strong>Lifetime</strong> is a one-time purchase.</li>
+      <li><strong>Family Sharing</strong>: Stillwell Pro is shared across your own iPhone, iPad, and Mac via your Apple Account and is <strong>not</strong> Family Shareable.</li>
       <li>Refunds are handled by Apple at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</li>
     </ul>
 
-    <h2 id="en-s5">5. Where are my photos saved?</h2>
+    <h2 id="en-s4">4. Where are captured photos saved?</h2>
     <ul>
-      <li>By default in the <strong>app's own folder</strong>, visible in the media view. This keeps RAW files and their recipes together and avoids filling up your system library.</li>
-      <li>To save straight into the Photos app, choose the photo library as the save location. Photos and videos saved there are also placed in an album named <strong>叠光</strong>.</li>
-      <li>You can also pick a custom folder anywhere in Files. If that location is temporarily unavailable (an external drive unplugged, iCloud still downloading), the app just tells you — it doesn't throw an error and doesn't forget your choice.</li>
-      <li>Anything already in the app's folder can be saved to the library or exported elsewhere at any time.</li>
+      <li>By default in the <strong>app's own folder</strong> so RAW files and <code>.crrecipe</code> sidecars stay paired without cluttering Apple Photos.</li>
+      <li>Select Photos Library as your save destination to save directly into Photos (grouped into an album named <strong>叠光</strong>), or pick any custom folder in Files.</li>
     </ul>
 
-    <h2 id="en-s6">6. Does editing change the original? Where do recipes live?</h2>
-    <p><strong>It doesn't.</strong> Editing writes a "recipe" rather than pixels — a small file recording what you changed, stored next to the original as a hidden file with a <code>.crrecipe</code> extension. The original file is untouched and its unedited look is always one tap away.</p>
+    <h2 id="en-s5">5. Does editing alter originals? Copying recipes &amp; moving to Mac</h2>
+    <p><strong>No.</strong> Edits save to a hidden <code>.crrecipe</code> sidecar beside the original (e.g. <code>.IMG_0001.heic.crrecipe</code>); originals are only modified if you explicitly pick Overwrite Original on export.</p>
     <ul>
-      <li>Thumbnails, playback, and exports all apply the current recipe, so what you see is what you get.</li>
-      <li><strong>Press and hold the image</strong> to see the untouched original at any time.</li>
-      <li>On export you can bake into a copy, overwrite the original, or save to the system library. Only explicitly choosing "Overwrite original" rewrites the original.</li>
-      <li><strong>Sharing always sends the finished image alone</strong> — no recipe file tags along.</li>
-      <li>Deleting an original deletes its recipe too, leaving no orphans behind.</li>
+      <li><strong>Copy &amp; Paste Recipes (v3.6.0+)</strong>: Copy adjustments from any photo in the library, viewer, or editor and paste onto one or multiple photos.</li>
+      <li><strong>Moving to Mac</strong>: Copy the original file together with its hidden <code>.crrecipe</code> sidecar to your Mac and Stillwell opens it with the exact same look.</li>
+      <li>Press and hold on iOS (or toggle Compare on Mac) to inspect the untouched original; sharing always sends the rendered image without sidecar files.</li>
     </ul>
 
-    <h2 id="en-s7">7. Some formats are greyed out</h2>
-    <p>A greyed-out format is one <strong>this device or this lens cannot actually produce</strong>. The app is deliberately strict here: unsupported means disabled with a reason, and it will <strong>never quietly substitute a different format</strong> — choose Bayer RAW and Bayer RAW is what you get, not ProRAW behind your back.</p>
-    <p>Common reasons: this lens doesn't emit RAW; the format isn't available at the current resolution; or the current mode (video, or certain combining workflows) restricts the choices. Try another lens, another resolution, or another mode.</p>
-
-    <h2 id="en-s8">8. Long exposure, star sky, or star trails?</h2>
-    <div class="table-wrap">
-    <table>
-      <thead><tr><th>Workflow</th><th>When to use it</th></tr></thead>
-      <tbody>
-        <tr><td>Standard</td><td>Night scenes, flowing water, traffic — long exposure that smooths time out. Stacks RAW frames as they arrive</td></tr>
-        <tr><td>Star sky</td><td>Star fields, the Milky Way, meteors, comets. Aligns on the stars before stacking, markedly improving shadow noise; the foreground can be treated separately as HDR</td></tr>
-        <tr><td>Star trails</td><td>When you want the stars drawn out into arcs. Accumulates while shooting, with optional ground clean-up for moving lights</td></tr>
-      </tbody>
-    </table>
-    </div>
+    <h2 id="en-s6">6. Greyed-out formats and the 3 compression levels</h2>
+    <p>Greyed-out options mean your device, current lens, or shooting mode cannot genuinely produce that format. Stillwell never silently substitutes formats.</p>
     <ul>
-      <li>All three <strong>combine as they capture</strong>, and both the capture and the merge can be stopped at any time. Stopping early still produces a result — it isn't all-or-nothing.</li>
-      <li>Star sky and star trails need the camera <strong>held still</strong> — a tripod, or something to brace against. Handheld won't work.</li>
-      <li>For these subjects, turn viewfinder stabilization off (the landscape mode defaults to off already).</li>
-      <li>EXIF exposure time is written as the <strong>cumulative exposure</strong>, and ISO follows a recording convention that may differ from the control value on screen. That's deliberate: the interface shows what you set, while EXIF records what the frame is actually equivalent to.</li>
+      <li><strong>ProRAW DNG (v3.4.1+)</strong>: <strong>Compact (JPEG-XL)</strong>, <strong>Lossless (lossless JPEG-XL)</strong>, and <strong>Compatible (lossless JPEG)</strong> for legacy tools.</li>
+      <li><strong>Direct 10-bit HEIF</strong>: Compact, Standard, and Lossless, with live estimated file sizes shown in the format sheet.</li>
     </ul>
 
-    <h2 id="en-s9">9. How do I shoot a focus stack?</h2>
+    <h2 id="en-s7">7. Choosing long exposure modes, Keep Meteors, and HDR bracketing</h2>
     <ul>
-      <li>Once started, the app <strong>sweeps focus and captures a run of frames</strong> from near to far, then merges them into one image sharp front to back. Just hold steady and don't move the camera.</li>
-      <li>Best for macro, still life, and close-up plants — subjects where one focus point can't cover everything.</li>
-      <li>The result can be saved as <strong>HEIF, Bayer RAW, TIFF, or PNG</strong>. Choose RAW or TIFF if you plan to keep working on it.</li>
-      <li>During capture the app temporarily switches to manual to lock the settings, and restores them afterwards.</li>
-      <li>If the subject moves mid-sweep (a flower in the wind), the merge will show artefacts — just shoot it again.</li>
+      <li><strong>5 Long Exposure modes</strong>: Standard (night/water/traffic), Clear Scene (removes passers-by), Light Trails (car trails/fireworks/light painting), Astro (star-aligned stacking + foreground HDR), and Star Trails (live trail accumulation + optional ground clean-up). Tripod required for Astro &amp; Star Trails.</li>
+      <li><strong>Keep Meteors (v3.7.0+)</strong>: In library or Mac astro stacking, detects single-frame meteors and composites them over the aligned star stack; include neighboring frames to help exclude satellites and aircraft.</li>
+      <li><strong>HDR Bracketing (v3.4.0+)</strong>: Shoot Bayer RAW brackets in Photo mode (save originals, merged HDR DNG, or both), merge Stillwell or third-party camera brackets in the library or Mac (RAW/ProRAW → HDR DNG; JPEG/HEIC → Mertens exposure fusion), or shoot deflickered bracketed HDR time-lapses.</li>
     </ul>
 
-    <h2 id="en-s10">10. Why did combining stop partway?</h2>
+    <h2 id="en-s8">8. Focus stacking, ProRAW Panorama, and background continuation</h2>
     <ul>
-      <li><strong>Switching apps or locking the screen interrupts it.</strong> Combining takes a few minutes; keep the app in the foreground. The panel says so too.</li>
-      <li><strong>Cancelling discards only that merge and never touches your source photos.</strong> A result already saved cannot be undone.</li>
-      <li>Some frames being dropped is normal: frames that won't align, that differ too much in exposure, or that were unusable because the screen went dark mid-capture are excluded, and the status line reports how many frames were actually used.</li>
-      <li>When the device gets hot the system throttles and combining slows down. In hot weather, or after a long shoot, give it a rest.</li>
+      <li><strong>Focus stacking</strong> sweeps focus automatically from near to far and saves HEIF, Bayer RAW, TIFF, or PNG; sequences can be re-composited later in the library or on Mac.</li>
+      <li><strong>ProRAW Panorama</strong> guides tile capture and stitches on device; keep original tiles to re-stitch later.</li>
+      <li><strong>Background processing</strong>: Panorama stitching and focus compositing continue if you switch apps; active long-exposure and astro captures still require staying in the foreground.</li>
     </ul>
 
-    <h2 id="en-s11">11. Importing LUTs</h2>
+    <h2 id="en-s9">9. Why did stacking stop partway or drop frames?</h2>
     <ul>
-      <li>Standard <code>.cube</code> files are supported, with a <strong>side length between 2 and 128</strong>. Anything outside that range is rejected.</li>
-      <li>Five are bundled with the app: <strong>Ice Blue and Negative</strong>, plus three <strong>Apple Log restore</strong> tables. The bundled ones can't be deleted; otherwise they behave exactly like imported ones.</li>
-      <li>Video editing lets you pick a separate <strong>input restore LUT</strong>: Log footage is brought back to a standard tonality first, and grading is layered on after — which is the correct order.</li>
-      <li>The LUT layer interprets Rec.709 as BT.1886 (pure 2.4 gamma), matching the industry-standard 709 tables.</li>
+      <li>Switching apps or locking the screen interrupts active long-exposure/astro capture. Cancelling never touches your source frames.</li>
+      <li>Frames that fail alignment or differ drastically in exposure are excluded automatically; the status line or Mac grid explains which frames were used.</li>
+      <li>Thermal throttling slows long merges in hot weather; give the device a brief rest if needed.</li>
     </ul>
 
-    <h2 id="en-s12">12. Do my photos carry location?</h2>
-    <p>Only if you grant the location permission. With it, captured photos and videos carry GPS coordinates; without it they don't, and <strong>nothing else is affected</strong>.</p>
-    <p>Note that this information <strong>travels with the file</strong>: before sending a photo to someone or posting it online, check the metadata if you'd rather not reveal where it was taken. There is currently no "strip location on export" option, so decline the permission at capture time if you don't want location at all.</p>
-    <p>Also, opening a geotagged photo in the viewer asks Apple Maps to turn its coordinates into a place name for the title — which sends those coordinates to Apple. See <a href="../privacy/#en-s5">section 5 of the Privacy Policy</a>.</p>
+    <h2 id="en-s10">10. Importing LUTs and Apple Log restoration</h2>
+    <ul>
+      <li>Standard <code>.cube</code> files with side length <strong>2 to 128</strong> are supported and interpreted per BT.1886 (pure 2.4 gamma) Rec.709.</li>
+      <li>Includes <strong>8 built-in style LUTs</strong> (Negative 3, Positive 3, Classic CC, Classic NC, Negative Film, Ice Blue, M9_STD, M9_VIVID) and <strong>3 Apple Log restorations</strong> (computed Apple Log, computed Apple Log 2, Ice Blue Log 2).</li>
+      <li>Video editing applies a dedicated input restore LUT first, before your creative grading layers.</li>
+    </ul>
 
-    <h2 id="en-s13">13. Where do copyright and credits go?</h2>
-    <p>Under More you can fill in an author, copyright notice, contact, and terms of use. With the write switch on (<strong>off by default</strong>), those are written into the metadata of your photos and videos — covering capture, stacking, edited exports, and recording alike.</p>
-    <p>As above, this information travels with the file. If you've entered contact details and plan to share publicly, keep that in mind.</p>
+    <h2 id="en-s11">11. Why does Spatial Editing's Estimate Depth download a model?</h2>
+    <p>To keep the app download small, Stillwell downloads the open-source Apache-2.0 <code>Depth Anything V2 Small</code> CoreML model from Hugging Face (verified by SHA-256) only when you explicitly tap Estimate Depth for the first time. All depth estimation runs locally on device and photos are never sent.</p>
+
+    <h2 id="en-s12">12. Godox Bluetooth flash compatibility &amp; A2 firmware note</h2>
+    <ul>
+      <li>Supports <code>X2T</code> (5 groups A–E), <code>XPro II</code> (5/16 groups), <code>X3Pro</code> (16 groups A–F, 0–9), early-firmware <code>A2</code> (with NFC tap-to-remember reconnect), and compatible triggers on both rear and front cameras.</li>
+      <li><strong>A2 firmware note (v3.7.1)</strong>: Newer Godox A2 firmware restricts flash triggering exclusively to Godox Camera. Stillwell explains this on connect and stops retrying; earlier A2 firmware still works.</li>
+    </ul>
+
+    <h2 id="en-s13">13. GPS location and copyright/credit metadata</h2>
+    <ul>
+      <li><strong>Location</strong> is written only if you grant While Using permission; declining it removes GPS with zero impact on any other feature. Opening a geotagged photo on iOS/iPadOS queries Apple Maps for a readable place name (<a href="../privacy/#en-s5">Privacy Policy §5</a>).</li>
+      <li><strong>Copyright &amp; credits</strong> (off by default) embed your author, copyright notice, contact, and usage terms into captures, stacks, exports, and video. Keep in mind metadata travels with shared files.</li>
+    </ul>
 
     <h2 id="en-s14">14. How do I erase everything?</h2>
     <ul>
-      <li><strong>Individual photos and their recipes</strong>: select and delete in the media view; the recipe goes with it.</li>
-      <li><strong>Filter library, presets, restore LUTs</strong>: delete them in their own panels.</li>
-      <li><strong>Settings, caches, and every photo in the app's folder</strong>: delete the app.</li>
-      <li>The <strong>free-use ledger</strong> lives in the keychain and may survive an ordinary uninstall (deliberately — see section 2). Erasing the device clears it.</li>
-      <li><strong>Photos already saved to the system library</strong> are managed by Photos and are not removed when you delete the app; delete them there.</li>
-      <li><strong>Purchase records</strong> belong to your Apple Account and are managed by Apple.</li>
+      <li>Delete individual photos &amp; recipes in the media library (or in Finder on Mac); delete custom LUTs and presets in their own panels.</li>
+      <li>Uninstalling Stillwell removes app-folder captures, settings, and cached depth models (files saved to Apple Photos or external Mac folders remain untouched).</li>
+      <li>The local free-use ledger lives in the keychain; purchases belong to your Apple Account.</li>
     </ul>
-    <p>We hold none of your data, so there is nothing to request deletion of from us. See the <a href="../privacy/">Privacy Policy</a>.</p>
 
     <hr>
-    <p class="doc-meta">The <a href="?lang=zh">Chinese version</a> of this page. Related: <a href="../privacy/">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (Apple standard EULA)</a>.</p>
+    <p class="doc-meta">The <a href="?lang=zh">Chinese version</a> of this page. Related: <a href="../workflows/">Workflows</a> · <a href="../mac/">Mac</a> · <a href="../compare/">Compare</a> · <a href="../privacy/">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (Apple standard EULA)</a>.</p>
   </article>
 </main>
 
 <footer class="site-footer">
-  <span><span data-lang="zh">叠光</span><span data-lang="en">Stillwell</span></span>
+  <span><span data-lang="zh">叠光</span><span data-lang="en">Stillwell</span> · <span data-lang="zh">Stillwell</span><span data-lang="en">叠光</span></span>
   <span class="footer-spacer"></span>
-  <a href="./"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  <a href="../"><span data-lang="zh">主页</span><span data-lang="en">Home</span></a>
+  <a href="../workflows/"><span data-lang="zh">玩法与调色</span><span data-lang="en">Workflows</span></a>
+  <a href="../mac/"><span data-lang="zh">Mac 版</span><span data-lang="en">Mac</span></a>
+  <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+  <a href="../changelog/"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
   <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener"><span data-lang="zh">用户协议</span><span data-lang="en">Terms of Use</span></a>
   <a href="../privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
 </footer>
@@ -421,18 +434,17 @@
   btn.hidden = false;
   btn.addEventListener('click', function () {
     var next = current() === 'zh' ? 'en' : 'zh';
-    var at = location.hash.match(/^#(?:zh|en)-(s\d+)$/);   /* 停在同一条，别把人甩回页首 */
+    var at = location.hash.match(/^#(?:zh|en)-(s\d+|mac)$/);
     d.className = 'lang-' + next;
     d.lang = next === 'zh' ? 'zh-Hans' : 'en';
     try { localStorage.setItem('site-lang', next); } catch (e) {}
     paint();
-    if (at) {
-      var target = document.getElementById(next + '-' + at[1]);
-      if (target) {
-        history.replaceState(null, '', '#' + next + '-' + at[1]);
-        target.scrollIntoView();
-      }
-    }
+    var url = new URL(location.href);
+    if (url.searchParams.has('lang')) url.searchParams.set('lang', next);
+    var target = at && document.getElementById(next + '-' + at[1]);
+    if (target) url.hash = '#' + next + '-' + at[1];
+    try { history.replaceState(null, '', url.href); } catch (e) {}
+    if (target) target.scrollIntoView();
   });
 })();
 </script>

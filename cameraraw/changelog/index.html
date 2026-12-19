@@ -1,0 +1,253 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>版本更新日志 Release History · 叠光 Stillwell</title>
+<meta name="description" content="叠光（Stillwell）iPhone、iPad 与 Mac 版发布历史与更新日志（最新 iOS v3.7.1 / Mac v3.7.0）：保留流星星空堆栈、拷贝粘贴配方、包围曝光 HDR 合成、三档压缩、ProRAW 全景与原生 Mac 工作台演进记录。Published release history for Stillwell across iPhone, iPad, and Mac.">
+<meta property="og:title" content="Release History (Latest v3.7.1) · 叠光 Stillwell">
+<meta property="og:description" content="Published release notes for Stillwell (叠光) on iOS, iPadOS, and macOS from v3.0.0 to v3.7.1.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://gwongsam.github.io/cameraraw/changelog/">
+<meta property="og:image" content="https://gwongsam.github.io/cameraraw/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gwongsam.github.io/cameraraw/og-card.png">
+<link rel="canonical" href="https://gwongsam.github.io/cameraraw/changelog/">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/legal.css">
+<script>
+(function () {
+  var d = document.documentElement, lang = null;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || q === 'en') { lang = q; localStorage.setItem('site-lang', q); }
+    else if (location.hash.indexOf('#en-') === 0) lang = 'en';
+    else if (location.hash.indexOf('#zh-') === 0) lang = 'zh';
+    else lang = localStorage.getItem('site-lang');
+  } catch (e) {}
+  if (lang !== 'zh' && lang !== 'en') {
+    lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+  }
+  d.className = 'lang-' + lang;
+  d.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+})();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../">
+    <img class="brand-mark" src="../logo.svg" alt="" width="22" height="22">
+    <span data-lang="zh">叠光</span><span data-lang="en">Stillwell</span>
+    <span class="brand-sub"><span data-lang="zh">Stillwell</span><span data-lang="en">叠光</span></span>
+  </a>
+  <nav class="doc-nav">
+    <a href="../workflows/"><span data-lang="zh">玩法与调色</span><span data-lang="en">Workflows</span></a>
+    <a href="../mac/"><span data-lang="zh">Mac 版</span><span data-lang="en">Mac</span></a>
+    <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+    <a href="./" aria-current="page"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
+    <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  </nav>
+  <button class="lang-toggle" id="langToggle" type="button" hidden>EN</button>
+</header>
+
+<main>
+  <article data-lang="zh" lang="zh-Hans">
+    <h1 class="doc-title">版本更新日志</h1>
+    <p class="doc-meta"><span>当前最新版本：iPhone / iPad v3.7.1 · Mac v3.7.0</span><span>最后更新：2026-12-19</span></p>
+    <p>本页记录叠光（Stillwell）3.x 系列在 iPhone、iPad 与 Mac 三端的已发布版本演进，同步自 App Store 实际发行说明。</p>
+
+    <h2 id="zh-v3-7-1">v3.7.1 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad)</small></h2>
+    <ul>
+      <li>神牛 A2 升级到新版固件后，只允许 Godox Camera 触发闪光，叠光无法再让它与拍照同步。现在连接时会直接说明原因，不再显示含糊的蓝牙错误，也不再反复自动重连。</li>
+      <li>固件较早的 A2 不受影响。如果你的 A2 现在能在叠光里使用，升级固件后就不能用了，升级前请留意。</li>
+    </ul>
+
+    <h2 id="zh-v3-7-0">v3.7.0 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad / Mac)</small></h2>
+    <ul>
+      <li>图库与 Mac 星空堆栈新增「保留流星」：找出只在一张照片里出现的流星，贴回对齐后的星空。机位没动的话，隔很久拍的几张也能一起叠；前后相邻的照片一起选上，更容易排除卫星和飞机。</li>
+      <li>修复星空长序列堆栈时，地景可能出现硬边暗块、天空偏暗的问题（两端同步修复）。</li>
+      <li>修复拍摄星空在张数较少（八张以内）时成片过亮的问题。</li>
+      <li>修复部分堆栈 DNG 的附加信息（XMP）无法被其他软件读取的问题。</li>
+    </ul>
+
+    <h2 id="zh-v3-6-0">v3.6.0 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad)</small></h2>
+    <ul>
+      <li>新增拷贝与粘贴配方：支持在图库、查看器与编辑器中一键拷贝照片的调色与滤镜配方，并粘贴到单张或多张照片。</li>
+      <li>素材信息页升级：自动识别 iPhone 具体拍摄镜头，并在曝光信息卡中展示等效焦距。</li>
+      <li>修复从视频模式切回拍照或切换后置镜头时，ProRAW 未恢复而回落为 HEIF 的问题。</li>
+      <li>修复首次打开系统分享面板时偶发白屏的问题。</li>
+    </ul>
+
+    <h2 id="zh-v3-5-0">v3.5.0 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad)</small></h2>
+    <ul>
+      <li>新增 <code>stillwell://</code> 深层链接支持，可从 App Store 活动卡片或快捷方式直达「风光 · 长曝 · 光轨」，架稳手机把一整场烟花叠进同一张照片。</li>
+    </ul>
+
+    <h2 id="zh-v3-4-1">v3.4.1 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad)</small></h2>
+    <ul>
+      <li>ProRAW 与 RAW 直出新增三档压缩：ProRAW（DNG）支持紧凑（JPEG-XL）、无损（JPEG-XL 无损）与兼容（传统无损 JPEG）；ProRAW 直出与 Bayer 直出（10-bit HEIF）支持紧凑、标准与无损三档，格式面板同步显示预估文件大小。</li>
+      <li>图库照片查看器升级为照片级英雄转场，并支持跟手下滑收起，打开与返回更加顺滑自然。</li>
+      <li>修复图库缩略图边缘误触串行到上一行，以及返回图库时末尾缩略图闪回的问题。</li>
+    </ul>
+
+    <h2 id="zh-v3-4-0">v3.4.0 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad / Mac)</small></h2>
+    <ul>
+      <li>包围曝光：照片模式选 Bayer RAW 按一下快门拍一组不同曝光，可只存原片、只存合成的 HDR DNG，或两样都要。</li>
+      <li>媒体页与 Mac 端 HDR 合成（Pro）：选中一组包围即可合成 HDR，也认得其他相机拍的包围——Bayer DNG、其他 RAW 与 ProRAW 合成 HDR DNG，JPEG 与 HEIC 做曝光融合；Mac 端支持多组一起批量合成导出。</li>
+      <li>包围延时：风光 · 普通延时支持每格拍一组包围，在手机与 Mac 端逐格合成 HDR 视频，默认去闪烁。</li>
+      <li>画幅与裁切：照片、风光、视频、延时均支持拍摄画幅遮幅（4:3、3:2、5:4、1:1、16:9、65:24，视频另有 2:1、2.39:1）；编辑器裁切支持自由比例，纯裁切免费。</li>
+      <li>两端编辑器新增白平衡（色温、色调，带吸管）与「光比」（局部影调压缩）。</li>
+      <li>星空 DNG 夜空自动提亮，与 HEIF 成片一致，并可在「夜空」里调整；长曝、星空、景深记录拍摄姿态，支持一键扶正水平线。</li>
+      <li>景深序列可在媒体页重新合成；全景拼接与景深合成切到后台也会继续完成。</li>
+    </ul>
+
+    <h2 id="zh-v3-3-1">v3.3.1 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad)</small></h2>
+    <ul>
+      <li>修复配备 8 GB 内存的 iPhone（如 iPhone 15 Pro、iPhone 16 全系、iPhone 17）在风光模式拍长曝光时误报「此设备不支持长曝光」的问题。</li>
+    </ul>
+
+    <h2 id="zh-v3-3-0">v3.3.0 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad / Mac)</small></h2>
+    <ul>
+      <li>取景、成片与 RAW 预览跨端对齐：ProRAW 与叠光拍摄的 Bayer DNG 在 iPhone 与 Mac 端显示一致；视频取景色彩与录制文件对齐。</li>
+      <li>RAW 预览更清晰，48 MP 照片预览内存占用减半；Mac 端修复连续处理 48 MP RAW 偶发色块问题。</li>
+      <li>视频开启防抖时取景框跟随录像实际裁剪位置；修复全景拼接偶发停在 0% 的问题。</li>
+    </ul>
+
+    <h2 id="zh-v3-2-0">v3.2.0 / v3.2.1 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad / Mac)</small></h2>
+    <ul>
+      <li>视频新增「锁定曝光」，开录瞬间锁定自动曝光，避免成片亮度飘动。</li>
+      <li>修复部分尼康 RAW（如 Z8 NEF）在编辑器中无法打开的问题；图库 HDR 预览加载更快且返回不再重载。</li>
+      <li>Mac 端完善多语言界面与导出软件名口径统一为 Stillwell。</li>
+    </ul>
+
+    <h2 id="zh-v3-1-0">v3.1.0 / v3.1.1 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad / Mac)</small></h2>
+    <ul>
+      <li>正式合并原生 Mac 工作台进叠光（支持 macOS 26+），同一 Apple 账户下一次叠光 Pro 购买即可在 iPhone、iPad 与 Mac 三端通用。</li>
+      <li>提升 48 MP 多层滤镜导出与 HDR 导出稳定性，优化窄屏图库工具栏与确认弹窗。</li>
+    </ul>
+
+    <h2 id="zh-v3-0-0">v3.0.0 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad)</small></h2>
+    <ul>
+      <li>新增 ProRAW 全景：按引导拍摄分块并机内拼接，保留原片可在媒体页重新拼接。</li>
+      <li>大幅扩充胶片成像库（电影片、彩色负片、反转片），新增颗粒大小、光晕、柔化与边缘效果控制。</li>
+      <li>风光长曝新增「清场（除人）」与「光轨」，延时新增星轨与拖影模式。</li>
+      <li>升级广色域管线、更新 Apple Log / Log 2 计算还原，并在编辑器中新增独立 HDR 输出选项。</li>
+      <li>神牛蓝牙外闪新增前置镜头支持；新增一次性 7 天非续期 Pro 通行证。</li>
+    </ul>
+  </article>
+
+  <article data-lang="en" lang="en">
+    <h1 class="doc-title">Release History</h1>
+    <p class="doc-meta"><span>Latest versions: iPhone / iPad v3.7.1 · Mac v3.7.0</span><span>Last updated: 2026-12-19</span></p>
+    <p>Published App Store release notes for Stillwell 3.x across iPhone, iPad, and Mac.</p>
+
+    <h2 id="en-v3-7-1">v3.7.1 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad)</small></h2>
+    <ul>
+      <li>Newer Godox A2 firmware only lets Godox Camera trigger the flash, so Stillwell can no longer sync it with your photos. Stillwell now explains this clearly on connect instead of showing a generic Bluetooth error or looping reconnects.</li>
+      <li>A2 units on earlier firmware remain unaffected; keep this in mind before updating A2 firmware.</li>
+    </ul>
+
+    <h2 id="en-v3-7-0">v3.7.0 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad / Mac)</small></h2>
+    <ul>
+      <li>Added <strong>Keep Meteors</strong> in library and Mac astro stacking: extracts meteors appearing in a single frame and composites them onto aligned stars, using neighboring frames to help rule out satellites and aircraft.</li>
+      <li>Fixed hard-edged dark blocks in the foreground and overly dark skies on long astro sequences across both mobile and Mac.</li>
+      <li>Fixed astro captures with 8 or fewer frames turning out too bright.</li>
+      <li>Fixed embedded XMP escaping in stacked DNG files for full third-party software readability.</li>
+    </ul>
+
+    <h2 id="en-v3-6-0">v3.6.0 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad)</small></h2>
+    <ul>
+      <li>Added Copy and Paste Recipes across the library, viewer, and editor (paste onto one or multiple photos).</li>
+      <li>Upgraded media info sheet to identify the specific iPhone camera lens and display 35mm-equivalent focal length.</li>
+      <li>Fixed ProRAW occasionally falling back to HEIF when switching back from Video or changing rear lenses, and fixed blank first-open share sheets.</li>
+    </ul>
+
+    <h2 id="en-v3-5-0">v3.5.0 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad)</small></h2>
+    <ul>
+      <li>Added <code>stillwell://</code> deep links (such as opening straight into Landscape › Long Exposure › Light Trails for fireworks).</li>
+    </ul>
+
+    <h2 id="en-v3-4-1">v3.4.1 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad)</small></h2>
+    <ul>
+      <li>Added three compression tiers for ProRAW DNG (Compact JPEG-XL, Lossless JPEG-XL, Compatible lossless JPEG) and direct 10-bit HEIF (Compact, Standard, Lossless) with live file-size estimates.</li>
+      <li>Upgraded media viewer to photo-level hero transitions and velocity-driven interactive swipe-to-dismiss.</li>
+    </ul>
+
+    <h2 id="en-v3-4-0">v3.4.0 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad / Mac)</small></h2>
+    <ul>
+      <li>Exposure bracketing capture in Bayer RAW (save originals, merged HDR DNG, or both).</li>
+      <li>HDR merge in the library and on Mac (Pro), recognizing brackets from Stillwell and other cameras — RAW/ProRAW to HDR DNG, JPEG/HEIC via Mertens exposure fusion, with multi-group batch merging on Mac.</li>
+      <li>Bracketed HDR time-lapse video with deflicker enabled by default on both mobile and Mac.</li>
+      <li>Viewfinder aspect ratio masks (4:3, 3:2, 5:4, 1:1, 16:9, 65:24; video also 2:1 and 2.39:1) and free plain cropping.</li>
+      <li>Added White Balance (temperature, tint, eyedropper) and Dynamic Range local contrast compression across both editors.</li>
+      <li>Automatic night-sky brightening for astro DNGs, attitude logging for one-tap horizon leveling, library focus-stack re-compositing, and background panorama/focus-stack processing.</li>
+    </ul>
+
+    <h2 id="en-v3-3-1">v3.3.1 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad)</small></h2>
+    <ul>
+      <li>Fixed 8 GB RAM iPhones (iPhone 15 Pro, iPhone 16 lineup, iPhone 17) falsely reporting long exposure unsupported.</li>
+    </ul>
+
+    <h2 id="en-v3-3-0">v3.3.0 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad / Mac)</small></h2>
+    <ul>
+      <li>Aligned viewfinder, final capture, and RAW previews across iPhone and Mac; sharper 48 MP RAW previews at half the memory; fixed 48 MP Mac batch artefacts and panorama stitching stall at 0%.</li>
+    </ul>
+
+    <h2 id="en-v3-2-0">v3.2.0 / v3.2.1 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad / Mac)</small></h2>
+    <ul>
+      <li>Added auto-exposure lock on video recording start; fixed Nikon Z8 NEF editing; faster cached HDR gallery previews; Mac localization &amp; branding consistency.</li>
+    </ul>
+
+    <h2 id="en-v3-1-0">v3.1.0 / v3.1.1 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad / Mac)</small></h2>
+    <ul>
+      <li>Introduced the native Mac RAW workbench inside Stillwell with Universal Purchase sharing across iPhone, iPad, and Mac; improved 48 MP multi-filter and HDR export reliability.</li>
+    </ul>
+
+    <h2 id="en-v3-0-0">v3.0.0 <small style="font-weight:400;color:var(--text-muted)">(iPhone / iPad)</small></h2>
+    <ul>
+      <li>Added on-device ProRAW Panorama capture &amp; stitching, expanded 21-film stock collection with grain/halation/softness/edge controls, Clear Scene &amp; Light Trails long exposures, star-trail/drag time-lapse, wide-color pipeline, updated Apple Log / Log 2 restoration, explicit HDR editor output, front-camera Godox flash support, and the non-renewing 7-Day Pro Pass.</li>
+    </ul>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <span><span data-lang="zh">叠光</span><span data-lang="en">Stillwell</span> · <span data-lang="zh">Stillwell</span><span data-lang="en">叠光</span></span>
+  <span class="footer-spacer"></span>
+  <a href="../"><span data-lang="zh">主页</span><span data-lang="en">Home</span></a>
+  <a href="../workflows/"><span data-lang="zh">玩法与调色</span><span data-lang="en">Workflows</span></a>
+  <a href="../mac/"><span data-lang="zh">Mac 版</span><span data-lang="en">Mac</span></a>
+  <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+  <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  <a href="../privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, btn = document.getElementById('langToggle');
+  if (!btn) return;
+  function current() { return d.classList.contains('lang-en') ? 'en' : 'zh'; }
+  function paint() {
+    var zh = current() === 'zh';
+    btn.textContent = zh ? 'EN' : '中文';
+    btn.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+  }
+  paint();
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var next = current() === 'zh' ? 'en' : 'zh';
+    d.className = 'lang-' + next;
+    d.lang = next === 'zh' ? 'zh-Hans' : 'en';
+    try { localStorage.setItem('site-lang', next); } catch (e) {}
+    paint();
+    var url = new URL(location.href);
+    if (url.searchParams.has('lang')) url.searchParams.set('lang', next);
+    try { history.replaceState(null, '', url.href); } catch (e) {}
+  });
+})();
+</script>
+
+</body>
+</html>

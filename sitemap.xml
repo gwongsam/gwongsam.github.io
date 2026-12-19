@@ -109,32 +109,34 @@
     <lastmod>2026-08-25</lastmod>
   </url>
 
-  <!-- Rayloom 织光 -->
-  <url>
-    <loc>https://gwongsam.github.io/rayloom/</loc>
-    <lastmod>2026-09-14</lastmod>
-  </url>
-  <url>
-    <loc>https://gwongsam.github.io/rayloom/support/</loc>
-    <lastmod>2026-09-14</lastmod>
-  </url>
-  <url>
-    <loc>https://gwongsam.github.io/rayloom/privacy/</loc>
-    <lastmod>2026-09-14</lastmod>
-  </url>
-
-  <!-- 圆神相机 Stillwell -->
+  <!-- 叠光 Stillwell (iPhone / iPad / Mac) -->
   <url>
     <loc>https://gwongsam.github.io/cameraraw/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gwongsam.github.io/cameraraw/workflows/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gwongsam.github.io/cameraraw/mac/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gwongsam.github.io/cameraraw/compare/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gwongsam.github.io/cameraraw/changelog/</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://gwongsam.github.io/cameraraw/support/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://gwongsam.github.io/cameraraw/privacy/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
 
   <!-- 问页 Ask a Page -->

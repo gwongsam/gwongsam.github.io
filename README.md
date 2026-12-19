@@ -22,9 +22,10 @@
 │   ├── privacy/index.html    隐私政策 / Privacy Policy
 │   └── logo.svg              品牌图标，同时用作 favicon / 页头 / hero
 ├── keel/                     Keel 司元 · 复式记账
-│   └── （同上）
-└── rayloom/                  Rayloom 织光 · Mac 照片与视频工作台
-    ├── index.html · support/ · privacy/ · logo.svg
+│   └── （同上，另含 migrate/、compare/、mcp/、guides/、changelog/、llms-full.txt、og-card.png）
+└── cameraraw/                Stillwell 叠光 · iPhone / iPad RAW 相机与原生 Mac 工作台
+    ├── index.html · workflows/ · mac/ · compare/ · changelog/ · support/ · privacy/
+    ├── llms-full.txt · og-card.png · logo.svg
     └── （没有 terms/：App 里「用户协议」链的是 Apple 标准 EULA，ASC 许可协议也选标准 EULA）
 ```
 
@@ -127,9 +128,14 @@ python3 ../Keel/scripts/export-web-docs.py --site . --check
 | Keel | 教程：动账短信用豆包识别 | `https://gwongsam.github.io/keel/guides/doubao-message/` |
 | Keel | 教程：轻点背面用豆包记一笔 | `https://gwongsam.github.io/keel/guides/doubao-back-tap/` |
 | Keel | 教程：银行通知用豆包识别 | `https://gwongsam.github.io/keel/guides/doubao-notification/` |
-| Rayloom | 首页（产品介绍） | `https://gwongsam.github.io/rayloom/` |
-| Rayloom | 支持与常见问题 | `https://gwongsam.github.io/rayloom/support/` |
-| Rayloom | 隐私政策 | `https://gwongsam.github.io/rayloom/privacy/` |
+| Stillwell 叠光 | 首页（产品介绍） | `https://gwongsam.github.io/cameraraw/` |
+| Stillwell 叠光 | 11 种玩法与 6 层调色引擎 | `https://gwongsam.github.io/cameraraw/workflows/` |
+| Stillwell 叠光 | 原生 Mac 工作台指南 | `https://gwongsam.github.io/cameraraw/mac/` |
+| Stillwell 叠光 | 对比与适用边界 | `https://gwongsam.github.io/cameraraw/compare/` |
+| Stillwell 叠光 | 版本更新日志 | `https://gwongsam.github.io/cameraraw/changelog/` |
+| Stillwell 叠光 | AI / 纯文本完整规格表 | `https://gwongsam.github.io/cameraraw/llms-full.txt` |
+| Stillwell 叠光 | 支持与常见问题 | `https://gwongsam.github.io/cameraraw/support/` |
+| Stillwell 叠光 | 隐私政策 | `https://gwongsam.github.io/cameraraw/privacy/` |
 
 ## App Store Connect 四个字段怎么填
 

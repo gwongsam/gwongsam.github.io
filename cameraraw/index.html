@@ -3,18 +3,137 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>叠光 Stillwell · iPhone、iPad 与 Mac</title>
-<meta name="description" content="叠光在 iPhone 与 iPad 上支持 RAW 拍摄，在 Mac 上支持 RAW 调色、星空堆栈、延时与景深合成。Stillwell brings RAW capture to iPhone and iPad and RAW editing, star stacking, time-lapse and focus stacking to Mac.">
+<title>叠光 Stillwell · iPhone、iPad 与 Mac 原生 RAW 相机与计算摄影工作台</title>
+<meta name="description" content="叠光（Stillwell）是面向 iPhone、iPad 与 Mac 的原生 RAW 全手动相机与非破坏性计算摄影工作台：支持 ProRAW、Bayer RAW、Apple Log 与双摄，内置 11 种机内堆栈/星空/全景/景深/包围 HDR 玩法、6 层非破坏性调色与 34 款胶片成像，以及原生 Mac 批量堆栈与调色工作台——无服务器、无广告、支持一次买断三端通用。Stillwell is a native manual ProRAW &amp; Bayer RAW camera for iPhone and iPad paired with a native Mac RAW workbench: 11 computational stacking, astro, panorama, focus-stack &amp; HDR bracket workflows, 6-layer non-destructive .crrecipe editing with 34 film/render looks, zero servers, no ads, and one Universal Pro purchase.">
+<meta property="og:title" content="Stillwell 叠光 · Manual RAW Camera &amp; Native Mac Workbench">
+<meta property="og:description" content="ProRAW &amp; Bayer RAW manual camera on iPhone/iPad + native Mac RAW workbench. 11 on-device stacking, astro, panorama, focus-stack &amp; HDR bracket workflows, 34 film looks, .crrecipe sidecars, zero servers, Universal Purchase.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gwongsam.github.io/cameraraw/">
+<meta property="og:image" content="https://gwongsam.github.io/cameraraw/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gwongsam.github.io/cameraraw/og-card.png">
 <link rel="canonical" href="https://gwongsam.github.io/cameraraw/">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/legal.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Stillwell (叠光)",
+      "alternateName": ["叠光", "叠光相机", "Stillwell Camera"],
+      "url": "https://gwongsam.github.io/cameraraw/",
+      "image": "https://gwongsam.github.io/cameraraw/og-card.png",
+      "downloadUrl": "https://apps.apple.com/app/id6756509302",
+      "applicationCategory": "PhotographyApplication",
+      "operatingSystem": "iOS 26+, iPadOS 26+, macOS 26+",
+      "softwareVersion": "3.7.1",
+      "author": {
+        "@type": "Person",
+        "name": "gwongsam",
+        "url": "https://gwongsam.github.io/"
+      },
+      "inLanguage": ["de", "en", "es", "fr", "it", "ja", "ko", "pt-BR", "ru", "zh-Hans", "zh-Hant"],
+      "description": "Native manual ProRAW & Bayer RAW camera for iPhone and iPad combined with a native Mac RAW photo and video workbench (iOS 26+, iPadOS 26+, macOS 26+). Runs 11 computational photography workflows locally on device — long exposure (standard, clear scene, light trails, star sky, star trails), focus stacking, ProRAW panorama, exposure bracketing HDR merge, bracketed HDR time-lapse, and library/Mac stacking with Keep Meteors — plus a 6-layer non-destructive .crrecipe color engine with 34 film/render responses and 8+3 built-in LUTs. Zero developer servers, no account, no ads, and one Universal Purchase across iPhone, iPad, and Mac.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free Core Camera, Editing & Mac Viewer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Unlimited ProRAW, Bayer RAW & HEIF full manual capture (with 3 compression levels and aspect ratio masks), dual camera, exposure bracket raw capture, Apple Log / Open Gate video, plain time-lapse, live RAW/Log histogram/waveform/zebra/false-color aids, Godox Bluetooth flash control, Mac folder browsing & side-by-side RAW compare, Tone & LUT editing, plain cropping, presets, copy/paste recipes, and export/sharing — plus 3 free non-expiring runs for each of the 11 Pro computational workflows."
+        },
+        {
+          "@type": "Offer",
+          "name": "Stillwell Pro (7-Day Pass / 30-Day Pass / Annual Subscription / One-Time Lifetime Purchase)",
+          "description": "Universal Purchase covering iPhone, iPad, and Mac under the same Apple Account (local pricing shown on the App Store). Unlocks unlimited runs across all 11 computational photography workflows (capture, library, and Mac) and writes computed optical lens filters, color palettes, and Upright/geometry corrections into saved and exported outputs."
+        }
+      ],
+      "featureList": [
+        "Honest ProRAW (Compact/Lossless JPEG-XL & Compatible JPEG), Bayer RAW, and 10-bit HEIF full manual capture with per-axis auto controls and zero silent format substitution",
+        "Native macOS 26+ RAW photo & video workbench included in the same Universal Purchase: open folders directly (DNG, NEF, CR2, CR3, ARW, RAF, RW2, ORF, HEIC, JPEG, PNG, TIFF, MOV, MP4, M4V, MKV) with side-by-side embedded preview comparison",
+        "11 on-device computational photography workflows: 5 long-exposure modes (Standard, Clear Scene, Light Trails, Astro, Star Trails), Focus Stacking, ProRAW Panorama, Time-Lapse Stack, Library/Mac Stack (with Keep Meteors), HDR Exposure Bracket Merge (including third-party camera brackets), and Bracketed HDR Time-Lapse with deflicker",
+        "6-layer non-destructive rendering pipeline (Optical, Tone, Render/Film, LUT, Palette, Texture) stored as portable .crrecipe sidecars shared between iPhone, iPad, and Mac",
+        "34 built-in imaging responses (5 tones, 21 spektrafilm-derived cinema/negative/slide stocks, CCD AV105, Classic CC, 5 instant films, disposable 400) plus 8 built-in style LUTs, 3 Apple Log restorations, and custom .cube import",
+        "Dual-camera capture (front+rear or dual-rear, separate/PiP/split-screen), Apple Log / Log 2 & Open Gate video, live RAW/Log exposure scopes, Spatial depth/person exposure, and Godox Bluetooth external flash control",
+        "Local-first privacy: zero developer servers, no accounts, no ads, no third-party analytics or tracking SDKs"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Stillwell include both an iPhone/iPad RAW camera and a native Mac RAW workbench in one purchase?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Stillwell is one Universal Purchase covering iPhone (iOS 26+), iPad (iPadOS 26+), and Mac (macOS 26+). Shooting, manual RAW capture, and field stacking happen on iPhone and iPad, while the native Mac workbench opens folders of camera RAW files (DNG, NEF, CR2, CR3, ARW, RAF, RW2, ORF), edits non-destructively with the same .crrecipe sidecar format, and batch-processes star stacks (with Keep Meteors), HDR exposure brackets, time-lapses, and focus stacks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is free in Stillwell, and how does Stillwell Pro pricing work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Full manual ProRAW/Bayer RAW/HEIF capture, dual-camera shooting, Apple Log video, plain time-lapse, viewfinder scopes, Tone/White Balance/Dynamic Range/Curves and LUT editing, plain cropping, presets, Mac folder viewing, and exporting with Tone and LUT are permanently free with no watermark or ads. Each of the 11 Pro computational workflows includes 3 free full-quality runs that never expire, and Pro creative layers (optical lens filters, color palette, Upright/geometry) can be previewed and edited freely. Stillwell Pro offers non-renewing 7-day and 30-day passes, an annual subscription, and a one-time lifetime buyout."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Stillwell stack RAW files or HDR brackets shot on dedicated mirrorless or DSLR cameras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. On Mac (and in the iPhone/iPad media library for imported files), Stillwell reads camera RAW formats supported by macOS — DNG, NEF, CR2, CR3, ARW, RAF, RW2, and ORF — as well as HEIC, JPEG, PNG, and TIFF. You can run Average, Maximum, and Astro stacks (with Keep Meteors) outputting linear DNG, merge exposure brackets from other cameras into HDR DNG (RAW) or Mertens exposure fusion (JPEG/HEIC), build deflickered bracketed time-lapses, and composite focus-bracketed DNG sequences."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does editing in Stillwell modify my original RAW photos, and can recipes move between iPhone and Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Originals are never modified unless you explicitly choose Overwrite Original on export. Every edit is written into a hidden .crrecipe sidecar file beside the original photo. Because iPhone, iPad, and Mac share the same MediaEngine color pipeline, moving a photo together with its .crrecipe sidecar preserves your exact look across devices."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What makes Stillwell's long exposure, astro stacking, and panorama different from ordinary camera filters?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Stillwell computes results from real multi-frame RAW captures directly on device rather than applying single-frame blur overlays. Astro mode aligns stars across frames, supports Keep Meteors in library/Mac stacking, and preserves foregrounds; Clear Scene removes passers-by; Light Trails stacks moving lights and fireworks; Focus Stacking sweeps lens focus automatically; Panorama captures ProRAW tiles and stitches them locally; and both capture and processing can be stopped early without losing your result."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Stillwell upload my photos to servers, require an account, or use AI cloud services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Stillwell operates zero developer servers, requires no account, and contains no ads or third-party analytics SDKs. All RAW decoding, stacking, and grading run locally on your device. Optional depth estimation downloads the pinned open-source Apache-2.0 Depth Anything V2 Small CoreML model from Hugging Face only when you explicitly request it, and your photos are never uploaded."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What OS versions are required, and what does Stillwell intentionally NOT do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Stillwell requires iOS 26+, iPadOS 26+, or macOS 26+ (no Android, Windows, or web app). By design, it does not host a proprietary cloud photo sync library, does not include generative AI object removal or pixel-level Photoshop retouching brushes, and does not include Family Sharing on Pro purchases."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <script>
-/* 在首帧前定语言，避免中英文闪一下。无 JS 时 <html> 不带 class，两种语言都显示。 */
+/* 在首帧前定语言，避免中英文闪一下。无 JS 时 <html> 不带 class，两种语言都显示——
+   静态抓取器与搜索引擎在无脚本时依然完整可读。 */
 (function () {
   var d = document.documentElement, lang = null;
   try {
     var q = new URLSearchParams(location.search).get('lang');
-    if (q === 'zh' || q === 'en') lang = q;
+    if (q === 'zh' || q === 'en') { lang = q; localStorage.setItem('site-lang', q); }
     else lang = localStorage.getItem('site-lang');
   } catch (e) {}
   if (lang !== 'zh' && lang !== 'en') {
@@ -31,8 +150,13 @@
   <a class="brand" href="./">
     <img class="brand-mark" src="logo.svg" alt="" width="22" height="22">
     <span data-lang="zh">叠光</span><span data-lang="en">Stillwell</span>
+    <span class="brand-sub"><span data-lang="zh">Stillwell</span><span data-lang="en">叠光</span></span>
   </a>
   <nav class="doc-nav">
+    <a href="workflows/"><span data-lang="zh">玩法与调色</span><span data-lang="en">Workflows</span></a>
+    <a href="mac/"><span data-lang="zh">Mac 版</span><span data-lang="en">Mac</span></a>
+    <a href="compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+    <a href="changelog/"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
     <a href="support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
     <a href="privacy/"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
   </nav>
@@ -42,101 +166,191 @@
 <main>
   <div class="hero">
     <img class="hero-mark" src="logo.svg" alt="" width="62" height="62">
-    <h1><span data-lang="zh">叠光</span><span data-lang="en">Stillwell</span></h1>
-    <p data-lang="zh">用 iPhone 和 iPad 拍 RAW，用 Mac 调色、叠星空、做延时和景深合成。<br>编辑存成配方，处理在设备上完成。</p>
-    <p data-lang="en">Shoot RAW on iPhone and iPad. Edit RAW, stack star photos, and create time-lapses and focus stacks on Mac.<br>Edits are saved as recipes and processing happens on your device.</p>
-    <p class="hero-badge"><a href="https://apps.apple.com/app/id6756509302" target="_blank" rel="noopener"><span data-lang="zh">在 App Store 查看叠光</span><span data-lang="en">View Stillwell on the App Store</span></a></p>
+    <h1><span data-lang="zh">叠光</span><span data-lang="en">Stillwell</span> <span class="hero-alt"><span data-lang="zh">Stillwell</span><span data-lang="en">叠光</span></span></h1>
+    <p data-lang="zh">面向 <strong>iPhone、iPad 与 Mac</strong> 的原生 <strong>RAW 全手动相机、非破坏性调色与计算摄影工作台</strong>。<br>手机端直出 ProRAW / Bayer RAW 与 11 种机内堆栈合成，Mac 端直接打开文件夹修图、叠星空、合包围 HDR 与做延时——无服务器、无广告、支持一次买断三端通用。</p>
+    <p data-lang="en">A native <strong>manual RAW camera, non-destructive color engine, and computational photography workbench</strong> for <strong>iPhone, iPad, and Mac</strong>.<br>Shoot honest ProRAW and Bayer RAW with 11 on-device stacking &amp; HDR workflows on mobile, then browse folders, grade, stack stars, merge brackets, and render time-lapses natively on Mac — zero servers, no ads, one Universal Purchase.</p>
+    <p class="hero-badge"><a href="https://apps.apple.com/app/id6756509302" target="_blank" rel="noopener"><span data-lang="zh">在 App Store 下载叠光（iPhone · iPad · Mac）</span><span data-lang="en">Download Stillwell on the App Store (iPhone · iPad · Mac)</span></a></p>
   </div>
 
   <section>
-    <h2 data-lang="zh">iPhone 与 iPad</h2>
-    <h2 data-lang="en">iPhone and iPad</h2>
+    <h2 data-lang="zh">它是什么</h2>
+    <h2 data-lang="en">What it is</h2>
     <div class="card-grid">
       <div class="card card-static">
-        <div class="card-title" data-lang="zh">选了什么，就出什么</div>
-        <div class="card-title" data-lang="en">What you pick is what you get</div>
-        <div class="card-desc" data-lang="zh">ProRAW、Bayer RAW、HEIF 任选，分辨率与位深自己定。快门、ISO、白平衡、对焦全手动，也可以只手动其中一项。这台机器、这枚镜头拍不了的格式，会直接标明不支持，而不是偷偷换一种拍。</div>
-        <div class="card-desc" data-lang="en">ProRAW, Bayer RAW, or HEIF, with resolution and bit depth up to you. Shutter, ISO, white balance, and focus can each go manual on their own. Formats your device or lens can't actually produce are marked unsupported rather than quietly swapped for something else.</div>
+        <div class="card-title" data-lang="zh">诚实的 RAW 全手动与专业拍摄</div>
+        <div class="card-title" data-lang="en">Honest manual RAW, bracketing &amp; dual camera</div>
+        <div class="card-desc" data-lang="zh">ProRAW（JPEG-XL 紧凑 / 无损与兼容三档）、Bayer RAW、10-bit HEIF 任选，设备或镜头不支持的格式直接灰显并写明原因，绝不静默替换。快门、ISO、白平衡、对焦与可变光圈可逐项独立手动；支持自由画幅遮幅、包围曝光、双摄、Apple Log / Open Gate 录像、RAW/Log 实时示波器，以及神牛蓝牙外闪控制。</div>
+        <div class="card-desc" data-lang="en">Choose ProRAW (Compact/Lossless JPEG-XL or Compatible JPEG), Bayer RAW, or 10-bit HEIF — unsupported formats are explicitly disabled with a reason, never silently swapped. Independent manual or auto exposure axes, aspect ratio masks, exposure bracketing, dual-camera shooting, Apple Log / Open Gate video, live RAW/Log scopes, and Godox Bluetooth flash control.</div>
       </div>
       <div class="card card-static">
-        <div class="card-title" data-lang="zh">算出来的曝光</div>
-        <div class="card-title" data-lang="en">Exposures that are computed</div>
-        <div class="card-desc" data-lang="zh">长曝、星空、星轨、景深合成与延时收在「风光」一格里，边拍边合成，采集段与合成段随时能停。星空按星点对齐，星轨边拍边累积，景深一次扫焦前后都实。</div>
-        <div class="card-desc" data-lang="en">Long exposure, star stacking, star trails, focus stacking, and time-lapse live under one mode, combining frames as they arrive. Both capture and merge can be stopped at any point. Stars are aligned by their own motion; a single focus sweep comes back sharp front to back.</div>
+        <div class="card-title" data-lang="zh">11 种机内计算摄影与堆栈</div>
+        <div class="card-title" data-lang="en">11 on-device computational workflows</div>
+        <div class="card-desc" data-lang="zh">长曝（标准、清场除人、光轨烟花、星空、星轨）、自动扫焦景深合成、ProRAW 全景拼接、包围曝光 HDR 合成与曝光融合、包围延时去闪烁视频、图库星空堆栈（含「保留流星」）。边拍边合，随时可停，RAW 堆栈可输出线性 DNG 底片。</div>
+        <div class="card-desc" data-lang="en">Long exposure (Standard, Clear Scene, Light Trails, Astro, Star Trails), automated Focus Stacking, ProRAW Panorama, exposure-bracket HDR merge &amp; fusion, deflickered bracketed HDR time-lapse, and library Astro stacking with Keep Meteors. Stop capture or merging anytime; RAW stacks output linear DNG.</div>
       </div>
       <div class="card card-static">
-        <div class="card-title" data-lang="zh">按快门前就定调子</div>
-        <div class="card-title" data-lang="en">Set the look before the shutter</div>
-        <div class="card-desc" data-lang="zh">镜前那块玻璃（黑柔、白柔、星光镜、拉丝光）是算出来的，不是贴图；再叠光影、LUT 与调色盘，取景时就是成片的样子。相机与相册共用同一套滤镜。</div>
-        <div class="card-desc" data-lang="en">The lens filters — diffusion, star, and anamorphic streak — are computed optics, not overlays. Stack tone curves, LUTs, and a color palette on top, and the viewfinder already shows the final look. The camera and the library share one filter stack.</div>
+        <div class="card-title" data-lang="zh">6 层非破坏性调色与 34 款胶片成像</div>
+        <div class="card-title" data-lang="en">6-layer .crrecipe engine &amp; 34 film/render looks</div>
+        <div class="card-desc" data-lang="zh">镜前物理光学（黑丝绒/黑柔/白柔/星光镜/拉丝光）→ 光影（白平衡、光比、四通道曲线）→ 成像（34 款基础影调、电影片/负片/反转片、CCD 与拍立得）→ LUT（内置 8+3 条与自定义 .cube）→ 调色盘 → 质感，外加建筑扶正与空间分区深度曝光。编辑存为 <code>.crrecipe</code> 隐藏边车，原片零改动，支持跨图拷贝粘贴。</div>
+        <div class="card-desc" data-lang="en">Computed optics (Black Velvet, Black/White Mist, Star, Anamorphic Streak) → Tone (White Balance, Dynamic Range, 4-channel curves) → Render (34 tones, cinema/negative/slide stocks, CCD &amp; instant film) → LUT (8+3 built-in &amp; custom .cube) → Palette → Texture, plus Upright and Spatial depth exposure. Saved as portable <code>.crrecipe</code> sidecars beside untouched originals.</div>
+      </div>
+      <div class="card card-static">
+        <div class="card-title" data-lang="zh">原生 Mac 工作台，同一份购买三端通用</div>
+        <div class="card-title" data-lang="en">Native Mac workbench included in one purchase</div>
+        <div class="card-desc" data-lang="zh">免导入闭源图库，打开文件夹即看常见相机 RAW（DNG / NEF / CR2 / CR3 / ARW / RAF / RW2 / ORF）与视频，支持相机内嵌预览并排对比。与 iPhone 共用同一套 6 层调色与 <code>.crrecipe</code> 边车，检查器一站完成堆栈、第三方相机包围 HDR、延时、景深与批量后台导出。</div>
+        <div class="card-desc" data-lang="en">No proprietary catalog import: open folders of camera RAWs (DNG, NEF, CR2, CR3, ARW, RAF, RW2, ORF) and video directly, compare camera-embedded previews side by side, edit with shared <code>.crrecipe</code> sidecars, and batch-run stacks, third-party camera HDR brackets, time-lapses, focus stacks, and background exports.</div>
       </div>
     </div>
   </section>
 
   <section>
-    <h2 data-lang="zh">机内能合成什么</h2>
-    <h2 data-lang="en">What it can combine</h2>
-
-    <!-- 两种语言各自一整张表。若改成一行里塞 4 个 <td>，无 JS 时 4 列会对上 2 个表头，表直接塌掉。 -->
+    <h2 data-lang="zh">产品规格一览</h2>
+    <h2 data-lang="en">At a glance</h2>
     <div class="table-wrap" data-lang="zh">
       <table>
-        <thead><tr><th>玩法</th><th>做什么</th></tr></thead>
         <tbody>
-          <tr><td>长曝 · 标准</td><td>RAW 帧堆栈，拍夜景与流水；边拍边叠，随时可停</td></tr>
-          <tr><td>长曝 · 星空</td><td>按星点对齐后堆栈，提升暗部信噪比；星野、流星、彗星与地景 HDR</td></tr>
-          <tr><td>长曝 · 星轨</td><td>边拍边累积的星轨，可选地面除杂</td></tr>
-          <tr><td>景深合成</td><td>一次扫焦采集并融合，成片出 HEIF、Bayer RAW、TIFF 或 PNG</td></tr>
-          <tr><td>延时</td><td>普通延时，或带降噪堆栈、除杂堆栈；也能直接对相册里选中的照片做</td></tr>
-          <tr><td>图库堆栈</td><td>平均（降噪、抹平水面与人流）、最大值（星轨、光轨、烟花）、星空；可出 DNG</td></tr>
+          <tr><th>支持平台与系统</th><td>iPhone（iOS 26+）、iPad（iPadOS 26+）、原生 Mac（macOS 26+）；同一 Apple 账户下一次购买三端通用</td></tr>
+          <tr><th>拍摄格式（iPhone / iPad）</th><td>ProRAW（JPEG-XL 紧凑 / 无损、兼容无损 JPEG）、Bayer RAW、10-bit HEIF（三档压缩）、HEIF；Apple Log / Log 2 与 Open Gate 视频；自由画幅与双摄</td></tr>
+          <tr><th>Mac 读取与导出格式</th><td>读取：DNG、NEF、CR2、CR3、ARW、RAF、RW2、ORF、HEIC/HEIF、JPEG、PNG、TIFF、MOV、MP4、M4V、MKV；导出：HEIF（8/10 位）、16 位 TIFF、PNG、线性 DNG（合成）、HEVC 视频</td></tr>
+          <tr><th>11 种计算摄影玩法</th><td>长曝（标准 / 清场 / 光轨 / 星空 / 星轨）、景深合成、ProRAW 全景、延时堆栈、图库/Mac 堆栈（平均 / 最大值 / 星空含保留流星）、包围 HDR 合成与曝光融合、延时视频堆栈与包围延时</td></tr>
+          <tr><th>调色与成像引擎</th><td>6 层非破坏性管线（<code>.crrecipe</code> 边车）；5 种物理光学镜前滤镜、34 款胶片与成像响应、8 条内置风格 LUT + 3 条 Apple Log 还原、自定义 <code>.cube</code>（2–128）、空间分区曝光与独立 HDR 输出</td></tr>
+          <tr><th>定价与试用</th><td>基础拍摄、浏览、光影与 LUT 调色导出、普通延时<strong>永久免费（无水印无广告）</strong>；11 种 Pro 玩法<strong>各送 3 次完整成片、不过期</strong>；提供 7 天 / 30 天非续期通行证、年度订阅与<strong>一次性永久买断</strong></td></tr>
+          <tr><th>隐私与界面语言</th><td>无开发者服务器、无账号、无广告、无第三方追踪 SDK；内置 <strong>11 种界面语言</strong>（简繁中文、英、日、韩、德、西、法、意、葡、俄）</td></tr>
         </tbody>
       </table>
     </div>
     <div class="table-wrap" data-lang="en">
       <table>
-        <thead><tr><th>Workflow</th><th>What it does</th></tr></thead>
         <tbody>
-          <tr><td>Long exposure — standard</td><td>Stacks RAW frames for night scenes and flowing water, merging as it captures and stopping whenever you like</td></tr>
-          <tr><td>Long exposure — star sky</td><td>Aligns on the stars before stacking for cleaner shadows: star fields, meteors, comets, and HDR foregrounds</td></tr>
-          <tr><td>Long exposure — star trails</td><td>Accumulates trails while shooting, with optional ground clean-up</td></tr>
-          <tr><td>Focus stack</td><td>Captures a focus sweep and merges it, saved as HEIF, Bayer RAW, TIFF, or PNG</td></tr>
-          <tr><td>Time-lapse</td><td>Plain, or with a noise-reduction or clean-up stack; can also run on photos you select in the library</td></tr>
-          <tr><td>Library stack</td><td>Average (noise reduction, smoothing water and crowds), Maximum (trails and fireworks), or Star sky; can output DNG</td></tr>
+          <tr><th>Platforms &amp; OS</th><td>Native iOS 26+, iPadOS 26+, and macOS 26+ — one Universal Purchase shared across iPhone, iPad, and Mac under the same Apple Account</td></tr>
+          <tr><th>Capture Formats (Mobile)</th><td>ProRAW (Compact/Lossless JPEG-XL &amp; Compatible JPEG), Bayer RAW, 10-bit HEIF (3 compression levels), HEIF; Apple Log / Log 2 &amp; Open Gate video; aspect ratio masks &amp; dual camera</td></tr>
+          <tr><th>Mac Input &amp; Export</th><td>Reads DNG, NEF, CR2, CR3, ARW, RAF, RW2, ORF, HEIC/HEIF, JPEG, PNG, TIFF, MOV, MP4, M4V, MKV. Exports HEIF (8/10-bit), 16-bit TIFF, PNG, linear DNG (composites), and HEVC video</td></tr>
+          <tr><th>11 Computational Workflows</th><td>Long exposure (Standard, Clear Scene, Light Trails, Astro, Star Trails), Focus Stacking, ProRAW Panorama, Time-Lapse Stack, Library/Mac Stack (Average, Max, Astro + Keep Meteors), HDR Bracket Merge &amp; Fusion, and Time-Lapse / Bracketed HDR Video</td></tr>
+          <tr><th>Color &amp; Render Engine</th><td>6-layer non-destructive pipeline (<code>.crrecipe</code> sidecar); 5 computed optical filters, 34 film/render looks, 8 built-in style LUTs + 3 Apple Log restores, custom <code>.cube</code> (2–128), Spatial depth exposure &amp; explicit HDR output</td></tr>
+          <tr><th>Pricing &amp; Trial</th><td>Core capture, browsing, Tone &amp; LUT editing/export, and plain time-lapse are <strong>free forever (no watermark, no ads)</strong>. All 11 Pro workflows include <strong>3 free full-quality runs each (never expire)</strong>. 7-day / 30-day non-renewing passes, annual subscription, or <strong>one-time lifetime buyout</strong></td></tr>
+          <tr><th>Privacy &amp; Languages</th><td>Zero developer servers, no account, no ads, no third-party analytics SDKs; <strong>11 UI languages</strong> (EN, zh-Hans, zh-Hant, JA, KO, DE, ES, FR, IT, pt-BR, RU)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-lang="zh">免费与叠光 Pro</h2>
+    <h2 data-lang="en">Free and Stillwell Pro</h2>
+    <p data-lang="zh"><strong>拍摄、看图、光影与 LUT 调色、普通导出与普通延时永久免费，无水印、无广告。</strong>只有多帧计算摄影合成（11 种玩法各送 3 次完整成片、不过期）与镜前光学、调色盘、扶正几何落盘成片需要叠光 Pro。</p>
+    <p data-lang="en"><strong>Shooting, browsing, Tone &amp; LUT editing, standard export, and plain time-lapse are free forever with no watermark and no ads.</strong> Stillwell Pro unlocks unlimited runs across the 11 multi-frame computational workflows (each comes with 3 free non-expiring full results) and writes computed optical filters, color palettes, and Upright/geometry into saved outputs.</p>
+
+    <div class="table-wrap" data-lang="zh">
+      <table>
+        <thead><tr><th>一直免费（不限次数 · 无水印）</th><th>叠光 Pro（11 种玩法各送 3 次 / 图层落盘成片）</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>ProRAW / Bayer RAW / HEIF 全手动拍摄、三档压缩与自由画幅<br>包围曝光原片拍摄 · 双摄（分存 / 画中画 / 分屏）<br>Apple Log / Log 2 与 Open Gate 录像、锁定曝光、单段剪辑<br>实时直方图 / 波形 / 斑马纹 / 伪色 · 神牛蓝牙外闪控制<br>普通延时拍摄与生成 · 纯裁切 · 版权与署名元数据<br>光影（白平衡、光比、四曲线、分区曝光）与 LUT（内置与导入）编辑及导出<br>配方预设 · 拷贝粘贴配方 · Mac 文件夹看图、对比与常规导出</td>
+            <td><strong>拍摄端 8 种玩法（各送 3 次，不过期）</strong>：长曝·标准 / 清场 / 光轨 / 星空 / 星轨 · 景深合成 · 延时堆栈 · ProRAW 全景拼接<br><strong>媒体页与 Mac 端 3 种玩法（各送 3 次，不过期）</strong>：图库/Mac 堆栈（平均 / 最大值 / 星空含保留流星）· 包围 HDR 合成与曝光融合（含包围延时）· 延时视频堆栈<br><strong>Pro 创作图层落盘成片（预览与调参免费不限次）</strong>：镜前 5 种物理光学滤镜 · 调色盘 · 扶正与几何透视<br>包含后续新增的全部 Pro 功能</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap" data-lang="en">
+      <table>
+        <thead><tr><th>Free forever (Unlimited · No watermark)</th><th>Stillwell Pro (3 free runs each / written to output)</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Full manual ProRAW, Bayer RAW &amp; HEIF capture, 3 compression levels &amp; aspect masks<br>Raw exposure bracketing · Dual camera (separate / PiP / split-screen)<br>Apple Log / Log 2 &amp; Open Gate video, exposure lock, single-range trim<br>Live histogram, waveform, zebra &amp; false color · Godox Bluetooth flash control<br>Plain time-lapse · Plain cropping · Copyright &amp; credit metadata<br>Tone (White Balance, Dynamic Range, 4 curves, Spatial) &amp; LUT editing/export<br>Presets · Copy/Paste recipes · Mac folder viewing, compare &amp; standard exports</td>
+            <td><strong>8 Capture workflows (3 free runs each, never expire)</strong>: Long exposure (Standard, Clear Scene, Light Trails, Astro, Star Trails) · Focus stacking · Time-lapse stack · ProRAW Panorama<br><strong>3 Library &amp; Mac workflows (3 free runs each, never expire)</strong>: Library/Mac stack (Average, Max, Astro with Keep Meteors) · HDR bracket merge &amp; exposure fusion (plus bracketed time-lapse) · Time-lapse video stack<br><strong>Pro creative layers in saved output (unlimited free preview &amp; editing)</strong>: 5 computed optical filters · Color palette · Upright &amp; geometry<br>Includes every Pro feature added later</td>
+          </tr>
         </tbody>
       </table>
     </div>
 
-    <p class="doc-meta" data-lang="zh">视频支持 Apple Log 与 Open Gate 整幅读出，可单段剪辑，Log 素材挂上输入还原表再调色。照片与视频的元数据里可以写入作者、版权声明、联系方式与使用条款。需要 iOS 26 或 iPadOS 26 及以上版本。</p>
-    <p class="doc-meta" data-lang="en">Video supports Apple Log and full-sensor Open Gate readout, single-range trimming, and restore LUTs for Log footage before grading. Photos and videos can carry your own author, copyright, contact, and terms of use in their metadata. Requires iOS 26 or iPadOS 26 or later.</p>
-  </section>
-
-
-  <section>
-    <h2>Mac</h2>
-    <p data-lang="zh">打开文件夹或选取几张素材即可浏览 RAW 照片和视频。通过光影曲线、LUT、镜前滤镜和调色盘调整画面，在对比视图里查看编辑前后的差异。</p>
-    <p data-lang="en">Open a folder or select files to browse RAW photos and video. Use tone curves, LUTs, lens filters and the colour palette, then check your edits side by side in Compare view.</p>
-    <p data-lang="zh">将一组照片做成星空堆栈、延时视频或景深合成。叠光 3.1.0 的原生 Mac 版需要 macOS 26 或更高版本。</p>
-    <p data-lang="en">Combine a sequence into a star stack, a time-lapse or a focus stack. The native Mac app is part of Stillwell 3.1.0 and requires macOS 26 or later.</p>
+    <p class="doc-meta" data-lang="zh">叠光 Pro 提供 <strong>7 天通行证</strong>、<strong>30 天通行证</strong>（均为一次性，不自动续费，到期前再买自动顺延）、<strong>年度订阅</strong>（自动续期）与<strong>永久买断</strong>（一次付费，永不续费）。使用同一 Apple 账户在 iPhone、iPad 与 Mac 间共享权益（不支持家人共享），具体价格以 App Store 显示为准。</p>
+    <p class="doc-meta" data-lang="en">Stillwell Pro is available as a <strong>7-day pass</strong>, <strong>30-day pass</strong> (both one-time, non-renewing; buying another before expiry extends it), <strong>annual subscription</strong> (auto-renewing), or <strong>one-time lifetime buyout</strong> (never renews). Shared across iPhone, iPad, and Mac under the same Apple Account (not Family Shareable); local pricing is shown on the App Store.</p>
   </section>
 
   <section>
-    <h2 data-lang="zh">价格与隐私</h2>
-    <h2 data-lang="en">Pricing and privacy</h2>
-    <p data-lang="zh">叠光免费下载。部分计算摄影玩法每种有免费成片次数，普通浏览和编辑免费。叠光 Pro 提供 7 天通行证、30 天通行证、年度订阅和永久解锁。使用同一 Apple 账户可在 iPhone、iPad 和 Mac 上共用购买。照片、视频和配方由设备处理，具体见隐私政策。</p>
-    <p data-lang="en">Stillwell is free to download, with free browsing and editing and a limited number of free results for some workflows. Stillwell Pro is available as a 7-day pass, 30-day pass, annual subscription or lifetime purchase. Use the same Apple Account to share the purchase across iPhone, iPad and Mac. Photos, videos and recipes are processed on your device.</p>
+    <h2 data-lang="zh">常见问题（FAQ）</h2>
+    <h2 data-lang="en">Frequently asked questions</h2>
+
+    <div data-lang="zh">
+      <h3>买一次叠光 Pro，iPhone、iPad 和 Mac 都能用吗？</h3>
+      <p>可以。叠光是三端通用购买：使用同一个 Apple 账户，在任意一端解锁叠光 Pro（无论通行证、年度还是永久买断），即可在 iPhone、iPad 与 Mac 之间恢复共用，无需分开付费。</p>
+      <h3>叠光 Mac 版能处理相机（尼康、佳能、索尼、富士等）拍的 RAW 吗？</h3>
+      <p>可以。Mac 版直接打开本地文件夹即可浏览与编辑 <strong>DNG、NEF、CR2、CR3、ARW、RAF、RW2、ORF</strong> 等由 macOS 系统解码的相机 RAW，以及 HEIC、JPEG、PNG、TIFF 与 MOV/MP4/M4V/MKV 视频。同样支持对相机拍的序列做星空堆栈（含保留流星、可出线性 DNG）、包围曝光 HDR 合成/曝光融合、延时视频与 DNG 景深合成。详见<a href="mac/">原生 Mac 工作台指南</a>。</p>
+      <h3>为什么计算摄影按「每种 3 次」试用，而不是按天数？</h3>
+      <p>星空、星轨、银河与风光长曝受天气和行程影响，7 天限时试用常常碰不上一个晴夜。按次数计且不过期，你可以留到真正出门拍照的那天再试；取消或合成失败均不扣次数，只有成片真正落地才算一次。</p>
+      <h3>编辑会改动原片吗？iPhone 调的配方能带到 Mac 上吗？</h3>
+      <p>原片一个字节不动（除非导出时主动勾选「覆盖原文件」）。所有调色参数存成原片旁边的隐藏文件 <code>.crrecipe</code>。iPhone、iPad 与 Mac 共用同一套渲染管线，把原片连同边车配方一起拷到 Mac，就能以一致的外观继续细调或批量导出。</p>
+      <h3>叠光会上传我的照片或使用云端 AI 修图吗？</h3>
+      <p>不会。叠光没有开发者服务器、没有账号、没有广告、没有第三方统计 SDK，所有拍摄、RAW 显影与堆栈合成均在设备本地完成。仅在你在编辑器主动点击「估算深度」且本机未缓存模型时，按需从 Hugging Face 下载经 SHA-256 校验的开源 CoreML 深度模型（Depth Anything V2 Small），照片本身从不离开设备。</p>
+      <h3>系统要求是什么？哪些需求不适合选叠光？</h3>
+      <p>需要 <strong>iOS 26 / iPadOS 26 / macOS 26 及以上系统</strong>，无 Android、Windows 或网页版。叠光专注诚实 RAW 拍摄、物理光学与胶片色彩以及多帧计算摄影，不做云端托管相册同步、不做 Photoshop 式像素涂抹或 AI 生成式消除，也不支持 Pro 家人共享。详细选型对照见<a href="compare/">对比与适用边界</a>。</p>
+    </div>
+
+    <div data-lang="en">
+      <h3>Does one Stillwell Pro purchase cover iPhone, iPad, and Mac?</h3>
+      <p>Yes. Stillwell is a Universal Purchase across iPhone, iPad, and Mac. Any Pro option (7-day pass, 30-day pass, annual subscription, or lifetime buyout) is shared across your devices signed in to the same Apple Account via Restore Purchases.</p>
+      <h3>Can the Mac edition process RAW files and brackets from Nikon, Canon, Sony, or Fujifilm cameras?</h3>
+      <p>Yes. Stillwell on Mac opens local folders directly and reads macOS-supported camera RAW files — <strong>DNG, NEF, CR2, CR3, ARW, RAF, RW2, and ORF</strong> — plus HEIC, JPEG, PNG, TIFF, and MOV/MP4/M4V/MKV video. You can stack astro sequences (with Keep Meteors and linear DNG output), merge exposure brackets from other cameras into HDR DNG or Mertens exposure fusion, render time-lapses, and composite focus-bracketed DNGs. See the <a href="mac/">Native Mac Workbench Guide</a>.</p>
+      <h3>Why are Pro workflows tried by 3 free runs each instead of a time-limited trial?</h3>
+      <p>Astrophotography and landscape long exposures depend on clear skies and travel; a 7-day countdown rarely lines up with a clear night. Giving 3 non-expiring full renders per workflow lets you test each one when conditions are right. Cancellations and failed merges never consume a run.</p>
+      <h3>Does editing alter my originals, and do recipes transfer between iPhone and Mac?</h3>
+      <p>Originals stay untouched unless you explicitly choose Overwrite Original when exporting. Adjustments live in a hidden <code>.crrecipe</code> sidecar file beside the photo. Because iPhone, iPad, and Mac share one color engine, copying a photo with its sidecar preserves the exact look across devices.</p>
+      <h3>Does Stillwell upload my photos or run cloud AI processing?</h3>
+      <p>No. Stillwell has zero developer servers, no accounts, no ads, and no third-party analytics SDKs. Everything runs locally on device. Only when you explicitly tap Estimate Depth (and the model is not yet cached) does Stillwell download the pinned, SHA-256-verified open-source CoreML Depth Anything V2 Small model from Hugging Face — your photos are never uploaded.</p>
+      <h3>What OS versions are required, and when should I NOT choose Stillwell?</h3>
+      <p>Stillwell requires <strong>iOS 26+, iPadOS 26+, or macOS 26+</strong> (no Android, Windows, or web version). It is focused on manual RAW capture, computed optical/film color science, and multi-frame computational stacking — it does not offer cloud library sync, generative AI object removal/pixel retouching, or Family Sharing on Pro. See <a href="compare/">Comparison &amp; Fit</a> for full details.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-lang="zh">文档与专题资料</h2>
+    <h2 data-lang="en">Guides &amp; deep dives</h2>
     <div class="card-grid">
+      <a class="card" href="workflows/">
+        <div class="card-title"><span data-lang="zh">11 种玩法与 6 层调色引擎</span><span data-lang="en">11 Workflows &amp; 6-Layer Color Engine</span></div>
+        <div class="card-desc" data-lang="zh">长曝 5 档、星空保留流星、包围 HDR、景深、全景、延时、34 款胶片成像、5 种物理光学滤镜与神牛蓝牙外闪详表。</div>
+        <div class="card-desc" data-lang="en">All 11 computational workflows, 34 film/render looks, 5 computed optics, 8+3 built-in LUTs, dual camera, Apple Log &amp; Godox flash details.</div>
+      </a>
+      <a class="card" href="mac/">
+        <div class="card-title"><span data-lang="zh">原生 Mac 工作台指南</span><span data-lang="en">Native Mac Workbench Guide</span></div>
+        <div class="card-desc" data-lang="zh">免图库打开文件夹看各家 RAW、相机内嵌预览对比、堆栈/包围/延时/景深五大检查器玩法与批量导出快捷键。</div>
+        <div class="card-desc" data-lang="en">Folder-first camera RAW viewing, embedded-preview compare, 5 batch workflows (Stack, Bracket, Time-Lapse, Focus, Export) &amp; shortcuts.</div>
+      </a>
+      <a class="card" href="compare/">
+        <div class="card-title"><span data-lang="zh">对比与适用边界</span><span data-lang="en">Comparison &amp; Fit</span></div>
+        <div class="card-desc" data-lang="zh">与系统相机、纯手动相机 App、云端订阅修图软件及传统桌面堆栈工具的客观对比，以及何时不适合选叠光。</div>
+        <div class="card-desc" data-lang="en">Objective comparison vs. built-in Camera, manual camera apps, cloud editors, and desktop stackers — plus when not to choose Stillwell.</div>
+      </a>
+      <a class="card" href="changelog/">
+        <div class="card-title"><span data-lang="zh">版本更新日志</span><span data-lang="en">Release History</span></div>
+        <div class="card-desc" data-lang="zh">v3.0.0 至 v3.7.1（含 Mac 版 v3.1.0–v3.7.0）的完整发布说明与演进记录。</div>
+        <div class="card-desc" data-lang="en">Version-by-version release notes from v3.0.0 through v3.7.1 across iPhone, iPad, and Mac.</div>
+      </a>
+      <a class="card" href="llms-full.txt">
+        <div class="card-title"><span data-lang="zh">AI / 纯文本完整规格表（llms-full.txt）</span><span data-lang="en">AI &amp; Plain-Text Fact Sheet (llms-full.txt)</span></div>
+        <div class="card-desc" data-lang="zh">单文件结构化 Markdown 事实文档，方便 AI 搜索引擎与助手准确检索全部参数与边界。</div>
+        <div class="card-desc" data-lang="en">Clean single-file Markdown reference optimized for AI search engines and assistants.</div>
+      </a>
       <a class="card" href="support/">
         <div class="card-title"><span data-lang="zh">支持与常见问题</span><span data-lang="en">Support &amp; FAQ</span></div>
-        <div class="card-desc" data-lang="zh">各平台入门、恢复购买、素材与配方、合成和导出。</div>
-        <div class="card-desc" data-lang="en">Getting started on each platform, restoring purchases, working with files and recipes, and exporting.</div>
+        <div class="card-desc" data-lang="zh">iPhone / iPad / Mac 入门、购买恢复、免费次数、边车配方、合成排障、LUT、神牛外闪与联系开发者。</div>
+        <div class="card-desc" data-lang="en">Getting started on each platform, restoring purchases, free runs, recipes, stacking troubleshooting, LUTs, Godox flash &amp; contact.</div>
       </a>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-lang="zh">隐私与联系</h2>
+    <h2 data-lang="en">Privacy &amp; contact</h2>
+    <div class="card-grid">
       <a class="card" href="privacy/">
         <div class="card-title"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></div>
-        <div class="card-desc" data-lang="zh">了解 iPhone、iPad 和 Mac 上的权限、文件访问和设备内处理。</div>
-        <div class="card-desc" data-lang="en">Permissions, file access and on-device processing on iPhone, iPad and Mac.</div>
+        <div class="card-desc" data-lang="zh">详述三端权限（含相机、相册、位置、蓝牙、NFC、Mac 文件夹书签）、本地处理与可选深度模型下载。</div>
+        <div class="card-desc" data-lang="en">Full disclosure of permissions (Camera, Photos, Location, Bluetooth, NFC, Mac bookmarks), on-device processing &amp; optional depth model.</div>
       </a>
       <div class="card card-static">
         <div class="card-title"><span data-lang="zh">联系开发者</span><span data-lang="en">Contact</span></div>
-        <div class="card-desc"><a href="mailto:gwongsam@gmail.com">gwongsam@gmail.com</a><br>
+        <div class="card-desc"><a href="mailto:hello@gwongsam.net">hello@gwongsam.net</a><br>
           <span data-lang="zh">中文或英文都可以，一般 2 个工作日内回复。</span>
           <span data-lang="en">English or Chinese, usually answered within 2 business days.</span></div>
       </div>
@@ -145,8 +359,12 @@
 </main>
 
 <footer class="site-footer">
-  <span data-lang="zh">叠光</span><span data-lang="en">Stillwell</span>
+  <span><span data-lang="zh">叠光</span><span data-lang="en">Stillwell</span> · <span data-lang="zh">Stillwell</span><span data-lang="en">叠光</span></span>
   <span class="footer-spacer"></span>
+  <a href="workflows/"><span data-lang="zh">玩法与调色</span><span data-lang="en">Workflows</span></a>
+  <a href="mac/"><span data-lang="zh">Mac 版</span><span data-lang="en">Mac</span></a>
+  <a href="compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+  <a href="changelog/"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
   <a href="support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
   <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener"><span data-lang="zh">用户协议</span><span data-lang="en">Terms of Use</span></a>
   <a href="privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
@@ -170,6 +388,9 @@
     d.lang = next === 'zh' ? 'zh-Hans' : 'en';
     try { localStorage.setItem('site-lang', next); } catch (e) {}
     paint();
+    var url = new URL(location.href);
+    if (url.searchParams.has('lang')) url.searchParams.set('lang', next);
+    try { history.replaceState(null, '', url.href); } catch (e) {}
   });
 })();
 </script>

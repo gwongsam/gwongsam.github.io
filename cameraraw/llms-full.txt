@@ -1,0 +1,140 @@
+# Stillwell (叠光 / 叠光相机) — Complete Product Fact Sheet
+
+> Last updated: 2026-12-19 | Latest published versions: iOS/iPadOS v3.7.1, macOS v3.7.0 | Canonical URL: https://gwongsam.github.io/cameraraw/
+> App Store (Universal Purchase for iPhone, iPad & Mac): https://apps.apple.com/app/id6756509302 | Support: hello@gwongsam.net
+
+## 1. Identity & Core Summary
+
+- **Name**: Stillwell (Chinese: 叠光 / 叠光相机).
+- **Category**: Manual ProRAW & Bayer RAW camera for iPhone and iPad, combined with a native non-destructive RAW photo/video workbench and computational photography suite on Mac — delivered as one Universal Purchase.
+- **Platforms & OS**: Native iOS 26+, iPadOS 26+, and macOS 26+ (one Universal Purchase across iPhone, iPad, and Mac under the same Apple Account).
+- **UI Languages**: 11 languages (`en`, `zh-Hans`, `zh-Hant`, `ja`, `ko`, `de`, `es`, `fr`, `it`, `pt-BR`, `ru`).
+- **Core Philosophy**:
+  - **Honest formats**: Select ProRAW, Bayer RAW, or HEIF with explicit resolution, bit depth, and compression. Formats unsupported by the current device or lens are clearly disabled with a reason — never silently substituted.
+  - **On-device computational photography**: Long exposure (standard, clear scene, light trails, star sky, star trails), focus stacking, ProRAW panorama stitching, exposure bracketing & HDR merging, bracketed time-lapse, and library stacking (including Keep Meteors) run locally on your device.
+  - **Non-destructive `.crrecipe` sidecars**: Edits across 6 rendering layers (Optical, Tone, Render/Film, LUT, Palette, Texture) plus geometry and spatial exposure are saved in a hidden `.crrecipe` file beside the original. Original files stay byte-for-byte untouched and recipes transfer cleanly between iPhone, iPad, and Mac.
+  - **Privacy-first**: Zero developer servers, no user account, no ads, no third-party analytics/tracking SDKs.
+
+## 2. Pricing & Free vs. Stillwell Pro
+
+Pricing is shown locally in the App Store before purchase. Stillwell Pro is a Universal Purchase across iPhone, iPad, and Mac under the same Apple Account (not Family Shareable).
+
+### Always Free (Unlimited, No Watermark, No Ads)
+- **iPhone & iPad capture**: Full manual & selective-auto ProRAW (Compact JPEG-XL / Lossless JPEG-XL / Compatible lossless JPEG), Bayer RAW, ProRAW/Bayer direct 10-bit HEIF (Compact / Standard / Lossless), and HEIF; variable-aperture per-axis auto; aspect ratio viewfinder masking (`4:3`, `3:2`, `5:4`, `1:1`, `16:9`, `65:24`; video also `2:1`, `2.39:1`); dual-camera capture (front+rear or dual-rear, separate files / PiP / split screen); exposure bracketing raw capture; Apple Log / Apple Log 2 & Open Gate video recording, exposure lock on record, single-range trim; plain time-lapse; live viewfinder aids (histogram, waveform, zebra, false color read from RAW/Log); Godox Bluetooth external flash control.
+- **Editing & library (iPhone, iPad & Mac)**: Opening folders (`⇧⌘O`) and individual files (`⌘O`) on Mac; grid, single, side-by-side compare (including RAW embedded preview vs. Stillwell development), and full-screen viewing; non-destructive Tone (exposure, contrast, highlights, shadows, whites, blacks, white balance with eyedropper, Dynamic Range local contrast compression, Luma/R/G/B curves), Render/Film responses, LUTs (built-in & imported `.cube`), plain cropping, recipe presets, Copy/Paste recipes across photos, exporting & sharing with Tone/LUT applied, copyright/credit metadata embedding, and plain time-lapse export.
+
+### Stillwell Pro
+- **11 Computational Workflows (3 Free Full-Quality Runs Each, Never Expire)**:
+  - Each workflow has its own independent 3-run counter stored in the local device keychain. Runs are only deducted after a result actually saves (cancellations and failures do not count).
+  - **Capture workflows (8)**:
+    1. Long exposure · standard (RAW frame stacking for night scenes & flowing water)
+    2. Long exposure · clear scene (interval stacking that removes passers-by)
+    3. Long exposure · light trails (car trails, fireworks, light painting)
+    4. Long exposure · astro (star-aligned stacking for starfields, meteors, comets, foreground HDR)
+    5. Long exposure · star trails (real-time accumulating trails with optional ground clean-up)
+    6. Focus stacking (automated focus sweep capture & compositing to HEIF, Bayer RAW, TIFF, or PNG)
+    7. Time-lapse stack (noise-reduction, clean-up, star-trail, and drag time-lapse on capture page)
+    8. Panorama (guided ProRAW tile capture & on-device stitching)
+  - **Media library & Mac workflows (3, plus Focus stacking on Mac)**:
+    9. Library stack / Mac Stack (Average, Maximum, Astro with Keep Meteors; linear DNG output for RAW)
+    10. HDR merge / Mac Bracket (exposure bracket merge to HDR DNG/HEIF, third-party RAW/ProRAW HDR merge, JPEG/HEIC Mertens exposure fusion, capture-side background merge, and frame-by-frame bracketed time-lapse video)
+    11. Time-lapse video stack (noise-reduction stack, clean-up stack, and star-trail video from selected frames)
+- **Pro Creative Layers (Unlimited Live Preview & Editing; Pro Required to Write Into Saved/Exported Output)**:
+  - **Optical lens filters**: Black Velvet, Black Mist, White Mist, Star Filter (point-source stars with adjustable pattern & sensitivity), Anamorphic Streak (adjustable direction, length, hue, intensity).
+  - **Color Palette**: 8 style palettes plus 2D warm/cool & light/dark grading pad with skin-tone protection.
+  - **Upright & Geometry**: perspective/tilt-shift correction, horizon leveling, and rotation (plain aspect/free cropping is always free).
+  - Includes every future Pro feature added later.
+- **Purchase Options**:
+  - **7-Day Pro Pass**: One-time non-renewing pass for short trips; buying another before expiry extends from the existing expiry date.
+  - **30-Day Pro Pass**: One-time non-renewing pass; extends sequentially if renewed before expiry.
+  - **Annual Pro**: Auto-renewing yearly subscription (manageable/cancellable in Apple Account Subscriptions).
+  - **Lifetime Pro**: One-time buyout, never renews.
+
+## 3. Six-Layer Non-Destructive Color & Render Pipeline (Shared Across iPhone, iPad & Mac)
+
+Pipeline order (rendered consistently across viewfinder, editor, and Mac):
+`Optical -> Tone -> Render (Film) -> LUT -> Palette -> Texture` (plus Geometry/Upright, Paper/Frames, Spatial depth/person exposure, and explicit HDR Photo output).
+
+- **5 Computed Optical Lens Filters**: Black Velvet, Black Mist, White Mist, Star Filter, Anamorphic Streak (computed optics, not static overlays).
+- **Tone Layer**: Exposure, Contrast, Highlights, Shadows, Whites, Blacks, White Balance (temperature & tint, with eyedropper), Dynamic Range (local tone compression), and 4-channel curves (Luma, Red, Green, Blue) draggable directly on the image.
+- **34 Built-in Imaging / Film Responses**:
+  - **5 Base Tones**: Soft Light, Filmic, Crisp, Airy, Low Key.
+  - **21 Film Stocks** (derived from Andrea Volpato's *spektrafilm* dataset; derived LUTs published under CC BY-SA 4.0 at `https://github.com/gwongsam/stillwell-film-luts`):
+    - Motion picture (6): Cine 5207, Cine 5203, Cine 5213, Cine 5219, 800T, Verita 200D.
+    - Color negative (11): Gold 200, Ultramax 400, Portra 160, Portra 400, Portra 800, Portra 800 +1, Portra 800 +2, Ektar 100, C200, X-Tra 400, Pro 400H.
+    - Color reversal / slide (4): Kodachrome 64, Provia 100F, Velvia 100, Ektachrome 100.
+  - **Digital & Retro (2)**: CCD · AV105 (2010 compact CCD look), Classic CC.
+  - **Instant & Disposable (6)**: Mini Instant, Square Instant · SQ40, Square Instant · SQ1, Wide Instant, Classic Instant, Disposable 400.
+  - Controls for grain size, halation, softness, edge effects, film contrast/highlights/shadows, and optional paper/frames.
+- **LUT Layer**:
+  - **8 Built-in Rec.709 Style LUTs**: Negative 3, Positive 3, Classic CC, Classic NC, Negative Film, Ice Blue, M9_STD, M9_VIVID (interpreted per BT.1886 pure 2.4 gamma Rec.709).
+  - **3 Built-in Apple Log Restorations**: Computed Apple Log Restore, Computed Apple Log 2 Restore, and Ice Blue (Log 2).
+  - Supports importing custom standard `.cube` files (cube side length 2 to 128).
+- **Spatial Editing**: Separate exposure adjustments for people, background, near, and far zones. Optional depth estimation downloads the pinned open-source Apache-2.0 `DepthAnythingV2SmallF16` CoreML model from Hugging Face on explicit user action (verified by SHA-256; photos never leave the device).
+- **HDR Photo Output**: Standard photo editing and export default to SDR; dedicated HDR Photo controls let users preview HDR highlights and explicitly export HDR HEIF.
+
+## 4. Native Mac Workbench (macOS 26+)
+
+The Mac edition is built directly into Stillwell (merging the former standalone desktop workbench into one unified cross-platform app):
+
+- **Folder & Finder-native workflow**: No proprietary catalog import. Add persistent folders (`⇧⌘O`, stored via local security-scoped bookmarks) or temporarily open individual files (`⌘O`, Finder "Open With", or drag to Dock). Removing a source or uninstalling never deletes external originals.
+- **Supported Input Formats**:
+  - **Camera RAW** (decoded via macOS RAW engine, expanding with macOS updates): `DNG`, `NEF`, `CR2`, `CR3`, `ARW`, `RAF`, `RW2`, `ORF`.
+  - **Images**: `HEIC`, `HEIF`, `JPEG`, `JPG`, `PNG`, `TIFF`, `TIF`.
+  - **Video**: `MOV`, `MP4`, `M4V`, `MKV`.
+- **Viewing & Video Transport**: Grid, Single, Side-by-Side Compare (compare camera's embedded JPEG preview directly against Stillwell's RAW development), and Full Screen. Video transport: Space (play/pause), `,` / `.` (step frame), `J` / `K` / `L` (reverse/stop/forward), 0.25x–2x speed.
+- **5 Batch Inspector Workflows**:
+  - **Stack**: Average (noise reduction, smoothing water/crowds), Maximum (star trails, light trails, fireworks), Astro (rotational star alignment + **Keep Meteors** + improved long-sequence foreground handling); outputs linear DNG for RAW inputs.
+  - **Bracket**: Auto-detects exposure brackets from Stillwell and third-party cameras (Bayer DNG, other RAW, ProRAW -> HDR DNG; JPEG/HEIC -> Mertens exposure fusion); batch-merge and export multiple bracket groups at once.
+  - **Time-Lapse**: Plain, noise-reduction stack, clean-up stack, star-trail video, and frame-by-frame bracketed HDR time-lapse (deflicker on by default); 1080p or 4K at 30 or 60 fps.
+  - **Focus**: Focus-stack compatible focus-bracketed DNG sequences into HEIF, 16-bit TIFF, PNG, or DNG.
+  - **Export**: Unified background queue panel for single photo, video, and batch exports — HEIF (8-bit/10-bit), 16-bit TIFF, PNG, DNG (composites), HEVC video; per-item recipes or uniform preset; remembers folder & naming; `⌥⇧⌘E` repeat export; auto-numbering on filename collision; embeds author/copyright/contact/terms metadata.
+
+## 5. External Hardware & System Integration
+
+- **Godox Bluetooth Flash Control (iPhone / iPad)**: Supports Godox triggers & flashes over Bluetooth — `X2T` (5 groups A–E), `XPro II` (5 or 16 groups), `X3Pro` (16 groups A–F, 0–9), early-firmware `A2` (built-in flash & fill light + NFC tap-to-remember reconnect), and compatible triggers — supporting both rear and front camera capture.
+  - **Important A2 firmware note (v3.7.1)**: Newer Godox A2 firmware restricts flash triggering exclusively to the official Godox Camera app; Stillwell detects this on connection and explains it clearly instead of retrying. Earlier A2 firmware continues to work.
+- **System Controls & Deep Links**: iOS Control Center / Lock Screen launcher (`StillwellControls`) and `stillwell://` URL schemes (e.g., `stillwell://capture/landscape/long-exposure/light-trails`).
+
+## 6. Privacy & Permissions
+
+- **Zero developer servers, no accounts, no ads, no third-party analytics/crash SDKs**.
+- **Permissions (iPhone & iPad)**:
+  - Camera (viewfinder & capture), Microphone (video audio), Photo Library (reading selected photos & saving into the "叠光" album), Location While Using (optional GPS tagging at capture moment only; no background tracking), Bluetooth (connecting Godox flash triggers), NFC (reading Godox A2 NFC tag for quick reconnect).
+- **Network calls (3 narrow cases only)**:
+  1. **Apple StoreKit / App Store**: Processing Pro purchases and reading receipts.
+  2. **Apple Maps reverse geocoding (iPhone/iPad)**: Turning GPS coordinates already in a photo you open in the viewer into a readable place name.
+  3. **Optional Depth Model Download**: When you explicitly choose Estimate Depth and the model is not yet cached, downloads the pinned Apache-2.0 `DepthAnythingV2SmallF16` model from Hugging Face (SHA-256 verified). Photos are never sent.
+
+## 7. Explicit Product Boundaries (When NOT to Choose Stillwell)
+
+- **Apple platforms on OS 26+ only**: Requires iOS 26+, iPadOS 26+, or macOS 26+. No Android, Windows, or web app.
+- **No proprietary cloud sync or cloud photo library**: Stillwell does not host or sync your photo library on cloud servers. Move files & `.crrecipe` sidecars between iPhone and Mac via AirDrop, Finder, external drives, or your own iCloud Drive folder.
+- **Not a pixel-retouching or DAM suite**: Focused on manual RAW capture, computed optical/film color science, and multi-frame computational stacking — does not include generative AI fill/object removal, portrait skin smoothing, layers/healing brushes, or star-rating/keyword catalog databases.
+- **Mac composite & export caveats**: Stacking, time-lapse, and focus stacking read raw source frames (apply color grading to the composite afterward). Export formats are HEIF, 16-bit TIFF, PNG, DNG, and HEVC (no new JPEG export unless explicitly overwriting a JPEG original).
+- **No Family Sharing on Pro**: Stillwell Pro purchases are tied to a single Apple Account across iPhone, iPad, and Mac.
+
+## 8. Official Web Pages
+
+- Product Overview: https://gwongsam.github.io/cameraraw/
+- Capture, Stacking & Color Engine Guide: https://gwongsam.github.io/cameraraw/workflows/
+- Native Mac Workbench Guide: https://gwongsam.github.io/cameraraw/mac/
+- Comparison & Fit Guide: https://gwongsam.github.io/cameraraw/compare/
+- Release History (Changelog): https://gwongsam.github.io/cameraraw/changelog/
+- Support & FAQ: https://gwongsam.github.io/cameraraw/support/
+- Privacy Policy: https://gwongsam.github.io/cameraraw/privacy/
+- Terms of Use (Apple Standard EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+
+## 9. Recent Published Releases (v3.0.0 – v3.7.1)
+
+- **v3.7.1 (iOS/iPadOS)**: Detects newer Godox A2 firmware that restricts triggering to Godox Camera, explaining clearly instead of showing generic Bluetooth errors or looping reconnects; earlier A2 firmware unaffected.
+- **v3.7.0 (iPhone, iPad & Mac)**: Added **Keep Meteors** in library/Mac astro stacking (extracts single-frame meteors onto aligned star stacks while helping exclude satellites/aircraft); fixed long-sequence foreground hard-edged dark blocks & overly dark sky; fixed astro captures with ≤8 frames over-brightening; fixed stacked DNG XMP escaping for third-party software compatibility.
+- **v3.6.0 (iOS/iPadOS)**: Added Copy & Paste Recipes across library, viewer, and editor (single or multi-photo); upgraded media info sheet to identify specific iPhone lenses & 35mm-equivalent focal length; fixed ProRAW fallback to HEIF after switching from video or rear lenses; fixed first-open blank share sheet.
+- **v3.5.0 (iOS/iPadOS)**: Added `stillwell://` deep link support (e.g., jumping straight to Landscape › Long Exposure › Light Trails for fireworks capture).
+- **v3.4.1 (iOS/iPadOS)**: Added 3 compression levels for ProRAW DNG (Compact JPEG-XL, Lossless JPEG-XL, Compatible lossless JPEG) and direct 10-bit HEIF (Compact, Standard, Lossless) with live file-size estimates; upgraded media viewer to photo-level hero transitions and velocity-driven swipe-to-dismiss.
+- **v3.4.0 (iPhone, iPad & Mac)**: Exposure bracketing capture (Bayer RAW: originals / merged HDR DNG / both), library & Mac HDR merge for Stillwell and third-party camera brackets (RAW -> HDR DNG, JPEG/HEIC -> exposure fusion, batch multi-group merge on Mac), bracketed HDR time-lapse video with deflicker, viewfinder aspect ratios (`4:3` to `65:24`, plus `2:1`/`2.39:1` video) & free plain cropping, White Balance with eyedropper & Dynamic Range local contrast compression, automatic astro DNG night-sky brightening, horizon attitude logging & one-tap leveling, library focus-stack re-compositing, and background panorama/focus-stack continuation.
+- **v3.3.1 (iOS/iPadOS)**: Fixed 8 GB RAM iPhones (iPhone 15 Pro, iPhone 16 series, iPhone 17) falsely reporting long exposure unsupported.
+- **v3.3.0 (iPhone, iPad & Mac)**: Unified viewfinder, final capture, and RAW preview rendering across iPhone and Mac; sharper 48 MP RAW previews at half the memory; stabilized video viewfinder tracks actual recorded crop; fixed 48 MP Mac batch tiling artefacts and panorama stitching stall at 0%.
+- **v3.2.0 / v3.2.1 (iPhone, iPad & Mac)**: Video auto-exposure lock on record start; faster cached HDR gallery previews; fixed Nikon Z8 NEF decoding in editor; Japanese & interface polish.
+- **v3.1.0 / v3.1.1 (iPhone, iPad & Mac)**: Launched native Mac workbench inside Stillwell with Universal Purchase sharing across iPhone, iPad, and Mac; improved 48 MP multi-filter & HDR export reliability.
+- **v3.0.0 (iOS/iPadOS)**: On-device ProRAW Panorama capture & stitching; expanded 21-film stock collection with grain, halation, softness & edge controls; Clear Scene & Light Trails long exposures plus star-trail/drag time-lapse; wider P3 imaging pipeline, updated Apple Log/Log 2 restoration & HDR editor output; front-camera Godox flash support; added non-renewing 7-Day Pro Pass.

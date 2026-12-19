@@ -3,18 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>叠光隐私政策 · Stillwell Privacy Policy</title>
-<meta name="description" content="叠光在 iPhone、iPad 和 Mac 上的隐私政策。Stillwell privacy policy for iPhone, iPad and Mac.">
+<title>隐私政策 Privacy Policy · 叠光 Stillwell</title>
+<meta name="description" content="叠光（Stillwell）在 iPhone、iPad 与 Mac 上的隐私政策：零开发者服务器、无账号、无广告、无第三方追踪 SDK，详述权限（相机、麦克风、相册、位置、蓝牙、NFC 与 Mac 文件夹书签）及可选深度模型下载。Stillwell privacy policy for iPhone, iPad, and Mac.">
+<meta property="og:title" content="隐私政策 Privacy Policy · 叠光 Stillwell">
+<meta property="og:description" content="Zero developer servers, no accounts, no ads, no tracking SDKs. Full permission and on-device processing disclosure for Stillwell on iPhone, iPad, and Mac.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://gwongsam.github.io/cameraraw/privacy/">
+<meta property="og:image" content="https://gwongsam.github.io/cameraraw/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gwongsam.github.io/cameraraw/og-card.png">
 <link rel="canonical" href="https://gwongsam.github.io/cameraraw/privacy/">
 <link rel="icon" href="../logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/legal.css">
 <script>
-/* 在首帧前定语言，避免中英文闪一下。无 JS 时 <html> 不带 class，两种语言都显示。 */
 (function () {
   var d = document.documentElement, lang = null;
   try {
     var q = new URLSearchParams(location.search).get('lang');
-    if (q === 'zh' || q === 'en') lang = q;
+    if (q === 'zh' || q === 'en') { lang = q; localStorage.setItem('site-lang', q); }
     else if (location.hash.indexOf('#en-') === 0) lang = 'en';
     else if (location.hash.indexOf('#zh-') === 0) lang = 'zh';
     else lang = localStorage.getItem('site-lang');
@@ -33,8 +41,12 @@
   <a class="brand" href="../">
     <img class="brand-mark" src="../logo.svg" alt="" width="22" height="22">
     <span data-lang="zh">叠光</span><span data-lang="en">Stillwell</span>
+    <span class="brand-sub"><span data-lang="zh">Stillwell</span><span data-lang="en">叠光</span></span>
   </a>
   <nav class="doc-nav">
+    <a href="../workflows/"><span data-lang="zh">玩法与调色</span><span data-lang="en">Workflows</span></a>
+    <a href="../mac/"><span data-lang="zh">Mac 版</span><span data-lang="en">Mac</span></a>
+    <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
     <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
     <a href="./" aria-current="page"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
   </nav>
@@ -44,15 +56,15 @@
 <main>
   <article data-lang="zh" lang="zh-Hans">
     <h1 class="doc-title">隐私政策</h1>
-    <p class="doc-meta"><span>适用于叠光的 iPhone、iPad 与 Mac 版</span><span>生效日期：2026 年 9 月 20 日</span><span>最后更新：2026 年 11 月 4 日</span></p>
+    <p class="doc-meta"><span>适用于叠光（Stillwell）的 iPhone、iPad 与 Mac 版</span><span>生效日期：2026 年 9 月 20 日</span><span>最后更新：2026 年 12 月 19 日</span></p>
 
     <div class="callout">
       <p class="callout-title">一句话摘要</p>
       <ul>
-        <li><strong>我们没有服务器。</strong>你的照片、视频与编辑内容不会被上传，也没有任何地方可以上传到我们这里。</li>
-        <li><strong>没有账号、没有广告、没有统计 SDK，也没有追踪器。</strong>本应用只用 Apple 提供的系统框架。</li>
-        <li><strong>联网用于购买、地名查询和可选的深度模型下载</strong>：在 iPhone 或 iPad 上在 Apple 地图查询照片坐标对应的地名，App Store 处理购买，或在你选择估算深度时下载公开模型文件。下载请求不会上传照片。</li>
-        <li><strong>原片不改。</strong>编辑存成原片旁边的一个隐藏配方文件；只有你在导出时明确选择「覆盖原文件」，才会改写原文件。</li>
+        <li><strong>我们没有服务器。</strong>你的照片、视频与编辑配方不会被上传，也没有任何地方可以上传到我们这里。</li>
+        <li><strong>没有账号、没有广告、没有统计 SDK，也没有追踪器。</strong>本应用仅使用 Apple 提供的系统框架。</li>
+        <li><strong>联网仅限三种明确情形</strong>：App Store 处理购买与收据验证；在 iPhone / iPad 查看带 GPS 的照片时通过 Apple 地图反查地名；以及在你主动点击「估算深度」且本机无缓存时，从 Hugging Face 下载经 SHA-256 校验的开源深度模型文件（绝不上传照片）。</li>
+        <li><strong>原片不改。</strong>编辑存成原片旁边的隐藏 <code>.crrecipe</code> 配方文件；只有你在导出时明确选择「覆盖原文件」，才会改写原文件。</li>
       </ul>
     </div>
 
@@ -62,7 +74,7 @@
         <li><a href="#zh-s1">1. 谁在提供这款应用</a></li>
         <li><a href="#zh-s2">2. 应用处理哪些数据</a></li>
         <li><a href="#zh-s3">3. 数据存放在哪里</a></li>
-        <li><a href="#zh-s4">4. 系统权限各用来做什么</a></li>
+        <li><a href="#zh-s4">4. 系统权限与硬件访问</a></li>
         <li><a href="#zh-s5">5. 联网与外部服务</a></li>
         <li><a href="#zh-s6">6. 保存与导出的文件里带着什么</a></li>
         <li><a href="#zh-s7">7. 免费次数与购买</a></li>
@@ -78,23 +90,24 @@
     </nav>
 
     <h2 id="zh-s1">1. 谁在提供这款应用</h2>
-    <p>叠光（下称「本应用」）由个人开发者 gwongsam（下称「我们」）开发与发行，适用于 iPhone、iPad 与 Mac。相机拍摄和相册工作流适用于 iPhone 与 iPad。Mac 版处理你在访达中打开或从系统面板选取的照片、视频和文件夹。</p>
-    <p>本政策说明本应用如何处理你的信息。贯穿全文的前提是：<strong>我们没有后端服务器</strong>，你的照片、视频与编辑内容不会到达我们手中。下文描述的，实际是数据如何在<strong>你自己的设备</strong>上流动。</p>
+    <p>叠光（Stillwell，下称「本应用」）由个人开发者 gwongsam（下称「我们」）开发与发行，适用于 iPhone、iPad 与 Mac。相机拍摄、外闪控制与相册工作流适用于 iPhone 与 iPad；Mac 版处理你在访达或系统面板中选取的本地照片、视频与文件夹。</p>
+    <p>本政策说明本应用如何处理你的信息。贯穿全文的前提是：<strong>我们没有后端服务器</strong>，你的照片、视频与编辑内容不会到达我们手中。下文描述的实际是数据如何在<strong>你自己的设备</strong>上流动。</p>
 
     <h2 id="zh-s2">2. 应用处理哪些数据</h2>
-    <p>以下数据在你使用过程中产生或被读取，设备内处理；涉及外部服务的情形见第 5 条：</p>
+    <p>以下数据在你使用过程中产生或被读取，全部在设备本地处理；涉及外部服务的情形见第 5 条：</p>
 
     <div class="table-wrap">
     <table>
       <thead><tr><th>类别</th><th>具体内容</th></tr></thead>
       <tbody>
-        <tr><td>你拍下的照片与视频</td><td>快门按下后由相机与麦克风产生的画面与声音，以及本应用写入的拍摄时间、相机与镜头、曝光参数，和你若开启定位则写入的 GPS 位置</td></tr>
-        <tr><td>你选中的已有素材</td><td>为了显示缩略图与预览、编辑、合成和导出而读取的像素与元数据——来自系统相册、本应用自己的目录，或你在「文件」里点名的文件夹</td></tr>
-        <tr><td>编辑配方</td><td>你在镜前、光影、LUT、调色四层里调过的参数，以及视频的剪辑起止点</td></tr>
-        <tr><td>资源</td><td>配方预设、滤镜库（含你导入的 <code>.cube</code> 文件）、你导入的视频输入还原表</td></tr>
+        <tr><td>你拍下的照片与视频</td><td>快门按下后由相机与麦克风产生的画面与声音，拍摄时间、相机与镜头、曝光参数与机身姿态，以及你若开启定位则写入的 GPS 位置</td></tr>
+        <tr><td>你选中的已有素材</td><td>为了显示缩略图与预览、编辑、堆栈合成和导出而读取的像素与元数据——来自系统相册、本应用自己的目录、你在「文件」里点名的文件夹，或 Mac 上添加的文件夹</td></tr>
+        <tr><td>编辑配方</td><td>你在镜前、光影、成像、LUT、调色、质感六层以及几何扶正、空间分区曝光、HDR 输出与视频剪辑起止点里调过的参数</td></tr>
+        <tr><td>资源</td><td>配方预设、滤镜库（含你导入的 <code>.cube</code> 文件）、你导入的视频输入还原表、已缓存的可选深度模型</td></tr>
+        <tr><td>外闪连接信息</td><td>你在本机配对或通过 NFC 记忆的神牛（Godox）外闪/引闪器设备标识与分组参数，仅存本机</td></tr>
         <tr><td>版权与署名</td><td>你在「版权与署名」里填写的作者、版权声明、联系方式与使用条款</td></tr>
-        <tr><td>设置与记忆</td><td>拍摄格式、分辨率、防抖、保存位置、各玩法上次选的参数与命名方式、界面偏好</td></tr>
-        <tr><td>免费次数账本</td><td>每个 Pro 玩法已经用掉几次。只有计数，不含照片、时间或任何可识别你的信息（见第 7 条）</td></tr>
+        <tr><td>设置与记忆</td><td>拍摄格式、压缩档位、画幅、分辨率、防抖、保存位置、各玩法上次选的参数与界面偏好</td></tr>
+        <tr><td>免费次数账本</td><td>11 种 Pro 玩法各自已经用掉几次。只有计数，不含照片、时间或任何可识别你的信息（见第 7 条）</td></tr>
         <tr><td>购买状态</td><td>是否已购买、哪一种、通行证何时到期——从 Apple 的交易记录读出后在本机缓存一份结论（见第 7 条）</td></tr>
       </tbody>
     </table>
@@ -105,133 +118,96 @@
     <h2 id="zh-s3">3. 数据存放在哪里</h2>
     <p>全部在你自己的设备上，分四处：</p>
     <ul>
-      <li><strong>本应用的沙盒容器。</strong>拍下的原片默认存在容器内的 <code>Captures</code> 目录；设置、署名、滤镜库、预设、购买状态缓存也在容器里；缩略图缓存放在其中的 <code>Caches</code> 目录，系统可以随时清理，清掉后会按需重建。</li>
-      <li><strong>原片旁边。</strong>编辑配方存成一个与原片同名、以点开头的隐藏文件，扩展名 <code>.crrecipe</code>（例如 <code>IMG_0001.heic</code> 旁边的 <code>.IMG_0001.heic.crrecipe</code>）。这样配方跟着文件走。</li>
-      <li><strong>系统相册。</strong>如果你把保存位置设为相册，或把某张成片存进相册，照片与视频会写入系统「照片」App，并一并归入其中名为「叠光」的相册。这些文件此后由「照片」App 管理，受你的 iCloud 照片设置影响。</li>
-      <li><strong>钥匙串。</strong>只存第 2 条里那份免费次数账本（形如「景深合成已用 2 次」）。放在钥匙串是为了卸载重装后次数不会清零，<strong>里面没有任何可识别你的信息</strong>。</li>
+      <li><strong>本应用的沙盒容器。</strong>iPhone / iPad 拍下的原片默认存在容器内的 <code>Captures</code> 目录；设置、署名、滤镜库、预设、外闪记忆与购买状态缓存也在容器里；缩略图与可选深度模型缓存在 <code>Caches</code> 目录，系统可按需清理并在使用时重建。</li>
+      <li><strong>原片旁边。</strong>编辑配方存成一个与原片同名、以点开头的隐藏文件，扩展名 <code>.crrecipe</code>（例如 <code>IMG_0001.heic</code> 旁边的 <code>.IMG_0001.heic.crrecipe</code>），随文件在设备间流转。</li>
+      <li><strong>系统相册。</strong>如果你把保存位置设为相册，或把成片存进相册，文件会写入系统「照片」App 并归入名为「叠光」的相册，此后由「照片」App 与你的 iCloud 照片设置管理。</li>
+      <li><strong>钥匙串。</strong>只存第 2 条里的免费次数账本（形如「景深合成已用 2 次」），用于普通重装后不重置次数，<strong>不含任何可识别你的信息</strong>。</li>
     </ul>
-    <p>本应用自身不使用 iCloud 同步，也不向任何服务器写入数据。存进系统相册的照片是否同步到 iCloud，由你在系统设置里的「iCloud 照片」决定，与本应用无关。</p>
+    <p>本应用自身不使用 iCloud 同步，也不向任何开发者服务器写入数据。</p>
 
-    <h2 id="zh-s4">4. 系统权限各用来做什么</h2>
+    <h2 id="zh-s4">4. 系统权限与硬件访问</h2>
     <div class="table-wrap">
     <table>
-      <thead><tr><th>权限</th><th>用来做什么</th><th>不给会怎样</th></tr></thead>
+      <thead><tr><th>权限（iPhone / iPad）</th><th>用来做什么</th><th>不给会怎样</th></tr></thead>
       <tbody>
-        <tr><td>相机</td><td>取景与拍摄。这是本应用的核心功能</td><td>无法拍摄，但仍可浏览与编辑已有素材</td></tr>
+        <tr><td>相机</td><td>取景与拍摄。这是移动端拍摄的核心功能</td><td>无法拍摄，但仍可浏览、编辑与合成已有素材</td></tr>
         <tr><td>麦克风</td><td>录像时同步录声音</td><td>视频没有声音，其余不受影响</td></tr>
-        <tr><td>相册</td><td>读取你选中的照片做编辑与合成；把成片存进系统相册</td><td>只能用本应用自己目录里的素材，成片也只能存在应用内</td></tr>
-        <tr><td>位置（使用期间）</td><td>把当前位置写进你刚拍下的照片与视频的 GPS 元数据，让它们带上拍摄地点</td><td>照片不带位置，其余全部照常。本应用不会因此少任何功能</td></tr>
+        <tr><td>相册</td><td>读取你选中的照片做编辑与合成；把成片存进系统相册</td><td>只能使用应用目录或「文件」里的素材，成片存在应用内</td></tr>
+        <tr><td>位置（使用期间）</td><td>在拍摄那一刻把 GPS 坐标写入照片或视频元数据</td><td>照片不带位置，其余功能全部照常</td></tr>
+        <tr><td>蓝牙</td><td>连接神牛（Godox）蓝牙引闪器与外置闪光灯，调节分组功率并同步触发</td><td>无法使用蓝牙外闪控制，其余拍照与编辑完全不受影响</td></tr>
+        <tr><td>NFC</td><td>读取神牛 A2 的 NFC 标签以记忆并快速重连外闪</td><td>无法使用碰一碰记忆外闪，其余功能不受影响</td></tr>
       </tbody>
     </table>
     </div>
-    <p>位置只在<strong>拍摄的那一刻</strong>取一次，用于写进那一份文件；本应用不做后台定位、不记录轨迹、不把位置发给我们（我们也没有可接收的地方）。这四项权限都可以在「设置 › 隐私与安全性」里随时关闭。</p>
+    <p>位置只在<strong>拍摄的那一刻</strong>读取一次，不做后台定位、不记录轨迹。以上所有权限都可以在「设置 › 隐私与安全性」里随时关闭。</p>
 
-    <p><strong>Mac 的文件访问：</strong>Mac 版通过系统文件选择器或访达取得你选取的素材。它会在本机保存所添加文件夹的访问书签，以便下次打开时读取。可从侧栏移除来源来撤销后续访问。可写入的配方会存放在原片旁；不能写入时，临时编辑可只保留在本次会话。导出写到你选择的位置，外部文件和配方由你在访达中管理，卸载应用不会删除它们。</p>
+    <p><strong>Mac 的文件访问：</strong>Mac 版通过系统文件选择器、访达「打开方式」或拖放取得你明确选取的文件与文件夹。它会为侧栏添加的文件夹在本机保存安全作用域访问书签以便下次重开；从侧栏移除即可撤销访问。可写目录中的配方存在原片旁；不能写入时临时编辑仅保留在本次会话。外部文件与配方由你在访达中管理，卸载应用不会删除它们。</p>
 
     <h2 id="zh-s5">5. 联网与外部服务</h2>
-    <p>我们没有用于接收你素材的服务器。应用会在以下情形访问外部服务：</p>
+    <p>我们没有接收你素材的服务器。应用仅在以下三种情形访问外部服务：</p>
     <ul>
-      <li><strong>反查地名。</strong>当你在 iPhone 或 iPad 的查看器里打开一张<strong>带 GPS 位置</strong>的照片时，本应用会通过 Apple 地图把这张照片的坐标换成可读的地名，显示在标题上。<strong>这一步会把该照片的坐标发送给 Apple</strong>，由 Apple 按其隐私政策处理；我们收不到、也不保存这次查询。不带位置的照片不会触发这一步；你也可以在拍摄时不给位置权限，从源头上避免。</li>
-      <li><strong>购买。</strong>App 内购买、价格显示与交易记录由 Apple 的 StoreKit 与 App Store 完成（见第 7 条）。</li>
-      <li><strong>可选的深度模型。</strong>在 iPhone、iPad 或 Mac 上首次选择估算深度且本机没有模型时，本应用从 Hugging Face 下载公开的 Depth Anything V2 Small 模型文件。下载服务会收到建立连接所需的常规网络信息，例如 IP 地址。照片、配方和计算结果都在本机处理，不随下载请求发送。</li>
+      <li><strong>购买与收据。</strong>App 内购买、当地价格显示与交易验证由 Apple 的 StoreKit 与 App Store 完成（见第 7 条）。</li>
+      <li><strong>反查地名。</strong>在 iPhone 或 iPad 查看器打开一张<strong>带 GPS 位置</strong>的照片时，本应用会通过 Apple 地图把该照片坐标转换为可读地名显示在标题栏。<strong>这一步会把该照片坐标发给 Apple</strong>，由 Apple 按其隐私政策处理；我们既收不到也不保存。不带 GPS 的照片不会触发。</li>
+      <li><strong>可选深度模型下载。</strong>在 iPhone、iPad 或 Mac 上首次主动点击「估算深度」且本机未缓存模型时，本应用从 Hugging Face 下载经固定修订号与 SHA-256 校验的公开开源 <code>Depth Anything V2 Small</code> CoreML 模型文件。下载服务会收到建立 HTTPS 连接所需的常规网络信息（如 IP 地址）。你的照片、配方与计算结果全程在本机处理，绝不随下载请求发送。</li>
     </ul>
-    <p>除此之外，本应用不上传照片、不下载内容、不检查更新、不回传日志，也不接入任何广告、统计或归因网络。</p>
+    <p>除此之外，本应用不上传照片、不回传日志、不检查更新，也不接入任何广告、统计或归因网络。</p>
 
     <h2 id="zh-s6">6. 保存与导出的文件里带着什么</h2>
-    <p>成片里带不带原片的元数据，取决于它是怎么出来的：</p>
+    <p>成片里带不带原片元数据，取决于其生成方式：</p>
     <div class="table-wrap">
     <table>
       <thead><tr><th>成片</th><th>元数据</th></tr></thead>
       <tbody>
-        <tr><td>直接拍下的照片与视频</td><td>拍摄时间、相机与镜头、曝光参数；若你给了位置权限，还含 <strong>GPS 位置</strong></td></tr>
-        <tr><td>单张与批量导出的照片、视频导出</td><td>沿用原片的描述性元数据：拍摄时间、相机与镜头、曝光参数、IPTC，以及原片里如果有的 <strong>GPS 位置</strong></td></tr>
-        <tr><td>长曝与堆栈的 HEIC、DNG</td><td>沿用参考帧的元数据，<strong>含 GPS</strong>（如有）；曝光时间写成累计曝光</td></tr>
-        <tr><td>景深合成，以及延时视频</td><td>带 EXIF 拍摄参数，<strong>不带</strong>原片的 GPS</td></tr>
+        <tr><td>直接拍下的照片与视频</td><td>拍摄时间、相机与镜头、曝光参数；若开启定位，还含 <strong>GPS 位置</strong></td></tr>
+        <tr><td>单张与批量导出照片、视频导出</td><td>沿用原片的描述性元数据：拍摄时间、相机与镜头、曝光参数、IPTC，以及原片原有的 <strong>GPS 位置</strong></td></tr>
+        <tr><td>长曝、堆栈与包围 HDR 的 HEIC / DNG</td><td>沿用参考帧元数据，<strong>含 GPS</strong>（如有）；长曝写入累计曝光时间</td></tr>
+        <tr><td>景深合成、全景与延时视频</td><td>带 EXIF 拍摄参数，<strong>不带</strong>原片 GPS</td></tr>
       </tbody>
     </table>
     </div>
-    <p>此外，每一份成片都会写入处理软件的名称与版本，以及表示「已重新渲染」的标准标记；如果你在「版权与署名」里打开了写入开关（默认关闭）并填了作者，作者、版权声明、联系方式与使用条款也会写进文件。</p>
-    <div class="note">
-      <p>这些信息<strong>跟着文件一起走</strong>。把成片发给别人或上传到网上之前，如果不想带出拍摄地点或联系方式，请先检查文件的元数据。本应用目前没有「导出时去掉位置」的选项；不想让照片带位置，请在拍摄时不授予位置权限。</p>
-    </div>
+    <p>成片会写入处理软件名称与版本；如果你打开了「版权与署名」写入开关（默认关闭）并填写了作者，作者、版权声明、联系方式与使用条款也会写入文件。元数据随文件传播，公开分享前请注意核对。</p>
 
     <h2 id="zh-s7">7. 免费次数与购买</h2>
     <ul>
-      <li>本应用免费下载。拍摄、浏览、编辑、导出与分享一直免费。</li>
-      <li>长曝（标准 / 星空 / 星轨）、景深合成、延时堆栈、图库堆栈、延时视频堆栈共七种玩法，每种<strong>免费 3 次完整成片、不过期</strong>；镜前滤镜与调色盘未解锁时可以实时取景，只是不落进成片。</li>
-      <li>叠光 Pro 有 7 天通行证、30 天通行证、年度订阅与永久解锁。购买由 Apple 通过 App Store 完成，可在同一 Apple 账户的 iPhone、iPad 与 Mac 上恢复。我们不会收到你的 Apple 账户、支付方式或账单信息。</li>
-      <li>本应用在本机通过 Apple 的 StoreKit 读取交易记录，只用来判断「是否已购买、是哪一种、通行证还剩几天」，并在本机缓存结论，避免每次启动先闪一下付费墙。</li>
-      <li>免费次数账本存在本机钥匙串里，<strong>只有计数</strong>——哪个玩法用了几次，不含照片、拍摄时间或任何可识别你的信息，也不会离开设备。</li>
-      <li>购买记录属于你的 Apple 账户：重装或换一台设备，登录同一账户后点「恢复购买」即可找回。免费次数不随账户走，重装后沿用本机钥匙串里的记录。</li>
-      <li>订阅的续期、取消与退款由 Apple 按其规则处理，可在「设置 › Apple 账户 › 订阅」中管理。</li>
+      <li>本应用免费下载。全手动拍摄、浏览、光影与 LUT 调色、普通导出与普通延时永久免费。</li>
+      <li>11 种 Pro 计算摄影玩法（长曝五档、景深合成、全景、延时堆栈、图库/Mac 堆栈、包围 HDR 合成、延时视频堆栈）每种提供 <strong>3 次免费完整成片、永不过期</strong>；镜前光学、调色盘、扶正与几何未解锁时可免费预览与保存配方，导出/落盘成片需 Pro。</li>
+      <li>叠光 Pro 提供 7 天通行证、30 天通行证、年度订阅与永久买断，购买经由 Apple App Store 完成，可在同一 Apple 账户的 iPhone、iPad 与 Mac 上恢复（不支持家人共享）。我们不会收到你的支付方式或账单信息。</li>
+      <li>本应用在本机经由 StoreKit 读取交易记录并缓存权益结论，避免每次冷启动闪现付费墙。免费次数账本仅存本机钥匙串，只含计数，不含任何个人识别信息。</li>
+      <li>订阅的续期、取消与退款由 Apple 按其规则处理，可在「设置 › Apple 账户 › 订阅」管理。</li>
     </ul>
 
     <h2 id="zh-s8">8. 诊断与崩溃数据</h2>
-    <p>本应用<strong>不内置任何崩溃统计或性能分析 SDK</strong>，也不会自行回传运行日志。</p>
-    <p>如果你在「设置 › 隐私与安全性 › 分析与改进」中开启了「与 App 开发者共享」，Apple 可能会向开发者提供<strong>聚合且不含身份标识</strong>的崩溃报告与性能指标。这项数据由 Apple 收集与去标识化，不包含你的照片或编辑内容，你可以随时在设置里关闭。</p>
+    <p>本应用<strong>不内置任何崩溃统计或性能分析 SDK</strong>，不会自动回传日志。若你在系统设置中开启了「与 App 开发者共享」，Apple 可能提供聚合且去标识化的崩溃报告与性能指标，不包含你的照片或编辑内容。在 iPhone / iPad 端主动通过「联系与反馈」报告问题时，你可以自行预览并决定是否附上本机诊断日志。</p>
 
     <h2 id="zh-s9">9. 第三方：我们不做的事</h2>
-    <p>为免歧义，逐条列明：</p>
     <ul>
-      <li>我们<strong>不出售</strong>你的个人信息（包括美国各州法律意义上的「出售」与「共享」）；</li>
-      <li>我们<strong>不为定向广告</strong>使用或披露你的信息，本应用不含任何广告 SDK；</li>
+      <li>我们<strong>不出售</strong>也不共享你的个人信息；</li>
+      <li>我们<strong>不用于定向广告</strong>，应用不含任何广告 SDK；</li>
       <li>我们<strong>不接入</strong>任何统计、埋点、A/B 测试、崩溃分析、归因或用户画像服务；</li>
-      <li>本应用<strong>不含任何第三方 SDK</strong>，仅使用 Apple 提供的系统框架；</li>
-      <li>我们<strong>不使用</strong>你的照片、视频或编辑内容训练任何模型，也不做任何自动化决策；</li>
-      <li>我们不接收你的任何信息，因此<strong>不存在由我们发起的跨境传输</strong>。</li>
+      <li>本应用<strong>不含任何第三方 SDK</strong>，仅使用 Apple 系统框架；</li>
+      <li>我们<strong>不使用</strong>你的照片、视频或编辑内容训练任何模型，也不做自动化决策；</li>
+      <li>我们不接收你的任何信息，不存在由我们发起的跨境传输。</li>
     </ul>
-    <p>Apple 处理购买与地名反查，Hugging Face 托管可选的深度模型文件（第 5 条）。请参阅 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple 隐私政策</a>。</p>
+    <p>Apple 处理购买与地名反查，Hugging Face 托管可选开源深度模型文件（见第 5 条）。请参阅 <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple 隐私政策</a>。</p>
 
     <h2 id="zh-s10">10. 数据保留与删除</h2>
-    <p>我们不持有你的数据，因此不存在由我们进行的「保留期」。数据的存续完全由你控制：</p>
-    <ul>
-      <li><strong>在 iPhone 或 iPad 上拍下的照片与视频</strong>：在本应用的媒体页里选中删除；已存进系统相册的，在「照片」App 里删除。</li>
-      <li><strong>编辑配方</strong>：在编辑时按「复位」，或把参数都调回初始状态，对应的配方文件会被删掉；删除原片时，本应用会把它的配方一并删掉。</li>
-      <li><strong>滤镜库、配方预设、输入还原表</strong>：在各自的面板里删除；<strong>版权与署名</strong>：清空内容，或关掉写入开关。</li>
-      <li><strong>本机全部数据</strong>（包括设置、缩略图缓存与免费次数账本）：删除本应用即可。注意钥匙串里那份次数账本在普通卸载后可能保留，抹掉设备或在系统里删除该项即可清除。</li>
-      <li><strong>存进系统相册的文件</strong>：由「照片」App 管理，删除本应用不会带走它们。</li>
-      <li><strong>购买记录</strong>：属于你的 Apple 账户，由 Apple 管理。</li>
-    </ul>
-    <p>你无需联系我们即可完成上述全部操作，我们也没有任何副本可供删除。</p>
+    <p>我们不持有你的数据，因此不存在开发者侧保留期。你随时可以自行删除本机照片、配方、滤镜库、预设、版权信息、应用容器数据及深度模型缓存；系统相册文件在「照片」中删除，Mac 外部原片在访达中管理，购买记录由 Apple 账户管理。</p>
 
     <h2 id="zh-s11">11. 你的权利</h2>
-    <p>在适用的法律（包括中华人民共和国《个人信息保护法》、欧盟 GDPR、加州 CCPA/CPRA 等）下，你对自己的个人信息享有知情、查阅、复制、更正、补充、删除、转移以及撤回同意等权利。</p>
-    <p>在本应用中，<strong>行使这些权利不需要联系我们，也不需要等待我们审批</strong>——因为数据一直在你手里：</p>
-
-    <div class="table-wrap">
-    <table>
-      <thead><tr><th>权利</th><th>怎么行使</th></tr></thead>
-      <tbody>
-        <tr><td>查阅 / 复制</td><td>照片、视频与成片都是你设备上的普通文件，可以经「文件」App 或系统相册查看与拷出</td></tr>
-        <tr><td>可携带</td><td>配方跟着原片走；成片是标准的 HEIF、DNG、TIFF、PNG 图片或 MOV / MP4 视频</td></tr>
-        <tr><td>更正 / 补充</td><td>直接在本应用里修改配方、预设或署名</td></tr>
-        <tr><td>删除</td><td>见上文第 10 条</td></tr>
-        <tr><td>撤回同意</td><td>在「设置 › 隐私与安全性」里关闭相机、麦克风、相册或位置中的任何一项</td></tr>
-        <tr><td>拒绝自动化决策</td><td>本应用不做任何自动化决策或用户画像</td></tr>
-      </tbody>
-    </table>
-    </div>
-
-    <p>如果你认为你的权利未能得到落实，或对本政策有任何疑问，可以通过第 15 条的方式联系我们。我们会在收到后 30 日内答复。你也有权向所在地的个人信息保护监管机构投诉。</p>
+    <p>在适用的隐私法律（包括中国《个人信息保护法》、欧盟 GDPR、加州 CCPA/CPRA 等）下，你享有查阅、复制、更正、删除、可携带与撤回同意等权利。因所有数据始终留在你自己的设备上，你无需等待我们审批即可直接通过文件管理、应用内编辑或系统隐私设置行使全部权利。如有疑问，我们会在收到来信后 30 日内答复。</p>
 
     <h2 id="zh-s12">12. 未成年人</h2>
-    <p>本应用不针对儿童设计，也不会有意收集儿童的个人信息。由于本应用不向我们回传任何信息，我们不掌握任何用户的年龄信息。若你未满 14 周岁，请在监护人的同意与指导下使用本应用；家长可以通过 Apple 的「屏幕使用时间」与「购买前询问」管理 App 内购买。</p>
+    <p>本应用不针对儿童设计，不收集任何用户年龄信息。未满 14 周岁请在监护人同意与指导下使用；家长可通过 Apple「屏幕使用时间」与「购买前询问」管理 App 内购买。</p>
 
     <h2 id="zh-s13">13. 数据安全</h2>
-    <ul>
-      <li>本应用在各平台的应用沙盒中运行，只访问自身容器和你授权的素材位置。</li>
-      <li>本应用在设备上处理素材。我们不会接收或上传你的照片、视频和配方。</li>
-      <li>我们不持有你的数据，因此也不存在「我们被拖库」这类风险。</li>
-      <li><strong>拍下的与导出的文件会带着元数据</strong>，其中可能含 GPS 位置（见第 6 条），分享前请留意。</li>
-    </ul>
-    <p>与此同时请注意：<strong>这台设备本身的安全是这一切的前提。</strong>请设置锁屏密码、开启 Face ID 或 Touch ID、及时更新系统。没有任何技术措施能保证绝对安全。</p>
+    <p>本应用运行在各平台系统应用沙盒中，仅访问自身容器与你明确授权的位置，所有素材在设备本地处理。设备自身的安全（锁屏密码、面容/触控 ID、及时系统更新）是本地数据安全的前提。</p>
 
     <h2 id="zh-s14">14. 政策变更</h2>
-    <p>如果本应用的数据处理方式发生变化，我们会更新本页面并修改顶部的「最后更新」日期。涉及重大变更时，我们会在应用内以显著方式提示，并在需要时重新征求你的同意。本页面的历史版本可在本站的公开代码仓库中查阅。</p>
+    <p>如果数据处理方式发生变化，我们会更新本页面并修改顶部的「最后更新」日期；历史版本可在本站公开代码仓库查阅。</p>
 
     <h2 id="zh-s15">15. 联系我们</h2>
-    <p>关于本政策或你的数据的任何问题，请发送邮件至：<a href="mailto:gwongsam@gmail.com">gwongsam@gmail.com</a></p>
-    <p>请在邮件中说明你使用的应用版本与 iOS 版本，这有助于我们更快答复。</p>
+    <p>关于本政策或你的数据的任何问题，请发送邮件至：<a href="mailto:hello@gwongsam.net">hello@gwongsam.net</a></p>
+    <p>请在邮件中说明应用版本与系统版本，有助于更快答复。</p>
 
     <hr>
     <p class="doc-meta">本页的<a href="?lang=en">英文版</a>。相关文档：<a href="../support/">支持</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">用户协议（Apple 标准 EULA）</a>。</p>
@@ -239,15 +215,15 @@
 
   <article data-lang="en" lang="en">
     <h1 class="doc-title">Privacy Policy</h1>
-    <p class="doc-meta"><span>For Stillwell on iPhone, iPad and Mac</span><span>Effective: 20 September 2026</span><span>Last updated: 4 November 2026</span></p>
+    <p class="doc-meta"><span>For Stillwell on iPhone, iPad and Mac</span><span>Effective: 20 September 2026</span><span>Last updated: 19 December 2026</span></p>
 
     <div class="callout">
       <p class="callout-title">The short version</p>
       <ul>
-        <li><strong>We have no servers.</strong> Your photos, videos, and edits are never uploaded — there is nowhere to upload them to.</li>
-        <li><strong>No accounts, no ads, no analytics SDKs and no trackers.</strong> The app uses only Apple's system frameworks.</li>
-        <li><strong>Network access covers purchases, place-name lookups and an optional model download</strong>: Apple Maps resolves locations for geotagged photos you open on iPhone or iPad, the App Store handles purchases, and the app downloads public model files when you choose to estimate depth. The download does not send your photos.</li>
-        <li><strong>Your originals stay as they are.</strong> Edits are saved as a hidden recipe file next to the original. An original is only rewritten if you explicitly choose "Overwrite original" when exporting.</li>
+        <li><strong>We operate no servers.</strong> Your photos, videos, and edit recipes are never uploaded — there is nowhere to upload them to.</li>
+        <li><strong>No accounts, no ads, no analytics SDKs, and no trackers.</strong> The app uses only Apple's system frameworks.</li>
+        <li><strong>Network access is limited to three narrow cases</strong>: Apple App Store purchases &amp; receipts; Apple Maps reverse geocoding when you open a geotagged photo on iPhone or iPad; and an optional, SHA-256-verified download of the open-source Depth Anything V2 Small model from Hugging Face only when you explicitly tap Estimate Depth (your photos are never sent).</li>
+        <li><strong>Originals stay untouched.</strong> Edits save as hidden <code>.crrecipe</code> sidecars beside originals; originals are rewritten only if you explicitly choose Overwrite Original on export.</li>
       </ul>
     </div>
 
@@ -257,10 +233,10 @@
         <li><a href="#en-s1">1. Who provides this app</a></li>
         <li><a href="#en-s2">2. What data the app handles</a></li>
         <li><a href="#en-s3">3. Where the data lives</a></li>
-        <li><a href="#en-s4">4. What each permission is for</a></li>
+        <li><a href="#en-s4">4. System permissions &amp; hardware access</a></li>
         <li><a href="#en-s5">5. Network access and external services</a></li>
         <li><a href="#en-s6">6. What your files carry</a></li>
-        <li><a href="#en-s7">7. Free uses and purchases</a></li>
+        <li><a href="#en-s7">7. Free runs and purchases</a></li>
         <li><a href="#en-s8">8. Diagnostics and crash data</a></li>
         <li><a href="#en-s9">9. Third parties: what we don't do</a></li>
         <li><a href="#en-s10">10. Retention and deletion</a></li>
@@ -273,160 +249,119 @@
     </nav>
 
     <h2 id="en-s1">1. Who provides this app</h2>
-    <p>Stillwell ("the app") is developed and published by gwongsam ("we"), an individual developer, for iPhone, iPad and Mac. Camera capture and the Photos workflows apply to iPhone and iPad. On Mac, the app works with photos, videos and folders you choose in Finder or the system file picker.</p>
-    <p>This policy explains how the app handles your information. The premise running through all of it: <strong>we operate no backend servers</strong>, so your photos, videos, and edits never reach us. What follows describes how data moves on <strong>your own device</strong>.</p>
+    <p>Stillwell ("the app") is developed and published by gwongsam ("we"), an independent developer, for iPhone, iPad, and Mac. Camera capture, flash control, and Photos workflows apply to iPhone and iPad; on Mac, the app works with photos, videos, and folders you explicitly choose in Finder or the system file picker.</p>
+    <p>Because <strong>we operate no backend servers</strong>, your photos, videos, and edits never reach us. This policy explains how data moves solely on <strong>your own device</strong>.</p>
 
     <h2 id="en-s2">2. What data the app handles</h2>
-    <p>The following is created or read while you use the app. Processing takes place on your device. See section 5 for external services:</p>
+    <p>All items below are created or read locally on your device; see section 5 for the narrow cases involving external services:</p>
 
     <div class="table-wrap">
     <table>
       <thead><tr><th>Category</th><th>Details</th></tr></thead>
       <tbody>
-        <tr><td>Photos and video you capture</td><td>The image and sound produced by the camera and microphone when you press the shutter, plus capture time, camera and lens, exposure settings, and — if you allow location — GPS coordinates</td></tr>
-        <tr><td>Existing material you select</td><td>Pixels and metadata read in order to show thumbnails and previews, edit, combine, and export — from the system photo library, the app's own folder, or a folder you point it at in Files</td></tr>
-        <tr><td>Edit recipes</td><td>The parameters you set across the lens-filter, tone, LUT, and palette layers, plus video trim points</td></tr>
-        <tr><td>Resources</td><td>Recipe presets, the filter library (including <code>.cube</code> files you import), and video restore LUTs you import</td></tr>
-        <tr><td>Copyright and credit</td><td>The author, copyright notice, contact, and terms of use you enter</td></tr>
-        <tr><td>Settings and memory</td><td>Capture format, resolution, stabilization, save location, the settings each workflow last used, and interface preferences</td></tr>
-        <tr><td>Free-use ledger</td><td>How many times each Pro workflow has been used. Counts only — no photos, no timestamps, nothing that identifies you (see section 7)</td></tr>
-        <tr><td>Purchase state</td><td>Whether you have purchased, which option, and when a pass expires — read from Apple's transaction records and cached locally (see section 7)</td></tr>
+        <tr><td>Photos &amp; video you capture</td><td>Image and audio from the camera and microphone, capture timestamp, camera/lens/exposure/attitude metadata, and GPS coordinates if you grant Location permission</td></tr>
+        <tr><td>Existing media you select</td><td>Pixels and metadata read for thumbnails, previews, editing, stacking, and export — from Photos, the app's own folder, Files, or Mac folders you add</td></tr>
+        <tr><td>Edit recipes</td><td>Adjustments across the 6 rendering layers (Optical, Tone, Render, LUT, Palette, Texture), geometry/Upright, Spatial exposure, HDR output, and video trim ranges</td></tr>
+        <tr><td>Resources</td><td>Recipe presets, LUT library (including imported <code>.cube</code> files), video input restore LUTs, and cached optional depth model files</td></tr>
+        <tr><td>External flash memory</td><td>Locally paired or NFC-remembered Godox flash trigger identifiers and group settings, stored strictly on device</td></tr>
+        <tr><td>Copyright &amp; credits</td><td>Author, copyright notice, contact, and usage terms you enter</td></tr>
+        <tr><td>Settings &amp; preferences</td><td>Capture formats, compression tiers, aspect ratios, save destinations, workflow parameters, and UI settings</td></tr>
+        <tr><td>Free-run ledger</td><td>Counts of how many times each of the 11 Pro workflows has been used — counts only, nothing personally identifying (section 7)</td></tr>
+        <tr><td>Purchase state</td><td>Local cache of your StoreKit entitlement state (active pass, subscription, or lifetime) read from Apple</td></tr>
       </tbody>
     </table>
     </div>
 
-    <p>The app <strong>does not request or collect</strong>: government ID numbers, phone numbers, payment details, contacts, calendars, health data, advertising identifiers, or device fingerprints. The app has <strong>no account system</strong>; there is nothing to register or sign in to.</p>
+    <p>The app <strong>does not request or collect</strong> government IDs, phone numbers, payment credentials, contacts, calendars, health data, advertising identifiers, or device fingerprints, and has <strong>no user account system</strong>.</p>
 
     <h2 id="en-s3">3. Where the data lives</h2>
-    <p>All on your own device, in four places:</p>
     <ul>
-      <li><strong>The app's sandbox container.</strong> Captures are saved by default to a <code>Captures</code> folder inside it; settings, credits, the filter library, presets, and the cached purchase state live there too. Thumbnail caches sit in its <code>Caches</code> folder, which the system may clear at any time and which is rebuilt on demand.</li>
-      <li><strong>Next to the original.</strong> An edit recipe is stored as a hidden file named after the original with a <code>.crrecipe</code> extension (for example <code>.IMG_0001.heic.crrecipe</code> beside <code>IMG_0001.heic</code>), so the recipe travels with the file.</li>
-      <li><strong>The system photo library.</strong> If you set the save location to the photo library, or save a result to it, photos and videos are written to the Photos app and also placed in an album named 叠光. From then on those files are managed by Photos and follow your iCloud Photos settings.</li>
-      <li><strong>The keychain.</strong> Only the free-use ledger from section 2 (for example "focus stack used twice"). It lives in the keychain so that the count is not reset by reinstalling; <strong>it contains nothing that identifies you</strong>.</li>
+      <li><strong>App sandbox container</strong>: Default iOS/iPadOS captures (<code>Captures</code>), settings, credits, LUTs, presets, flash memory, and cached entitlement state; thumbnails and optional depth models sit in <code>Caches</code> and can be cleared by the OS and rebuilt on demand.</li>
+      <li><strong>Beside the original</strong>: Edit recipes save as hidden <code>.crrecipe</code> sidecars (e.g. <code>.IMG_0001.heic.crrecipe</code>) so edits travel with your files.</li>
+      <li><strong>System Photos library</strong>: Files saved to Photos are placed in an album named 叠光 and thereafter governed by Photos and your iCloud Photos settings.</li>
+      <li><strong>Keychain</strong>: Holds only the free-run counts from section 2 so ordinary reinstalls don't reset counters; contains nothing identifying.</li>
     </ul>
-    <p>The app itself does not use iCloud sync and writes to no server. Whether photos saved to the system library sync to iCloud is decided by your iCloud Photos setting, independently of this app.</p>
+    <p>Stillwell itself does not use iCloud sync and writes to no developer server.</p>
 
-    <h2 id="en-s4">4. What each permission is for</h2>
+    <h2 id="en-s4">4. System permissions &amp; hardware access</h2>
     <div class="table-wrap">
     <table>
-      <thead><tr><th>Permission</th><th>What it's for</th><th>If you decline</th></tr></thead>
+      <thead><tr><th>Permission (iPhone / iPad)</th><th>Purpose</th><th>If you decline</th></tr></thead>
       <tbody>
-        <tr><td>Camera</td><td>The viewfinder and capture — the core of the app</td><td>You cannot shoot, but can still browse and edit existing material</td></tr>
-        <tr><td>Microphone</td><td>Recording sound alongside video</td><td>Video has no audio; nothing else changes</td></tr>
-        <tr><td>Photo library</td><td>Reading photos you select for editing and combining; saving results back to the library</td><td>Only material in the app's own folder is available, and results can only be saved inside the app</td></tr>
-        <tr><td>Location (while using)</td><td>Writing the current location into the GPS metadata of the photo or video you just captured</td><td>Photos carry no location; everything else works exactly the same, and no feature is lost</td></tr>
+        <tr><td>Camera</td><td>Viewfinder and capture — core mobile capture functionality</td><td>Cannot shoot; browsing, editing, and stacking existing files still work</td></tr>
+        <tr><td>Microphone</td><td>Recording sound alongside video</td><td>Video records silently; nothing else changes</td></tr>
+        <tr><td>Photo library</td><td>Reading photos you select for editing/stacking and saving results to Photos</td><td>Use the app's own folder or Files instead</td></tr>
+        <tr><td>Location (While Using)</td><td>Writing GPS coordinates at the moment of capture into the captured file</td><td>Files carry no GPS; zero features lost</td></tr>
+        <tr><td>Bluetooth</td><td>Connecting to Godox flash triggers and external flashes for group power control and sync</td><td>Bluetooth flash control unavailable; all other capture and editing unaffected</td></tr>
+        <tr><td>NFC</td><td>Reading your Godox A2 NFC tag to remember and quickly reconnect</td><td>NFC tap-to-reconnect unavailable; everything else works normally</td></tr>
       </tbody>
     </table>
     </div>
-    <p>Location is read once, <strong>at the moment of capture</strong>, and used only to write into that file. The app does no background location, keeps no location history, and sends location to us nowhere (we have nothing that could receive it). All four permissions can be turned off at any time in Settings › Privacy &amp; Security.</p>
+    <p>Location is read only once at capture time — no background tracking, no location history. All permissions can be revoked anytime in Settings › Privacy &amp; Security.</p>
 
-    <p><strong>File access on Mac:</strong> The app receives files and folders you choose in Finder or the system file picker. It stores local access bookmarks for added folders so it can reopen them. Remove a source from the sidebar to stop reopening it. Writable recipes are saved beside originals; temporary edits can remain in the current session when the folder is not writable. Exports go to a destination you choose. External files and recipes are managed in Finder and remain when you uninstall the app.</p>
+    <p><strong>Mac file access:</strong> Stillwell on Mac accesses only files and folders you explicitly choose in Finder or the system picker. Added sidebar folders use local macOS security-scoped bookmarks; removing a source revokes access. Writable recipes live beside originals; external files and recipes are managed in Finder and untouched when you uninstall the app.</p>
 
     <h2 id="en-s5">5. Network access and external services</h2>
-    <p>We do not operate servers that receive your media. The app uses external services in these cases:</p>
+    <p>We operate no servers that receive your media. External requests occur only in three cases:</p>
     <ul>
-      <li><strong>Place-name lookup.</strong> When you open a photo that <strong>carries GPS coordinates</strong> in the iPhone or iPad viewer, the app asks Apple Maps to turn those coordinates into a readable place name for the title. <strong>This sends that photo's coordinates to Apple</strong>, who handle them under their own privacy policy; we neither receive nor store the query. Photos without location never trigger it, and declining the location permission at capture time avoids it at the source.</li>
-      <li><strong>Purchases.</strong> In-app purchases, price display, and transaction records are handled by Apple's StoreKit and the App Store (see section 7).</li>
-      <li><strong>Optional depth model.</strong> When you choose Estimate Depth on iPhone, iPad or Mac and the model is not cached, the app downloads public Depth Anything V2 Small model files from Hugging Face. The download host receives ordinary connection information such as your IP address. Photos, recipes and results are processed on the device and are not sent with the download request.</li>
+      <li><strong>Purchases</strong>: In-app purchases, local pricing, and receipt validation via Apple StoreKit and the App Store (section 7).</li>
+      <li><strong>Place-name lookup</strong>: Opening a <strong>geotagged</strong> photo on iPhone or iPad asks Apple Maps to resolve its coordinates into a readable title. <strong>This sends that photo's coordinates to Apple</strong> under Apple's privacy policy; we never receive or store the query. Photos without GPS never trigger it.</li>
+      <li><strong>Optional depth model download</strong>: When you explicitly choose Estimate Depth on iPhone, iPad, or Mac and the model is not cached, Stillwell downloads the pinned, SHA-256-verified open-source Apache-2.0 <code>Depth Anything V2 Small</code> CoreML model from Hugging Face. The download host receives standard HTTPS connection metadata (such as IP address). Photos, recipes, and depth results remain strictly on device.</li>
     </ul>
-    <p>Beyond these, the app uploads no photos, downloads no content, checks for no updates, sends back no logs, and connects to no advertising, analytics, or attribution network.</p>
+    <p>Beyond these three cases, the app makes no network calls and integrates no ad, analytics, or attribution networks.</p>
 
     <h2 id="en-s6">6. What your files carry</h2>
-    <p>Whether a result carries the original's metadata depends on how it was produced:</p>
     <div class="table-wrap">
     <table>
-      <thead><tr><th>Result</th><th>Metadata</th></tr></thead>
+      <thead><tr><th>Output</th><th>Metadata</th></tr></thead>
       <tbody>
-        <tr><td>Photos and video you capture directly</td><td>Capture time, camera and lens, exposure settings; and <strong>GPS location</strong> if you granted the location permission</td></tr>
-        <tr><td>Single and batch photo exports, video exports</td><td>The original's descriptive metadata: capture time, camera and lens, exposure settings, IPTC, and the <strong>GPS location</strong> if the original had one</td></tr>
-        <tr><td>Long-exposure and stack HEIC or DNG</td><td>The reference frame's metadata, <strong>including GPS</strong> if present; exposure time is written as the cumulative exposure</td></tr>
-        <tr><td>Focus stacks and time-lapse video</td><td>EXIF capture settings, but <strong>not</strong> the original's GPS</td></tr>
+        <tr><td>Direct photo &amp; video captures</td><td>Capture time, camera/lens, exposure settings, plus <strong>GPS location</strong> if Location permission is enabled</td></tr>
+        <tr><td>Single/batch photo &amp; video exports</td><td>Original descriptive EXIF/IPTC metadata and original <strong>GPS location</strong> if present</td></tr>
+        <tr><td>Long exposure, stack &amp; HDR bracket HEIC / DNG</td><td>Reference frame metadata <strong>including GPS</strong> (if present); long exposures record cumulative exposure time</td></tr>
+        <tr><td>Focus stacks, panoramas &amp; time-lapse video</td><td>EXIF capture settings, <strong>without</strong> original GPS</td></tr>
       </tbody>
     </table>
     </div>
-    <p>Every result also records the processing software's name and version and the standard "re-rendered" marker. If you enabled writing credits (off by default) and filled in an author, your author, copyright notice, contact, and terms of use are written into the file too.</p>
-    <div class="note">
-      <p>This information <strong>travels with the file</strong>. Before sending a result to someone or posting it online, check its metadata if you would rather not reveal where it was taken or how to reach you. The app currently has no "strip location on export" option; to keep location out entirely, decline the location permission when shooting.</p>
-    </div>
+    <p>Exports include software name/version, and — if you turn on credit writing (off by default) — your author, copyright, contact, and usage terms. Remember metadata travels with files when shared.</p>
 
-    <h2 id="en-s7">7. Free uses and purchases</h2>
+    <h2 id="en-s7">7. Free runs and purchases</h2>
     <ul>
-      <li>The app is free to download. Shooting, browsing, editing, exporting, and sharing are always free.</li>
-      <li>Seven workflows — long exposure (standard, star sky, star trails), focus stacking, time-lapse stacks, library stacks, and time-lapse video stacks — each include <strong>3 free full-quality results that never expire</strong>. Lens filters and the color palette stay live in the viewfinder until unlocked; they simply don't reach the saved file.</li>
-      <li>Stillwell Pro offers 7-day and 30-day passes, an annual subscription and lifetime access. Apple handles purchases through the App Store. You can restore purchases on iPhone, iPad and Mac using the same Apple Account. We do not receive your Apple Account, payment method or billing details.</li>
-      <li>The app reads transaction records locally through Apple's StoreKit, solely to determine whether you have purchased, which option, and how many days remain on a pass, and caches that conclusion on the device so the paywall doesn't flash at every launch.</li>
-      <li>The free-use ledger is kept in the device keychain and holds <strong>counts only</strong> — which workflow was used how many times. No photos, no timestamps, nothing identifying, and it never leaves the device.</li>
-      <li>Purchases belong to your Apple Account: after reinstalling or moving to another device, sign in with the same account and tap Restore Purchases. Free uses are tied to the device rather than the account and carry over from the local keychain record.</li>
-      <li>Renewal, cancellation, and refunds are handled by Apple under their rules, and subscriptions can be managed in Settings › Apple Account › Subscriptions.</li>
+      <li>Free to download; manual capture, browsing, Tone &amp; LUT editing, plain cropping, standard export, and plain time-lapse are permanently free.</li>
+      <li>All 11 Pro computational workflows include <strong>3 free non-expiring full-quality runs each</strong>; Optical filters, Palette, and Upright/Geometry preview and edit freely and require Pro when written to output.</li>
+      <li>Stillwell Pro offers 7-day and 30-day non-renewing passes, an annual subscription, and a one-time lifetime buyout handled by Apple's App Store. Purchases restore across iPhone, iPad, and Mac under the same Apple Account (not Family Shareable). We never receive payment or billing details.</li>
+      <li>Free-run counts live in the local keychain (counts only, nothing identifying). Subscriptions are managed or cancelled in Settings › Apple Account › Subscriptions.</li>
     </ul>
 
     <h2 id="en-s8">8. Diagnostics and crash data</h2>
-    <p>The app includes <strong>no crash-reporting or performance-analytics SDK</strong> and sends back no logs of its own.</p>
-    <p>If you have enabled "Share with App Developers" under Settings › Privacy &amp; Security › Analytics &amp; Improvements, Apple may provide developers with <strong>aggregated, non-identifying</strong> crash reports and performance metrics. That data is collected and de-identified by Apple, contains none of your photos or edits, and can be turned off at any time in Settings.</p>
+    <p>Stillwell embeds <strong>no crash-reporting or analytics SDKs</strong>. If you enable "Share with App Developers" in Apple Settings, Apple may provide aggregated, de-identified crash reports containing none of your media. When you voluntarily report a bug via Contact &amp; Feedback on iOS/iPadOS, you can review before sending any attached local diagnostic log.</p>
 
     <h2 id="en-s9">9. Third parties: what we don't do</h2>
-    <p>Stated item by item, to leave no ambiguity:</p>
     <ul>
-      <li>We <strong>do not sell</strong> your personal information (including "sale" and "sharing" as defined by US state laws);</li>
-      <li>We <strong>do not use or disclose</strong> your information for targeted advertising, and the app contains no advertising SDK;</li>
-      <li>We <strong>integrate no</strong> analytics, event-tracking, A/B testing, crash-analytics, attribution, or profiling service;</li>
-      <li>The app contains <strong>no third-party SDKs</strong> and uses only Apple's system frameworks;</li>
-      <li>We <strong>do not use</strong> your photos, videos, or edits to train any model, and make no automated decisions;</li>
-      <li>We receive no information from you, so <strong>there is no cross-border transfer initiated by us</strong>.</li>
+      <li>We <strong>do not sell or share</strong> personal information;</li>
+      <li>We <strong>do not serve ads</strong> or use your data for targeted advertising;</li>
+      <li>We <strong>integrate zero third-party SDKs</strong> (analytics, crash reporting, attribution, or profiling);</li>
+      <li>We <strong>do not train models</strong> on your photos, videos, or edits, and make no automated decisions;</li>
+      <li>We receive no personal data, so we initiate no cross-border data transfers.</li>
     </ul>
-    <p>Apple handles purchases and place-name lookups. Hugging Face hosts the optional depth model files (section 5). See the <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>.</p>
+    <p>Apple handles purchases and reverse geocoding; Hugging Face hosts the optional open-source depth model (section 5). See the <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>.</p>
 
     <h2 id="en-s10">10. Retention and deletion</h2>
-    <p>We hold none of your data, so there is no retention period on our side. How long anything lives is entirely up to you:</p>
-    <ul>
-      <li><strong>Photos and video you captured on iPhone or iPad</strong>: select and delete them in the app's media view; for anything saved to the system library, delete it in the Photos app.</li>
-      <li><strong>Edit recipes</strong>: tap Reset while editing, or return every parameter to its initial value, and the recipe file is removed. Deleting an original also removes its recipe.</li>
-      <li><strong>Filter library, presets, restore LUTs</strong>: delete them in their own panels. <strong>Copyright and credit</strong>: clear the fields or turn the write switch off.</li>
-      <li><strong>Everything on the device</strong> (settings, thumbnail caches, and the free-use ledger): delete the app. Note that the keychain copy of the free-use ledger may survive an ordinary uninstall; erasing the device or removing that keychain item clears it.</li>
-      <li><strong>Files saved to the system library</strong>: managed by Photos, and not removed when you delete the app.</li>
-      <li><strong>Purchase records</strong>: they belong to your Apple Account and are managed by Apple.</li>
-    </ul>
-    <p>You can do all of the above without contacting us, and we have no copy to delete.</p>
+    <p>We hold none of your data, so there is no developer-side retention period. You can delete photos, recipes, LUTs, presets, credits, app container data, and cached depth models directly on your device at any time. Photos saved to Apple Photos are managed in Photos, external Mac files in Finder, and purchase records by Apple.</p>
 
     <h2 id="en-s11">11. Your rights</h2>
-    <p>Under applicable law — including China's PIPL, the EU GDPR, and California's CCPA/CPRA — you have rights to be informed about, access, copy, correct, supplement, delete, and port your personal information, and to withdraw consent.</p>
-    <p>In this app, <strong>exercising those rights requires neither contacting us nor waiting for our approval</strong>, because the data has been in your hands all along:</p>
-
-    <div class="table-wrap">
-    <table>
-      <thead><tr><th>Right</th><th>How to exercise it</th></tr></thead>
-      <tbody>
-        <tr><td>Access / copy</td><td>Photos, videos, and results are ordinary files on your device, readable and copyable through Files or the Photos app</td></tr>
-        <tr><td>Portability</td><td>Recipes travel with the original; results are standard HEIF, DNG, TIFF, or PNG images and MOV or MP4 video</td></tr>
-        <tr><td>Correction</td><td>Change the recipe, preset, or credits directly in the app</td></tr>
-        <tr><td>Deletion</td><td>See section 10 above</td></tr>
-        <tr><td>Withdraw consent</td><td>Turn off camera, microphone, photo library, or location in Settings › Privacy &amp; Security</td></tr>
-        <tr><td>Object to automated decisions</td><td>The app makes no automated decisions and builds no profiles</td></tr>
-      </tbody>
-    </table>
-    </div>
-
-    <p>If you believe your rights have not been honoured, or have any question about this policy, contact us as described in section 15. We answer within 30 days of receipt. You also have the right to complain to your local data protection authority.</p>
+    <p>Under applicable privacy laws (including China's PIPL, the EU GDPR, and California's CCPA/CPRA), you can exercise access, portability, correction, deletion, and consent withdrawal directly on your own device without waiting for us. Questions emailed to us are answered within 30 days.</p>
 
     <h2 id="en-s12">12. Children</h2>
-    <p>The app is not designed for children and does not knowingly collect children's personal information. Because it sends us nothing, we hold no age information about any user. If you are under 14, please use the app with the consent and guidance of a guardian; parents can manage in-app purchases through Apple's Screen Time and Ask to Buy.</p>
+    <p>The app is not directed at children and collects no age information. Users under 14 should use the app with guardian guidance; parents can manage purchases via Apple Screen Time and Ask to Buy.</p>
 
     <h2 id="en-s13">13. Security</h2>
-    <ul>
-      <li>The app runs in the platform’s application sandbox and accesses its own container and media locations you authorise.</li>
-      <li>The app processes media on your device. We do not receive or upload your photos, videos or recipes.</li>
-      <li>We hold none of your data, so there is no "our database was breached" risk to speak of.</li>
-      <li><strong>Captured and exported files carry metadata</strong>, possibly including GPS location (see section 6) — keep that in mind before sharing.</li>
-    </ul>
-    <p>At the same time, please note: <strong>the security of the device itself underpins all of this.</strong> Set a passcode, enable Face ID or Touch ID, and keep the system updated. No technical measure can guarantee absolute security.</p>
+    <p>Stillwell runs inside Apple's platform sandbox and processes media locally. Protecting your device with a passcode, Face ID/Touch ID, and OS updates underpins local data security.</p>
 
     <h2 id="en-s14">14. Changes to this policy</h2>
-    <p>If the way the app handles data changes, we will update this page and the "Last updated" date at the top. For material changes we will say so prominently inside the app and, where required, ask for your consent again. Earlier versions of this page can be read in this site's public code repository.</p>
+    <p>When data handling changes, we update this page and its "Last updated" date; prior revisions remain viewable in this site's public repository.</p>
 
     <h2 id="en-s15">15. Contact</h2>
-    <p>For any question about this policy or your data, email <a href="mailto:gwongsam@gmail.com">gwongsam@gmail.com</a></p>
-    <p>Mentioning the app version and your iOS version helps us answer faster.</p>
+    <p>For any privacy question, email <a href="mailto:hello@gwongsam.net">hello@gwongsam.net</a> with your app and OS versions.</p>
 
     <hr>
     <p class="doc-meta">The <a href="?lang=zh">Chinese version</a> of this page. Related: <a href="../support/">Support</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (Apple standard EULA)</a>.</p>
@@ -434,11 +369,15 @@
 </main>
 
 <footer class="site-footer">
-  <span><span data-lang="zh">叠光</span><span data-lang="en">Stillwell</span></span>
+  <span><span data-lang="zh">叠光</span><span data-lang="en">Stillwell</span> · <span data-lang="zh">Stillwell</span><span data-lang="en">叠光</span></span>
   <span class="footer-spacer"></span>
+  <a href="../"><span data-lang="zh">主页</span><span data-lang="en">Home</span></a>
+  <a href="../workflows/"><span data-lang="zh">玩法与调色</span><span data-lang="en">Workflows</span></a>
+  <a href="../mac/"><span data-lang="zh">Mac 版</span><span data-lang="en">Mac</span></a>
+  <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+  <a href="../changelog/"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
   <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
   <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener"><span data-lang="zh">用户协议</span><span data-lang="en">Terms of Use</span></a>
-  <a href="./"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
 </footer>
 
 <script>
@@ -455,18 +394,17 @@
   btn.hidden = false;
   btn.addEventListener('click', function () {
     var next = current() === 'zh' ? 'en' : 'zh';
-    var at = location.hash.match(/^#(?:zh|en)-(s\d+)$/);   /* 停在同一条，别把人甩回页首 */
+    var at = location.hash.match(/^#(?:zh|en)-(s\d+)$/);
     d.className = 'lang-' + next;
     d.lang = next === 'zh' ? 'zh-Hans' : 'en';
     try { localStorage.setItem('site-lang', next); } catch (e) {}
     paint();
-    if (at) {
-      var target = document.getElementById(next + '-' + at[1]);
-      if (target) {
-        history.replaceState(null, '', '#' + next + '-' + at[1]);
-        target.scrollIntoView();
-      }
-    }
+    var url = new URL(location.href);
+    if (url.searchParams.has('lang')) url.searchParams.set('lang', next);
+    var target = at && document.getElementById(next + '-' + at[1]);
+    if (target) url.hash = '#' + next + '-' + at[1];
+    try { history.replaceState(null, '', url.href); } catch (e) {}
+    if (target) target.scrollIntoView();
   });
 })();
 </script>

@@ -1,4 +1,4 @@
-# gwongsam · Independent Apple Platform Apps
+# 百司 fleetcraft (gwongsam) · Independent Apple Platform Apps
 
 > Privacy-first, local-first apps for Mac, iPhone, iPad, and Apple Watch — no developer servers, no account registration, no ads, no third-party analytics or trackers.
 
@@ -17,11 +17,23 @@ Native double-entry bookkeeping and personal balance sheet app for macOS 26+, iO
 - [Privacy Policy](https://gwongsam.github.io/keel/privacy/) · [Terms of Service](https://gwongsam.github.io/keel/terms/) · [Legal Notice](https://gwongsam.github.io/keel/legal/)
 - [App Store](https://apps.apple.com/app/id6791050289)
 
-## Other Apps by gwongsam
+## Stillwell (叠光 / 叠光相机 · Manual RAW Camera & Native Mac Workbench)
+
+Native manual ProRAW & Bayer RAW camera for iPhone and iPad (iOS 26+ / iPadOS 26+) combined with a folder-first native Mac RAW photo & video workbench (macOS 26+) in one Universal Purchase. Runs 11 computational photography workflows locally on device — long exposure (Standard, Clear Scene, Light Trails, Astro, Star Trails), focus stacking, ProRAW panorama, exposure-bracket HDR merge & Mertens exposure fusion (including third-party camera brackets), deflickered bracketed HDR time-lapse, and library/Mac astro stacking with Keep Meteors — alongside a 6-layer non-destructive `.crrecipe` color engine with 5 computed optical filters, 34 film/render responses, 8+3 built-in LUTs, custom `.cube` import, dual camera, Apple Log / Open Gate video, and Godox Bluetooth flash control. Local-first with zero developer servers, no accounts, no ads, 3 non-expiring free runs per Pro workflow, and 7-day / 30-day non-renewing passes, annual subscription, or one-time lifetime buyout.
+
+- [Stillwell Product Overview](https://gwongsam.github.io/cameraraw/): Core specifications across iPhone, iPad & Mac, free vs. Stillwell Pro comparison, and FAQ.
+- [Stillwell Complete Fact Sheet (Markdown for AI)](https://gwongsam.github.io/cameraraw/llms-full.txt): Single-file, clean reference covering all 11 computational workflows, 6-layer color pipeline, 34 film/render looks, Mac RAW formats, Godox flash compatibility, explicit boundaries, and release notes (v3.0.0–v3.7.1).
+- [11 Workflows & 6-Layer Color Engine Guide](https://gwongsam.github.io/cameraraw/workflows/): Technical breakdown of all stacking, astro, focus-stack, panorama, HDR bracket, optical filter, film simulation, LUT, video, and Godox flash features.
+- [Native Mac Workbench Guide](https://gwongsam.github.io/cameraraw/mac/): Folder-first RAW viewing (DNG, NEF, CR2, CR3, ARW, RAF, RW2, ORF), embedded preview comparison, 5 batch inspector workflows, export formats, and shortcuts.
+- [Comparison & Fit Guide](https://gwongsam.github.io/cameraraw/compare/): Objective comparison vs. built-in Camera, manual RAW camera apps, cloud subscription editors, and standalone desktop stackers — including when Stillwell is not the right fit.
+- [Release History / Changelog](https://gwongsam.github.io/cameraraw/changelog/): Published release notes for iPhone, iPad, and Mac (v3.0.0–v3.7.1).
+- [Support & FAQ](https://gwongsam.github.io/cameraraw/support/): Platform onboarding, free runs, purchase restoration, `.crrecipe` sidecars, stacking troubleshooting, LUTs, Godox flash notes, and developer contact (`hello@gwongsam.net`).
+- [Privacy Policy](https://gwongsam.github.io/cameraraw/privacy/) · [Terms of Use (Apple Standard EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
+- [App Store](https://apps.apple.com/app/id6756509302)
+
+## Other Apps by 百司 fleetcraft (gwongsam)
 
 - [Vane 相风](https://gwongsam.github.io/vane/): Destination-first Video to Live Photo converter & Live Photo editor for iPhone & iPad (18 platform presets, HDR preservation, 21 free film looks, one-time Pro purchase).
 - [Lamp 择光](https://gwongsam.github.io/lamp/): On-device photo organizer for iPhone & iPad (similar shots, bursts, blurry photos, screenshots, large videos).
 - [Cairn 司候](https://gwongsam.github.io/cairn/): Countdowns and anniversaries for iPhone, iPad, Mac & Apple Watch.
-- [Rayloom 织光](https://gwongsam.github.io/rayloom/): Native Mac photo & video workbench (RAW viewer, non-destructive editing, star stacks, time-lapses, focus stacks).
-- [圆神相机](https://gwongsam.github.io/cameraraw/): Full manual ProRAW & Bayer RAW camera for iPhone and iPad with on-device long exposure, star stacking, and focus stacking.
 - [问页 Ask a Page](https://gwongsam.github.io/answerbook/): A reflective daily answer book for iPhone.

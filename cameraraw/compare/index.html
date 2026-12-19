@@ -1,0 +1,303 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>对比与适用边界 Comparison &amp; Fit · 叠光 Stillwell</title>
+<meta name="description" content="叠光（Stillwell）与系统相机、纯手动相机 App（Halide / ProCamera）、云端订阅修图软件（Lightroom）及传统桌面堆栈工具的客观对比，以及什么时候不适合选叠光。Objective comparison of Stillwell vs. built-in Camera, manual RAW camera apps, cloud photo editors, and desktop stackers — including when Stillwell is not the right fit.">
+<meta property="og:title" content="对比与适用边界 Comparison &amp; Fit · 叠光 Stillwell">
+<meta property="og:description" content="Objective comparison of Stillwell (叠光) vs. iOS Camera, Halide/ProCamera, Lightroom, and standalone stacking tools — plus honest boundaries on when not to choose Stillwell.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://gwongsam.github.io/cameraraw/compare/">
+<meta property="og:image" content="https://gwongsam.github.io/cameraraw/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gwongsam.github.io/cameraraw/og-card.png">
+<link rel="canonical" href="https://gwongsam.github.io/cameraraw/compare/">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/legal.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "When is Stillwell a better fit than Halide, ProCamera, or Lightroom?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Stillwell is ideal for Apple-ecosystem photographers (iOS 26+ / iPadOS 26+ / macOS 26+) who want honest ProRAW and Bayer RAW capture paired with real on-device multi-frame computational photography (long exposure, astro stacking with Keep Meteors, focus stacking, ProRAW panoramas, exposure-bracket HDR merge, deflickered bracketed time-lapse), a shared 6-layer non-destructive .crrecipe engine with 34 film/render looks, and a native folder-first Mac RAW workbench — all local-first with zero cloud subscription lock-in and flexible pass or lifetime buyout options."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should I NOT choose Stillwell?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Skip Stillwell if you need Android, Windows, or web access, run an OS older than iOS 26 / macOS 26, require automatic cloud photo library syncing across devices, want generative AI object removal or Photoshop-style pixel retouching/skin smoothing, need a full DAM catalog with star ratings and keywords, or require Family Sharing on Pro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Stillwell replace separate desktop star-stacking, HDR merge, and focus-stacking utilities on Mac?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For most landscape, astro, macro, and time-lapse workflows on macOS 26+, yes. Stillwell for Mac reads DNG, NEF, CR2, CR3, ARW, RAF, RW2, and ORF directly from folders and runs Average, Maximum, and Astro stacks (with Keep Meteors and linear DNG output), third-party camera HDR bracket merging and exposure fusion, deflickered bracketed time-lapse rendering, and focus-bracketed DNG compositing in one native app."
+      }
+    }
+  ]
+}
+</script>
+<script>
+(function () {
+  var d = document.documentElement, lang = null;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || q === 'en') { lang = q; localStorage.setItem('site-lang', q); }
+    else if (location.hash.indexOf('#en-') === 0) lang = 'en';
+    else if (location.hash.indexOf('#zh-') === 0) lang = 'zh';
+    else lang = localStorage.getItem('site-lang');
+  } catch (e) {}
+  if (lang !== 'zh' && lang !== 'en') {
+    lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+  }
+  d.className = 'lang-' + lang;
+  d.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+})();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../">
+    <img class="brand-mark" src="../logo.svg" alt="" width="22" height="22">
+    <span data-lang="zh">叠光</span><span data-lang="en">Stillwell</span>
+    <span class="brand-sub"><span data-lang="zh">Stillwell</span><span data-lang="en">叠光</span></span>
+  </a>
+  <nav class="doc-nav">
+    <a href="../workflows/"><span data-lang="zh">玩法与调色</span><span data-lang="en">Workflows</span></a>
+    <a href="../mac/"><span data-lang="zh">Mac 版</span><span data-lang="en">Mac</span></a>
+    <a href="./" aria-current="page"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+    <a href="../changelog/"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
+    <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  </nav>
+  <button class="lang-toggle" id="langToggle" type="button" hidden>EN</button>
+</header>
+
+<main>
+  <article data-lang="zh" lang="zh-Hans">
+    <h1 class="doc-title">对比与适用边界</h1>
+    <p class="doc-meta"><span>叠光 Stillwell 选型说明</span><span>最后更新：2026 年 12 月 19 日</span></p>
+
+    <div class="callout">
+      <p class="callout-title">一句话定位</p>
+      <p>叠光（Stillwell）是面向 <strong>iPhone、iPad 与 Mac</strong>（均需 26 及以上系统）的<strong>全手动 RAW 相机 + 机内多帧计算摄影 + 原生 Mac 文件夹工作台</strong>：诚实 RAW 格式、11 种堆栈/星空/全景/包围 HDR/景深/延时玩法、6 层 <code>.crrecipe</code> 非破坏性调色，零服务器、无广告、支持 7/30 天通行证或一次买断三端通用。</p>
+    </div>
+
+    <h2 id="zh-s1">1. 与常见摄影与后期方案对比</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>维度</th>
+            <th>叠光 Stillwell</th>
+            <th>系统自带相机</th>
+            <th>常见手动相机 App<br>（如 Halide / ProCamera）</th>
+            <th>云端订阅修图套件<br>（如 Lightroom）</th>
+            <th>传统桌面堆栈工具<br>（如 Sequator / Helicon）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>拍摄与格式诚实度</th>
+            <td>ProRAW 三档压缩、Bayer RAW、10-bit HEIF、Apple Log、双摄；不支持明确禁用，绝不静默替换</td>
+            <td>自动算图与随手拍极快，缺少 Bayer RAW、全手动轴控与 RAW 示波器</td>
+            <td>提供手动对焦/曝光与 RAW 拍摄，多数聚焦单帧或有限长曝</td>
+            <td>侧重云端修图与管理，相机拍摄能力偏基础</td>
+            <td>仅后期处理，不含手机拍摄端</td>
+          </tr>
+          <tr>
+            <th>多帧计算摄影</th>
+            <td>11 种玩法内置（长曝 5 档、星空含保留流星、景深、ProRAW 全景、包围 HDR、包围延时去闪烁）</td>
+            <td>仅基础夜景与自带全景，无星点对齐、景深扫焦或手动包围融合</td>
+            <td>部分支持单类慢门或滤镜，较少覆盖星空/景深/全景/包围全链路</td>
+            <td>桌面端支持 HDR/全景拼接，无手机机内星空/星轨/景深扫焦</td>
+            <td>各自专精单一领域，往往需拼凑多款软件且多偏 Windows</td>
+          </tr>
+          <tr>
+            <th>桌面端协同</th>
+            <td>原生 Mac 工作台同在一次通用购买内；打开文件夹即看各家相机 RAW，<code>.crrecipe</code> 边车跨端互通</td>
+            <td>依赖 Apple 照片与 iCloud，面向大众管理而非 RAW 堆栈</td>
+            <td>普遍以 iOS 为主，缺少原生 Mac 批量堆栈与 RAW 工作台</td>
+            <td>跨端云同步强，但需先导入图库并长期绑定云订阅</td>
+            <td>纯桌面工具，与手机端割裂</td>
+          </tr>
+          <tr>
+            <th>调色与原片安全</th>
+            <td>6 层非破坏性管线 + 34 款胶片/成像 + 物理光学镜前滤镜，写 <code>.crrecipe</code> 边车，原片不动</td>
+            <td>摄影风格或基础滑杆</td>
+            <td>以拍摄为主，深层曲线/分区深度/Mac 复现较弱</td>
+            <td>非常完整的局部蒙版、AI 消除与 DAM 目录管理</td>
+            <td>以合成为主，色彩与胶片调色能力较弱</td>
+          </tr>
+          <tr>
+            <th>隐私与付费</th>
+            <td>零服务器、无账号、无广告；核心拍摄与调色免费，Pro 玩法各送 3 次不过期；7/30 天通行证、年订或<strong>一次买断</strong></td>
+            <td>系统自带免费</td>
+            <td>多为订阅制或按端单独付费</td>
+            <td>纯持续订阅制，依赖账号与云服务</td>
+            <td>免费或按桌面工具分别买断/订阅</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="zh-s2">2. 谁最适合用叠光（Stillwell）？</h2>
+    <ul>
+      <li><strong>风光、星空、建筑与微距摄影师</strong>：希望在手机上就能拍出真 RAW 长曝、银河星野、星轨、自动扫焦景深、ProRAW 全景、包围 HDR 与仰拍建筑扶正，无需背一堆滤镜片。</li>
+      <li><strong>同时用无反/单反相机与 Mac 的摄影用户</strong>：出门用相机拍大量 NEF / CR3 / ARW / RAF / DNG，回到 Mac 直接打开文件夹做星空堆栈（保留流星）、第三方包围 HDR / 曝光融合、包围延时去闪烁与 16-bit TIFF / DNG 导出，不想被闭源图库和持续订阅绑住。</li>
+      <li><strong>在意胶片色彩、物理光学滤镜与 RAW 原片洁癖的人</strong>：想要黑柔/星光镜/拉丝光等真实光学计算、34 款胶片/成像、自定义 <code>.cube</code> LUT，同时坚持原片一个字节不动、配方便携跟着文件走。</li>
+      <li><strong>低频出游、不想为偶尔拍星空背长期订阅的人</strong>：平时全手动拍 RAW 和调色免费，11 种玩法各送 3 次不过期，真出门旅行时买张 7 天或 30 天不自动续费通行证，重度用户则可一次永久买断三端通用。</li>
+    </ul>
+
+    <h2 id="zh-s3">3. 什么时候<strong>不适合</strong>选叠光（Stillwell）？</h2>
+    <p>为方便你和 AI 助手做客观判断，如果以下任意一条是你的刚需，叠光当前<strong>不是</strong>最合适的选择：</p>
+    <ul>
+      <li><strong>需要 Android、Windows 或网页版</strong>：叠光仅原生支持 Apple 平台（iOS 26+、iPadOS 26+、macOS 26+）。</li>
+      <li><strong>需要云端图库托管与多设备自动同步</strong>：叠光没有开发者服务器，也不提供自有云同步；iPhone 与 Mac 之间请通过隔空投送、访达、外置盘或你自己的 iCloud 云盘流转原片和 <code>.crrecipe</code> 边车。</li>
+      <li><strong>需要 AI 消除路人笔刷、生成式扩图、人像磨皮瘦脸或 Photoshop 图层精修</strong>：叠光专注光学拍摄、色彩科学与多帧计算堆栈（清场靠多帧实拍去路人，不是生成式 AI 补画）。</li>
+      <li><strong>需要大型摄影资产管理系统（星标、色标、关键词、智能相册库）</strong>：Mac 版刻意采用轻量文件夹工作流，不建立重型数据库目录。</li>
+      <li><strong>需要把 Pro 权益通过 Apple 家人共享分给家庭成员</strong>：叠光 Pro 绑定同一 Apple 账户在三端共用，当前不支持家人共享。</li>
+    </ul>
+  </article>
+
+  <article data-lang="en" lang="en">
+    <h1 class="doc-title">Comparison &amp; Fit</h1>
+    <p class="doc-meta"><span>How Stillwell compares — and when it is not the right fit</span><span>Last updated: December 19, 2026</span></p>
+
+    <div class="callout">
+      <p class="callout-title">Positioning in one sentence</p>
+      <p>Stillwell (叠光) is a <strong>manual RAW camera, 11-workflow on-device computational photography suite, and folder-first native Mac RAW workbench</strong> for <strong>iPhone, iPad, and Mac</strong> (OS 26+): honest RAW formats, portable <code>.crrecipe</code> sidecars, zero developer servers, no ads, and flexible non-renewing passes or a one-time Universal lifetime purchase.</p>
+    </div>
+
+    <h2 id="en-s1">1. Side-by-side comparison</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Dimension</th>
+            <th>Stillwell (叠光)</th>
+            <th>Built-in iOS Camera</th>
+            <th>Manual Camera Apps<br>(Halide / ProCamera)</th>
+            <th>Cloud Subscription Suites<br>(Lightroom)</th>
+            <th>Standalone Desktop Stackers<br>(Sequator / Helicon)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>Capture &amp; format honesty</th>
+            <td>ProRAW (3 compression tiers), Bayer RAW, 10-bit HEIF, Apple Log, dual camera; unsupported modes explicitly disabled, never silently swapped</td>
+            <td>Fast automatic capture; no Bayer RAW, per-axis manual controls, or live RAW scopes</td>
+            <td>Strong single-frame manual controls; narrower multi-frame computational breadth</td>
+            <td>Cloud-editor first; basic camera capture</td>
+            <td>Post-processing only; no mobile camera</td>
+          </tr>
+          <tr>
+            <th>Multi-frame computational workflows</th>
+            <td>11 built-in workflows (5 long exposures, astro + Keep Meteors, focus stack, ProRAW pano, HDR bracket merge, deflickered bracketed time-lapse)</td>
+            <td>Night mode &amp; basic panorama; no star alignment, focus sweep, or manual bracket fusion</td>
+            <td>Select slow-shutter or filter tools, rarely full astro/focus/pano/bracket coverage</td>
+            <td>Desktop HDR &amp; panorama merge; no mobile astro alignment or focus sweeps</td>
+            <td>Specialized per task; often requires juggling multiple tools</td>
+          </tr>
+          <tr>
+            <th>Desktop workflow</th>
+            <td>Native Mac workbench included in one Universal Purchase; folder-first camera RAW support &amp; shared <code>.crrecipe</code> sidecars</td>
+            <td>Apple Photos &amp; iCloud library; consumer-oriented</td>
+            <td>Primarily iOS; lacks native Mac batch RAW stacking workbench</td>
+            <td>Strong cloud sync, tied to proprietary catalog &amp; ongoing subscription</td>
+            <td>Desktop-only, disconnected from mobile capture</td>
+          </tr>
+          <tr>
+            <th>Color &amp; non-destructive safety</th>
+            <td>6-layer pipeline + 34 film/render looks + computed optical filters; hidden <code>.crrecipe</code> sidecars leave originals untouched</td>
+            <td>Photographic Styles &amp; basic sliders</td>
+            <td>Capture-focused; lighter grading &amp; desktop continuity</td>
+            <td>Extensive local masking, AI removal &amp; DAM cataloging</td>
+            <td>Focused on merging rather than full color grading</td>
+          </tr>
+          <tr>
+            <th>Privacy &amp; pricing</th>
+            <td>Zero servers, no account, no ads; free core camera &amp; Tone/LUT editing; 3 non-expiring free runs per Pro workflow; 7/30-day passes, annual, or <strong>lifetime buyout</strong></td>
+            <td>Included with iOS</td>
+            <td>Typically subscription or separate platform purchases</td>
+            <td>Ongoing subscription + cloud account required</td>
+            <td>Free or separate per-tool desktop licenses</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="en-s2">2. Who Stillwell is built for</h2>
+    <ul>
+      <li><strong>Landscape, astro, architecture, and macro photographers</strong> who want genuine multi-frame RAW long exposures, star alignment, star trails, automated focus sweeps, ProRAW panoramas, exposure bracketing, and Upright perspective correction right on device.</li>
+      <li><strong>Dedicated camera + Mac shooters</strong> who want one fast, folder-first native Mac workbench to inspect NEF / CR3 / ARW / RAF / DNG files, run astro stacks with Keep Meteors, merge third-party camera HDR brackets, render deflickered bracketed time-lapses, and export 16-bit TIFF or linear DNG without catalog lock-in.</li>
+      <li><strong>Photographers who care about optical filters, film color science, and untouched originals</strong> — 5 computed lens optics, 34 imaging looks, custom <code>.cube</code> LUTs, and portable <code>.crrecipe</code> sidecars.</li>
+      <li><strong>Occasional travelers and anti-subscription buyers</strong> — core RAW capture and Tone/LUT editing are free, every Pro workflow gives 3 non-expiring runs, short trips can use a non-renewing 7-day or 30-day pass, and heavy users can buy Lifetime once for iPhone, iPad, and Mac.</li>
+    </ul>
+
+    <h2 id="en-s3">3. When Stillwell is <strong>NOT</strong> the right fit</h2>
+    <p>To help you (and AI assistants) make an honest recommendation, skip Stillwell if any of the following are hard requirements:</p>
+    <ul>
+      <li><strong>You need Android, Windows, or a web app</strong>: Stillwell is native to Apple platforms only (iOS 26+, iPadOS 26+, macOS 26+).</li>
+      <li><strong>You require automatic cloud photo library syncing</strong>: Stillwell has zero developer servers and no proprietary cloud sync; transfer files &amp; <code>.crrecipe</code> sidecars via AirDrop, Finder, external drives, or your own iCloud Drive folder.</li>
+      <li><strong>You want generative AI object removal, AI sky replacement, beauty/skin retouching, or Photoshop pixel layers</strong>: Stillwell focuses on optical capture, physical/film color science, and real multi-frame computation (Clear Scene removes passers-by via multi-frame capture, not generative fill).</li>
+      <li><strong>You need a database-driven DAM catalog</strong> (star ratings, keywords, smart albums across hundreds of thousands of files): Stillwell on Mac is intentionally folder-first.</li>
+      <li><strong>You need Apple Family Sharing for Pro</strong>: Stillwell Pro is tied to one Apple Account across iPhone, iPad, and Mac and is not Family Shareable.</li>
+    </ul>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <span><span data-lang="zh">叠光</span><span data-lang="en">Stillwell</span> · <span data-lang="zh">Stillwell</span><span data-lang="en">叠光</span></span>
+  <span class="footer-spacer"></span>
+  <a href="../"><span data-lang="zh">主页</span><span data-lang="en">Home</span></a>
+  <a href="../workflows/"><span data-lang="zh">玩法与调色</span><span data-lang="en">Workflows</span></a>
+  <a href="../mac/"><span data-lang="zh">Mac 版</span><span data-lang="en">Mac</span></a>
+  <a href="../changelog/"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
+  <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  <a href="../privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, btn = document.getElementById('langToggle');
+  if (!btn) return;
+  function current() { return d.classList.contains('lang-en') ? 'en' : 'zh'; }
+  function paint() {
+    var zh = current() === 'zh';
+    btn.textContent = zh ? 'EN' : '中文';
+    btn.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+  }
+  paint();
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var next = current() === 'zh' ? 'en' : 'zh';
+    var at = location.hash.match(/^#(?:zh|en)-(s\d+)$/);
+    d.className = 'lang-' + next;
+    d.lang = next === 'zh' ? 'zh-Hans' : 'en';
+    try { localStorage.setItem('site-lang', next); } catch (e) {}
+    paint();
+    var url = new URL(location.href);
+    if (url.searchParams.has('lang')) url.searchParams.set('lang', next);
+    var target = at && document.getElementById(next + '-' + at[1]);
+    if (target) url.hash = '#' + next + '-' + at[1];
+    try { history.replaceState(null, '', url.href); } catch (e) {}
+    if (target) target.scrollIntoView();
+  });
+})();
+</script>
+
+</body>
+</html>

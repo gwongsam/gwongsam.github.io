@@ -1,0 +1,283 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>原生 Mac 工作台 Native Mac Workbench · 叠光 Stillwell</title>
+<meta name="description" content="叠光（Stillwell）原生 Mac 版（macOS 26+）：免图库直接打开文件夹浏览 DNG、NEF、CR2、CR3、ARW、RAF、RW2、ORF 等相机 RAW 与视频，支持相机内嵌预览对比、.crrecipe 边车调色，以及星空堆栈（保留流星）、第三方相机包围 HDR、包围延时去闪烁、景深合成与统一批量导出队列。Native Mac RAW photo &amp; video workbench included in Stillwell's Universal Purchase.">
+<meta property="og:title" content="原生 Mac 工作台 Native Mac Workbench · 叠光 Stillwell">
+<meta property="og:description" content="Folder-first native Mac RAW viewer, .crrecipe non-destructive editor, and batch workbench for astro stacking (Keep Meteors), HDR bracket merging, time-lapse, and focus stacking.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://gwongsam.github.io/cameraraw/mac/">
+<meta property="og:image" content="https://gwongsam.github.io/cameraraw/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gwongsam.github.io/cameraraw/og-card.png">
+<link rel="canonical" href="https://gwongsam.github.io/cameraraw/mac/">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/legal.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which RAW, photo, and video formats does Stillwell for Mac support?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Stillwell for Mac (macOS 26+) reads camera RAW files decoded by macOS — DNG, NEF, CR2, CR3, ARW, RAF, RW2, and ORF — plus HEIC, HEIF, JPEG, PNG, TIFF, and MOV, MP4, M4V, and MKV video. Exports support 8/10-bit HEIF, 16-bit TIFF, PNG, linear DNG (for RAW stacks, HDR brackets, and focus stacks), and HEVC video."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Stillwell for Mac require importing photos into a proprietary catalog?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. You open folders directly via File › Add Folder… (Shift-Command-O) using local macOS access bookmarks, or open individual files temporarily via Command-O, Finder Open With, or dragging to the Dock. Edits save as hidden .crrecipe sidecars beside originals; removing a folder or uninstalling Stillwell never deletes your external files."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I have to pay separately for the Mac version of Stillwell?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Stillwell is one Universal Purchase across iPhone, iPad, and Mac. Browsing, side-by-side comparison, non-destructive editing, Tone & LUT exports, and plain time-lapse are always free on Mac. Unlocking Stillwell Pro on any platform unlocks unlimited Stack, Bracket, Time-Lapse Stack, Focus Stack, and Pro creative layer exports across all three platforms under the same Apple Account."
+      }
+    }
+  ]
+}
+</script>
+<script>
+(function () {
+  var d = document.documentElement, lang = null;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || q === 'en') { lang = q; localStorage.setItem('site-lang', q); }
+    else if (location.hash.indexOf('#en-') === 0) lang = 'en';
+    else if (location.hash.indexOf('#zh-') === 0) lang = 'zh';
+    else lang = localStorage.getItem('site-lang');
+  } catch (e) {}
+  if (lang !== 'zh' && lang !== 'en') {
+    lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+  }
+  d.className = 'lang-' + lang;
+  d.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+})();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../">
+    <img class="brand-mark" src="../logo.svg" alt="" width="22" height="22">
+    <span data-lang="zh">叠光</span><span data-lang="en">Stillwell</span>
+    <span class="brand-sub"><span data-lang="zh">Stillwell</span><span data-lang="en">叠光</span></span>
+  </a>
+  <nav class="doc-nav">
+    <a href="../workflows/"><span data-lang="zh">玩法与调色</span><span data-lang="en">Workflows</span></a>
+    <a href="./" aria-current="page"><span data-lang="zh">Mac 版</span><span data-lang="en">Mac</span></a>
+    <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+    <a href="../changelog/"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
+    <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  </nav>
+  <button class="lang-toggle" id="langToggle" type="button" hidden>EN</button>
+</header>
+
+<main>
+  <article data-lang="zh" lang="zh-Hans">
+    <h1 class="doc-title">原生 Mac 工作台</h1>
+    <p class="doc-meta"><span>叠光 Stillwell Mac 版（macOS 26+）· 三端通用购买</span><span>最后更新：2026 年 12 月 19 日</span></p>
+
+    <div class="callout">
+      <p class="callout-title">打开文件夹就能干活</p>
+      <p>叠光 Mac 版是完整的原生桌面照片与视频工作台：<strong>免导入闭源图库</strong>，直接打开本地文件夹浏览各家相机 RAW，使用与 iPhone / iPad 完全一致的 <code>.crrecipe</code> 非破坏性调色引擎，并在右侧检查器一站完成<strong>堆栈、包围 HDR、延时、景深与批量后台导出</strong>。</p>
+    </div>
+
+    <nav class="toc" aria-label="目录">
+      <h2>目录</h2>
+      <ol>
+        <li><a href="#zh-s1">1. 打开素材与看图对比</a></li>
+        <li><a href="#zh-s2">2. 支持的读取与导出格式</a></li>
+        <li><a href="#zh-s3">3. 检查器五大批量工作流</a></li>
+        <li><a href="#zh-s4">4. 调色与视频走带快捷键</a></li>
+        <li><a href="#zh-s5">5. Mac 版免费边界与通用购买</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="zh-s1">1. 打开素材与看图对比</h2>
+    <ul>
+      <li><strong>添加文件夹（<code>⇧⌘O</code>）</strong>：把磁盘或外置硬盘上的目录加入左侧栏，Mac 在本机保存访问书签，下次打开照常可用；随时可从侧栏移除，<strong>绝不删除外部原片</strong>。</li>
+      <li><strong>临时打开文件（<code>⌘O</code> / 访达「打开方式」/ 拖到 Dock）</strong>：随手处理几张照片或视频，关窗即走，不留路径记录。</li>
+      <li><strong>四种看图视图</strong>：网格、单图、并排对比、全屏查看。对于 RAW 文件，可以直接把<strong>相机内嵌预览与叠光显影并排对比</strong>，方便核对高光、影调与细节。</li>
+      <li><strong>跨端一致显示</strong>：ProRAW 与叠光拍摄的 Bayer DNG 在 Mac 上按与 iPhone 一致的显影口径显示；把带 <code>.crrecipe</code> 边车文件的照片拷到 Mac，调色结果原样延续。</li>
+    </ul>
+
+    <h2 id="zh-s2">2. 支持的读取与导出格式</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>类别</th><th>支持格式</th><th>说明</th></tr></thead>
+        <tbody>
+          <tr><td>相机 RAW 读取</td><td><code>DNG</code>、<code>NEF</code>、<code>CR2</code>、<code>CR3</code>、<code>ARW</code>、<code>RAF</code>、<code>RW2</code>、<code>ORF</code></td><td>由 macOS 系统 RAW 引擎解码，支持的相机型号随系统更新</td></tr>
+          <tr><td>图像读取</td><td><code>HEIC</code>、<code>HEIF</code>、<code>JPEG</code>、<code>PNG</code>、<code>TIFF</code></td><td>含 iPhone / 相机直出与多帧合成底片</td></tr>
+          <tr><td>视频读取</td><td><code>MOV</code>、<code>MP4</code>、<code>M4V</code>、<code>MKV</code></td><td><code>MKV</code> 打开时自动无损封装读取；支持 Apple Log / Log 2 输入还原</td></tr>
+          <tr><td>照片与合成导出</td><td><code>HEIF</code>（8 位 / 10 位）、<code>16 位 TIFF</code>、<code>PNG</code>、<code>线性 DNG</code>（合成）</td><td>RAW 堆栈、包围 HDR 与景深合成可出线性 DNG；不另出新 JPEG（仅显式覆盖原 JPEG 时保留）</td></tr>
+          <tr><td>视频导出</td><td><code>HEVC</code>（带调色视频与延时视频）</td><td>延时支持 1080p 或 4K、30 或 60 fps</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="zh-s3">3. 检查器五大批量工作流</h2>
+    <p>在网格中用 <code>⌘</code> 或 <code>⇧</code> 多选一组素材，右侧检查器顶部自动呈现五大工作流；开跑前即可直接在网格标出不合序列的帧及原因，不会跑一半才报错：</p>
+    <ul>
+      <li><strong>堆栈（Stack）</strong>：平均（降噪、抹平水面与人流）、最大值（星轨、光轨、烟花）、星空（按星点旋转对齐 + <strong>保留流星</strong> + 长序列地景优化）。输入为 RAW 时可输出线性 DNG，星空 DNG 自动按夜空提亮并可在「夜空」细调。</li>
+      <li><strong>包围（Bracket）</strong>：网格自动识别叠光与其他相机拍摄的包围组——Bayer DNG、其他相机 RAW 与 ProRAW 合并为 <strong>HDR DNG</strong>，JPEG 与 HEIC 走 <strong>Mertens 曝光融合</strong>。支持选中多组包围一次性批量合成导出。</li>
+      <li><strong>延时（Time-Lapse）</strong>：普通延时、降噪堆栈、除杂堆栈、星轨视频，以及<strong>包围延时</strong>（逐格合成 HDR 视频，默认去闪烁并保留自然明暗过渡）；1080p / 4K，30 / 60 fps。</li>
+      <li><strong>景深（Focus）</strong>：将一组同类扫焦 DNG 序列融合为前后俱实的照片，输出 HEIF、16 位 TIFF、PNG 或 DNG。</li>
+      <li><strong>统一导出面板（Export）</strong>：单张、视频、批量与合成走同一张面板。批量导出可每张按各自配方或统一套用预设；记住上次目录与命名，按 <code>⌥⇧⌘E</code> 一键再导，撞名自动加序号，排入后台队列不阻塞继续选片；支持写入作者、版权、联系方式与使用条款元数据。</li>
+    </ul>
+
+    <h2 id="zh-s4">4. 调色与视频走带快捷键</h2>
+    <p>右侧编辑检查器包含完整 6 层调色（镜前光学、光影与白平衡/光比/四曲线、LUT、调色盘、质感、成像）及空间分区深度曝光、HDR 输出选项。</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>快捷键 / 操作</th><th>作用</th></tr></thead>
+        <tbody>
+          <tr><td><code>⇧⌘O</code></td><td>添加本地文件夹到侧栏来源</td></tr>
+          <tr><td><code>⌘O</code></td><td>临时打开单个或多个素材文件</td></tr>
+          <tr><td><code>⌥⇧⌘E</code></td><td>按上次位置与设置一键重复导出</td></tr>
+          <tr><td><code>空格</code></td><td>视频播放 / 暂停</td></tr>
+          <tr><td><code>,</code> / <code>.</code></td><td>视频逐帧后退 / 前进</td></tr>
+          <tr><td><code>J</code> / <code>K</code> / <code>L</code></td><td>视频倒放 / 暂停 / 快进（支持 0.25× 至 2× 变速预览）</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="zh-s5">5. Mac 版免费边界与通用购买</h2>
+    <ul>
+      <li><strong>一直免费</strong>：添加文件夹与打开文件、网格 / 单图 / 对比 / 全屏看图、完整非破坏性调色与保存配方/预设、带光影与 LUT 的照片/视频导出、普通延时。</li>
+      <li><strong>叠光 Pro</strong>：堆栈、包围 HDR 合成、延时堆栈、景深合成四种玩法<strong>各自免费送 3 次完整成片、不过期</strong>（本机计次，与 iPhone 各自独立）；镜前光学、调色盘与几何透视落盘进导出文件需要叠光 Pro。</li>
+      <li><strong>三端通用</strong>：通过菜单栏「叠光 › 叠光 Pro…」恢复购买，同一 Apple 账户在 iPhone、iPad 与 Mac 间自动共享权益，无需重复购买。</li>
+    </ul>
+  </article>
+
+  <article data-lang="en" lang="en">
+    <h1 class="doc-title">Native Mac Workbench</h1>
+    <p class="doc-meta"><span>Stillwell for Mac (macOS 26+) · Included in Universal Purchase</span><span>Last updated: December 19, 2026</span></p>
+
+    <div class="callout">
+      <p class="callout-title">Folder-first desktop RAW workbench</p>
+      <p>Stillwell on Mac is a native photo and video workbench with <strong>no proprietary catalog import</strong>. Open local folders of camera RAW files, grade non-destructively with the same <code>.crrecipe</code> engine shared with iPhone and iPad, and batch-process <strong>Stack, Bracket, Time-Lapse, Focus, and Export</strong> right from the inspector.</p>
+    </div>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#en-s1">1. Opening Media &amp; Viewing Modes</a></li>
+        <li><a href="#en-s2">2. Supported Input &amp; Export Formats</a></li>
+        <li><a href="#en-s3">3. Five Batch Inspector Workflows</a></li>
+        <li><a href="#en-s4">4. Editing &amp; Keyboard Shortcuts</a></li>
+        <li><a href="#en-s5">5. Free Tier &amp; Universal Purchase on Mac</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="en-s1">1. Opening Media &amp; Viewing Modes</h2>
+    <ul>
+      <li><strong>Add Folder (<code>⇧⌘O</code>)</strong>: Pin folders on your Mac or external drives to the sidebar using local macOS bookmarks. Removing a source or uninstalling Stillwell <strong>never deletes external originals</strong>.</li>
+      <li><strong>Open Files (<code>⌘O</code> / Finder Open With / Dock drop)</strong>: Inspect or process individual files temporarily with no trace left behind when you close the window.</li>
+      <li><strong>Four stage modes</strong>: Grid, Single, Side-by-Side Compare, and Full Screen. For RAW files, compare the <strong>camera's embedded JPEG preview directly against Stillwell's RAW development</strong>.</li>
+      <li><strong>Cross-device consistency</strong>: ProRAW and Stillwell Bayer DNGs render identically to iPhone; copying photos alongside their <code>.crrecipe</code> sidecar preserves every edit across devices.</li>
+    </ul>
+
+    <h2 id="en-s2">2. Supported Input &amp; Export Formats</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Category</th><th>Formats</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Camera RAW input</td><td><code>DNG</code>, <code>NEF</code>, <code>CR2</code>, <code>CR3</code>, <code>ARW</code>, <code>RAF</code>, <code>RW2</code>, <code>ORF</code></td><td>Decoded via macOS RAW engine; camera support expands with macOS updates</td></tr>
+          <tr><td>Image input</td><td><code>HEIC</code>, <code>HEIF</code>, <code>JPEG</code>, <code>PNG</code>, <code>TIFF</code></td><td>Supports mobile, camera, and stacked inputs</td></tr>
+          <tr><td>Video input</td><td><code>MOV</code>, <code>MP4</code>, <code>M4V</code>, <code>MKV</code></td><td><code>MKV</code> wraps losslessly on open; supports Apple Log / Log 2 input restore LUTs</td></tr>
+          <tr><td>Still &amp; composite export</td><td><code>HEIF</code> (8/10-bit), <code>16-bit TIFF</code>, <code>PNG</code>, <code>Linear DNG</code> (composites)</td><td>Linear DNG output for RAW stacks, HDR brackets, and focus stacks; no new JPEG export unless explicitly overwriting a JPEG original</td></tr>
+          <tr><td>Video export</td><td><code>HEVC</code> (graded video &amp; time-lapse)</td><td>Time-lapse at 1080p or 4K, 30 or 60 fps</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="en-s3">3. Five Batch Inspector Workflows</h2>
+    <p>Select multiple frames in the grid with <code>⌘</code> or <code>⇧</code> to unlock five workflows at the top of the inspector. Incompatible frames are labelled directly in the grid with reasons before a job ever starts:</p>
+    <ul>
+      <li><strong>Stack</strong>: Average (noise reduction, water/crowd smoothing), Maximum (star trails, light trails, fireworks), and Astro (rotational star alignment + <strong>Keep Meteors</strong> + clean long-sequence foregrounds). Outputs linear DNG for RAW sets with automatic night-sky brightening.</li>
+      <li><strong>Bracket</strong>: Automatically recognizes exposure brackets from Stillwell and third-party cameras — Bayer DNG, other RAW, and ProRAW merge into <strong>HDR DNG</strong>; JPEG and HEIC run <strong>Mertens exposure fusion</strong>. Merge and export multiple bracket groups in one batch.</li>
+      <li><strong>Time-Lapse</strong>: Plain, noise-reduction stack, clean-up stack, star-trail video, and <strong>bracketed HDR time-lapse</strong> (merged frame by frame with deflicker on by default); 1080p or 4K at 30 or 60 fps.</li>
+      <li><strong>Focus</strong>: Composites compatible focus-bracketed DNG sequences into front-to-back sharp HEIF, 16-bit TIFF, PNG, or DNG results.</li>
+      <li><strong>Unified Export Queue</strong>: One panel for single, video, batch, and composite exports. Apply each photo's own recipe or one uniform preset; remembers folder &amp; naming, repeats in one shortcut (<code>⌥⇧⌘E</code>), auto-numbers collisions, runs in the background queue, and embeds author/copyright/contact/terms metadata.</li>
+    </ul>
+
+    <h2 id="en-s4">4. Editing &amp; Keyboard Shortcuts</h2>
+    <p>The inspector provides the full 6-layer color pipeline (Optical, Tone with White Balance/Dynamic Range/4 curves, LUT, Palette, Texture, Render) plus Spatial depth exposure and explicit HDR output controls.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Shortcut</th><th>Action</th></tr></thead>
+        <tbody>
+          <tr><td><code>⇧⌘O</code></td><td>Add local folder to sidebar</td></tr>
+          <tr><td><code>⌘O</code></td><td>Open individual files temporarily</td></tr>
+          <tr><td><code>⌥⇧⌘E</code></td><td>Repeat last export with remembered destination &amp; settings</td></tr>
+          <tr><td><code>Space</code></td><td>Play / pause video</td></tr>
+          <tr><td><code>,</code> / <code>.</code></td><td>Step video frame backward / forward</td></tr>
+          <tr><td><code>J</code> / <code>K</code> / <code>L</code></td><td>Reverse / stop / fast-forward video (0.25× to 2× preview speed)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="en-s5">5. Free Tier &amp; Universal Purchase on Mac</h2>
+    <ul>
+      <li><strong>Always free</strong>: Adding folders, opening files, grid/single/compare/full-screen viewing, full non-destructive editing, recipes &amp; presets, photo/video exports with Tone &amp; LUT, and plain time-lapse.</li>
+      <li><strong>Stillwell Pro</strong>: Stack, Bracket, Time-Lapse Stack, and Focus Stack each include <strong>3 free non-expiring runs</strong> on Mac; writing Optical lens filters, Palette, and Geometry into exported files requires Pro.</li>
+      <li><strong>Universal Purchase</strong>: Open Stillwell › Stillwell Pro… and click Restore Purchase under the same Apple Account used on iPhone or iPad.</li>
+    </ul>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <span><span data-lang="zh">叠光</span><span data-lang="en">Stillwell</span> · <span data-lang="zh">Stillwell</span><span data-lang="en">叠光</span></span>
+  <span class="footer-spacer"></span>
+  <a href="../"><span data-lang="zh">主页</span><span data-lang="en">Home</span></a>
+  <a href="../workflows/"><span data-lang="zh">玩法与调色</span><span data-lang="en">Workflows</span></a>
+  <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+  <a href="../changelog/"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
+  <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  <a href="../privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, btn = document.getElementById('langToggle');
+  if (!btn) return;
+  function current() { return d.classList.contains('lang-en') ? 'en' : 'zh'; }
+  function paint() {
+    var zh = current() === 'zh';
+    btn.textContent = zh ? 'EN' : '中文';
+    btn.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+  }
+  paint();
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var next = current() === 'zh' ? 'en' : 'zh';
+    var at = location.hash.match(/^#(?:zh|en)-(s\d+)$/);
+    d.className = 'lang-' + next;
+    d.lang = next === 'zh' ? 'zh-Hans' : 'en';
+    try { localStorage.setItem('site-lang', next); } catch (e) {}
+    paint();
+    var url = new URL(location.href);
+    if (url.searchParams.has('lang')) url.searchParams.set('lang', next);
+    var target = at && document.getElementById(next + '-' + at[1]);
+    if (target) url.hash = '#' + next + '-' + at[1];
+    try { history.replaceState(null, '', url.href); } catch (e) {}
+    if (target) target.scrollIntoView();
+  });
+})();
+</script>
+
+</body>
+</html>
