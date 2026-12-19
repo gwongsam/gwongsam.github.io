@@ -1,19 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Lamp">
-  <!-- 单色太阳，对应 App 里的 sun.max：中间一个圆，外圈八道短光芒。
-       颜色取 App 的 AccentColor（浅色 #16181C / 深色 #E9EBEE），深色模式下跟着翻。 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Lamp 择光">
+  <defs>
+    <linearGradient id="lamp-bg-l" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7F8FA"/>
+      <stop offset="1" stop-color="#ECEFF3"/>
+    </linearGradient>
+    <linearGradient id="lamp-bg-d" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#222730"/>
+      <stop offset="1" stop-color="#171B22"/>
+    </linearGradient>
+    <linearGradient id="lamp-bar-l" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#353C4A"/>
+      <stop offset="1" stop-color="#1C2029"/>
+    </linearGradient>
+    <linearGradient id="lamp-bar-d" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#848D9F"/>
+      <stop offset="1" stop-color="#525A6B"/>
+    </linearGradient>
+    <linearGradient id="lamp-slit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD85E"/>
+      <stop offset="1" stop-color="#F08A16"/>
+    </linearGradient>
+    <linearGradient id="lamp-card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFDF7C"/>
+      <stop offset="1" stop-color="#F09422"/>
+    </linearGradient>
+    <linearGradient id="lamp-mtn1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4D6A88"/>
+      <stop offset="1" stop-color="#3B5570"/>
+    </linearGradient>
+    <linearGradient id="lamp-mtn2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#24364C"/>
+      <stop offset="1" stop-color="#182536"/>
+    </linearGradient>
+    <linearGradient id="lamp-sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFF5D6"/>
+    </linearGradient>
+    <clipPath id="lamp-card-clip">
+      <path d="M30.50 36.00 H69.50 Q82.00 36.00 82.00 48.50 V71.50 Q82.00 84.00 69.50 84.00 H30.50 Q18.00 84.00 18.00 71.50 V48.50 Q18.00 36.00 30.50 36.00 Z"/>
+    </clipPath>
+  </defs>
   <style>
-    .m { fill: none; stroke: #16181c; stroke-width: 5; stroke-linecap: round; }
-    @media (prefers-color-scheme: dark) { .m { stroke: #e9ebee; } }
+    .bg { fill: url(#lamp-bg-l); }
+    .bar { fill: url(#lamp-bar-l); }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: url(#lamp-bg-d); }
+      .bar { fill: url(#lamp-bar-d); }
+    }
   </style>
-  <circle class="m" cx="32" cy="32" r="10.5"/>
-  <g class="m">
-    <path d="M32 5.5v7"/>
-    <path d="M32 51.5v7"/>
-    <path d="M5.5 32h7"/>
-    <path d="M51.5 32h7"/>
-    <path d="M13.3 13.3l4.95 4.95"/>
-    <path d="M45.75 45.75l4.95 4.95"/>
-    <path d="M13.3 50.7l4.95-4.95"/>
-    <path d="M45.75 18.25l4.95-4.95"/>
+  <rect class="bg" width="100" height="100"/>
+  <path class="bar" d="M33.90 15.80 H66.10 Q69.00 15.80 69.00 18.70 V18.70 Q69.00 21.60 66.10 21.60 H33.90 Q31.00 21.60 31.00 18.70 V18.70 Q31.00 15.80 33.90 15.80 Z"/>
+  <path fill="url(#lamp-slit)" d="M38.90 23.20 H61.10 Q63.00 23.20 63.00 25.10 V25.10 Q63.00 27.00 61.10 27.00 H38.90 Q37.00 27.00 37.00 25.10 V25.10 Q37.00 23.20 38.90 23.20 Z"/>
+  <path fill="url(#lamp-card)" d="M30.50 36.00 H69.50 Q82.00 36.00 82.00 48.50 V71.50 Q82.00 84.00 69.50 84.00 H30.50 Q18.00 84.00 18.00 71.50 V48.50 Q18.00 36.00 30.50 36.00 Z"/>
+  <g clip-path="url(#lamp-card-clip)">
+    <circle cx="67.5" cy="48.5" r="5.5" fill="url(#lamp-sun)"/>
+    <path fill="url(#lamp-mtn1)" d="M18 71.5 L38.2 55.2 Q41.8 52.3 45.4 55.3 L51.4 60.2 L18 76.9 Z"/>
+    <path fill="url(#lamp-mtn2)" d="M18 76.5 L54.5 58.2 Q59.0 56.0 63.5 58.6 L82 69.5 V84 H18 Z"/>
   </g>
 </svg>

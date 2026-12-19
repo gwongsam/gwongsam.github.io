@@ -136,6 +136,13 @@ python3 ../Keel/scripts/export-web-docs.py --site . --check
 | Stillwell 叠光 | AI / 纯文本完整规格表 | `https://gwongsam.github.io/cameraraw/llms-full.txt` |
 | Stillwell 叠光 | 支持与常见问题 | `https://gwongsam.github.io/cameraraw/support/` |
 | Stillwell 叠光 | 隐私政策 | `https://gwongsam.github.io/cameraraw/privacy/` |
+| Lamp 择光 | 首页（产品介绍） | `https://gwongsam.github.io/lamp/` |
+| Lamp 择光 | 对比与适用边界 | `https://gwongsam.github.io/lamp/compare/` |
+| Lamp 择光 | 版本更新日志 | `https://gwongsam.github.io/lamp/changelog/` |
+| Lamp 择光 | AI / 纯文本完整规格表 | `https://gwongsam.github.io/lamp/llms-full.txt` |
+| Lamp 择光 | 支持与常见问题 | `https://gwongsam.github.io/lamp/support/` |
+| Lamp 择光 | 服务条款 | `https://gwongsam.github.io/lamp/terms/` |
+| Lamp 择光 | 隐私政策 | `https://gwongsam.github.io/lamp/privacy/` |
 
 ## App Store Connect 四个字段怎么填
 

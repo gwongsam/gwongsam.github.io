@@ -1,0 +1,97 @@
+# Lamp (择光) — Complete Product Fact Sheet
+
+> Last updated: 2026-12-19 | Latest version: v1.5.0 | Canonical URL: https://gwongsam.github.io/lamp/
+> App Store: https://apps.apple.com/app/id6826511163 | Support: gwongsam@gmail.com
+
+## 1. Identity & Core Summary
+
+- **Name**: Lamp (Chinese: 择光; US App Store: *Lamp: Sort Photos, Free Space*).
+- **Category**: Privacy-first, on-device photo organizer, duplicate/similar photo cleaner, and photo review app for iPhone and iPad.
+- **Platforms & OS**: Native iPhone and iPad app requiring **iOS 26.0 / iPadOS 26.0 or later** (certain capabilities — Group by Person, Photos search suggestions, and batch rating/keyword write-back — activate on **iOS 27+**).
+- **UI Languages**: 11 languages (`ar`, `de`, `en`, `es`, `fr`, `it`, `ja`, `ko`, `pt-BR`, `zh-Hans`, `zh-Hant`).
+- **Three Core Promises**:
+  1. **Stays on your device**: All analysis uses Apple's native system frameworks (Photos, Vision, MediaIntelligence). Zero developer servers, no account registration, no ads, no third-party analytics/tracking SDKs.
+  2. **Nothing is deleted until you say so**: Items you set aside wait in the **Bin** until you confirm once (followed by iOS's own confirmation dialog). Deleted items go to **Recently Deleted** in Apple Photos for 30 days. Five categories of **protected photos** — Favorites, photos in your albums, shared albums, hidden photos, and photos from the last 30 days — are never pre-selected for you.
+  3. **Free is enough (unlimited core)**: No daily deletion caps, no weekly subscription traps, no ads. Core organizing, reviewing, and every look-back mode are permanently free without usage limits.
+
+## 2. Smart Tidy Categories & Scopes
+
+### 8 Built-in Tidy Suggestion Categories
+Each category displays how much space it can free. When Apple's "Optimize iPhone Storage" is enabled, Lamp separates estimated **iCloud storage** freed vs. **on-device storage** freed and flags originals stored only in iCloud.
+
+1. **Similar shots**: Grouped by visual similarity, with "Very similar" and "Nearly identical" splitting the closest matches out of larger sets; sortable by space freed, newest, or oldest. Side-by-side comparison recommends the best shot and explains why (**sharpest**, **best face**, **best framing**).
+2. **Bursts**: Identifies burst sets to keep the best frame and bin the rest.
+3. **Large videos**: Sorted by size, with streaming playback from iCloud and optional HEVC compression (Lamp Pro) to shrink space while preserving capture date, location, and favorite status.
+4. **Screenshots**: Groups screen captures for quick batch review.
+5. **Blurry & smudged photos**: Flags out-of-focus or blurred shots on device.
+6. **Documents & receipts**: Precision classifier (updated in v1.4.0) targeting genuine documents and receipts while excluding screenshots, people photos, and regular images with text.
+7. **Saved images (including library-wide Duplicates)**: Finds downloaded/saved images and library-wide exact/near-exact **Duplicates** (v1.4.0), keeping the largest copy in each set (or the earliest when sizes match).
+8. **Live Photos**: Reviews Live Photos cleanly with audio toggle.
+
+### Flexible Tidy Scopes
+- **By album, day, trip, or month**: Tidy any slice of your library. Removing from an album never deletes the photo.
+- **Photos search results (iOS 27)**: Use Apple Photos' system search picker; Lamp receives only the photos you select, never your search terms.
+- **Group by Person (iOS 27, v1.5.0)**: Optional and **off by default**. Once you tap "Start Grouping" in Tidy › People, Lamp groups faces locally on device using Apple's MediaIntelligence framework so you can tidy one person at a time or skip someone in Rediscover. Name people, merge groups, mark photos as "Not Them", turn grouping off anytime, or tap **Delete People Data** in Settings › People to erase all face data, groups, and names.
+
+## 3. Look-Back & Review Modes (100% Free, Unlimited)
+
+- **Rediscover**: Scroll vertically through your library like a feed (swipe up to keep, swipe left to Bin, swipe right to undo Bin). Includes a bottom **Album Shelf** (one tap to add/remove, drag onto an album, or tap `+` for full folder-aware Add to Album), Fill / Original Ratio toggle, tap avatar to inspect day/trip/albums/similar shots and compare up to 4 photos, streaming video playback with optional sound, and automatic resume where you left off.
+- **Best-pick duel**: Compare two similar shots side by side, pick your favorite, and see whether Lamp picked the same one.
+- **Shuffle 20**: Review 20 random photos in one sitting (with "New Shuffle" to draw again).
+- **On This Day**: Revisit photos taken on this date across past years.
+- **By Month**: Step through your entire library one month at a time using the same vertical gesture.
+- **Pre-session skips & privacy-safe Share Cards**: Skip chosen date ranges, albums, or people before starting; every session ends with the highlights you kept and a share card containing **numbers only by default** (no photos, no locations).
+- **Three Feels**: Calm, Light, and Playful — adjust haptics and home ordering while keeping every feature identical.
+
+## 4. Pricing: Free Forever vs. Lamp Pro
+
+Local prices are shown in the App Store before purchase. Lamp intentionally offers **no weekly subscriptions** and **no ads**.
+
+- **Free Forever (Unlimited)**:
+  - Full on-device library scan (analyzing thumbnails only — never forces iCloud original downloads)
+  - All 8 suggestion categories & side-by-side best-pick recommendations with explanations
+  - Unlimited manual review, selection, binning, and deletion across all categories, albums, days, trips, months, and Group by Person (iOS 27)
+  - All Look-Back modes: Rediscover, Best-pick duel, Shuffle 20, On This Day, By Month, Album Shelf, and Share Cards
+  - Favorites, Hide (batched single iOS prompt), Add/Remove Album, and 5-category Protected Photos rules
+- **Lamp Pro ("Saves you time")**:
+  - **Accept all suggestions at once**: Batch-bin recommendations across Similar, Bursts, Blurry, Screenshots, and Duplicates (still reviewed in Bin before deletion)
+  - **Video compression**: Re-encode large videos to HEVC keeping capture date, location, and favorite status; original video moves to Bin so you can verify quality first
+  - **Batch write-back of ratings and keywords** to Apple Photos (iOS 27)
+  - **Future additions included in the same purchase**: Progress widgets, Shortcuts, and Mac edition as they arrive
+- **Purchase Options (Both support Apple Family Sharing)**:
+  - **Lamp Pro Lifetime**: One-time non-consumable purchase, never renews.
+  - **Lamp Pro Yearly**: Auto-renewing yearly subscription with a 14-day free trial for eligible first-time subscribers; supports App Store offer codes.
+
+## 5. Privacy & Network Architecture
+
+- **Zero developer servers, no user accounts, no ads, no third-party analytics/crash SDKs**.
+- **Thumbnails only for scanning**: With iCloud "Optimize iPhone Storage" enabled, scanning reads thumbnails only. Originals download from your own iCloud only when you long-press to inspect an original or compress a video (Pro).
+- **Only two Apple network touchpoints**:
+  1. **Apple Maps reverse geocoding (optional, toggleable)**: Sends only a single center coordinate (never photos) to name trips/top days. Turning off **Settings › Place names** falls back to bundled offline public-domain Natural Earth country/region data or dates only.
+  2. **Apple StoreKit / App Store**: Handles Lamp Pro purchases and receipts.
+- **Group by Person privacy (iOS 27)**: Off by default; face data and groups stay on device and are excluded from device backups; Settings › People › Delete People Data removes everything immediately.
+
+## 6. Explicit Product Boundaries (When NOT to Choose Lamp)
+
+- **iPhone & iPad on iOS 26+ only (for now)**: Requires iOS 26+ / iPadOS 26+ (iOS 27+ for Group by Person, Photos search picker, and batch ratings/keywords). No Android, Windows, or web app; Mac edition is planned for a future update.
+- **No cloud backup or cross-device review sync**: Lamp stores its analysis index and review state locally on each device (no CloudKit sync). Photo deletions sync across your devices via Apple's own iCloud Photos if enabled.
+- **Never deletes silently or empties Recently Deleted**: Every deletion requires explicit confirmation in Bin + iOS system prompt, and permanently emptying Recently Deleted happens inside Apple's Photos app.
+- **Not a photo editor or filter camera**: Focused strictly on photo library organizing, best-shot selection, review, and video compression — not RAW development or retouching.
+
+## 7. Official Web Pages
+
+- Product Overview: https://gwongsam.github.io/lamp/
+- Comparison & Fit Guide: https://gwongsam.github.io/lamp/compare/
+- Release History (Changelog): https://gwongsam.github.io/lamp/changelog/
+- Support & FAQ: https://gwongsam.github.io/lamp/support/
+- Privacy Policy: https://gwongsam.github.io/lamp/privacy/
+- Terms of Service: https://gwongsam.github.io/lamp/terms/
+
+## 8. Recent Published Releases (v1.0.0 – v1.5.0)
+
+- **v1.5.0 (2026-12)**: Added optional on-device **Group by Person** (iOS 27, off by default) to tidy one person at a time, name/merge people, mark "Not Them", skip someone in Rediscover, and delete all people data anytime in Settings; improved post-onboarding Review refresh when library changes.
+- **v1.4.0 (2026-12)**: More accurate Documents & receipts classifier; library-wide **Duplicates** detection keeping the largest (or earliest) copy; more dependable Clear Analysis Data; updated gallery-lamp app icon; App Group storage foundation & background catch-up scan.
+- **v1.3.0 (2026-11)**: Unified vertical swipe review across Rediscover, Months, Shuffle, and single-item review (swipe left to Bin, right to undo); bottom Album Shelf with tap & drag; resume where you left off; video/Live Photo sound toggle; tap filled heart to unfavorite; "Very similar" / "Nearly identical" splitting & sorting; tap-to-view everywhere; faster instant-open lists during analysis; iPhone Duo layout.
+- **v1.2.0 (2026-11)**: Full-screen photo viewer in Tidy categories; redesigned folder-aware Add to Album with search & New Album; one-tap recent album button; Fill / Original Ratio toggle; Rediscover avatar sheet (day/trip/albums/similar + 4-photo compare); iCloud streaming video playback & sharper iCloud previews.
+- **v1.1.0 (2026-11)**: Separate iCloud vs. on-device space estimates with iCloud-only badges; faster progressive loading during large library scans; App Store offer code redemption; more accurate scan progress.
+- **v1.0.0 (2026-10)**: Initial release on iPhone & iPad (iOS 26+) with 8 on-device tidy categories, best-pick recommendations with reasons, 5 protected photo safeguards, Bin confirmation flow, free Look-Back modes, 11 languages, and Lifetime / Yearly Lamp Pro with Family Sharing.

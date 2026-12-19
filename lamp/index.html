@@ -3,18 +3,129 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lamp 择光 · 相册整理 App</title>
-<meta name="description" content="Lamp（择光）是一款完全在设备上运行的相册整理应用：找出相似、连拍、模糊、截图和大视频，替你挑出最好的一张；你点头之前什么都不删。无账号、照片不上传、无广告。A photo organizer for iPhone and iPad that runs entirely on your device — nothing is deleted until you say so.">
+<title>Lamp 择光 · 本地隐私相册整理与相似照片清理（iPhone / iPad）</title>
+<meta name="description" content="Lamp（择光）是一款 100% 在设备上运行的 iPhone / iPad 相册整理应用：找出相似照片、连拍、重复、模糊、截图、文档票据、实况与大视频，推荐最好的一张并说明理由，支持按人整理（iOS 27）、重温与择优对决；免费版不限次数、无周订阅、无广告、支持买断与家人共享，你点头之前什么都不删。On-device photo organizer and cleaner for iPhone and iPad — unlimited free core, no uploads, no ads, no weekly subscription, Lifetime buyout with Family Sharing.">
+<meta property="og:title" content="Lamp 择光 · On-Device Photo Organizer &amp; Cleaner for iPhone &amp; iPad">
+<meta property="og:description" content="Keep the best shot and let the rest go safely. 8 smart tidy categories, on-device Group by Person (iOS 27), unlimited free Look-Back modes, zero uploads, no ads, Lifetime buyout &amp; Family Sharing.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gwongsam.github.io/lamp/">
+<meta property="og:image" content="https://gwongsam.github.io/lamp/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gwongsam.github.io/lamp/og-card.png">
 <link rel="canonical" href="https://gwongsam.github.io/lamp/">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/legal.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Lamp (择光)",
+      "alternateName": ["择光", "择光相册整理", "Lamp: Sort Photos, Free Space"],
+      "url": "https://gwongsam.github.io/lamp/",
+      "image": "https://gwongsam.github.io/lamp/og-card.png",
+      "downloadUrl": "https://apps.apple.com/app/id6826511163",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "iOS 26+, iPadOS 26+",
+      "softwareVersion": "1.5.0",
+      "author": {
+        "@type": "Person",
+        "name": "gwongsam",
+        "url": "https://gwongsam.github.io/"
+      },
+      "inLanguage": ["ar", "de", "en", "es", "fr", "it", "ja", "ko", "pt-BR", "zh-Hans", "zh-Hant"],
+      "description": "Privacy-first, 100% on-device photo organizer and cleaner for iPhone and iPad (iOS 26+, with Group by Person and batch ratings/keywords on iOS 27+). Finds similar shots, bursts, library-wide duplicates, blurry photos, screenshots, documents & receipts, Live Photos, and large videos; recommends the best shot with plain reasons; protects favorites, album photos, shared albums, hidden photos, and the last 30 days; and keeps every core review & Look-Back mode permanently free with no limits, no ads, and no weekly subscription. Optional Lamp Pro offers Lifetime buyout or Yearly subscription (14-day free trial) with Family Sharing.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free Unlimited Core Organizer & Look-Back Modes",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Unlimited on-device analysis across all 8 tidy categories (similar shots, bursts, large videos, screenshots, blurry photos, documents & receipts, saved images & library-wide duplicates, Live Photos), best-pick recommendations with reasons, Group by Person (iOS 27), unlimited manual organizing & deletion through Bin, and all Look-Back modes (Rediscover, Best-pick duel, Shuffle 20, On This Day, By Month, Album Shelf, privacy-safe Share Cards) — no daily limits, no ads."
+        },
+        {
+          "@type": "Offer",
+          "name": "Lamp Pro (One-Time Lifetime Purchase or Yearly Subscription with 14-Day Free Trial)",
+          "description": "Time-saving Pro upgrade with Apple Family Sharing included (local pricing shown on the App Store; no weekly subscription). Unlocks one-tap Accept All Suggestions, HEVC video compression (preserving date, place, and favorite), batch write-back of ratings and keywords (iOS 27), and future widgets, Shortcuts, and Mac edition as they arrive."
+        }
+      ],
+      "featureList": [
+        "100% on-device analysis using Apple Photos, Vision, and MediaIntelligence frameworks — zero developer servers, no account, no ads, no third-party SDKs",
+        "8 smart tidy categories with estimated iCloud vs. on-device space freed: Similar shots (with best-pick reasons: sharpest, best face, best framing), Bursts, Large videos, Screenshots, Blurry & smudged photos, Documents & receipts, Saved images & library-wide Duplicates, and Live Photos",
+        "Safety-first Bin workflow: nothing deletes until confirmed in Bin plus iOS's system dialog; 30-day recovery in Apple Photos Recently Deleted; 5 Protected Photo rules (Favorites, user albums, shared albums, hidden, last 30 days) never auto-selected",
+        "Optional on-device Group by Person (iOS 27, off by default): tidy one person at a time, name/merge people, mark Not Them, skip someone in Rediscover, or delete all people data anytime in Settings",
+        "Unlimited free Look-Back modes: Rediscover vertical feed with Album Shelf, Best-pick duel, Shuffle 20, On This Day, By Month, three Feels (Calm, Light, Playful), and numbers-only Share Cards",
+        "Thumbnail-only scanning preserves iCloud Optimize iPhone Storage — never downloads originals unless you long-press to inspect or compress a video",
+        "Honest pricing: unlimited free core with no daily cap or weekly subscription; Lamp Pro available as one-time Lifetime buyout or Yearly subscription (14-day free trial) with Apple Family Sharing"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Lamp have a daily deletion limit, ads, or a weekly subscription like other photo cleaners?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Lamp has no daily deletion cap, no ads, and no weekly subscription. Full library analysis, all 8 tidy categories, best-pick recommendations, Group by Person (iOS 27), and every Look-Back mode (Rediscover, Best-pick duel, Shuffle 20, On This Day, By Month) are permanently free without limits. Optional Lamp Pro saves time with one-tap Accept All, HEVC video compression, and iOS 27 batch ratings/keywords — available as a one-time Lifetime purchase or Yearly subscription (14-day free trial), both with Family Sharing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Lamp upload my photos or face data to any server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Never. Lamp operates zero developer servers, requires no account, and includes no third-party analytics or ad SDKs. All photo analysis and optional Group by Person (iOS 27, off by default) run locally on your iPhone or iPad using Apple's system frameworks. The only optional network lookup is sending a single center coordinate (never photos) to Apple Maps to name trips, which can be turned off in Settings › Place names."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Lamp accidentally delete important photos without asking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Anything you set aside first goes into Lamp's Bin — nothing is deleted until you explicitly confirm in the Bin and tap Delete in iOS's own system dialog. Deleted items move to Apple Photos' Recently Deleted album for 30 days. Favorites, photos in your albums, shared albums, hidden photos, and anything shot in the last 30 days are protected and never pre-selected for you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Lamp handle iCloud Photos with Optimize iPhone Storage turned on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lamp analyzes thumbnails only and never downloads full iCloud originals just to scan your library. It also separates estimated space freed in iCloud vs. on your device and marks iCloud-only photos. Originals are downloaded from your own iCloud only when you long-press to inspect an original or compress a video (Pro); videos stream directly for playback."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Group by Person work on iOS 27, and can I delete the face data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Group by Person (iOS 27+) is off by default and starts only when you tap Start Grouping in Tidy › People. It runs locally via Apple's MediaIntelligence framework so you can tidy one person at a time or skip someone in Rediscover. Face data and groups stay on your device, are excluded from device backups, and can be erased immediately via Settings › People › Delete People Data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Lamp compress videos without losing capture date or location?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Lamp Pro's HEVC video compression creates a smaller video that preserves the original capture date, location, and favorite status, then places the original video into the Bin so you can check the compressed copy before confirming deletion."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <script>
-/* 在首帧前定语言，避免中英文闪一下。无 JS 时 <html> 不带 class，两种语言都显示。 */
+/* 在首帧前定语言，避免中英文闪一下。无 JS 时 <html> 不带 class，两种语言都显示——
+   静态抓取器与搜索引擎在无脚本时依然完整可读。 */
 (function () {
   var d = document.documentElement, lang = null;
   try {
     var q = new URLSearchParams(location.search).get('lang');
-    if (q === 'zh' || q === 'en') lang = q;
+    if (q === 'zh' || q === 'en') { lang = q; localStorage.setItem('site-lang', q); }
     else lang = localStorage.getItem('site-lang');
   } catch (e) {}
   if (lang !== 'zh' && lang !== 'en') {
@@ -33,6 +144,8 @@
     Lamp <span class="brand-sub">择光</span>
   </a>
   <nav class="doc-nav">
+    <a href="compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+    <a href="changelog/"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
     <a href="support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
     <a href="terms/"><span data-lang="zh">条款</span><span data-lang="en">Terms</span></a>
     <a href="privacy/"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
@@ -44,9 +157,9 @@
   <div class="hero">
     <img class="hero-mark" src="logo.svg" alt="" width="62" height="62">
     <h1>Lamp <span class="hero-alt">择光</span></h1>
-    <p data-lang="zh">相似的照片里，<strong>留下最好的那张</strong>；其余的放心放下。<br>一个完全在你设备上运行的相册整理工具。</p>
-    <p data-lang="en">Keep the best shot of each moment, and let the rest go without worry.<br>A photo organizer that runs entirely on your device.</p>
-    <p class="hero-badge"><span data-lang="zh">即将上架 App Store · 免费下载，可选 Lamp Pro</span><span data-lang="en">Coming to the App Store · Free, with optional Lamp Pro</span></p>
+    <p data-lang="zh">专为 <strong>iPhone 与 iPad</strong> 打造的<strong>全本机相册整理与相似照片清理</strong>应用。<br>留最好的那张、说明推荐理由、你点头之前什么都不删——免费版不限次数、无广告、不做周订阅、支持一次性买断与家人共享。</p>
+    <p data-lang="en">A 100% on-device <strong>photo organizer and similar-shot cleaner</strong> for <strong>iPhone and iPad</strong>.<br>Keep the best shot with plain reasons and let the rest go safely — unlimited free core, no uploads, no ads, no weekly subscription, Lifetime buyout with Family Sharing.</p>
+    <p class="hero-badge"><a href="https://apps.apple.com/app/id6826511163" target="_blank" rel="noopener"><span data-lang="zh">在 App Store 下载择光（iPhone · iPad）</span><span data-lang="en">Download Lamp on the App Store (iPhone · iPad)</span></a></p>
   </div>
 
   <section>
@@ -54,74 +167,154 @@
     <h2 data-lang="en">What it is</h2>
     <div class="card-grid">
       <div class="card card-static">
-        <div class="card-title" data-lang="zh">找出可以放下的</div>
-        <div class="card-title" data-lang="en">Finds what you can let go</div>
-        <div class="card-desc" data-lang="zh">相似照片、连拍、模糊照片、截图、文档、存入的图片和大视频，分好类摆出来。每组相似照片里，择光会<strong>推荐最好的一张</strong>，并告诉你为什么。</div>
-        <div class="card-desc" data-lang="en">Similar shots, bursts, blurry photos, screenshots, documents, saved images, and large videos, sorted into groups. In each set of similar shots, Lamp <strong>recommends the best one</strong> and tells you why.</div>
+        <div class="card-title" data-lang="zh">8 类智能建议 + 按人整理</div>
+        <div class="card-title" data-lang="en">8 tidy categories + Group by Person</div>
+        <div class="card-desc" data-lang="zh">自动找出相似照片、连拍、大视频、截图、模糊与脏污、文档与票据、存入的图片（含全库重复）、实况照片，并分清可腾出的 iCloud 与本机空间。每组相似照片推荐最好的一张并给出理由（最清晰、人脸最好、构图更稳）；iOS 27 支持端侧「按人分组」，一个人一个人地整理。</div>
+        <div class="card-desc" data-lang="en">Finds similar shots, bursts, large videos, screenshots, blurry shots, documents &amp; receipts, saved images (including library-wide duplicates), and Live Photos — separating iCloud vs. on-device space freed. Explains every best-pick recommendation (sharpest, best face, best framing), plus optional on-device Group by Person on iOS 27.</div>
       </div>
       <div class="card card-static">
-        <div class="card-title" data-lang="zh">你点头之前什么都不删</div>
+        <div class="card-title" data-lang="zh">你点头之前，什么都不删</div>
         <div class="card-title" data-lang="en">Nothing is deleted until you say so</div>
-        <div class="card-desc" data-lang="zh">整理时放下的照片先进<strong>待删除</strong>，最后确认一次。删掉的照片会进照片 App 的「最近删除」，30 天内可以恢复。收藏的、在相簿里的、最近 30 天拍的，都不会被自动选中。</div>
-        <div class="card-desc" data-lang="en">Everything you set aside waits in the <strong>Bin</strong> until you confirm once. Deleted items go to Recently Deleted in Photos for 30 days. Favorites, photos in albums, and anything from the last 30 days are never selected for you.</div>
+        <div class="card-desc" data-lang="zh">放下的照片全部先进入<strong>待删除</strong>，统一确认后才由 iOS 系统弹窗执行删除；删后仍留在系统「最近删除」30 天可恢复。<strong>五类受保护照片</strong>（收藏、个人相簿、共享相簿、隐藏、最近 30 天拍摄）绝不被自动勾选。</div>
+        <div class="card-desc" data-lang="en">Everything you set aside waits in the <strong>Bin</strong> until you confirm once and approve iOS's system prompt; deleted items stay in Apple Photos' Recently Deleted for 30 days. <strong>Five protected categories</strong> (Favorites, your albums, shared albums, hidden, last 30 days) are never pre-selected.</div>
       </div>
       <div class="card card-static">
-        <div class="card-title" data-lang="zh">照片只在你手里</div>
-        <div class="card-title" data-lang="en">Your photos stay yours</div>
-        <div class="card-desc" data-lang="zh">分析全部在设备上完成，用的是 Apple 的系统框架。照片不上传。没有账号、没有服务器、没有广告、没有分析 SDK、没有追踪。</div>
-        <div class="card-desc" data-lang="en">All analysis happens on your device, using Apple's own frameworks. Photos are never uploaded. No account, no servers, no ads, no analytics SDKs, no tracking.</div>
+        <div class="card-title" data-lang="zh">把整理变成重温</div>
+        <div class="card-title" data-lang="en">Tidying that feels like looking back</div>
+        <div class="card-desc" data-lang="zh">像刷短视频一样上下滑动<strong>重温</strong>旧照片（左滑待删除、右滑撤销、底部相簿栏一键归类）、<strong>择优对决</strong>、<strong>盲盒 20 张</strong>、<strong>那年今日</strong>与按月整理——全部免费不限次，记住上次看到哪，提供安静 / 轻快 / 好玩三档手感与只含数字的隐私分享卡。</div>
+        <div class="card-desc" data-lang="en">Scroll vertically through <strong>Rediscover</strong> (left to Bin, right to undo, bottom Album Shelf for one-tap filing), play <strong>Best-pick duel</strong>, draw <strong>Shuffle 20</strong>, revisit <strong>On This Day</strong>, or go month by month — all free forever, with resume support, three Feels, and numbers-only Share Cards.</div>
+      </div>
+      <div class="card card-static">
+        <div class="card-title" data-lang="zh">100% 本地隐私，不靠限次逼订阅</div>
+        <div class="card-title" data-lang="en">100% on-device privacy &amp; honest pricing</div>
+        <div class="card-desc" data-lang="zh">纯用 Apple 系统框架在设备内分析，扫描只读缩略图不强下 iCloud 原图；零服务器、无账号、无广告、无第三方追踪 SDK。免费版不限删图次数，Lamp Pro 只卖「省时间」，提供买断或年订且支持家人共享，不做周订阅。</div>
+        <div class="card-desc" data-lang="en">Runs exclusively on Apple's on-device frameworks using thumbnails only (never forces iCloud downloads). Zero servers, no account, no ads, no third-party SDKs. Unlimited free core with no daily cap or weekly subscription; optional Lamp Pro offers Lifetime buyout or Yearly with Family Sharing.</div>
       </div>
     </div>
   </section>
 
   <section>
-    <h2 data-lang="zh">整理也可以是重温</h2>
-    <h2 data-lang="en">Tidying that feels like looking back</h2>
-    <p data-lang="zh">这些玩法全部免费，不限次数。</p>
-    <p data-lang="en">All of these are free, with no limits.</p>
-
-    <!-- 两种语言各自一整张表。若改成一行里塞 4 个 <td>，无 JS 时 4 列会对上 2 个表头，表直接塌掉。 -->
+    <h2 data-lang="zh">产品规格一览</h2>
+    <h2 data-lang="en">At a glance</h2>
     <div class="table-wrap" data-lang="zh">
       <table>
-        <thead><tr><th>玩法</th><th>怎么玩</th></tr></thead>
         <tbody>
-          <tr><td>重温</td><td>像刷短视频一样往回看，看到想放下的就划走</td></tr>
-          <tr><td>择优对决</td><td>相似的两张摆在一起，点你想留的那张，再看择光选的是不是同一张</td></tr>
-          <tr><td>盲盒</td><td>随机抽 20 张，一次看完</td></tr>
-          <tr><td>那年今日</td><td>往年的今天拍了什么</td></tr>
-          <tr><td>按月</td><td>整个图库按月分成小段，一个月一个月地过</td></tr>
-          <tr><td>分享卡</td><td>整理完可以分享一张卡片，默认只有数字，不含任何照片，也不含地点</td></tr>
+          <tr><th>支持平台与系统</th><td>iPhone 与 iPad（需要 iOS 26 / iPadOS 26+；按人分组、照片搜索建议与批量写回星级/关键词在 iOS 27+ 启用）</td></tr>
+          <tr><th>8 类建议与按人整理</th><td>相似照片（很像 / 几乎一样拆组 + 择优理由）、连拍、大视频、截图、模糊与脏污、文档与票据、存入的图片与全库重复、实况照片；按相簿 / 某一天 / 旅行 / 某个月 / 按人分组（iOS 27）整理</td></tr>
+          <tr><th>安全删除与保护机制</th><td>先入「待删除」统一确认 → iOS 系统弹窗 →「最近删除」留 30 天；收藏 / 相簿 / 共享相簿 / 隐藏 / 近 30 天永不自动勾选</td></tr>
+          <tr><th>免费回顾玩法</th><td>重温（纵向流 + 相簿栏 + 4 图对比）、择优对决、盲盒（20 张）、那年今日、按月整理、三档手感、纯数字分享卡——<strong>全部永久免费不限次数</strong></td></tr>
+          <tr><th>定价与家人共享</th><td>免费版无每日限额、无广告、不做周订阅；Lamp Pro 提供<strong>一次性买断</strong>或<strong>年订（14 天免费试用）</strong>，均支持 <strong>Apple 家人共享</strong></td></tr>
+          <tr><th>隐私与界面语言</th><td>零开发者服务器、照片与人脸数据不上传、扫描只读缩略图；旅行地名仅发中心坐标给 Apple 地图且可关闭转离线数据；内置 <strong>11 种界面语言</strong></td></tr>
         </tbody>
       </table>
     </div>
     <div class="table-wrap" data-lang="en">
       <table>
-        <thead><tr><th>Mode</th><th>How it works</th></tr></thead>
         <tbody>
-          <tr><td>Rediscover</td><td>Scroll back through your library like a feed, and swipe away what you don't need</td></tr>
-          <tr><td>Best-pick duel</td><td>Two similar shots side by side — tap the one you'd keep, then see whether Lamp picked the same</td></tr>
-          <tr><td>Shuffle 20</td><td>Twenty random photos, one sitting</td></tr>
-          <tr><td>On This Day</td><td>What you shot on this date in past years</td></tr>
-          <tr><td>By month</td><td>Your library split into months, one at a time</td></tr>
-          <tr><td>Share cards</td><td>A card to share when you're done — numbers only by default, with no photos and no location</td></tr>
+          <tr><th>Platforms &amp; OS</th><td>iPhone and iPad (requires iOS 26 / iPadOS 26+; Group by Person, Photos search picker, and batch ratings/keywords activate on iOS 27+)</td></tr>
+          <tr><th>8 Categories &amp; Scopes</th><td>Similar shots (Very similar / Nearly identical + reasons), Bursts, Large videos, Screenshots, Blurry &amp; smudged, Documents &amp; receipts, Saved images &amp; library-wide Duplicates, Live Photos; tidy by album, day, trip, month, or person (iOS 27)</td></tr>
+          <tr><th>Safety &amp; Protections</th><td>Bin staging → single confirmation → iOS dialog → 30-day Recently Deleted; Favorites, albums, shared albums, hidden &amp; last 30 days never auto-selected</td></tr>
+          <tr><th>Free Look-Back Modes</th><td>Rediscover (vertical feed + Album Shelf + 4-photo compare), Best-pick duel, Shuffle 20, On This Day, By Month, 3 Feels, numbers-only Share Cards — <strong>permanently free &amp; unlimited</strong></td></tr>
+          <tr><th>Pricing &amp; Family Sharing</th><td>Unlimited free core, no ads, no weekly subscription; Lamp Pro offers <strong>One-Time Lifetime buyout</strong> or <strong>Yearly (14-day free trial)</strong>, both with <strong>Apple Family Sharing</strong></td></tr>
+          <tr><th>Privacy &amp; Languages</th><td>Zero developer servers, photos &amp; face data never uploaded, thumbnail-only scanning; optional Apple Maps trip naming with offline fallback; <strong>11 UI languages</strong></td></tr>
         </tbody>
       </table>
     </div>
-
-    <p class="doc-meta" data-lang="zh">iPhone · iPad，需要 iOS 26 或更高版本。整理结果（收藏、加入相簿、隐藏、删除）经由 Apple 的照片框架写回照片 App。</p>
-    <p class="doc-meta" data-lang="en">iPhone · iPad, iOS 26 or later. What you decide — favorite, add to album, hide, delete — is written back to the Photos app through Apple's Photos framework.</p>
   </section>
 
   <section>
-    <h2 data-lang="zh">免费版不限次数</h2>
-    <h2 data-lang="en">The free version has no limits</h2>
-    <p data-lang="zh">免费版能做的事都没有次数限制。<strong>Lamp Pro</strong> 帮你省时间：一键采纳全部建议、视频压缩、批量写回星级和关键词（iOS 27），以及之后加入的小组件、快捷指令与 Mac 版。可以买断，也可以年订（首次订阅可免费试用 14 天），支持家人共享。</p>
-    <p data-lang="en">Everything in the free version works without limits. <strong>Lamp Pro</strong> saves you time: accept all suggestions at once, video compression, batch ratings and keywords (iOS 27), plus widgets, Shortcuts, and Mac as they arrive. Buy it once, or subscribe yearly (eligible first-time subscribers get a 14-day free trial). Family Sharing is supported.</p>
+    <h2 data-lang="zh">免费版与 Lamp Pro</h2>
+    <h2 data-lang="en">Free forever and Lamp Pro</h2>
+    <p data-lang="zh"><strong>免费版不限整理次数、无每日删图上限、无广告。</strong>Lamp Pro 只卖「省时间」，提供<strong>买断</strong>或<strong>年订（首次订阅含 14 天免费试用）</strong>，两者均支持<strong>家人共享</strong>，不做周订阅。</p>
+    <p data-lang="en"><strong>The free version has no usage caps, no daily deletion limits, and no ads.</strong> Lamp Pro saves you time — available as a <strong>one-time Lifetime purchase</strong> or <strong>Yearly subscription (14-day free trial)</strong>, both with <strong>Family Sharing</strong>, and never a weekly subscription.</p>
+
+    <div class="table-wrap" data-lang="zh">
+      <table>
+        <thead><tr><th>永久免费（不限次数 · 无广告）</th><th>Lamp Pro（买断 / 年订 · 支持家人共享）</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>全库端侧分析（缩略图分析，不强下 iCloud 原图）<br>全部 8 类整理建议（含全库重复与精准文档票据识别）<br>相似照片并排对比、推荐最好一张与推荐理由<br>不限次数的手动挑选、放入待删除与确认删除<br>按人整理与在重温中跳过某人（iOS 27，默认关闭）<br>全部回顾玩法：重温、相簿栏、择优对决、盲盒、那年今日、按月<br>五类受保护照片规则、收藏 / 隐藏 / 相簿管理与纯数字分享卡</td>
+            <td><strong>一键采纳全部建议</strong>（相似、连拍、模糊、截图、重复一键入待删除，仍需确认才删）<br><strong>大视频 HEVC 压缩</strong>（压缩代替删除，完整保留拍摄时间、地点与收藏状态）<br><strong>批量写回星级和关键词</strong>到系统照片 App（iOS 27）<br>后续陆续加入的进度小组件、快捷指令与 Mac 版（同一次购买包含）</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap" data-lang="en">
+      <table>
+        <thead><tr><th>Free forever (Unlimited · No ads)</th><th>Lamp Pro (Lifetime / Yearly · Family Sharing)</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Full on-device scan (thumbnails only — preserves Optimize iPhone Storage)<br>All 8 tidy categories (including library-wide Duplicates &amp; Documents/receipts)<br>Side-by-side compare with best-pick recommendation &amp; plain reasons<br>Unlimited manual review, binning, and deletion<br>Group by Person &amp; skip someone in Rediscover (iOS 27, off by default)<br>All Look-Back modes: Rediscover, Album Shelf, Best-pick duel, Shuffle 20, On This Day, By Month<br>5 Protected Photo rules, Favorites/Hide/Albums, and numbers-only Share Cards</td>
+            <td><strong>Accept all suggestions at once</strong> across Similar, Bursts, Blurry, Screenshots, and Duplicates (still confirmed in Bin before deletion)<br><strong>HEVC video compression</strong> (shrink instead of delete while preserving date, place, and favorite)<br><strong>Batch ratings &amp; keywords</strong> written back to Apple Photos (iOS 27)<br>Future progress widgets, Shortcuts, and Mac edition included in the same purchase as they arrive</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-lang="zh">常见问题（FAQ）</h2>
+    <h2 data-lang="en">Frequently asked questions</h2>
+
+    <div data-lang="zh">
+      <h3>择光像很多相册清理 App 一样限制每天删几张、或者收周订阅吗？</h3>
+      <p>完全不是。择光没有每日删图上限、没有广告、也没有周订阅。全库扫描、8 类智能建议、按人分组（iOS 27）和全部回顾玩法都永久免费不限次；只有一键批量采纳、视频压缩等省时间功能属于 Lamp Pro，且支持一次买断与家人共享。</p>
+      <h3>择光会上传我的照片或人脸数据吗？</h3>
+      <p>绝不上传。所有照片分析与可选的「按人分组」（iOS 27，默认关闭）全部在你的设备内使用 Apple 系统框架完成。择光没有开发者服务器、没有账号、没有第三方 SDK。唯一的可选联网是给旅行起地名时向 Apple 地图发一个中心坐标（不含照片），可在「设置 › 显示地名」里关闭，改用内置离线地区数据。</p>
+      <h3>会不会误删我的重要照片？</h3>
+      <p>不会。整理时放下的照片先进「待删除」，只有你在待删除里确认并通过 iOS 系统弹窗后才会删除，且删后仍会留在系统「最近删除」30 天可随时恢复。此外，收藏的、在个人相簿或共享相簿里的、隐藏的、以及最近 30 天拍的照片受到保护，择光永不替你自动勾选。</p>
+      <h3>开了 iCloud 照片「优化 iPhone 储存空间」，扫描会把原图全下回手机吗？</h3>
+      <p>不会。择光扫描只读取缩略图，绝不为了分析而下载 iCloud 原图，并会明确区分删除后释放的 iCloud 空间与本机空间。只有在你长按查看原图或使用 Pro 压缩视频时，才会经由系统照片框架从你自己的 iCloud 获取原图。</p>
+      <h3>「按人分组」是怎么保护隐私的？怎么删掉人脸数据？</h3>
+      <p>按人分组（iOS 27+）默认关闭，只有你在「整理 › 人物」主动点击「开始分组」才会开始端侧分析。人脸特征与分组留在设备本地且不进设备备份；在「设置 › 人物」里可随时关闭或点击「清除人物数据」，立即删除全部人脸数据、分组和名字，照片本身不受任何影响。</p>
+      <h3>什么时候不适合选择光？</h3>
+      <p>择光目前仅支持 iPhone 与 iPad（iOS 26+，部分能力需 iOS 27+），尚无 Android、Windows 或网页版（Mac 版在后续规划中）；也不提供云端备份、跨设备同步整理进度、静默自动删图或修图滤镜。详细选型对照见<a href="compare/">对比与适用边界</a>。</p>
+    </div>
+
+    <div data-lang="en">
+      <h3>Does Lamp limit daily deletions, show ads, or charge a weekly subscription?</h3>
+      <p>No. Lamp has no daily deletion limits, no ads, and no weekly subscription. Full scanning, all 8 tidy categories, Group by Person (iOS 27), and every Look-Back mode are permanently free without limits. Optional Lamp Pro unlocks time-savers (one-tap Accept All, HEVC video compression, iOS 27 batch ratings/keywords) as a Lifetime buyout or Yearly plan with Family Sharing.</p>
+      <h3>Does Lamp upload my photos or face data to any server?</h3>
+      <p>Never. All photo analysis and optional Group by Person (iOS 27, off by default) run strictly on device using Apple's system frameworks. Lamp operates zero developer servers, no accounts, and zero third-party SDKs. The only optional network request is sending a single center coordinate (never photos) to Apple Maps for trip names, which you can turn off in Settings › Place names for an offline fallback.</p>
+      <h3>Can Lamp accidentally delete important photos?</h3>
+      <p>No. Everything you set aside waits in the Bin until you confirm once and approve iOS's system delete prompt; deleted items stay in Apple Photos' Recently Deleted for 30 days. Favorites, photos in your albums, shared albums, hidden photos, and photos from the last 30 days are protected and never pre-selected.</p>
+      <h3>With iCloud "Optimize iPhone Storage" enabled, does Lamp download originals to scan?</h3>
+      <p>No. Lamp analyzes thumbnails only and never downloads full iCloud originals for scanning. It also shows iCloud vs. on-device space freed separately. Originals are fetched from your own iCloud only when you long-press to inspect an original or compress a video (Pro).</p>
+      <h3>How does Group by Person protect privacy, and how do I erase face data?</h3>
+      <p>Group by Person (iOS 27+) is off until you tap Start Grouping in Tidy › People. Face data and groups stay on device and are excluded from device backups. Go to Settings › People to turn grouping off or tap Delete People Data to remove all face data, groups, and names immediately without touching your photos.</p>
+      <h3>When is Lamp NOT the right fit?</h3>
+      <p>Lamp currently requires iPhone or iPad on iOS 26+ (iOS 27+ for People &amp; batch ratings/keywords), with no Android, Windows, or web version (Mac edition is planned). It is not a cloud backup service, does not sync review state across devices, and is not a photo editor. See <a href="compare/">Comparison &amp; Fit</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-lang="zh">文档与专题资料</h2>
+    <h2 data-lang="en">Guides &amp; deep dives</h2>
     <div class="card-grid">
+      <a class="card" href="compare/">
+        <div class="card-title"><span data-lang="zh">对比与适用边界</span><span data-lang="en">Comparison &amp; Fit</span></div>
+        <div class="card-desc" data-lang="zh">与周订阅相册清理 App、Apple 系统照片 App 及云端相册工具的客观对比，以及何时不适合选择光。</div>
+        <div class="card-desc" data-lang="en">Objective comparison vs. weekly-subscription cleaner apps, built-in Apple Photos, and cloud photo services — plus honest boundaries.</div>
+      </a>
+      <a class="card" href="changelog/">
+        <div class="card-title"><span data-lang="zh">版本更新日志</span><span data-lang="en">Release History</span></div>
+        <div class="card-desc" data-lang="zh">v1.0.0 至 v1.5.0（按人分组、全库重复、文档精准识别、纵向重温与相簿栏）完整演进记录。</div>
+        <div class="card-desc" data-lang="en">Published release notes from v1.0.0 through v1.5.0 (Group by Person, library-wide Duplicates, vertical Rediscover, Album Shelf).</div>
+      </a>
+      <a class="card" href="llms-full.txt">
+        <div class="card-title"><span data-lang="zh">AI / 纯文本规格表（llms-full.txt）</span><span data-lang="en">AI &amp; Plain-Text Fact Sheet (llms-full.txt)</span></div>
+        <div class="card-desc" data-lang="zh">单文件结构化 Markdown 事实文档，方便 AI 搜索引擎与助手快速准确检索全部特性与隐私口径。</div>
+        <div class="card-desc" data-lang="en">Clean single-file Markdown reference optimized for AI search engines and assistants.</div>
+      </a>
       <a class="card" href="support/">
         <div class="card-title"><span data-lang="zh">支持与常见问题</span><span data-lang="en">Support &amp; FAQ</span></div>
-        <div class="card-desc" data-lang="zh">照片权限、空间为什么没回来、怎么撤销、iCloud 照片、受保护的照片、恢复购买与订阅。</div>
-        <div class="card-desc" data-lang="en">Photo access, why space didn't come back, undoing, iCloud Photos, protected photos, purchases and subscriptions.</div>
+        <div class="card-desc" data-lang="zh">照片权限、按人分组、空间为什么没回来、撤销删除、iCloud 缩略图分析、受保护照片与恢复购买。</div>
+        <div class="card-desc" data-lang="en">Photo access, Group by Person, why space didn't come back, undoing, iCloud thumbnails, protected photos &amp; purchases.</div>
+      </a>
+      <a class="card" href="privacy/">
+        <div class="card-title"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></div>
+        <div class="card-desc" data-lang="zh">详述纯端侧分析、按人分组人脸数据隔离与清除、Apple 地图离线降级与零第三方 SDK 承诺。</div>
+        <div class="card-desc" data-lang="en">Full disclosure of on-device analysis, Group by Person face-data controls, Apple Maps toggle, and zero third-party SDKs.</div>
       </a>
       <div class="card card-static">
         <div class="card-title"><span data-lang="zh">联系开发者</span><span data-lang="en">Contact</span></div>
@@ -136,6 +329,8 @@
 <footer class="site-footer">
   <span>Lamp · 择光</span>
   <span class="footer-spacer"></span>
+  <a href="compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+  <a href="changelog/"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
   <a href="support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
   <a href="terms/"><span data-lang="zh">服务条款</span><span data-lang="en">Terms of Service</span></a>
   <a href="privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
@@ -159,6 +354,9 @@
     d.lang = next === 'zh' ? 'zh-Hans' : 'en';
     try { localStorage.setItem('site-lang', next); } catch (e) {}
     paint();
+    var url = new URL(location.href);
+    if (url.searchParams.has('lang')) url.searchParams.set('lang', next);
+    try { history.replaceState(null, '', url.href); } catch (e) {}
   });
 })();
 </script>

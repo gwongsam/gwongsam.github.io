@@ -76,11 +76,19 @@
   <!-- Lamp 择光 -->
   <url>
     <loc>https://gwongsam.github.io/lamp/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gwongsam.github.io/lamp/compare/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://gwongsam.github.io/lamp/changelog/</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://gwongsam.github.io/lamp/support/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://gwongsam.github.io/lamp/privacy/</loc>

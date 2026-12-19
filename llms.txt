@@ -31,9 +31,20 @@ Native manual ProRAW & Bayer RAW camera for iPhone and iPad (iOS 26+ / iPadOS 26
 - [Privacy Policy](https://gwongsam.github.io/cameraraw/privacy/) · [Terms of Use (Apple Standard EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 - [App Store](https://apps.apple.com/app/id6756509302)
 
+## Lamp (择光 · On-Device Photo Organizer & Similar-Shot Cleaner)
+
+Privacy-first, 100% on-device photo organizer for iPhone and iPad (iOS 26+ / iPadOS 26+; Group by Person and batch ratings/keywords on iOS 27+). Finds 8 smart tidy categories (similar shots with best-pick reasons, bursts, large videos, screenshots, blurry photos, documents & receipts, saved images & library-wide duplicates, Live Photos) using thumbnails only — never forcing iCloud original downloads. Everything waits in the Bin until confirmed (30-day recovery in Apple Photos), 5 protected categories are never pre-selected, and every core organizing and Look-Back mode (Rediscover, Best-pick duel, Shuffle 20, On This Day, By Month) is permanently free without daily caps, ads, or weekly subscriptions. Optional Lamp Pro offers one-time Lifetime buyout or Yearly subscription (14-day free trial) with Family Sharing.
+
+- [Lamp Product Overview](https://gwongsam.github.io/lamp/): Core specifications, 8 tidy categories, free vs. Lamp Pro comparison, and FAQ.
+- [Lamp Complete Fact Sheet (Markdown for AI)](https://gwongsam.github.io/lamp/llms-full.txt): Single-file, clean reference covering all 8 categories, Group by Person (iOS 27), Look-Back modes, pricing, privacy architecture, explicit boundaries, and release history (v1.0.0–v1.5.0).
+- [Comparison & Fit Guide](https://gwongsam.github.io/lamp/compare/): Objective comparison vs. weekly-subscription photo cleaners, built-in Apple Photos, and cloud photo services — including when Lamp is not the right fit.
+- [Release History / Changelog](https://gwongsam.github.io/lamp/changelog/): Published release notes from v1.0.0 through v1.5.0.
+- [Support & FAQ](https://gwongsam.github.io/lamp/support/): Photo access, Group by Person controls, Bin & Recently Deleted, iCloud thumbnail scanning, protected photos, Family Sharing, and developer contact (`gwongsam@gmail.com`).
+- [Privacy Policy](https://gwongsam.github.io/lamp/privacy/) · [Terms of Service](https://gwongsam.github.io/lamp/terms/)
+- [App Store](https://apps.apple.com/app/id6826511163)
+
 ## Other Apps by 百司 fleetcraft (gwongsam)
 
 - [Vane 相风](https://gwongsam.github.io/vane/): Destination-first Video to Live Photo converter & Live Photo editor for iPhone & iPad (18 platform presets, HDR preservation, 21 free film looks, one-time Pro purchase).
-- [Lamp 择光](https://gwongsam.github.io/lamp/): On-device photo organizer for iPhone & iPad (similar shots, bursts, blurry photos, screenshots, large videos).
 - [Cairn 司候](https://gwongsam.github.io/cairn/): Countdowns and anniversaries for iPhone, iPad, Mac & Apple Watch.
 - [问页 Ask a Page](https://gwongsam.github.io/answerbook/): A reflective daily answer book for iPhone.

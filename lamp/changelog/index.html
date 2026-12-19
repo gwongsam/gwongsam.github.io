@@ -1,0 +1,193 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>版本更新日志 Release History · Lamp 择光</title>
+<meta name="description" content="Lamp（择光）相册整理应用版本更新日志（v1.0.0 至 v1.5.0）：端侧按人分组（iOS 27）、全库重复检测、精准文档与票据识别、统一纵向重温与相簿栏、iCloud 空间分列显示等迭代记录。Published release history for Lamp on iPhone and iPad.">
+<meta property="og:title" content="Release History (Latest v1.5.0) · Lamp 择光">
+<meta property="og:description" content="Published release notes for Lamp (择光) on iPhone and iPad from v1.0.0 through v1.5.0.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://gwongsam.github.io/lamp/changelog/">
+<meta property="og:image" content="https://gwongsam.github.io/lamp/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gwongsam.github.io/lamp/og-card.png">
+<link rel="canonical" href="https://gwongsam.github.io/lamp/changelog/">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/legal.css">
+<script>
+(function () {
+  var d = document.documentElement, lang = null;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || q === 'en') { lang = q; localStorage.setItem('site-lang', q); }
+    else if (location.hash.indexOf('#en-') === 0) lang = 'en';
+    else if (location.hash.indexOf('#zh-') === 0) lang = 'zh';
+    else lang = localStorage.getItem('site-lang');
+  } catch (e) {}
+  if (lang !== 'zh' && lang !== 'en') {
+    lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+  }
+  d.className = 'lang-' + lang;
+  d.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+})();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../">
+    <img class="brand-mark" src="../logo.svg" alt="" width="22" height="22">
+    Lamp <span class="brand-sub">择光</span>
+  </a>
+  <nav class="doc-nav">
+    <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+    <a href="./" aria-current="page"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
+    <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+    <a href="../terms/"><span data-lang="zh">条款</span><span data-lang="en">Terms</span></a>
+    <a href="../privacy/"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
+  </nav>
+  <button class="lang-toggle" id="langToggle" type="button" hidden>EN</button>
+</header>
+
+<main>
+  <article data-lang="zh" lang="zh-Hans">
+    <h1 class="doc-title">版本更新日志</h1>
+    <p class="doc-meta"><span>当前最新版本：v1.5.0（iPhone / iPad）</span><span>最后更新：2026-12-19</span></p>
+    <p>本页记录 Lamp（择光）自首发以来的各版本功能演进，同步自 App Store 发行说明。</p>
+
+    <h2 id="zh-v1-5-0">v1.5.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12)</small></h2>
+    <ul>
+      <li><strong>新增：按人整理（iOS 27）</strong>：在你的设备上把照片按人分组，一个人一个人地整理。</li>
+      <li>支持给人起名、合并人物分组、把不是他的照片挑出去，以及在「重温」里跳过某个人。</li>
+      <li>默认不开；人脸数据不上传，可在「设置 › 人物」随时关闭或清除人物数据。</li>
+      <li>优化首次引导完成及图库变化后的「回顾」页刷新体验。</li>
+    </ul>
+
+    <h2 id="zh-v1-4-0">v1.4.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-09)</small></h2>
+    <ul>
+      <li>「文档与票据」更准：只挑真正的文档和票据，截图、有人的照片和带字配图不再混入。</li>
+      <li>「存入的图片」里的「重复」（原「重复存入」）扩至全图库：找出整个图库里同一张照片的多份副本，每组保留最大的一张（一样大时留最早的一张）。</li>
+      <li>「设置 › 清除分析数据」更可靠：先停下进行中的分析并给出状态反馈；换用全新画廊射灯 App 图标。</li>
+      <li>升级后首次打开会在后台补做一轮分析，整理页数字随分析进度实时更新。</li>
+    </ul>
+
+    <h2 id="zh-v1-3-0">v1.3.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-19)</small></h2>
+    <ul>
+      <li>回顾统一为纵向滑动手势：按月、盲盒与「逐张」均采用与「重温」一致的上下滑动（上滑留下、左滑进待删除、右滑取消删除）。</li>
+      <li>「重温」底部新增相簿栏：轻点相簿放入或取出，轻点「+」打开加入相簿，也可长按照片拖到相簿上。</li>
+      <li>接着上次看：重温、那年今日与盲盒回到上次停下的那张；提供「从头看」与「换一盒」。</li>
+      <li>新增「重温时播放声音」设置及视频/实况喇叭开关；轻点实心爱心取消收藏。</li>
+      <li>相似照片按像不像排序，「很像」与「几乎一样」把大组里最接近的照片单独拆出；新增按腾出空间/最新/最早排序。</li>
+      <li>轻点照片始终为查看（含对比、大视频与待删除），勾选统一用角落圆圈；分析期间各列表与重温秒开；适配 iPhone Duo 布局。</li>
+    </ul>
+
+    <h2 id="zh-v1-2-0">v1.2.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-17)</small></h2>
+    <ul>
+      <li>整理分类网格支持轻点全屏查看、左右切换与缩放。</li>
+      <li>全新「加入相簿」面板：相簿与文件夹同格展示、支持搜索与在文件夹内新建相簿；新增一键放进刚用过的相簿按钮。</li>
+      <li>新增「铺满 / 原比例」显示切换；「重温」顶栏点头像可查看照片所属日期、旅程、相簿与相似照片，并支持最多 4 张同屏对比。</li>
+      <li>视频支持直接从 iCloud 流式播放，iCloud 照片预览更清晰。</li>
+    </ul>
+
+    <h2 id="zh-v1-1-0">v1.1.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-09)</small></h2>
+    <ul>
+      <li>分清 iCloud 与本机空间：开启「优化 iPhone 储存空间」时，分别展示删除后在 iCloud 与本机可腾出的空间，并标出原图仅在 iCloud 的照片。</li>
+      <li>页面渐进加载更快，大图库扫描期间分类与回顾均可即时打开；支持兑换 App Store 优惠码。</li>
+    </ul>
+
+    <h2 id="zh-v1-0-0">v1.0.0 <small style="font-weight:400;color:var(--text-muted)">(2026-10)</small></h2>
+    <ul>
+      <li>正式首发 iPhone 与 iPad（iOS 26+）：8 类端侧整理建议、相似照片择优推荐与理由、待删除二次确认与 5 类受保护照片、全部免费回顾玩法（重温、择优对决、盲盒、那年今日、按月、纯数字分享卡）、11 种语言，以及支持买断、年订与家人共享的 Lamp Pro。</li>
+    </ul>
+  </article>
+
+  <article data-lang="en" lang="en">
+    <h1 class="doc-title">Release History</h1>
+    <p class="doc-meta"><span>Latest version: v1.5.0 (iPhone / iPad)</span><span>Last updated: 2026-12-19</span></p>
+    <p>Published App Store release notes for Lamp from v1.0.0 through v1.5.0.</p>
+
+    <h2 id="en-v1-5-0">v1.5.0 <small style="font-weight:400;color:var(--text-muted)">(Dec 2026)</small></h2>
+    <ul>
+      <li><strong>New: Tidy by person (iOS 27)</strong>: Lamp groups your photos by person on device so you can tidy one person at a time.</li>
+      <li>Name people, merge groups, take out photos that aren't them, and skip someone in Rediscover.</li>
+      <li>Off by default; face data is never uploaded and can be deleted anytime under Settings › People.</li>
+      <li>Improved Review refresh after onboarding and when the photo library changes.</li>
+    </ul>
+
+    <h2 id="en-v1-4-0">v1.4.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-09)</small></h2>
+    <ul>
+      <li>More accurate Documents &amp; receipts classifier: keeps real documents and receipts while leaving out screenshots, people photos, and regular images with text.</li>
+      <li><strong>Duplicates</strong> (formerly Saved twice+) in Saved images now scans across your whole library, keeping the largest copy in each set (or the earliest when sizes match).</li>
+      <li>More dependable Clear Analysis Data in Settings, refreshed gallery-lamp app icon, and automatic background catch-up analysis after updating.</li>
+    </ul>
+
+    <h2 id="en-v1-3-0">v1.3.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-19)</small></h2>
+    <ul>
+      <li>Unified vertical swipe across Rediscover, Months, Shuffle, and single-item review (swipe up to keep, left to Bin, right to undo Bin).</li>
+      <li>Bottom Album Shelf in Rediscover: tap an album to add or remove, tap "+" for full Add to Album, or drag a photo straight onto an album.</li>
+      <li>Resume where you left off in Rediscover, On This Day, and Shuffle, plus Start Over and New Shuffle.</li>
+      <li>Added Sound in Rediscover toggle, speaker button on videos &amp; Live Photos, and tap filled heart to unfavorite.</li>
+      <li>"Very similar" and "Nearly identical" split out the closest shots from larger sets, with sorting by space freed, newest, or oldest; tap always views a photo; instant-open lists during analysis; iPhone Duo layout.</li>
+    </ul>
+
+    <h2 id="en-v1-2-0">v1.2.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-17)</small></h2>
+    <ul>
+      <li>Full-screen viewer in Tidy categories with swipe and pinch/double-tap zoom.</li>
+      <li>Redesigned folder-aware Add to Album with search and New Album, plus one-tap recent album button.</li>
+      <li>Fill / Original Ratio toggle; tap the avatar in Rediscover to inspect day, trip, albums, and similar shots and compare up to 4 photos.</li>
+      <li>Direct iCloud video streaming playback and sharper iCloud photo previews.</li>
+    </ul>
+
+    <h2 id="en-v1-1-0">v1.1.0 <small style="font-weight:400;color:var(--text-muted)">(2026-11-09)</small></h2>
+    <ul>
+      <li>Separated iCloud vs. on-device space estimates with Optimize iPhone Storage on, marking iCloud-only originals.</li>
+      <li>Faster progressive loading during large library scans and App Store offer code redemption.</li>
+    </ul>
+
+    <h2 id="en-v1-0-0">v1.0.0 <small style="font-weight:400;color:var(--text-muted)">(Oct 2026)</small></h2>
+    <ul>
+      <li>Initial release for iPhone and iPad (iOS 26+): 8 on-device tidy categories, best-pick recommendations with reasons, Bin staging &amp; 5 protected photo rules, unlimited free Look-Back modes, 11 languages, and Lifetime / Yearly Lamp Pro with Family Sharing.</li>
+    </ul>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <span>Lamp · 择光</span>
+  <span class="footer-spacer"></span>
+  <a href="../"><span data-lang="zh">主页</span><span data-lang="en">Home</span></a>
+  <a href="../compare/"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+  <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  <a href="../terms/"><span data-lang="zh">服务条款</span><span data-lang="en">Terms of Service</span></a>
+  <a href="../privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, btn = document.getElementById('langToggle');
+  if (!btn) return;
+  function current() { return d.classList.contains('lang-en') ? 'en' : 'zh'; }
+  function paint() {
+    var zh = current() === 'zh';
+    btn.textContent = zh ? 'EN' : '中文';
+    btn.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+  }
+  paint();
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var next = current() === 'zh' ? 'en' : 'zh';
+    d.className = 'lang-' + next;
+    d.lang = next === 'zh' ? 'zh-Hans' : 'en';
+    try { localStorage.setItem('site-lang', next); } catch (e) {}
+    paint();
+    var url = new URL(location.href);
+    if (url.searchParams.has('lang')) url.searchParams.set('lang', next);
+    try { history.replaceState(null, '', url.href); } catch (e) {}
+  });
+})();
+</script>
+
+</body>
+</html>

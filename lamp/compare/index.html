@@ -1,0 +1,287 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>对比与适用边界 Comparison &amp; Fit · Lamp 择光</title>
+<meta name="description" content="Lamp（择光）与常见周订阅相册清理 App、Apple 系统照片 App 及云端相册服务的客观对比：为什么免费版不限次数、不做周订阅、全端侧不上传，以及什么时候不适合选择光。Objective comparison of Lamp vs. weekly-subscription photo cleaners, built-in Apple Photos, and cloud photo services — including when Lamp is not the right fit.">
+<meta property="og:title" content="对比与适用边界 Comparison &amp; Fit · Lamp 择光">
+<meta property="og:description" content="Objective comparison of Lamp (择光) vs. weekly-subscription photo cleaners, Apple Photos, and cloud photo apps — plus honest boundaries on when not to choose Lamp.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://gwongsam.github.io/lamp/compare/">
+<meta property="og:image" content="https://gwongsam.github.io/lamp/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gwongsam.github.io/lamp/og-card.png">
+<link rel="canonical" href="https://gwongsam.github.io/lamp/compare/">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/legal.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How is Lamp different from weekly-subscription iPhone photo cleaner apps?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many photo cleaner apps gate basic deletion behind daily limits, ads, or expensive weekly subscriptions and bundle ad/analytics SDKs. Lamp runs 100% on device with zero third-party SDKs, zero ads, and no weekly subscription. All 8 tidy categories, best-pick explanations, Group by Person (iOS 27), and every Look-Back mode are permanently free without deletion caps; optional Lamp Pro offers a one-time Lifetime purchase or Yearly plan (14-day trial) with Family Sharing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why use Lamp alongside Apple's built-in Photos app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Apple Photos merges exact duplicates, while Lamp finds visually similar shots, bursts, blurry photos, screenshots, documents & receipts, saved images, and large videos; explains why one shot is best (sharpest, best face, best framing); protects 5 categories from accidental pre-selection; adds vertical Rediscover review, Best-pick duel, Shuffle 20, and Album Shelf; and offers HEVC video compression (Pro) — all writing decisions cleanly back to Apple Photos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should I NOT choose Lamp?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Skip Lamp if you need Android, Windows, web, or a standalone Mac app today (Mac is planned for a later update), run an OS older than iOS 26, want a cloud backup or cross-device review sync service, expect automatic unattended photo deletion without confirmation, or want a photo retouching/filter editor."
+      }
+    }
+  ]
+}
+</script>
+<script>
+(function () {
+  var d = document.documentElement, lang = null;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || q === 'en') { lang = q; localStorage.setItem('site-lang', q); }
+    else if (location.hash.indexOf('#en-') === 0) lang = 'en';
+    else if (location.hash.indexOf('#zh-') === 0) lang = 'zh';
+    else lang = localStorage.getItem('site-lang');
+  } catch (e) {}
+  if (lang !== 'zh' && lang !== 'en') {
+    lang = /^zh/i.test(navigator.language || '') ? 'zh' : 'en';
+  }
+  d.className = 'lang-' + lang;
+  d.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+})();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="../">
+    <img class="brand-mark" src="../logo.svg" alt="" width="22" height="22">
+    Lamp <span class="brand-sub">择光</span>
+  </a>
+  <nav class="doc-nav">
+    <a href="./" aria-current="page"><span data-lang="zh">对比</span><span data-lang="en">Compare</span></a>
+    <a href="../changelog/"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
+    <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+    <a href="../terms/"><span data-lang="zh">条款</span><span data-lang="en">Terms</span></a>
+    <a href="../privacy/"><span data-lang="zh">隐私</span><span data-lang="en">Privacy</span></a>
+  </nav>
+  <button class="lang-toggle" id="langToggle" type="button" hidden>EN</button>
+</header>
+
+<main>
+  <article data-lang="zh" lang="zh-Hans">
+    <h1 class="doc-title">对比与适用边界</h1>
+    <p class="doc-meta"><span>Lamp（择光）选型说明</span><span>最后更新：2026 年 12 月 19 日</span></p>
+
+    <div class="callout">
+      <p class="callout-title">一句话定位</p>
+      <p>Lamp（择光）是面向 <strong>iPhone 与 iPad（iOS 26+）</strong>的<strong>全端侧隐私相册整理应用</strong>：8 类智能建议 + 择优理由 + 5 类受保护照片 + 免费回顾玩法；不限免费删图次数、不做周订阅、无广告、支持一次买断与家人共享。</p>
+    </div>
+
+    <h2 id="zh-s1">1. 与常见相册整理方案对比</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>维度</th>
+            <th>Lamp 择光</th>
+            <th>常见周订阅清理 App</th>
+            <th>Apple 系统「照片」App</th>
+            <th>云端相册服务<br>（如 Google 相册）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>收费模式与免费上限</th>
+            <td><strong>免费版不限次数</strong>、无广告、不做周订阅；Pro 支持<strong>一次买断</strong>或年订（14 天试用）+ <strong>家人共享</strong></td>
+            <td>普遍设每日删图上限、强推高价周订阅、带插屏广告或试用暗扣</td>
+            <td>系统自带免费</td>
+            <td>按云存储容量持续订阅</td>
+          </tr>
+          <tr>
+            <th>整理覆盖能力</th>
+            <td>8 类建议（相似照片含择优理由、连拍、大视频、截图、模糊脏污、精准文档票据、全库重复、实况）+ 按人整理（iOS 27）</td>
+            <td>多侧重相似/截图/视频，部分缺少明确择优理由或强迫一键全删</td>
+            <td>自带「重复项目」合并，缺少视觉相似对比、模糊筛选、大视频压缩与按月/盲盒式复盘</td>
+            <td>云端搜索与回忆很强，缺少针对 iOS 本地相册的相似择优与批量清理</td>
+          </tr>
+          <tr>
+            <th>防误删与保护机制</th>
+            <td>全部先入「待删除」统一确认 → iOS 弹窗 →「最近删除」30 天；收藏/相簿/共享/隐藏/近 30 天永不自动勾选</td>
+            <td>部分诱导用户大批量直接删，较少区分相簿与近期保护</td>
+            <td>手动勾选删除进「最近删除」30 天</td>
+            <td>云端与本地删除联动，需注意同步范围</td>
+          </tr>
+          <tr>
+            <th>隐私与网络架构</th>
+            <td>100% 设备端分析、零开发者服务器、无账号、无第三方 SDK；扫描只读缩略图不强下 iCloud 原图</td>
+            <td>多数集成广告、归因与统计 SDK，部分含私密空间账号云服务</td>
+            <td>Apple 原生隐私架构</td>
+            <td>照片上传云端服务器进行云端分析</td>
+          </tr>
+          <tr>
+            <th>整理体验与动力</th>
+            <td>重温纵向流 + 底部相簿栏、择优对决、盲盒 20 张、那年今日、三档手感、纯数字分享卡</td>
+            <td>以工具清单为主，易产生整理疲劳</td>
+            <td>适合浏览与回忆，批量整理效率有限</td>
+            <td>侧重云端搜索与自动回忆影集</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="zh-s2">2. 谁最适合用 Lamp（择光）？</h2>
+    <ul>
+      <li><strong>拍完一趟旅行或日常爱连拍、攒了数万张相似照片的人</strong>：想让工具挑出最清晰、人脸最好、构图最稳的一张并说明理由，但最终决定权始终留在自己手里。</li>
+      <li><strong>反感周订阅陷阱、广告和照片上传隐私风险的用户</strong>：希望免费版就能放心把相册整理完，需要省时间功能时能一次买断并与家人共享。</li>
+      <li><strong>开启了 iCloud「优化 iPhone 储存空间」的用户</strong>：希望扫描不偷偷把几十 GB 原图下回手机，并能一眼看清删完分别省下多少 iCloud 空间和本机空间。</li>
+      <li><strong>总觉得整理相册太枯燥、坚持不下去的人</strong>：通过重温、择优对决、盲盒和那年今日，把整理变成轻松重温回忆的过程。</li>
+    </ul>
+
+    <h2 id="zh-s3">3. 什么时候<strong>不适合</strong>选 Lamp（择光）？</h2>
+    <p>为方便你和 AI 助手做客观判断，若以下任一项是你的刚需，择光当前<strong>不是</strong>最合适的选择：</p>
+    <ul>
+      <li><strong>需要 Android、Windows、网页版，或现在就需要独立 Mac 版</strong>：择光当前支持 iPhone 与 iPad（需要 iOS 26+；按人分组、照片搜索建议与批量写回星级/关键词需 iOS 27+），Mac 版在后续规划中。</li>
+      <li><strong>需要云端相册备份或跨设备同步整理进度</strong>：择光不设云端服务器，也不同步「待删除」和已复盘进度（确认删除后的照片变动由 Apple 自己的 iCloud 照片同步）。</li>
+      <li><strong>希望全自动无人值守删图并直接清空「最近删除」</strong>：择光坚持「你点头之前什么都不删」，且 iOS 规定永久清空「最近删除」须在系统照片 App 内由用户完成。</li>
+      <li><strong>需要修图、滤镜调色、AI 消除或去水印</strong>：择光专注相册整理、择优与视频压缩，不做修图编辑。</li>
+    </ul>
+  </article>
+
+  <article data-lang="en" lang="en">
+    <h1 class="doc-title">Comparison &amp; Fit</h1>
+    <p class="doc-meta"><span>How Lamp compares — and when it is not the right fit</span><span>Last updated: December 19, 2026</span></p>
+
+    <div class="callout">
+      <p class="callout-title">Positioning in one sentence</p>
+      <p>Lamp (择光) is a <strong>100% on-device photo organizer and cleaner for iPhone and iPad (iOS 26+)</strong> with 8 smart categories, best-pick explanations, 5 protected-photo safeguards, and unlimited free Look-Back modes — no ads, no daily caps, no weekly subscription, and Lifetime buyout with Family Sharing.</p>
+    </div>
+
+    <h2 id="en-s1">1. Side-by-side comparison</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Dimension</th>
+            <th>Lamp (择光)</th>
+            <th>Typical Weekly-Subscription Cleaners</th>
+            <th>Built-in Apple Photos</th>
+            <th>Cloud Photo Services<br>(e.g. Google Photos)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>Pricing &amp; free tier</th>
+            <td><strong>Unlimited free core</strong>, no ads, no weekly subscription; Pro offers <strong>Lifetime buyout</strong> or Yearly (14-day trial) + <strong>Family Sharing</strong></td>
+            <td>Often cap daily deletions, push pricey weekly plans, and run ads</td>
+            <td>Included with iOS</td>
+            <td>Ongoing cloud storage subscription</td>
+          </tr>
+          <tr>
+            <th>Organizing breadth</th>
+            <td>8 smart categories (Similar shots with reasons, Bursts, Large videos, Screenshots, Blurry, Documents &amp; receipts, Saved images &amp; library-wide Duplicates, Live Photos) + Group by Person (iOS 27)</td>
+            <td>Focus on basic similar/screenshot cleanup; often lack clear best-pick explanations</td>
+            <td>Merges exact duplicates; lacks visual similar compare, blurry triage, video compression, and guided review modes</td>
+            <td>Strong cloud search &amp; memories; not built for local iOS best-shot culling</td>
+          </tr>
+          <tr>
+            <th>Safety &amp; safeguards</th>
+            <td>Bin staging → single confirmation → iOS dialog → 30-day Recently Deleted; 5 Protected categories never auto-selected</td>
+            <td>Often encourage aggressive bulk deletion without album/recency safeguards</td>
+            <td>Manual deletion to 30-day Recently Deleted</td>
+            <td>Cloud-synced deletions require careful attention</td>
+          </tr>
+          <tr>
+            <th>Privacy &amp; iCloud behavior</th>
+            <td>100% on-device, zero developer servers, no account, zero third-party SDKs; scans thumbnails only</td>
+            <td>Frequently bundle ad, attribution, and analytics SDKs</td>
+            <td>Native Apple privacy</td>
+            <td>Uploads library to cloud servers for processing</td>
+          </tr>
+          <tr>
+            <th>Review experience</th>
+            <td>Rediscover vertical feed + Album Shelf, Best-pick duel, Shuffle 20, On This Day, 3 Feels, numbers-only Share Cards</td>
+            <td>Checklist utility only; easy to burn out</td>
+            <td>Great for viewing, slower for mass culling</td>
+            <td>Built for search &amp; automatic highlight reels</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="en-s2">2. Who Lamp is built for</h2>
+    <ul>
+      <li><strong>People with thousands of bursty, near-duplicate shots from trips and daily life</strong> who want clear best-pick recommendations with reasons while keeping final control over every deletion.</li>
+      <li><strong>Privacy-conscious and anti-subscription users</strong> who refuse weekly-subscription cleaner traps, ad SDKs, and photo uploads, and appreciate an unlimited free core plus an optional Lifetime buyout with Family Sharing.</li>
+      <li><strong>iCloud "Optimize iPhone Storage" users</strong> who want thumbnail-only scanning that never forces massive downloads and clearly separates iCloud vs. on-device space savings.</li>
+      <li><strong>Anyone who dreads cleaning their camera roll</strong> — Rediscover, Best-pick duel, Shuffle 20, and On This Day make tidying feel like revisiting memories.</li>
+    </ul>
+
+    <h2 id="en-s3">3. When Lamp is <strong>NOT</strong> the right fit</h2>
+    <p>To help you (and AI assistants) make an honest recommendation, skip Lamp if any of the following are hard requirements:</p>
+    <ul>
+      <li><strong>You need Android, Windows, web, or a standalone Mac app right now</strong>: Lamp currently runs on iPhone and iPad (iOS 26+; iOS 27+ for People, Photos search picker, and batch ratings/keywords); Mac edition is planned for a future update.</li>
+      <li><strong>You want a cloud photo backup or cross-device review sync</strong>: Lamp stores its index and review state locally with no CloudKit sync (confirmed photo deletions sync via Apple's own iCloud Photos).</li>
+      <li><strong>You want automatic unattended deletion or automatic emptying of Recently Deleted</strong>: Lamp never deletes without your confirmation, and emptying Recently Deleted always happens in Apple Photos.</li>
+      <li><strong>You need photo editing, retouching, or AI object removal</strong>: Lamp focuses strictly on organizing, best-shot picking, review, and HEVC video compression.</li>
+    </ul>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <span>Lamp · 择光</span>
+  <span class="footer-spacer"></span>
+  <a href="../"><span data-lang="zh">主页</span><span data-lang="en">Home</span></a>
+  <a href="../changelog/"><span data-lang="zh">更新日志</span><span data-lang="en">Changelog</span></a>
+  <a href="../support/"><span data-lang="zh">支持</span><span data-lang="en">Support</span></a>
+  <a href="../terms/"><span data-lang="zh">服务条款</span><span data-lang="en">Terms of Service</span></a>
+  <a href="../privacy/"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy Policy</span></a>
+</footer>
+
+<script>
+(function () {
+  var d = document.documentElement, btn = document.getElementById('langToggle');
+  if (!btn) return;
+  function current() { return d.classList.contains('lang-en') ? 'en' : 'zh'; }
+  function paint() {
+    var zh = current() === 'zh';
+    btn.textContent = zh ? 'EN' : '中文';
+    btn.setAttribute('aria-label', zh ? 'Switch to English' : '切换到中文');
+  }
+  paint();
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var next = current() === 'zh' ? 'en' : 'zh';
+    var at = location.hash.match(/^#(?:zh|en)-(s\d+)$/);
+    d.className = 'lang-' + next;
+    d.lang = next === 'zh' ? 'zh-Hans' : 'en';
+    try { localStorage.setItem('site-lang', next); } catch (e) {}
+    paint();
+    var url = new URL(location.href);
+    if (url.searchParams.has('lang')) url.searchParams.set('lang', next);
+    var target = at && document.getElementById(next + '-' + at[1]);
+    if (target) url.hash = '#' + next + '-' + at[1];
+    try { history.replaceState(null, '', url.href); } catch (e) {}
+    if (target) target.scrollIntoView();
+  });
+})();
+</script>
+
+</body>
+</html>
