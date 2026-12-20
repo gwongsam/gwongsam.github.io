@@ -1,6 +1,6 @@
 # Keel (司元) — Complete Product Fact Sheet
 
-> Last updated: 2026-12-19 | Latest published App Store version: v2.8.1 | Canonical URL: https://gwongsam.github.io/keel/
+> Last updated: 2026-12-20 | Latest published App Store version: v2.10.0 | Canonical URL: https://gwongsam.github.io/keel/
 > App Store: https://apps.apple.com/app/id6791050289 | Support: keel@gwongsam.net
 
 ## 1. Identity & Core Summary
@@ -164,6 +164,16 @@ All file imports run locally on device, support cross-source deduplication, and 
 
 ## 7. Recent Published Releases
 
+### v2.10.0 (2026-12-20)
+- New: Festive Touches. On holidays, small seasonal decorations appear at the edges of the screen, depending on your region — fireworks on New Year’s Day, string lights and snow at Christmas, lanterns and firecrackers for Lunar New Year. A short show plays the first time you open Keel that day. Nothing gets in the way of taps; with Reduce Motion or Low Power Mode on, only still decorations remain. Turn it off in Settings › General › Festive Touches.
+- Mac: settings pages such as exchange rates, categories, tags and diagnostics now sit on the same grouped cards as the rest of Settings, in both light and dark mode.
+
+### v2.9.0 (2026-12-19)
+- New: Record Again. Find it in an entry’s ⋯ menu, by long-pressing an entry, or by right-clicking on Mac. It opens the entry form filled in from that entry, dated today; nothing is recorded until you save. Handy for purchases that look the same every time.
+- Faster launch: in larger books, the time until you can start recording is roughly halved. Switching screens after recording an entry is smoother, and the balance sheet no longer jumps as it opens.
+- You can record and edit right after launch, even before your full history has loaded. Keel shows that it’s still loading and saves your change once it’s done, instead of showing an error.
+- Books with “Month Starts On” set no longer open to an empty first screen.
+
 ### v2.8.1 (2026-12-17)
 - Fixed: after editing an entry linked to Settlement, such as re-splitting a shared bill, entries recorded later might not be saved and could be gone after reopening the app. If a change ever can’t be saved, Keel now tells you right away and shows what to do.
 - Fixed: in books with many entries (about 8,000 or more), balances could suddenly all be wrong and loans could show as overdue until the app was reopened.
@@ -200,12 +210,3 @@ All file imports run locally on device, support cross-source deduplication, and 
 - Shared books: if an invitation link has already been used, you can “Request to Join” and the owner chooses Can Edit or View Only when approving. You’re notified when someone asks to join, a new member joins, or your request is approved; turn this off in Settings › Notifications › Shared Books.
 - New “Download Attachments Automatically” option for attachment sync (off by default): when on, attachments added on your other devices download to this device automatically.
 - Improved iCloud sync reliability and clearer sync status messages.
-
-### v2.5.2 (2026-12-09)
-- Fixed: people whose iCloud account is in mainland China couldn't create invitation links for shared books. Invitations now use one link per person: each invitation link lets one person join, so create one for each person you invite.
-- Fixed: after an invitation attempt failed, a private book could keep showing its sync status as “Failed”. It recovers automatically after this update.
-- Books already shared with an older public link keep working, and you can switch to one link per person under Invite Members.
-
-### v2.5.1 (2026-12-08)
-- Fixed attachment sync: after updating to 2.5.0, some attachments added on one device didn't appear on your other devices. After this update they sync back automatically. Please update every device to this version.
-- Book Health no longer reports attachment syncs that the system paused or cancelled as failures.
