@@ -65,7 +65,7 @@
       "name": "How do I record a refund?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Start from the original purchase and choose where the refund arrived to reduce that expense. 1. Open the original purchase in Journal. 2. Select Start Refund. 3. Enter the refund amount, date and receiving account, then save. 4. Edit the original purchase amount, keeping it at least equal to total refunds. Refund records stay. The receiving account can use another currency; just enter the amount received. A refund to a bank account does not pay off the card. For a split purchase, choose which items were refunded and how much went back to each account; its amount can’t be edited after a refund."
+        "text": "Start from the original purchase and choose where the refund arrived to reduce that expense. 1. Open the original purchase in Journal. 2. Select Start Refund. 3. Enter the refund amount, date and receiving account, then save. 4. Edit the original purchase amount, keeping it at least equal to total refunds. Refund records stay. The receiving account can use another currency; just enter the amount received. A refund to a bank account does not pay off the card. For a split purchase, choose which items were refunded and how much went back to each account; its amount can’t be edited after a refund. If you paid the whole amount for someone else, they owe you less by the amount refunded. If someone else paid for you, the refund goes to them by default, and you can send it to your own account instead."
       }
     },
     {
@@ -134,7 +134,7 @@
 <main>
   <article data-lang="zh" lang="zh-Hans">
     <h1 class="doc-title">使用指南与快捷指令</h1>
-    <p class="doc-meta"><span>同步自 Keel（司元）应用内 41 篇官方操作指南与快捷记录配方</span><span>最后更新：2026-12-20</span></p>
+    <p class="doc-meta"><span>同步自 Keel（司元）应用内 41 篇官方操作指南与快捷记录配方</span><span>最后更新：2026-12-25</span></p>
 
     <div class="callout">
       <p class="callout-title">快捷自动记账（全部免费、均须确认后落账）</p>
@@ -156,7 +156,7 @@
     <li><a href="#zh-g-bookkeeping">记账与借款（13）</a></li>
     <li><a href="#zh-g-accounts">账户与投资（6）</a></li>
     <li><a href="#zh-g-budgets_goals">预算与目标（2）</a></li>
-    <li><a href="#zh-g-reports">报表与分析（6）</a></li>
+    <li><a href="#zh-g-reports">报表与分析（8）</a></li>
     <li><a href="#zh-g-organizing">整理账目（3）</a></li>
     <li><a href="#zh-g-data_sync">数据与同步（6）</a></li>
     <li><a href="#zh-g-assistant">助手与快捷记录（3）</a></li>
@@ -225,7 +225,7 @@
 </ol>
 <p class="aside">本金在自己的账户之间移动不算支出；手续费另算支出。</p>
 </div>
-<div class="guide-item" data-search="退款,退钱,退货,退货退款,消费退款,钱退到另一张卡,部分退款,退欵,原消费,退款到账,外币退款,拆分退款">
+<div class="guide-item" data-search="退款,退钱,退货,垫付退款,代付退款,钱退到另一张卡,部分退款,退欵,原消费,退款到账,外币退款,拆分退款">
 <h3 id="zh-entry-refund">退款怎么记？</h3>
 <p>从原消费记退款，选实际到账账户，冲减原来的支出。</p>
 <p class="doc-meta"><span>iOS: 流水 · Mac: 流水</span></p>
@@ -235,7 +235,7 @@
   <li>填退款金额、日期和到账账户，核对后保存。</li>
   <li>修改原消费可更正金额，不能低于累计退款；退款记录保留。</li>
 </ol>
-<p class="aside">到账账户可以是别的币种，填上实际到账金额即可；退到银行卡，不会替你还掉原信用卡欠款。拆分过的消费可以勾选退了哪几项、分别退到哪几个账户；退过之后原消费的金额不能再改。</p>
+<p class="aside">到账账户可以是别的币种，填上实际到账金额即可；退到银行卡，不会替你还掉原信用卡欠款。拆分过的消费可以勾选退了哪几项、分别退到哪几个账户；退过之后原消费的金额不能再改。全部替别人垫付的消费，退多少，对方就少还你多少；别人替你付的，默认退给付钱的人，也可以改退到你的账户。</p>
 </div>
 <div class="guide-item" data-search="拆分,一笔多分类,分摊,aa,聚餐平摊,多人分账,顺便还钱,抵账,代收,替人收款,赊账,工资扣还">
 <h3 id="zh-entry-split">一笔钱分几类、几个人怎么记？</h3>
@@ -463,6 +463,17 @@
 </ol>
 <p class="aside"><strong>构成分析</strong>看某一天的存量（默认今天，时点卡可选过去某天），<strong>分类分析</strong>看一段时间的收支。全部免费。净资产还能按来源看：开账时就有的、攒下的、涨出来的。</p>
 </div>
+<div class="guide-item" data-search="不计入总资产,不计入总负债,不算进净资产,隐藏账户余额,代管的钱,公积金不算,替别人保管的钱,专款账户,借出去收不回来,不想算进总额,未计入总额,排除账户">
+<h3 id="zh-report-totals_scope">怎么让某个账户不计入总资产？</h3>
+<p>代管的钱、公积金、收不回来的借款，可以留在账本里但不算进总额。</p>
+<p class="doc-meta"><span>iOS: 总览 › 设置 › 资产负债表 › 未计入的账户与往来 · Mac: 报表 › 未计入的账户与往来</span></p>
+<ol>
+  <li>在设置的<strong>资产负债表</strong>里点<strong>未计入的账户与往来</strong>，关掉不想算的那几个。</li>
+  <li>编辑账户时关掉<strong>计入总资产</strong>，编辑往来对象时关掉同类开关，效果一样。</li>
+  <li><strong>资产负债表</strong>顶部会列出未计入几项，点开看<strong>总额与整本账</strong>的对照。</li>
+</ol>
+<p class="aside">只影响总资产、总负债、净资产和按它们算的图表。账户照常记账，收支、预算、提醒都不变；想让某类收支不算进来，用标签筛选。</p>
+</div>
 <div class="guide-item" data-search="流动性跑道,净资产走势,未来现金,现金够不够,资金缺口,未来收支,现金低谷,跑道图,未来走势,后面还款,余额宝算不算现金,现金等价物">
 <h3 id="zh-report-forward_outlook">接下来现金够不够、净值会怎样？ <small>（会员）</small></h3>
 <p>按已排期的收支往后看，找出现金吃紧的日子。</p>
@@ -473,6 +484,17 @@
   <li>在<strong>净资产走势</strong>查看未来净值变化。</li>
 </ol>
 <p class="aside">未来走势是按排期与所选假设推算，不是已经发生的余额，也不保证未来结果。跑道上的现金是随时能动的钱：现金、活期，以及标为现金等价物的账户和货币基金持仓。</p>
+</div>
+<div class="guide-item" data-search="协商中,债务协商,协商还款,停止还款,逾期协商,未计入,不含协商中,和银行协商,网贷协商,暂停还款计划">
+<h3 id="zh-debt-negotiation">协商中的账户为什么不在跑道里？</h3>
+<p>和对方谈还款期间，先把它挪出现金规划，欠款照常记账。</p>
+<p class="doc-meta"><span>iOS: 总览 › 流动性跑道 · Mac: 总览 › 流动性跑道</span></p>
+<ol>
+  <li>贷款点⋯›<strong>债务协商处置…</strong>›<strong>还在谈</strong>；卡和先买后付点⋯›<strong>标记为协商中…</strong></li>
+  <li>期间跑道、预算、半年偿付不计它；跑道详情末尾「<strong>协商中，未计入</strong>」卡列出欠款。</li>
+  <li>谈出结果时在处置表单里一并结束，或在<strong>协商中</strong>页点<strong>结束协商…</strong></li>
+</ol>
+<p class="aside">欠款与利息照常记账，资产负债表与净资产不变；只是还款日期和金额还没定，现金规划先不计。</p>
 </div>
 <div class="guide-item" data-search="账目体检,账本体检,账目有问题,修复账目,一键修复,健康检查,数据校验,异常流水,账本检查,检查账目">
 <h3 id="zh-ledger-health">账目哪里有问题，怎么修？</h3>
@@ -665,7 +687,7 @@
 
   <article data-lang="en" lang="en">
     <h1 class="doc-title">User Guides &amp; Shortcuts</h1>
-    <p class="doc-meta"><span>Synced from all 41 structured in-app Keel guides and Quick Capture recipes</span><span>Last updated: 2026-12-20</span></p>
+    <p class="doc-meta"><span>Synced from all 41 structured in-app Keel guides and Quick Capture recipes</span><span>Last updated: 2026-12-25</span></p>
 
     <div class="callout">
       <p class="callout-title">Quick Capture &amp; Apple Pay Shortcuts (free, always confirmed before posting)</p>
@@ -687,7 +709,7 @@
     <li><a href="#en-g-bookkeeping">Recording &amp; Borrowing (13)</a></li>
     <li><a href="#en-g-accounts">Accounts &amp; Investments (6)</a></li>
     <li><a href="#en-g-budgets_goals">Budgets &amp; Goals (2)</a></li>
-    <li><a href="#en-g-reports">Reports &amp; Analysis (6)</a></li>
+    <li><a href="#en-g-reports">Reports &amp; Analysis (8)</a></li>
     <li><a href="#en-g-organizing">Organizing (3)</a></li>
     <li><a href="#en-g-data_sync">Data &amp; Sync (6)</a></li>
     <li><a href="#en-g-assistant">Assistant &amp; Quick Capture (3)</a></li>
@@ -756,7 +778,7 @@
 </ol>
 <p class="aside">Moving principal between your own accounts is not spending; a fee is a separate expense.</p>
 </div>
-<div class="guide-item" data-search="refund,return purchase,partial refund,money back,refunded purchase,refund to another card,refund received,return payment,refnd,original purchase,foreign currency refund,refund split purchase">
+<div class="guide-item" data-search="refund,return purchase,partial refund,money back,refunded purchase,refund to another card,refund received,refnd,original purchase,foreign currency refund,refund split purchase,refund for someone else’s purchase">
 <h3 id="en-entry-refund">How do I record a refund?</h3>
 <p>Start from the original purchase and choose where the refund arrived to reduce that expense.</p>
 <p class="doc-meta"><span>iOS: Journal · Mac: Journal</span></p>
@@ -766,7 +788,7 @@
   <li>Enter the refund amount, date and receiving account, then save.</li>
   <li>Edit the original purchase amount, keeping it at least equal to total refunds. Refund records stay.</li>
 </ol>
-<p class="aside">The receiving account can use another currency; just enter the amount received. A refund to a bank account does not pay off the card. For a split purchase, choose which items were refunded and how much went back to each account; its amount can’t be edited after a refund.</p>
+<p class="aside">The receiving account can use another currency; just enter the amount received. A refund to a bank account does not pay off the card. For a split purchase, choose which items were refunded and how much went back to each account; its amount can’t be edited after a refund. If you paid the whole amount for someone else, they owe you less by the amount refunded. If someone else paid for you, the refund goes to them by default, and you can send it to your own account instead.</p>
 </div>
 <div class="guide-item" data-search="split payment,split expense,split bill,multiple categories,shared bill,split transaction,divide costs,pay back,offset debt,collect for someone,partial payment,paycheck deduction">
 <h3 id="en-entry-split">How do I split one payment across categories or people?</h3>
@@ -994,6 +1016,17 @@
 </ol>
 <p class="aside"><strong>Composition</strong> shows balances on one day (today by default; pick a past day on the date card); <strong>Category analysis</strong> shows income and spending over a period. All free. Net worth can also be split by source: opening balances, savings and market gains.</p>
 </div>
+<div class="guide-item" data-search="exclude from net worth,exclude account from totals,not count in total assets,not count in total liabilities,hide account balance,money held for someone,custody money,pension not counted,bad loan,leave out of net worth">
+<h3 id="en-report-totals_scope">How do I keep an account out of total assets?</h3>
+<p>Money you hold for others, a locked fund or a bad loan can stay in the book but out of the totals.</p>
+<p class="doc-meta"><span>iOS: Overview › Settings › Balance Sheet › Accounts and counterparties not in totals · Mac: Reports › Accounts and counterparties not in totals</span></p>
+<ol>
+  <li>Settings › <strong>Balance Sheet</strong> › <strong>Accounts and counterparties not in totals</strong>: turn off what to leave out.</li>
+  <li>Or edit the account and turn off <strong>Count in total assets</strong>; counterparties have the same switch.</li>
+  <li>The top of <strong>Balance Sheet</strong> shows how many are left out. Tap it for <strong>Totals and whole book</strong>.</li>
+</ol>
+<p class="aside">Only total assets, total liabilities, net worth and charts based on them change. You still record as usual, and income, spending, budgets and reminders stay the same. To leave out certain spending, filter by tag instead.</p>
+</div>
 <div class="guide-item" data-search="cash runway,net worth outlook,future cash,cash shortfall,scheduled cash flow,liquidity runway,cash low point,forward outlook,enough cash,upcoming payments,money market fund,cash equivalent">
 <h3 id="en-report-forward_outlook">Will I have enough cash, and how might my net worth change? <small>(Premium)</small></h3>
 <p>Look ahead using scheduled income and payments to spot tight cash dates.</p>
@@ -1004,6 +1037,17 @@
   <li>View future net worth in <strong>Net Worth Outlook</strong>.</li>
 </ol>
 <p class="aside">The outlook projects schedules and selected assumptions. It is not a recorded balance or a guarantee. Cash on the runway means money available now: cash, checking, and accounts or money-market fund holdings marked as cash equivalents.</p>
+</div>
+<div class="guide-item" data-search="in negotiation,debt negotiation,negotiate with lender,stopped paying,overdue negotiation,not included,accounts in negotiation,talks with the bank,pause repayment plan,hardship arrangement">
+<h3 id="en-debt-negotiation">Why isn’t an account in negotiation on the runway?</h3>
+<p>While you negotiate repayment, it leaves cash planning; the balance is still recorded.</p>
+<p class="doc-meta"><span>iOS: Overview › Liquidity Runway · Mac: Overview › Liquidity Runway</span></p>
+<ol>
+  <li>Loans: ⋯ › <strong>Debt Workout…</strong> › <strong>Still Negotiating</strong>. Cards and pay later: ⋯ › <strong>Mark as In Negotiation…</strong></li>
+  <li>Plans leave it out; the runway’s last card, <strong>In Negotiation, Not Included</strong>, lists what’s owed.</li>
+  <li>Once agreed, end it in the outcome form, or open <strong>In Negotiation</strong> and tap <strong>End Negotiation…</strong></li>
+</ol>
+<p class="aside">The balance and interest are still recorded and the balance sheet doesn’t change; cash planning just leaves it out until dates and amounts are settled.</p>
 </div>
 <div class="guide-item" data-search="ledger health,book health,fix ledger,repair entries,health check,invalid entry,ledger issues,check books,automatic repair,data check">
 <h3 id="en-ledger-health">How do I find and fix problems in my books?</h3>

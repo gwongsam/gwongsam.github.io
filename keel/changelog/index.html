@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>版本更新日志 Release History · Keel 司元</title>
-<meta name="description" content="Keel（司元）已发布版本更新日志（最新 v2.10.0）：复式记账、三张报表、信用卡、贷款、多币种、预算与同步的持续迭代记录。Published release history and changelog for Keel on Mac, iPhone, iPad, and Apple Watch.">
-<meta property="og:title" content="Release History (Latest v2.10.0) · Keel 司元">
+<meta name="description" content="Keel（司元）已发布版本更新日志（最新 v2.12.0）：复式记账、三张报表、信用卡、贷款、多币种、预算与同步的持续迭代记录。Published release history and changelog for Keel on Mac, iPhone, iPad, and Apple Watch.">
+<meta property="og:title" content="Release History (Latest v2.12.0) · Keel 司元">
 <meta property="og:description" content="Published release notes and ongoing product updates for Keel (司元) on macOS, iOS, iPadOS, and watchOS.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://gwongsam.github.io/keel/changelog/">
@@ -56,8 +56,30 @@
 <main>
   <article data-lang="zh" lang="zh-Hans">
     <h1 class="doc-title">版本更新日志</h1>
-    <p class="doc-meta"><span>当前已上线最新版本：v2.10.0（Mac / iPhone / iPad / Apple Watch）</span><span>最后更新：2026-12-20</span></p>
+    <p class="doc-meta"><span>当前已上线最新版本：v2.12.0（Mac / iPhone / iPad / Apple Watch）</span><span>最后更新：2026-12-25</span></p>
     <p>本页同步自 Keel（司元）已发布的 App Store 版本更新说明，便于查阅持续迭代记录与功能演进。完整历史提交与早期 1.0–1.10 首发版本亦保留在开发记录中。</p>
+
+    <h2 id="zh-v2-12-0">v2.12.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-24)</small></h2>
+    <ul>
+      <li>新增账户与往来对象「未计入总额」设置：在账户或往来对象编辑页可关闭「计入总资产」「计入总负债」或「计入总资产与总负债」，也可在「设置 › 资产负债表 › 未计入的账户与往来」集中管理。关闭后，余额不计入总资产、总负债、净资产及相关走势、构成、现金跑道与偿付指标；资产负债表顶部可随时点开对比总额、未计入与整本账，收支、现金流、预算与提醒照常统计。</li>
+      <li>新增全额垫付与整笔代付的退款和返利：全额垫付或整笔由他人代付的消费现支持发起退款与记录返利。返利可选择归自己（记为收入）或归对方，整笔代付退款可按需退给代付人或退回自己的账户。退过款后仍可将剩余部分转为个人支出，并修复了核销或豁免后再退款的重复记账及现金口径统计偏差。</li>
+      <li>优化净资产推算与账目体检：周期性借出、借入、收回与偿还现按现金与应收/应付互换计算，不再整笔计入净资产增减；账目体检不再将期初带入与余额修正报为无分类欠款，信用卡相关提示归入可忽略并直接显示原因。</li>
+    </ul>
+
+    <h2 id="zh-v2-11-0">v2.11.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-23)</small></h2>
+    <ul>
+      <li>新增「总览」卡片排序：长按总览页上的卡片即可快速上移、下移或置顶，也可在页面底部点「卡片排序」拖动调整顺序或恢复默认顺序，并随账本备份保留。</li>
+      <li>新增负债「协商中」状态：贷款、信用卡或先买后付正在与机构协商还款方案时，可将其标记为「协商中」。协商期间不再提醒还款，可选一并停掉自动还款，并暂不将该账户的原排期计入现金跑道、预算与半年偿付等现金规划，欠款与利息照常记账；谈出结果或记录重组、结清、核销、停息挂账时可一并结束。</li>
+      <li>修复：信用卡开启滚动结转且上期账单已逾期、新一期又已出账时，账户页现与资产负债表、总览一致显示已逾期金额与提示。</li>
+      <li>修复：账本中记录过持仓拆股、并股或送股调整后，自动备份、手动导出与导入不再失败。</li>
+      <li>修复：资产负债表与损益表之间因持仓市值舍入产生的 0.01 尾差不再在账目体检中列为待处理问题；总览页隐藏卡片不再多占空白间距。</li>
+    </ul>
+
+    <h2 id="zh-v2-10-1">v2.10.1 <small style="font-weight:400;color:var(--text-muted)">(2026-12-21)</small></h2>
+    <ul>
+      <li>修复：关闭「iCloud 同步」时选了「保留本机副本」，之后再打开并选「使用 iCloud 数据」，主账本可能是空的，同步状态却显示已完成。iCloud 里的账一直都在，更新后司元会自动把账本取回来。本机还没有账时关闭「iCloud 同步」也不会再失败。</li>
+      <li>修复：贷款的「本金增项」里，「利息资本化」「指数化调整」「展期免付」下方的说明显示成了一串内部代码，现在显示正常的说明文字。</li>
+    </ul>
 
     <h2 id="zh-v2-10-0">v2.10.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-20)</small></h2>
     <ul>
@@ -272,8 +294,30 @@
 
   <article data-lang="en" lang="en">
     <h1 class="doc-title">Release History</h1>
-    <p class="doc-meta"><span>Latest published version: v2.10.0 (Mac / iPhone / iPad / Apple Watch)</span><span>Last updated: 2026-12-20</span></p>
+    <p class="doc-meta"><span>Latest published version: v2.12.0 (Mac / iPhone / iPad / Apple Watch)</span><span>Last updated: 2026-12-25</span></p>
     <p>Published App Store release notes for Keel (司元), synced directly from published version tags.</p>
+
+    <h2 id="en-v2-12-0">v2.12.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-24)</small></h2>
+    <ul>
+      <li>New: Exclude individual accounts and counterparties from totals. Turn off &quot;Count in total assets&quot;, &quot;Count in total liabilities&quot;, or &quot;Count in total assets and liabilities&quot; when editing an account or counterparty, or manage them in Settings › Balance Sheet › Accounts and counterparties not in totals. Excluded items stay out of total assets, total liabilities, net worth, and related charts, cash runway, and debt coverage while remaining active. Tap the summary at the top of the Balance Sheet to compare Totals, Not in totals, and Whole book; income, spending, cash flow, budgets, and reminders are unchanged.</li>
+      <li>New: Refunds and cashback for full advances and paid-for-me expenses. Record refunds or cashback on expenses you fully fronted or that someone paid in full for you. Choose whether cashback goes to you (recorded as income) or the other party, and route paid-for-me refunds to the payer or your own account. Converting the remaining balance to your own expense still works after refunds, along with fixes for write-off/waiver refund edge cases and cash-basis reports.</li>
+      <li>Improved: Net worth projections now treat recurring lending, borrowing, collections, and repayments as cash-for-receivable/payable exchanges instead of net worth changes. Ledger Health no longer flags opening balances or balance adjustments as uncategorized debt, moves credit card notices to ignorable with inline explanations, and reports balanced books cleanly.</li>
+    </ul>
+
+    <h2 id="en-v2-11-0">v2.11.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-23)</small></h2>
+    <ul>
+      <li>New: Card Order on Overview. Touch and hold any card on Overview to move it quickly, or open Card Order at the bottom of the screen to drag cards into your preferred layout or reset to the default order. Your layout is preserved in backups.</li>
+      <li>New: In Negotiation status for loans, credit cards, and BNPL accounts. Mark a liability while negotiating terms to pause repayment reminders (and optionally stop automatic repayment) and keep its original schedule out of cash planning such as runway, budgets, and debt coverage while balances and interest continue to be recorded as usual. End negotiation directly or in the same step when recording a restructuring, settlement, write-off, or payment plan.</li>
+      <li>Fixed: For revolving credit cards with an overdue prior statement and a newly issued statement, the account page now matches the Balance Sheet and Overview in showing the overdue banner and amount.</li>
+      <li>Fixed: Ledgers containing stock split, reverse split, or bonus share quantity adjustments now auto-backup, export, and import cleanly.</li>
+      <li>Fixed: A 0.01 rounding difference between the Income Statement and Balance Sheet no longer shows as an action-required health issue, and hidden cards on Overview no longer leave extra vertical spacing.</li>
+    </ul>
+
+    <h2 id="en-v2-10-1">v2.10.1 <small style="font-weight:400;color:var(--text-muted)">(2026-12-21)</small></h2>
+    <ul>
+      <li>Fixed: after turning iCloud Sync off with “Keep Local Copy” and then back on with “Use iCloud Data”, the main book could appear empty even though sync showed as complete. Your data in iCloud was never affected, and after updating, Keel brings the book back automatically. Turning iCloud Sync off also no longer fails on a device that has no entries yet.</li>
+      <li>Fixed: in a loan’s “Principal Addition”, the explanation under “Capitalise interest”, “Indexation” and “Payment holiday” showed an internal code instead of text.</li>
+    </ul>
 
     <h2 id="en-v2-10-0">v2.10.0 <small style="font-weight:400;color:var(--text-muted)">(2026-12-20)</small></h2>
     <ul>

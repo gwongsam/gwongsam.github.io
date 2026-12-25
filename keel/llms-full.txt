@@ -1,6 +1,6 @@
 # Keel (司元) — Complete Product Fact Sheet
 
-> Last updated: 2026-12-20 | Latest published App Store version: v2.10.0 | Canonical URL: https://gwongsam.github.io/keel/
+> Last updated: 2026-12-25 | Latest published App Store version: v2.12.0 | Canonical URL: https://gwongsam.github.io/keel/
 > App Store: https://apps.apple.com/app/id6791050289 | Support: keel@gwongsam.net
 
 ## 1. Identity & Core Summary
@@ -76,10 +76,10 @@ All file imports run locally on device, support cross-source deduplication, and 
   - `list_price_targets` (readOnly): List the user's open quantity holdings as deduplicated price series. Keel does not fetch quotes. Return the target handle with each quote; currencies must match.
   - `update_prices` (draft): Submit up to 500 external quotes, independently validated. Review is the default; explicitly enabled connections apply clean quotes immediately and queue flagged quotes. Never guess a price, convert its currency, or quote a related/reference instrument.
   - `get_price_update_status` (draft): Look up a price update batch on this device: pending, applied (including revoke counts), discarded, or not_found.
-  - `accounts_overview` (readOnly): List every account with its type and current balance.
+  - `accounts_overview` (readOnly): List every account with its type and current balance. Accounts marked excludedFromTotals are ones the user chose to leave out of total assets, total liabilities and net worth; their balances are still listed, and the excluded field says how much is left out in all, counterparties included.
   - `account_balance` (readOnly): Get one account's balance by (partial) name.
-  - `net_worth` (readOnly): Get total assets, total liabilities, and net worth.
-  - `balance_composition` (readOnly): Describe what makes up the user's assets, liabilities, or net worth on a given day, by account kind, asset class, liquidity, maturity, institution, account, or currency. Net worth offers the equation assets = liabilities + net worth, equity sources, and net amounts by institution or currency. Describes only the user's own recorded amounts; does not give allocation advice. Defaults: side assets, dimension kind (equation for net_worth), date today, scope all. Assets support kind, asset_class, liquidity, institution, account, currency; liabilities support kind, maturity, institution, account, currency; net_worth supports equation, sources, institution_net, currency_net. Liquidity and maturity are available only today. Scope presets affect only their respective side; scope does not apply to sources, which describes the whole ledger.
+  - `net_worth` (readOnly): Get total assets, total liabilities, and net worth. When the user has left some accounts or counterparties out of these totals, the excluded field says which and how much; mention it when reporting the totals.
+  - `balance_composition` (readOnly): Describe what makes up the user's assets, liabilities, or net worth on a given day, by account kind, asset class, liquidity, maturity, institution, account, or currency. Net worth offers the equation assets = liabilities + net worth, equity sources, and net amounts by institution or currency. Describes only the user's own recorded amounts; does not give allocation advice. Defaults: side assets, dimension kind (equation for net_worth), date today, scope all. Assets support kind, asset_class, liquidity, institution, account, currency; liabilities support kind, maturity, institution, account, currency; net_worth supports equation, sources, institution_net, currency_net. Liquidity and maturity are available only today. Scope presets affect only their respective side; scope does not apply to sources, which describes the whole ledger. Accounts and counterparties the user left out of totals are not in the rows; the excluded field lists them.
   - `cash_flow_summary` (readOnly): Net (income minus spending), income, spending, and the top income and spending categories for a calendar month ("what's my net this month"). Pass tag and/or project to narrow it to entries carrying that tag or belonging to that project ("what did the baby cost us last month").
   - `search_entries` (readOnly): Search journal entries. Give a keyword, a tag, a project, a source, or any combination; with no keyword it lists that scope's entries, newest first. Each line ends with the entry's id, which propose_changes needs.
   - `budgets_and_commitments` (readOnly): Budget progress plus every scheduled or estimated cash commitment due within 30 days: loan and installment repayments, card statements, BNPL charges, recurring bills and transfers, settlements. Each item is marked scheduled (fixed by contract or plan) or estimated (amount still open). Goals with a deadline report thisMonth: this month's share of what is left (fixed on the 1st, shared equally across the remaining months) and how much has been set aside so far. isFixedAmount means the user set this month's amount themselves; goals without a deadline only report thisMonth in months the user set.
@@ -91,7 +91,7 @@ All file imports run locally on device, support cross-source deduplication, and 
   - `list_tags` (readOnly): Every tag with how many entries carry it, when it was last used, its income and spending this calendar month, and the group the user filed it under. An entry with two tags counts under both, so the tag rows do not add up to the month's totals. `groups` lists the user's tag groups; there an entry counts once per group even if it carries several of the group's tags. To list a group's entries, filter list_entries by the group's tag names.
   - `list_projects` (readOnly): Every project that is not archived, with its status, dates, spending, income and budget.
   - `income_statement` (readOnly): Income and spending for any period, broken down by category and subcategory, with the same-length previous period's totals for comparison. Defaults to the current calendar month. Tag, project and source narrow it like in cash_flow_summary.
-  - `net_worth_history` (readOnly): Month-end assets, liabilities and net worth for the last N months (the current month is as of now).
+  - `net_worth_history` (readOnly): Month-end assets, liabilities and net worth for the last N months (the current month is as of now). A point carries excluded when the user has left accounts or counterparties out of these totals.
   - `category_trend` (readOnly): Monthly totals of one category (including its subcategories) for the last N months — spending for an expense category, income for an income category.
   - `account_detail` (readOnly): Details of one account by (partial) name: balance and type, plus what matters for that type — credit card statement, due date, limit and unbilled charges; loan principal and next payment; stored-value expiry; holdings inside an investment account.
   - `holdings` (readOnly): Every open holding (stocks, funds, crypto, property…) with market value, cost and unrealized gain, plus the totals.
@@ -103,7 +103,7 @@ All file imports run locally on device, support cross-source deduplication, and 
   - `get_draft_status` (draft): Whether the user saved a form opened by record_draft. saved includes the new entry's id; discarded means they closed it without saving; pending means it is still open; unknown means Keel no longer remembers that draft (for example after a restart).
   - `get_proposal_status` (propose): What happened to a proposal from propose_changes or propose_tag_groups: pending (still waiting for review), applied (with how many entries it touched, or how many tags it filed, and whether it was later undone), or not_found (discarded, or never existed).
 
-## 6. In-App User Guide Topics (41 Topics)
+## 6. In-App User Guide Topics (43 Topics)
 
 ### Recording & Borrowing / 记账与借款
 - **`loan.drawdown`** [Premium]: How do I record a loan? — Mortgages, car loans and personal loans are all loans, whether new or already being repaid. | 贷款怎么记？ — 房贷、车贷、消费贷都记成贷款，新借的、在还的都行。
@@ -137,7 +137,9 @@ All file imports run locally on device, support cross-source deduplication, and 
 - **`report.category_analysis`** [Free]: Where does my money come from and go? — Start with this month’s income and spending by category, then narrow the records included. | 钱从哪来、花到哪去？ — 先看本月收入与支出各由哪些分类构成，需要时再缩小统计范围。
 - **`report.net`** [Free]: How much did I keep this month? What's my savings rate? — The big number on **This Month** is this month's net; savings rate covers the last 12 months. | 这个月结余多少？储蓄率怎么看？ — **本月收支**卡的大数就是本月结余；储蓄率看近 12 个月。
 - **`report.balance_composition`** [Free]: What makes up my assets and debts? — Open **Asset Mix** to see what assets, debts and net worth are made of on any day. | 我的钱都在哪几类东西上？ — 点**资产构成**卡，看某一天的资产、负债与净资产构成。
+- **`report.totals_scope`** [Free]: How do I keep an account out of total assets? — Money you hold for others, a locked fund or a bad loan can stay in the book but out of the totals. | 怎么让某个账户不计入总资产？ — 代管的钱、公积金、收不回来的借款，可以留在账本里但不算进总额。
 - **`report.forward_outlook`** [Premium]: Will I have enough cash, and how might my net worth change? — Look ahead using scheduled income and payments to spot tight cash dates. | 接下来现金够不够、净值会怎样？ — 按已排期的收支往后看，找出现金吃紧的日子。
+- **`debt.negotiation`** [Free]: Why isn’t an account in negotiation on the runway? — While you negotiate repayment, it leaves cash planning; the balance is still recorded. | 协商中的账户为什么不在跑道里？ — 和对方谈还款期间，先把它挪出现金规划，欠款照常记账。
 - **`ledger.health`** [Free]: How do I find and fix problems in my books? — Health checks list specific issues, with automatic fixes where possible and guidance for the rest. | 账目哪里有问题，怎么修？ — 体检列出具体问题；能自动修的集中处理，其余逐条核对。
 
 ### Organizing / 整理账目
@@ -163,6 +165,22 @@ All file imports run locally on device, support cross-source deduplication, and 
 - **`app.membership`** [Free]: What is free, and how do I manage **Premium**? — Basic bookkeeping and the three statements are free; compare features or restore purchases in membership. | 免费能用什么，**会员**怎么管理？ — 基础记账和三张报表免费，会员页可比较功能、恢复购买。
 
 ## 7. Recent Published Releases
+
+### v2.12.0 (2026-12-24)
+- New: Exclude individual accounts and counterparties from totals. Turn off "Count in total assets", "Count in total liabilities", or "Count in total assets and liabilities" when editing an account or counterparty, or manage them in Settings › Balance Sheet › Accounts and counterparties not in totals. Excluded items stay out of total assets, total liabilities, net worth, and related charts, cash runway, and debt coverage while remaining active. Tap the summary at the top of the Balance Sheet to compare Totals, Not in totals, and Whole book; income, spending, cash flow, budgets, and reminders are unchanged.
+- New: Refunds and cashback for full advances and paid-for-me expenses. Record refunds or cashback on expenses you fully fronted or that someone paid in full for you. Choose whether cashback goes to you (recorded as income) or the other party, and route paid-for-me refunds to the payer or your own account. Converting the remaining balance to your own expense still works after refunds, along with fixes for write-off/waiver refund edge cases and cash-basis reports.
+- Improved: Net worth projections now treat recurring lending, borrowing, collections, and repayments as cash-for-receivable/payable exchanges instead of net worth changes. Ledger Health no longer flags opening balances or balance adjustments as uncategorized debt, moves credit card notices to ignorable with inline explanations, and reports balanced books cleanly.
+
+### v2.11.0 (2026-12-23)
+- New: Card Order on Overview. Touch and hold any card on Overview to move it quickly, or open Card Order at the bottom of the screen to drag cards into your preferred layout or reset to the default order. Your layout is preserved in backups.
+- New: In Negotiation status for loans, credit cards, and BNPL accounts. Mark a liability while negotiating terms to pause repayment reminders (and optionally stop automatic repayment) and keep its original schedule out of cash planning such as runway, budgets, and debt coverage while balances and interest continue to be recorded as usual. End negotiation directly or in the same step when recording a restructuring, settlement, write-off, or payment plan.
+- Fixed: For revolving credit cards with an overdue prior statement and a newly issued statement, the account page now matches the Balance Sheet and Overview in showing the overdue banner and amount.
+- Fixed: Ledgers containing stock split, reverse split, or bonus share quantity adjustments now auto-backup, export, and import cleanly.
+- Fixed: A 0.01 rounding difference between the Income Statement and Balance Sheet no longer shows as an action-required health issue, and hidden cards on Overview no longer leave extra vertical spacing.
+
+### v2.10.1 (2026-12-21)
+- Fixed: after turning iCloud Sync off with “Keep Local Copy” and then back on with “Use iCloud Data”, the main book could appear empty even though sync showed as complete. Your data in iCloud was never affected, and after updating, Keel brings the book back automatically. Turning iCloud Sync off also no longer fails on a device that has no entries yet.
+- Fixed: in a loan’s “Principal Addition”, the explanation under “Capitalise interest”, “Indexation” and “Payment holiday” showed an internal code instead of text.
 
 ### v2.10.0 (2026-12-20)
 - New: Festive Touches. On holidays, small seasonal decorations appear at the edges of the screen, depending on your region — fireworks on New Year’s Day, string lights and snow at Christmas, lanterns and firecrackers for Lunar New Year. A short show plays the first time you open Keel that day. Nothing gets in the way of taps; with Reduce Motion or Low Power Mode on, only still decorations remain. Turn it off in Settings › General › Festive Touches.
@@ -192,21 +210,3 @@ All file imports run locally on device, support cross-source deduplication, and 
 ### v2.7.1 (2026-12-15)
 - Fixed: a Bill Installment couldn’t be recorded on a newer statement while an earlier one was still unpaid.
 - Bill Installment adds “Include the Rest Owed”, for when the bank combines an unpaid statement and later purchases into one installment plan.
-
-### v2.7.0 (2026-12-14)
-- Single-statement closing date adjustments for credit cards: when your bank moves a closing date for a holiday or weekend, use “Adjust Closing Date” in the statement details to adjust that statement or restore the usual day. “Statement & Due Dates” now shows rule segments alongside single-statement exceptions, and previews impacts on installments, reconciliations, and exceptions before saving changes.
-- Credit card installments stay aligned with statements: adjusting a closing date or changing billing rules automatically reschedules linked card installments, and “Align to Closing Dates” in “Statement & Due Dates” catches up earlier installments that fell out of step. Multi-currency cards recalculate per currency bucket.
-- “Due and Unpaid” obligations in “Liquidity Runway” and projections: overdue unpaid loans, BNPL orders, credit statements, and payables now remain reflected in your cash line, net worth trend, and scheduled budgets; rescheduled future periods stay visible.
-- Complete first frame on “Overview”: planned income and expense figures, income budget bars, runway summary, and inbox entries are now cached for cold launch so cards render immediately without late pop-in.
-- Shared book and ledger reliability fixes: prevented older app versions from overwriting newer fields during shared book merges, stabilized trade price observation merges, and kept categories and icons consistent across restarts for adjustments, equity changes, and principal-only entries.
-
-### v2.6.1 (2026-12-13)
-- Fixed a crash when opening Add Settlement Record from Cash Flow or a counterparty’s page.
-
-### v2.6.0 (2026-12-12)
-- Recurring transactions now use the same form as Record: creating or editing one works just like recording a transaction, and you can switch between Record and Settlement. A goal’s “Transfer Monthly” works the same way.
-- New loan repayment method, “Periodic principal”: interest every period, principal repaid every few periods (for example, interest monthly and principal yearly). When you prepay such a loan, choose “Nearest Principal First”, “Every Principal Pro Rata” or “Last Principal First”.
-- Tags can now be hidden: hidden tags are no longer suggested when you record. Transactions that already have them, filters and statistics stay the same.
-- Shared books: if an invitation link has already been used, you can “Request to Join” and the owner chooses Can Edit or View Only when approving. You’re notified when someone asks to join, a new member joins, or your request is approved; turn this off in Settings › Notifications › Shared Books.
-- New “Download Attachments Automatically” option for attachment sync (off by default): when on, attachments added on your other devices download to this device automatically.
-- Improved iCloud sync reliability and clearer sync status messages.
